@@ -1,0 +1,15 @@
+# Wheel observations, full-res px. Read from 1.6x gridded crops; precision ~ +-30 px (silhouette) / +-15 px (hub).
+# ext: silhouette extreme of the tyre in an image direction (left/right/top/bottom = -x/+x/-y/+y in image coords).
+# hub: centre of the wheel's outer rim face (the axle nut).
+"20261018_170235":
+  ext: [[FL, left, 2160], [FL, top, 3100], [FR, right, 5560], [FR, top, 3140], [RL, left, 2180], [RL, top, 6120], [RR, right, 5585], [RR, top, 6060], [RR, bottom, 7260]]
+"20261018_170248":
+  ext: [[FR, top, 2590], [FR, left, 2085], [RR, top, 2470], [RR, right, 5590], [FL, left, 1870], [FL, bottom, 5720], [RL, right, 5560], [RL, bottom, 5620]]
+"20261018_170057":
+  hub: {FL: [2035, 3838], RL: [1988, 7121]}
+  ext: [[FL, left, 1760], [FL, top, 3130], [FL, bottom, 4460], [RL, left, 1760], [RL, top, 6480], [RL, bottom, 7900]]
+"20261018_170240":
+  hub: {FR: [5688, 3537], RR: [5688, 7236]}
+  ext: [[FR, top, 2850], [FR, bottom, 4250], [FR, right, 5740], [RR, top, 6700], [RR, bottom, 8150], [RR, right, 5760]]
+"20261018_170244":
+  ext: [[RL, left, 1170], [RL, top, 4380], [RR, right, 6080], [RR, top, 4440], [FL, left, 1780], [FL, top, 1960], [FR, right, 5420], [FR, top, 2040], [RL, bottom, 5880], [RR, bottom, 5890]]

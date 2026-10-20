@@ -1,0 +1,32 @@
+[project]
+name = "realtrack"
+version = "0.1.0"
+description = "Automatic real-track evaluation of DeepRacer runs from an outside camera: blue tail LED -> metric track coordinates -> per-run metrics, system-ID frames, leaderboard, track twin."
+requires-python = ">=3.10,<3.13"
+# All OSI open source: OpenCV (Apache-2.0), NumPy/SciPy/pandas (BSD-3), matplotlib (PSF/BSD-style),
+# PyYAML (MIT), pyarrow (Apache-2.0). OCR shells out to the system `tesseract` binary (Apache-2.0).
+dependencies = [
+    "opencv-contrib-python-headless>=4.9,<5",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "pandas>=2.0",
+    "pyarrow>=14",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+realtrack = "realtrack.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["realtrack*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

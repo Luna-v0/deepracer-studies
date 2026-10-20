@@ -1,0 +1,41 @@
+limits:
+  WHEELBASE_M: 0.156
+  FRONT_TRACK_M: 0.144
+  REAR_TRACK_M: 0.139
+  WHEEL_RADIUS_M: 0.03
+  TYRE_WIDTH_M: 0.027
+urdf_joint_origins_m:
+  base_link_joint.xyz:
+  - 0
+  - 0
+  - 0.028
+  rear_wheel_joint.xyz:
+  - 0.0
+  - +-0.0695
+  - 0.002
+  steering_hinge_joint.xyz:
+  - 0.156
+  - +-0.06
+  - 0.002
+  camera_joint.xyz (chassis -> camera_link):
+  - 0.2185
+  - -0.002
+  - 0.091
+  camera_joint.rpy:
+  - 0
+  - 0.2775
+  - 0
+  note: genesis's chassis origin sits mid-wheelbase at z=0.0232; these use base_link
+    at the rear axle on the ground instead (state it when porting)
+vision:
+  camera_pitch_deg: -0.9
+  camera_tilt_deg (EnvSpec, total below horizontal): 15.9
+  camera_res:
+  - 160
+  - 120
+  camera_fov: unknown for the Pi camera module; the 10-16 calibration fitted F=600
+    px on the fisheye
+car:
+  mass_kg: PLACEHOLDER 1.1 (not measured; a bare R7 buggy ~0.7 kg + Pi/HAT/deck ~0.25
+    + battery ~0.1)
+  max_steering_deg: 'not measured (R7 lock looks ~25 deg in #9)'

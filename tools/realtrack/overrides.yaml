@@ -1,0 +1,27 @@
+# Manual overrides, keyed by the video's file stem (YYYYMMDD_HHMMSS). Fields (all optional):
+#   model: <short name from lcc models.json>   throttle: <scale>   run: <R-id or null for unlogged>
+#   align_video_t: <video time (s) of the run's first command>   skip: <reason>
+#   placement: <placement id in calib/>: use that camera as is, no per-video fit (a fixed camera
+#              whose own line features fail; the dash centroids are the check)
+# Seeded from the hand-verified identification table of the 2026-10-17 video batch
+# (maintenance reports/2026-10-17-video-batch.md), for the videos with no RUNS.md row.
+"20261017_114940": {model: night0, throttle: 0.80, run: null}   # unlogged run (monitor: night0 0.80)
+"20261017_115838": {model: day4, throttle: 0.70, run: null}     # unlogged run (monitor: day4 0.70)
+"20261017_135105": {skip: "camera-move footage, not a track video"}
+"20261017_140226": {skip: "0.63 s accidental trigger"}
+# 20261017_140442 (R34): the "Physical test" copy is truncated (moov atom missing); the complete 81 s
+# file arrived in "/mnt/nas/LocalSend Inbox" on 2026-10-20 and is processed from there (no skip).
+# --- 2026-10-17 afternoon, "/mnt/nas/LocalSend Inbox" (added 2026-10-20) ---
+"20261017_123717": {skip: "1.5 s selfie clip, not a track video"}
+"20261017_144239": {skip: "2.8 s selfie clip, not a track video"}
+"20261017_151411": {skip: "camera-move footage (tripod, laptop), not a track video"}
+# RUNS.md rows R42 and R47 were "recorded afterwards" (row time 15:42), so the time match picks the
+# neighbouring run; the car clock puts R42 at 15:22:02-15:22:32 and R47 at 15:36:56-15:37:28.
+"20261017_152152": {run: R42}
+"20261017_153653": {run: R47}
+# car-straight maneuvers (no RUNS.md row; commands in captures/maneuvers/<run_id>/, laptop row time
+# in calibration_runs.csv). The monitor still shows the previous label ("zackari 0.50").
+"20261017_150724": {model: maneuver-straight, throttle: 0.35, run: straight_t0.35_x_there_150723}
+# 150857: the camera did not move (its 11 dash centroids lie within 3 px of 150048's), but the road
+# mask leaks over the dim outer line, so its own line fit fails: the 150048 placement is used.
+"20261017_150857": {model: maneuver-straight, throttle: 0.35, run: straight_t0.35_x_there_150842, placement: p20261017_150048}

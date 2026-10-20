@@ -1,0 +1,26 @@
+camera_lens_base_link_m:
+  x: 0.2185
+  y: -0.002
+  z: 0.119
+  sd_x: 0.002
+  sd_z: 0.0058
+  note: rear-axle origin on the ground; x forward
+camera_pitch_down_deg:
+  value: 15.9
+  sd: 2.3
+camera_ahead_of_front_axle_mm: 62.5
+overall_length_mm:
+  value: 274.4
+  note: rear bumper posts to the upright's top edge; the tyres end at x=+186
+overall_width_mm:
+  value: 171.0
+  note: outer tyre to outer tyre, front
+overall_height_mm:
+  value: 141.5
+  note: top edge of the camera upright
+deck_plate_top_z_mm: 60.0
+hat_top_z_mm: 94.0
+onboard_calibration_2026_10_16:
+  lens_height_m: 0.135
+  pitch_deg: 12.3
+  note: realtrack found it reads lengths 16-27% short; this model is independent

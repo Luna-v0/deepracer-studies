@@ -1,0 +1,200 @@
+{
+ "name": "camera_r1_t007_s1",
+ "kind": "camera",
+ "rank": 1,
+ "source_trial": 7,
+ "source_value": 1.0235655913352966,
+ "source": "complete",
+ "params": {
+  "lr": 0.00010136372903995223,
+  "desired_kl": 0.007886040108132325,
+  "entropy_coef": 0.0037043988141726974,
+  "epochs": 4,
+  "clip": 0.18613320513186274,
+  "minibatches": 8,
+  "horizon": 24,
+  "horizon_s": 7.347253845976498,
+  "lam_horizon_s": 2.7405694401770733,
+  "num_envs": 256
+ },
+ "seed": 1,
+ "spec_id": "09a368ca78e0",
+ "run_dir": "runs/hpo_prelim/hpo_prelim_camera_final/camera_r1_t007_s1-1-09a368ca78e0",
+ "free_vram_mib_at_start": 15975,
+ "vram_wait_s": 0.0,
+ "pred_peak_gib": 10.289,
+ "provenance": {
+  "hpo_prelim": "36bfa127a3a7",
+  "car_timing_retrain": "b07e8dee187b",
+  "live_std": "fa2642c49ed6",
+  "studies_diff": "942bad698d07",
+  "genesis_diff": "05f2f0bbbd97"
+ },
+ "takeoff": true,
+ "metrics": {
+  "episodes": 372,
+  "completion_rate": 0.7231183052062988,
+  "mean_progress_m": 39.171424865722656,
+  "mean_return": 385.7427062988281,
+  "offtrack_rate": 0.37634408473968506,
+  "lap_time_s": 13.431753158569336,
+  "mean_speed_mps": 1.65994131565094,
+  "mean_laps": 1.742234468460083
+ },
+ "history": [
+  {
+   "frames": 4374528,
+   "episodes": 352,
+   "mean_return": 346.66656494140625,
+   "mean_progress_m": 35.323482513427734,
+   "mean_episode_s": 23.8845157623291,
+   "completion_rate": 0.7244318127632141,
+   "mean_laps": 1.5612101554870605,
+   "offtrack_rate": 0.35795456171035767,
+   "lap_time_s": 15.591824531555176,
+   "mean_speed_mps": 1.439626693725586
+  },
+  {
+   "frames": 8749056,
+   "episodes": 1013,
+   "mean_return": 111.057861328125,
+   "mean_progress_m": 12.274433135986328,
+   "mean_episode_s": 9.940346717834473,
+   "completion_rate": 0.18558737635612488,
+   "mean_laps": 0.5449152588844299,
+   "offtrack_rate": 0.857848048210144,
+   "lap_time_s": 17.397926330566406,
+   "mean_speed_mps": 1.0981708765029907
+  },
+  {
+   "frames": 13123584,
+   "episodes": 545,
+   "mean_return": 240.9698944091797,
+   "mean_progress_m": 24.925018310546875,
+   "mean_episode_s": 16.627504348754883,
+   "completion_rate": 0.45688074827194214,
+   "mean_laps": 1.1036721467971802,
+   "offtrack_rate": 0.6532109975814819,
+   "lap_time_s": 14.96047592163086,
+   "mean_speed_mps": 1.358559489250183
+  },
+  {
+   "frames": 17498112,
+   "episodes": 448,
+   "mean_return": 323.62054443359375,
+   "mean_progress_m": 33.35055160522461,
+   "mean_episode_s": 19.649375915527344,
+   "completion_rate": 0.6160714626312256,
+   "mean_laps": 1.4717756509780884,
+   "offtrack_rate": 0.5223214626312256,
+   "lap_time_s": 13.660694122314453,
+   "mean_speed_mps": 1.5963759422302246
+  },
+  {
+   "frames": 21872640,
+   "episodes": 349,
+   "mean_return": 410.4797668457031,
+   "mean_progress_m": 41.72279357910156,
+   "mean_episode_s": 23.867597579956055,
+   "completion_rate": 0.7564470171928406,
+   "mean_laps": 1.8371790647506714,
+   "offtrack_rate": 0.3151862621307373,
+   "lap_time_s": 13.299932479858398,
+   "mean_speed_mps": 1.6874301433563232
+  },
+  {
+   "frames": 26247168,
+   "episodes": 347,
+   "mean_return": 384.4393005371094,
+   "mean_progress_m": 39.0378303527832,
+   "mean_episode_s": 23.838531494140625,
+   "completion_rate": 0.7579250335693359,
+   "mean_laps": 1.7359176874160767,
+   "offtrack_rate": 0.3141210377216339,
+   "lap_time_s": 14.188204765319824,
+   "mean_speed_mps": 1.5727766752243042
+  },
+  {
+   "frames": 30621696,
+   "episodes": 384,
+   "mean_return": 374.87933349609375,
+   "mean_progress_m": 38.03960418701172,
+   "mean_episode_s": 21.82669448852539,
+   "completion_rate": 0.7057291865348816,
+   "mean_laps": 1.6792072057724,
+   "offtrack_rate": 0.4140625,
+   "lap_time_s": 13.401379585266113,
+   "mean_speed_mps": 1.6815414428710938
+  },
+  {
+   "frames": 34996224,
+   "episodes": 374,
+   "mean_return": 380.05010986328125,
+   "mean_progress_m": 38.59468078613281,
+   "mean_episode_s": 22.380348205566406,
+   "completion_rate": 0.6951871514320374,
+   "mean_laps": 1.7131996154785156,
+   "offtrack_rate": 0.3796791434288025,
+   "lap_time_s": 13.354654312133789,
+   "mean_speed_mps": 1.641669511795044
+  }
+ ],
+ "holdout": {
+  "Bowtie_track": {
+   "episodes": 71,
+   "completion_rate": 1.0,
+   "mean_progress_m": 51.8614616394043,
+   "mean_return": 511.3886413574219,
+   "offtrack_rate": 0.11267605423927307,
+   "lap_time_s": 9.670045852661133,
+   "mean_speed_mps": 1.8153539896011353,
+   "mean_laps": 2.9756829738616943
+  },
+  "New_York_Track": {
+   "episodes": 87,
+   "completion_rate": 0.8275861740112305,
+   "mean_progress_m": 44.38393783569336,
+   "mean_return": 433.4727783203125,
+   "offtrack_rate": 0.3333333432674408,
+   "lap_time_s": 12.018061637878418,
+   "mean_speed_mps": 1.7848275899887085,
+   "mean_laps": 2.02854323387146
+  },
+  "thunder_hill_open": {
+   "episodes": 81,
+   "completion_rate": 0.8024691343307495,
+   "mean_progress_m": 56.81275177001953,
+   "mean_return": 564.0426635742188,
+   "offtrack_rate": 0.20987653732299805,
+   "lap_time_s": 18.22637367248535,
+   "mean_speed_mps": 2.1483263969421387,
+   "mean_laps": 1.388750672340393
+  },
+  "arctic_open": {
+   "episodes": 89,
+   "completion_rate": 0.7415730357170105,
+   "mean_progress_m": 55.17460632324219,
+   "mean_return": 547.8424072265625,
+   "offtrack_rate": 0.40449437499046326,
+   "lap_time_s": 18.478715896606445,
+   "mean_speed_mps": 2.221198558807373,
+   "mean_laps": 1.3069442510604858
+  }
+ },
+ "holdout_value": 0.8689361807107925,
+ "train": {
+  "wall_clock_s": 19675.7,
+  "total_env_steps": 34996224,
+  "steps_per_s": 1778.7,
+  "checkpoint": "runs/hpo_prelim/hpo_prelim_camera_final/camera_r1_t007_s1-1-09a368ca78e0/model.pt",
+  "backend": "rsl_rl",
+  "best_checkpoint": "runs/hpo_prelim/hpo_prelim_camera_final/camera_r1_t007_s1-1-09a368ca78e0/model_best.pt",
+  "best_metric": "mean_progress_m",
+  "best_value": 41.72279357910156,
+  "best_frames": 21872640
+ },
+ "wall_h": 5.487,
+ "proc_peak_mib": 9146,
+ "train_sps": 2440.0,
+ "torch_peak_mib": 3985
+}

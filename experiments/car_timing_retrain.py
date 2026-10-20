@@ -44,6 +44,7 @@ from pathlib import Path
 from deepracer_genesis.envs.rewards import deepracer, reads, reward_reads
 from deepracer_genesis.experiment import (
     PPO,
+    Algo,
     AsymmetricCameraPolicy,
     CameraEnvironment,
     DomainRandomizationActions,
@@ -57,6 +58,8 @@ from deepracer_genesis.experiment import (
 )
 from deepracer_genesis.experiment.rsl_backend import spec_to_train_cfg
 from deepracer_genesis.experiment.spec import control_decimation
+
+from experiments.live_std import INIT_STD, PPOLiveStd
 
 SEED = 0
 ROOT = "runs/car_timing_retrain"
@@ -164,6 +167,14 @@ VARIANTS = {
     "car_timing_fs2": {"frame_stack": 2, "proprio": False, "routing": None},
     "car_timing_proprio": {"frame_stack": 1, "proprio": True, "routing": PROPRIO_ROUTING},
     "car_timing_lastact": {"frame_stack": 1, "proprio": True, "routing": LASTACT_ROUTING},
+    # car_timing_fs2 with a live action std (experiments/live_std.py): init_std 0.6
+    # off the 1.0 cap, std_param kept inside std_range, adaptive lr capped at 1e-3.
+    "car_timing_fs2_livestd": {
+        "frame_stack": 2,
+        "proprio": False,
+        "routing": None,
+        "live_std": True,
+    },
 }
 
 
@@ -217,6 +228,14 @@ def car_timing_spec(
     frame_stack = VARIANTS[variant]["frame_stack"]
     proprio = VARIANTS[variant]["proprio"]
     routing = VARIANTS[variant]["routing"]
+    live_std = VARIANTS[variant].get("live_std", False)
+    distribution = {"std_range": (0.1, 1.0)}
+    ppo_kwargs = dict(**PPO_BEST, horizon_s=HORIZON_S, lam_horizon_s=LAM_HORIZON_S)
+    if live_std:
+        distribution["init_std"] = INIT_STD
+        algorithm = Algo(cls=PPOLiveStd, **ppo_kwargs)
+    else:
+        algorithm = PPO(**ppo_kwargs)
     pipe = (
         CameraEnvironment(
             render="madrona",
@@ -248,7 +267,7 @@ def car_timing_spec(
         >> AsymmetricCameraPolicy(
             actor_keys=("camera", "obs_actor") if proprio else ("camera",),
             critic_keys=("camera", "obs_critic") if proprio else ("camera", "state"),
-            distribution={"std_range": (0.1, 1.0)},
+            distribution=distribution,
         )
         # latency_ms replaces final_d1's delay_steps=1 (genesis refuses both)
         >> DomainRandomizationActions(
@@ -264,7 +283,7 @@ def car_timing_spec(
             params={"target_speed": TARGET_SPEED},
         )
         # rollout length stays final_d1's 24 decisions (1.68 s at 70 ms)
-        >> PPO(**PPO_BEST, horizon_s=HORIZON_S, lam_horizon_s=LAM_HORIZON_S)
+        >> algorithm
     )
     if holdout:
         pipe = pipe >> Evaluation(real_tracks=tuple(holdout), charts=True)
@@ -463,6 +482,137 @@ def _write_record(root: str, name: str, record: dict) -> None:
     path.write_text(json.dumps(record))
 
 
+#: free VRAM a camera draw needs before it starts (fs2 peaks ~5.4 GB, plus margin)
+VRAM_NEEDED_MIB = 7000
+
+
+def _free_vram_mib() -> int | None:
+    """Free memory on GPU 0 in MiB, or None when nvidia-smi is unavailable."""
+    try:
+        out = subprocess.run(
+            ["nvidia-smi", "--query-gpu=memory.free", "--format=csv,noheader,nounits"],
+            capture_output=True,
+            text=True,
+            check=True,
+            timeout=30,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return int(out.stdout.split()[0])
+
+
+def wait_for_vram(
+    need_mib: int = VRAM_NEEDED_MIB, *, timeout_s: float = 4 * 3600, poll_s: float = 60
+) -> int | None:
+    """Block until GPU 0 has ``need_mib`` free; never touches other processes.
+
+    Args:
+        need_mib: Free MiB required.
+        timeout_s: Give up (raise) after this long.
+        poll_s: Seconds between checks.
+
+    Returns:
+        The free MiB seen, or None when there is no nvidia-smi (CPU host).
+    """
+    t0 = time.time()
+    while True:
+        free = _free_vram_mib()
+        if free is None or free >= need_mib:
+            return free
+        if time.time() - t0 > timeout_s:
+            raise RuntimeError(
+                f"GPU 0 has {free} MiB free < {need_mib} MiB after {timeout_s:.0f} s"
+            )
+        print(
+            f"[car_timing] waiting for VRAM: {free} MiB free < {need_mib} MiB",
+            flush=True,
+        )
+        time.sleep(poll_s)
+
+
+def seed_trial(variant: str, seeds: Sequence[int], *, root: str = ROOT) -> list[dict]:
+    """Train every seed under the take-off guard, without stopping at a success.
+
+    Each seed trains to the first periodic eval, where :func:`guarded_run` judges a
+    draw. A seed that takes off then continues to the full budget, as a successful
+    guarded draw does. A seed that does not take off stops there, as a failed draw
+    does. Unlike :func:`guarded_run`, the loop always runs every seed, so the
+    take-off rate is measured, not redrawn until it succeeds.
+
+    Every seed leaves ``logs/<variant>_s<seed>.result.json`` with ``"takeoff"``. A
+    relaunch skips seeds that already have a record and sets aside a crashed seed's
+    partial run dir. Free VRAM is checked before each seed.
+
+    Args:
+        variant: A :data:`VARIANTS` key.
+        seeds: Spec seeds to train, in order.
+        root: Runs root; seed records go to ``<root>/logs``.
+
+    Returns:
+        One record per seed, in ``seeds`` order.
+    """
+    records = []
+    for seed in seeds:
+        name = f"{variant}_s{seed}"
+        path = _record_path(root, name)
+        if path.exists():
+            records.append(json.loads(path.read_text()))
+            continue
+
+        def takeoff_guard(frames: int, metrics: dict, seed: int = seed) -> None:
+            progress = metrics["mean_progress_m"]
+            if frames <= EVAL_EVERY and progress < FINAL_TAKEOFF_MIN:
+                raise TakeoffFailed(
+                    f"seed {seed}: {progress:.2f} m at {frames:,} steps "
+                    f"(< {FINAL_TAKEOFF_MIN} m)",
+                    frames,
+                    metrics,
+                )
+
+        free = wait_for_vram()
+        spec = car_timing_spec(variant, draw=name, seed=seed)
+        run_dir = spec.run_dir(root)
+        _set_aside(run_dir)  # a crashed earlier attempt at this seed, if any
+        snapshot_launch(run_dir)
+        base = {
+            "seed": seed,
+            "spec_id": spec.id(),
+            "run_dir": run_dir,
+            "free_vram_mib_at_start": free,
+        }
+        print(
+            f"[car_timing] {name}: training ({spec.id()}, {free} MiB free)", flush=True
+        )
+        t0 = time.time()
+        try:
+            rec = run(spec, root=root, on_eval=takeoff_guard)
+        except TakeoffFailed as err:
+            print(f"[car_timing] {err}; next seed", flush=True)
+            record = {
+                **base,
+                "takeoff": False,
+                "takeoff_failed": True,
+                "reason": str(err),
+                "first_eval": {"frames": err.frames, **err.metrics},
+                "wall_h": round((time.time() - t0) / 3600.0, 2),
+            }
+        else:
+            first = rec.eval_history[0] if rec.eval_history else {}
+            record = {
+                **base,
+                "takeoff": True,
+                "first_eval": first,
+                "metrics": rec.metrics,
+                "history": rec.eval_history,
+                "holdout": rec.holdout,
+                "train": rec.train,
+                "wall_h": round((time.time() - t0) / 3600.0, 2),
+            }
+        _write_record(root, name, record)
+        records.append(record)
+    return records
+
+
 def _failure_summary(record: dict) -> dict:
     """The fields of a failed draw's record that the success record repeats."""
     first = record["first_eval"]
@@ -586,6 +736,13 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--smoke", action="store_true", help="CPU build + step + train")
     parser.add_argument("--smoke-steps", type=int, default=300)
     parser.add_argument("--smoke-envs", type=int, default=4)
+    parser.add_argument(
+        "--seeds",
+        type=int,
+        nargs="+",
+        help="seed trial: train every listed seed under the take-off guard "
+        "(no stop at the first success) and record each one's take-off",
+    )
     args = parser.parse_args(argv)
     variants = list(VARIANTS) if "all" in args.variants else args.variants
 
@@ -607,6 +764,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     # survive a shared GPU, as the camera notebooks do
     os.environ.setdefault("MADRONA_MWGPU_DEVICE_HEAP_SIZE", str(1 << 30))
     os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
+    if args.seeds:
+        for variant in variants:
+            for record in seed_trial(variant, args.seeds, root=args.root):
+                keep = ("seed", "spec_id", "takeoff", "reason", "wall_h", "run_dir")
+                print(json.dumps({k: record.get(k) for k in keep}), flush=True)
+        return 0
     for variant in variants:
         result = guarded_run(variant, root=args.root)
         print(json.dumps({k: v for k, v in result.items() if k != "history"}))

@@ -1,0 +1,474 @@
+{
+  "placement_id": "p20261017_140123",
+  "method": "auto: design registration (coarse straight-line search)",
+  "created": "2026-10-18T15:36:21",
+  "source_video": "20261017_140123",
+  "ref_image": "p20261017_140123.jpg",
+  "camera": {
+    "f": 1237.843905080024,
+    "cx": 960.0,
+    "cy": 540.0,
+    "rvec": [
+      2.5621552138561174,
+      0.25828351294893154,
+      -0.48920156695146866
+    ],
+    "tvec": [
+      -0.20671384710230847,
+      0.9845196200580523,
+      1.7086925008801113
+    ],
+    "width": 1920,
+    "height": 1080,
+    "center_world": [
+      0.7696643055902985,
+      0.12092484618811516,
+      1.823357781046167
+    ],
+    "height_above_floor_m": 1.823357781046167
+  },
+  "track": {
+    "R": 1.17,
+    "road": 0.66,
+    "line_width": 0.04,
+    "straight": 1.25,
+    "dash_nominal": 0.2,
+    "gap_nominal": 0.2,
+    "dash_width": 0.05,
+    "car_half_width": 0.1,
+    "provenance": {
+      "R": "design: R_MID in /home/lunav0/.SecretProjects/physical_track/render_quarter.py",
+      "road": "design: ROAD in /home/lunav0/.SecretProjects/physical_track/render_quarter.py",
+      "line_width": "design: LINE in /home/lunav0/.SecretProjects/physical_track/render_quarter.py",
+      "straight": "design: STRAIGHT in /home/lunav0/.SecretProjects/physical_track/render_quarter.py",
+      "car_half_width": "assumed: DeepRacer ~0.20 m wide"
+    },
+    "e": 0.35000000000000003,
+    "half_width": 0.37,
+    "dash_period": 0.3859789627937536
+  },
+  "residuals": {
+    "border_px_n": 2828,
+    "border_median_px": 0.34681169977359905,
+    "border_p90_px": 0.8289303576224328,
+    "border_inlier_frac_3px": 0.9957567185289957,
+    "dash_n": 8,
+    "dash_median_px": 2.045763685448118,
+    "dash_max_px": 81.6681766592461,
+    "dash_inliers_4px": 7,
+    "road_iou": 0.8358173211388935
+  },
+  "validation": {
+    "width_table": [
+      {
+        "s": -3.0,
+        "part": "straight",
+        "dist_to_camera_m": 0.8135455390429689,
+        "line_centres_m": 0.7001718750919613,
+        "inner_dev_m": 0.00032011715950014397,
+        "outer_dev_m": 0.00014824206753888403,
+        "width_outer_edges_m": 0.7340448117959095,
+        "image_px": 427.52017120684417,
+        "old_global_scale_m": 0.8812599562983063
+      },
+      {
+        "s": -2.9,
+        "part": "straight",
+        "dist_to_camera_m": 0.7680083137900735,
+        "line_centres_m": 0.6998451043448688,
+        "inner_dev_m": 0.00037359153226984576,
+        "outer_dev_m": 0.0005284871874011166,
+        "width_outer_edges_m": 0.7342931254466092,
+        "image_px": 416.64271948757397,
+        "old_global_scale_m": 0.858837943789046
+      },
+      {
+        "s": -2.8,
+        "part": "straight",
+        "dist_to_camera_m": 0.731655054785884,
+        "line_centres_m": 0.7000975186322113,
+        "inner_dev_m": 0.00042141320496796864,
+        "outer_dev_m": 0.0003238945727567777,
+        "width_outer_edges_m": 0.7347144383096926,
+        "image_px": 406.9991354896903,
+        "old_global_scale_m": 0.8389593392578406
+      },
+      {
+        "s": -2.7,
+        "part": "straight",
+        "dist_to_camera_m": 0.7085679375608549,
+        "line_centres_m": 0.7005996768838627,
+        "inner_dev_m": 0.0003666567000319976,
+        "outer_dev_m": -0.0002330201838305901,
+        "width_outer_edges_m": 0.735258009209812,
+        "image_px": 398.2847634151403,
+        "old_global_scale_m": 0.8209961467097409
+      },
+      {
+        "s": -2.6,
+        "part": "straight",
+        "dist_to_camera_m": 0.6999230056808181,
+        "line_centres_m": 0.6999969782796556,
+        "inner_dev_m": 0.0003091885555042695,
+        "outer_dev_m": 0.0003122102758487677,
+        "width_outer_edges_m": 0.7361206703885645,
+        "image_px": 389.7766763035952,
+        "old_global_scale_m": 0.8034581754487901
+      },
+      {
+        "s": -2.5,
+        "part": "straight",
+        "dist_to_camera_m": 0.7118608665232825,
+        "line_centres_m": 0.7011537426776963,
+        "inner_dev_m": 1.549319535304461e-05,
+        "outer_dev_m": -0.0011382494823431455,
+        "width_outer_edges_m": 0.7375894497712193,
+        "image_px": 382.70712501347356,
+        "old_global_scale_m": 0.7888855005656512
+      },
+      {
+        "s": -2.4,
+        "part": "straight",
+        "dist_to_camera_m": 0.7379428485382613,
+        "line_centres_m": 0.7012832418119195,
+        "inner_dev_m": -0.0003833030854462627,
+        "outer_dev_m": -0.0016665448973656738,
+        "width_outer_edges_m": 0.7371950720354606,
+        "image_px": 375.71300615943693,
+        "old_global_scale_m": 0.7744683167910139
+      },
+      {
+        "s": -2.3,
+        "part": "straight",
+        "dist_to_camera_m": 0.7751623354814688,
+        "line_centres_m": 0.700563659182635,
+        "inner_dev_m": -0.0005162588650343691,
+        "outer_dev_m": -0.001079918047669326,
+        "width_outer_edges_m": 0.7370733718685771,
+        "image_px": 368.893346200111,
+        "old_global_scale_m": 0.7604107502889245
+      },
+      {
+        "s": -2.2,
+        "part": "straight",
+        "dist_to_camera_m": 0.8238078384391155,
+        "line_centres_m": 0.6997282345866076,
+        "inner_dev_m": -0.001262476457330186,
+        "outer_dev_m": -0.0009907110439377198,
+        "width_outer_edges_m": 0.7371511395346948,
+        "image_px": 362.38938833210904,
+        "old_global_scale_m": 0.7470039498323716
+      },
+      {
+        "s": -2.1,
+        "part": "straight",
+        "dist_to_camera_m": 0.8796089127453272,
+        "line_centres_m": 0.7013204889528619,
+        "inner_dev_m": -0.0005840449064109521,
+        "outer_dev_m": -0.00190453385927275,
+        "width_outer_edges_m": 0.7396128999801366,
+        "image_px": 357.58893463856475,
+        "old_global_scale_m": 0.7371086328459409
+      },
+      {
+        "s": -2.0,
+        "part": "straight",
+        "dist_to_camera_m": 0.9437614081136779,
+        "line_centres_m": 0.6997759791272722,
+        "inner_dev_m": -0.0005095139593155884,
+        "outer_dev_m": -0.000285493086587707,
+        "width_outer_edges_m": 0.7383023392006779,
+        "image_px": 351.6717079948578,
+        "old_global_scale_m": 0.7249112787919321
+      },
+      {
+        "s": -1.9,
+        "part": "straight",
+        "dist_to_camera_m": 1.0145762225767627,
+        "line_centres_m": 0.6997465260317298,
+        "inner_dev_m": -0.0005091429261486202,
+        "outer_dev_m": -0.0002556689578783744,
+        "width_outer_edges_m": 0.7376701311826057,
+        "image_px": 346.7288352674123,
+        "old_global_scale_m": 0.7147223892443808
+      },
+      {
+        "s": -1.8,
+        "part": "arc",
+        "dist_to_camera_m": 1.6091819783562353,
+        "line_centres_m": 0.6990300526972072,
+        "inner_dev_m": -0.0006908096641634054,
+        "outer_dev_m": 0.0002791376386294675,
+        "width_outer_edges_m": 0.7368142253976363,
+        "image_px": 339.58665397873824,
+        "old_global_scale_m": 0.7000000000000001
+      },
+      {
+        "s": -1.7,
+        "part": "arc",
+        "dist_to_camera_m": 1.6693408229155449,
+        "line_centres_m": 0.6986764357581798,
+        "inner_dev_m": -0.0005970225992990019,
+        "outer_dev_m": 0.0007265416425212279,
+        "width_outer_edges_m": 0.7373911642520895,
+        "image_px": 329.68389213412183,
+        "old_global_scale_m": 0.6795871445181545
+      },
+      {
+        "s": -1.6,
+        "part": "arc",
+        "dist_to_camera_m": 1.7274391418938215,
+        "line_centres_m": 0.69726948728578,
+        "inner_dev_m": -0.0007205525649533473,
+        "outer_dev_m": 0.002009960149266743,
+        "width_outer_edges_m": 0.7374243087745419,
+        "image_px": 320.06137367305274,
+        "old_global_scale_m": 0.6597519630001843
+      },
+      {
+        "s": -1.5,
+        "part": "arc",
+        "dist_to_camera_m": 1.786054652026551,
+        "line_centres_m": 0.6985188124132502,
+        "inner_dev_m": -0.0004332336654135349,
+        "outer_dev_m": 0.001047953921336331,
+        "width_outer_edges_m": 0.7392663386748768,
+        "image_px": 312.22646710517836,
+        "old_global_scale_m": 0.6436016386772048
+      },
+      {
+        "s": -1.4,
+        "part": "arc",
+        "dist_to_camera_m": 1.8401616358206283,
+        "line_centres_m": 0.6981796465503807,
+        "inner_dev_m": -0.0008263087878343511,
+        "outer_dev_m": 0.000994044661785043,
+        "width_outer_edges_m": 0.7385056213399437,
+        "image_px": 304.3427371324973,
+        "old_global_scale_m": 0.6273506732278316
+      },
+      {
+        "s": -1.3,
+        "part": "arc",
+        "dist_to_camera_m": 1.8941202524706444,
+        "line_centres_m": 0.6988546700856324,
+        "inner_dev_m": -0.0009358126238140918,
+        "outer_dev_m": 0.0002095172905535736,
+        "width_outer_edges_m": 0.7390125799630268,
+        "image_px": 297.5300352368002,
+        "old_global_scale_m": 0.613307449587816
+      },
+      {
+        "s": -1.2,
+        "part": "arc",
+        "dist_to_camera_m": 1.9446536797422636,
+        "line_centres_m": 0.6992324181647808,
+        "inner_dev_m": -0.00028297564727525204,
+        "outer_dev_m": 0.00048460618794404775,
+        "width_outer_edges_m": 0.7404529868983932,
+        "image_px": 291.37482795063306,
+        "old_global_scale_m": 0.6006195390064222
+      },
+      {
+        "s": -1.1,
+        "part": "arc",
+        "dist_to_camera_m": 1.9913807773500178,
+        "line_centres_m": 0.7009976498066557,
+        "inner_dev_m": 0.0015271645175776727,
+        "outer_dev_m": 0.0005295147109220522,
+        "width_outer_edges_m": 0.7433747798912639,
+        "image_px": 286.5359285311792,
+        "old_global_scale_m": 0.5906449727096271
+      },
+      {
+        "s": -1.0,
+        "part": "arc",
+        "dist_to_camera_m": 2.034833210396627,
+        "line_centres_m": 0.7013774493112757,
+        "inner_dev_m": 0.001193749082176121,
+        "outer_dev_m": -0.00018370022909947048,
+        "width_outer_edges_m": 0.7442758390475392,
+        "image_px": 281.6142226363262,
+        "old_global_scale_m": 0.5804997149792901
+      },
+      {
+        "s": -0.9,
+        "part": "arc",
+        "dist_to_camera_m": 2.07681993728504,
+        "line_centres_m": 0.7023307073309402,
+        "inner_dev_m": 0.0017073058101129135,
+        "outer_dev_m": -0.0006234015208271271,
+        "width_outer_edges_m": 0.7451448725913865,
+        "image_px": 277.7644927456664,
+        "old_global_scale_m": 0.5725641530486655
+      },
+      {
+        "s": -0.8,
+        "part": "arc",
+        "dist_to_camera_m": 2.1152713761682853,
+        "line_centres_m": 0.7039014038115907,
+        "inner_dev_m": 0.0012269911732488148,
+        "outer_dev_m": -0.0026744126383418387,
+        "width_outer_edges_m": 0.7482377884425817,
+        "image_px": 274.8090697668256,
+        "old_global_scale_m": 0.5664720523699441
+      },
+      {
+        "s": -0.7,
+        "part": "arc",
+        "dist_to_camera_m": 2.148765699356484,
+        "line_centres_m": 0.7020230080708653,
+        "inner_dev_m": 0.001846321610420143,
+        "outer_dev_m": -0.00017668646044505243,
+        "width_outer_edges_m": 0.7456714222010652,
+        "image_px": 271.7983996198656,
+        "old_global_scale_m": 0.5602660690717786
+      },
+      {
+        "s": -0.6,
+        "part": "arc",
+        "dist_to_camera_m": 2.181379576830033,
+        "line_centres_m": 0.6911909496084441,
+        "inner_dev_m": -0.00974484532976555,
+        "outer_dev_m": -0.0009357949382095554,
+        "width_outer_edges_m": 0.7435970421063858,
+        "image_px": 265.35342340868976,
+        "old_global_scale_m": 0.5469808492465449
+      }
+    ],
+    "width_summary": {
+      "design_line_centres_m": 0.7000000000000001,
+      "line_centres_mean_m": 0.6998346286599306,
+      "line_centres_sd_m": 0.002260629421608202,
+      "line_centres_min_m": 0.6911909496084441,
+      "line_centres_max_m": 0.7039014038115907,
+      "line_centres_near_m": 0.7002548521769607,
+      "line_centres_far_m": 0.6993793865164813,
+      "design_outer_edges_m": 0.74,
+      "outer_edges_mean_m": 0.7391277771321876,
+      "outer_edges_near_m": 0.7366030526247381,
+      "outer_edges_far_m": 0.7418628953485912,
+      "old_global_near_m": 0.780847875374149,
+      "old_global_far_m": 0.6034705182869553,
+      "old_global_min_m": 0.5469808492465449,
+      "old_global_max_m": 0.8812599562983063,
+      "dist_near_m": 0.8628924816642101,
+      "dist_far_m": 1.9508517301879948,
+      "n": 25
+    },
+    "straightness": {
+      "straight_inner": {
+        "n": 834,
+        "rms_mm": 0.49028564907992384,
+        "max_mm": 2.490594589314332,
+        "length_m": 1.1639945558540121
+      },
+      "straight_outer": {
+        "n": 710,
+        "rms_mm": 0.8366522666095181,
+        "max_mm": 2.3997060068570164,
+        "length_m": 1.1512529581768631
+      }
+    },
+    "holdout_inner_line": {
+      "design_d_m": 0.35000000000000003,
+      "measured_d_median_m": 0.34660088889635,
+      "near_d_median_m": 0.3472770904737002,
+      "far_d_median_m": 0.3455288289588828,
+      "f_refit_px": 1297.49646706707,
+      "height_refit_m": 1.8894886134869224,
+      "max_shift_m": 0.008492977111902144
+    },
+    "dashes": [
+      {
+        "s_mid": -2.8929383963378457,
+        "design_s": -2.894842220953152,
+        "along_dev_m": 0.0019038246153062488,
+        "lateral_dev_m": 0.003683182192374179,
+        "length_m": 0.1994609043280886,
+        "width_m": 0.06587011525159947,
+        "dist_to_camera_m": 1.0864482504328346,
+        "period_to_next_m": 0.38574647249463156
+      },
+      {
+        "s_mid": -2.507191923843214,
+        "design_s": -2.5088632581593986,
+        "along_dev_m": 0.0016713343161844918,
+        "lateral_dev_m": 0.0026413464736219083,
+        "length_m": 0.19813648087057745,
+        "width_m": 0.0626658942517601,
+        "dist_to_camera_m": 1.053287051024474,
+        "period_to_next_m": 0.3878541460825624
+      },
+      {
+        "s_mid": -2.1193377777606517,
+        "design_s": -2.122884295365645,
+        "along_dev_m": 0.003546517604993138,
+        "lateral_dev_m": 0.0034282379709900113,
+        "length_m": 0.19341332011333012,
+        "width_m": 0.0526122096269505,
+        "dist_to_camera_m": 1.1536847950528109,
+        "period_to_next_m": 0.3834336767270563
+      },
+      {
+        "s_mid": -1.7359041010335954,
+        "design_s": -1.7369053325718913,
+        "along_dev_m": 0.0010012315382958992,
+        "lateral_dev_m": 0.0032954978667386614,
+        "length_m": 0.19177098211578913,
+        "width_m": 0.05215881607748585,
+        "dist_to_camera_m": 1.3578896235091586,
+        "period_to_next_m": 0.3846684880716966
+      },
+      {
+        "s_mid": -1.3512356129618988,
+        "design_s": -1.3509263697781375,
+        "along_dev_m": -0.00030924318376124305,
+        "lateral_dev_m": 0.0024804920477378145,
+        "length_m": 0.18668037991483022,
+        "width_m": 0.055298716920412536,
+        "dist_to_camera_m": 1.5599951626580473,
+        "period_to_next_m": 0.3884461946633061
+      },
+      {
+        "s_mid": -0.9627894182985927,
+        "design_s": -0.964947406984384,
+        "along_dev_m": 0.002157988685791312,
+        "lateral_dev_m": 0.0007487649611344072,
+        "length_m": 0.20312045761669317,
+        "width_m": 0.06241531052738014,
+        "dist_to_camera_m": 1.7281510860667446,
+        "period_to_next_m": 0.38849924521606827
+      },
+      {
+        "s_mid": -0.5742901730825244,
+        "design_s": -0.5789684441906304,
+        "along_dev_m": 0.004678271108106036,
+        "lateral_dev_m": 2.947286059606924e-05,
+        "length_m": 0.2013286794311252,
+        "width_m": 0.07082340468649567,
+        "dist_to_camera_m": 1.8516194891424478,
+        "period_to_next_m": 0.12713787634892315
+      },
+      {
+        "s_mid": -0.44715229673360124,
+        "design_s": -0.5789684441906304,
+        "along_dev_m": 0.1318161474570292,
+        "lateral_dev_m": 0.07369980233800355,
+        "length_m": 0.038964880500224286,
+        "width_m": 0.08524158044268895,
+        "dist_to_camera_m": 1.8101292972328635
+      }
+    ],
+    "dash_period_summary": {
+      "mean_m": 0.38644137054255356,
+      "sd_m": 0.001954580956528781,
+      "n": 6,
+      "design_m": 0.3859789627937536
+    }
+  },
+  "monitor_quad": null,
+  "notes": [
+    "camera_id=phone"
+  ]
+}

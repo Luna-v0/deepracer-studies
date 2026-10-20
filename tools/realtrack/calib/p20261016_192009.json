@@ -1,0 +1,194 @@
+{
+  "placement_id": "p20261016_192009",
+  "method": "auto: design registration (init from known placement #0)",
+  "created": "2026-10-18T15:20:06",
+  "source_video": "20261016_192009",
+  "ref_image": "p20261016_192009.jpg",
+  "camera": {
+    "f": 1392.6328196460613,
+    "cx": 960.0,
+    "cy": 540.0,
+    "rvec": [
+      1.52176573891432,
+      -1.4879725885048054,
+      0.8350769364690168
+    ],
+    "tvec": [
+      1.337306306138153,
+      0.29934843928161337,
+      3.1165601766436857
+    ],
+    "width": 1920,
+    "height": 1080,
+    "center_world": [
+      -2.7572249827495154,
+      0.9755743539343329,
+      1.74267324924269
+    ],
+    "height_above_floor_m": 1.74267324924269
+  },
+  "track": {
+    "R": 1.17,
+    "road": 0.66,
+    "line_width": 0.04,
+    "straight": 1.25,
+    "dash_nominal": 0.2,
+    "gap_nominal": 0.2,
+    "dash_width": 0.05,
+    "car_half_width": 0.1,
+    "provenance": {
+      "R": "design: R_MID in /home/lunav0/.SecretProjects/physical_track/render_quarter.py",
+      "road": "design: ROAD in /home/lunav0/.SecretProjects/physical_track/render_quarter.py",
+      "line_width": "design: LINE in /home/lunav0/.SecretProjects/physical_track/render_quarter.py",
+      "straight": "design: STRAIGHT in /home/lunav0/.SecretProjects/physical_track/render_quarter.py",
+      "car_half_width": "assumed: DeepRacer ~0.20 m wide"
+    },
+    "e": 0.35000000000000003,
+    "half_width": 0.37,
+    "dash_period": 0.3859789627937536
+  },
+  "residuals": {
+    "border_px_n": 911,
+    "border_median_px": 0.31151591162802017,
+    "border_p90_px": 0.8379732216360812,
+    "border_inlier_frac_3px": 0.9462129527991219,
+    "dash_n": 6,
+    "dash_median_px": 2.0378142654052755,
+    "dash_max_px": 18.619594455609057,
+    "road_iou": 0.7675573421612675
+  },
+  "validation": {
+    "width_table": [
+      {
+        "s": -0.9,
+        "part": "arc",
+        "dist_to_camera_m": 1.6791223853435762,
+        "line_centres_m": 0.7016694690931036,
+        "inner_dev_m": 0.0013392179998513165,
+        "outer_dev_m": -0.0003302510932521874,
+        "width_outer_edges_m": 0.7348862836085819,
+        "image_px": 328.36796789321676,
+        "old_global_scale_m": 0.7131728529683932
+      },
+      {
+        "s": -0.8,
+        "part": "arc",
+        "dist_to_camera_m": 2.1655692897839858,
+        "line_centres_m": 0.6862672240707246,
+        "inner_dev_m": -0.0008431757682556551,
+        "outer_dev_m": 0.012889600161019865,
+        "width_outer_edges_m": 0.7084607963731144,
+        "image_px": 316.2375483390134,
+        "old_global_scale_m": 0.6868271470316067
+      }
+    ],
+    "width_summary": {
+      "design_line_centres_m": 0.7000000000000001,
+      "line_centres_mean_m": 0.6939683465819141,
+      "line_centres_sd_m": 0.007701122511189484,
+      "line_centres_min_m": 0.6862672240707246,
+      "line_centres_max_m": 0.7016694690931036,
+      "line_centres_near_m": 0.7016694690931036,
+      "line_centres_far_m": 0.6862672240707246,
+      "design_outer_edges_m": 0.74,
+      "outer_edges_mean_m": 0.7216735399908482,
+      "outer_edges_near_m": 0.7348862836085819,
+      "outer_edges_far_m": 0.7084607963731144,
+      "old_global_near_m": 0.7131728529683932,
+      "old_global_far_m": 0.6868271470316067,
+      "old_global_min_m": 0.6868271470316067,
+      "old_global_max_m": 0.7131728529683932,
+      "dist_near_m": 1.6791223853435762,
+      "dist_far_m": 2.1655692897839858,
+      "n": 2
+    },
+    "straightness": {
+      "straight_outer": {
+        "n": 77,
+        "rms_mm": 1.8904795790418498,
+        "max_mm": 12.907366005096454,
+        "length_m": 0.36709761025275023
+      }
+    },
+    "holdout_inner_line": {
+      "design_d_m": 0.35000000000000003,
+      "measured_d_median_m": 0.3525195646647798,
+      "near_d_median_m": 0.3521049685819342,
+      "far_d_median_m": 0.3538412038014481,
+      "f_refit_px": 1419.4165067665115,
+      "height_refit_m": 1.8091666858835158,
+      "max_shift_m": 0.02467459036115962
+    },
+    "dashes": [
+      {
+        "s_mid": -2.1243344099067256,
+        "design_s": -2.122884295365645,
+        "along_dev_m": -0.0014501145410807936,
+        "lateral_dev_m": -0.0073011544304559806,
+        "length_m": 0.1916369688558719,
+        "width_m": 0.05034764711935146,
+        "dist_to_camera_m": 3.0490101402623777,
+        "period_to_next_m": 0.38609023207535564
+      },
+      {
+        "s_mid": -1.73824417783137,
+        "design_s": -1.7369053325718913,
+        "along_dev_m": -0.0013388452594786937,
+        "lateral_dev_m": -0.004871112047799775,
+        "length_m": 0.18884192202636663,
+        "width_m": 0.04873461684201874,
+        "dist_to_camera_m": 2.66349446401564,
+        "period_to_next_m": 0.38422372747437983
+      },
+      {
+        "s_mid": -1.3540204503569901,
+        "design_s": -1.3509263697781375,
+        "along_dev_m": -0.0030940805788526315,
+        "lateral_dev_m": -0.001128756979745571,
+        "length_m": 0.18761357907858378,
+        "width_m": 0.048484258002651076,
+        "dist_to_camera_m": 2.2879560370009555,
+        "period_to_next_m": 0.3897898546202888
+      },
+      {
+        "s_mid": -0.9642305957367013,
+        "design_s": -0.964947406984384,
+        "along_dev_m": 0.000716811247682636,
+        "lateral_dev_m": -0.0015719019060190798,
+        "length_m": 0.18680192381855631,
+        "width_m": 0.04711001233931279,
+        "dist_to_camera_m": 1.9649137344755603,
+        "period_to_next_m": 0.38924574273910184
+      },
+      {
+        "s_mid": -0.5749848529975995,
+        "design_s": -0.5789684441906304,
+        "along_dev_m": 0.003983591193030933,
+        "lateral_dev_m": -0.0034793555822190125,
+        "length_m": 0.18492271180768421,
+        "width_m": 0.0513512808276499,
+        "dist_to_camera_m": 1.776736776651084,
+        "period_to_next_m": 0.3601599601009003
+      },
+      {
+        "s_mid": -0.2148248928966992,
+        "design_s": -0.1929894813968768,
+        "along_dev_m": -0.021835411499822405,
+        "lateral_dev_m": 0.01193641786531563,
+        "length_m": 0.18355577164972958,
+        "width_m": 0.034557101259807405,
+        "dist_to_camera_m": 1.7877906917921724
+      }
+    ],
+    "dash_period_summary": {
+      "mean_m": 0.38190190340200525,
+      "sd_m": 0.01106161663807455,
+      "n": 5,
+      "design_m": 0.3859789627937536
+    }
+  },
+  "monitor_quad": null,
+  "notes": [
+    "camera_id=phone"
+  ]
+}
