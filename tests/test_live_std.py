@@ -10,7 +10,7 @@ from torch import nn
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from experiments.live_std import INIT_STD, MAX_LR, PPOLiveStd
+from experiments.scripts.live_std import INIT_STD, MAX_LR, PPOLiveStd
 
 
 class _Actor(nn.Module):

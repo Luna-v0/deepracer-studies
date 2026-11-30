@@ -13,8 +13,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from deepracer_genesis.experiment.rsl_backend import spec_to_train_cfg
 
-from experiments import car_timing_retrain, hpo_prelim
-from experiments.live_std import PPOLiveStd
+from experiments.scripts import car_timing_retrain, hpo_prelim
+from experiments.scripts.live_std import PPOLiveStd
 
 optuna.logging.set_verbosity(optuna.logging.WARNING)
 
@@ -115,11 +115,17 @@ def test_feature_spec_trains_at_car_timing_with_live_std():
 
 def test_score_and_holdout_value():
     assert hpo_prelim.score({"episodes": 0}) == 0.0
-    assert hpo_prelim.score({"completion_rate": 0.5, "mean_progress_m": 40.0}) == (
-        pytest.approx(0.52)
-    )
+    # Eq 3.1: 2.0 m/s, one halt in ten episodes -> 2 / (1 + 10 * 0.1) = 1
+    assert hpo_prelim.score({"mean_speed_mps": 2.0, "halts": 1, "episodes": 10}) == 1.0
+    # no halts: the speed passes through unchanged
+    assert hpo_prelim.score({"mean_speed_mps": 2.0, "halts": 0, "episodes": 10}) == 2.0
+    # a larger c penalizes the same halt rate more; a missing speed scores 0.0
+    assert hpo_prelim.score(
+        {"mean_speed_mps": 2.0, "halts": 1, "episodes": 10}, c=100.0
+    ) == pytest.approx(2.0 / 11.0)
+    assert hpo_prelim.score({"completion_rate": 0.5, "mean_progress_m": 40.0}) == 0.0
     holdout = {
-        t: {"completion_rate": 1.0, "mean_progress_m": 0.0}
+        t: {"mean_speed_mps": 1.0, "halts": 0, "episodes": 4}
         for t in hpo_prelim.HOLDOUT_TRACKS
     }
     assert hpo_prelim.holdout_value(holdout) == 1.0
@@ -204,9 +210,11 @@ def test_a_parked_draw_is_pruned_at_the_floor(offline, monkeypatch):
 
 
 def test_a_finished_trial_scores_the_held_out_tracks(offline, monkeypatch):
+    speeds = (1.0, 2.0, 3.0, 4.0)
+    halts = (1, 0, 0, 0)
     holdout = {
-        t: {"completion_rate": c, "mean_progress_m": 10.0}
-        for t, c in zip(hpo_prelim.HOLDOUT_TRACKS, (0.2, 0.4, 0.6, 0.8), strict=True)
+        t: {"mean_speed_mps": v, "halts": h, "episodes": 10}
+        for t, v, h in zip(hpo_prelim.HOLDOUT_TRACKS, speeds, halts, strict=True)
     }
     progress = [10.0] * hpo_prelim.STUDIES["feature"].evals
     monkeypatch.setattr(hpo_prelim, "run", _fake_run(progress, holdout))
@@ -214,7 +222,9 @@ def test_a_finished_trial_scores_the_held_out_tracks(offline, monkeypatch):
     study.optimize(lambda t: hpo_prelim.objective(t, "feature"), n_trials=1)
     trial = study.trials[0]
     assert trial.state == optuna.trial.TrialState.COMPLETE
-    assert trial.value == pytest.approx(0.5 + 10.0 * hpo_prelim.PROGRESS_WEIGHT)
+    # Eq 3.1 per track, then the mean: only the 1 m/s track halted (1/10).
+    expected = (1.0 / (1.0 + 10 * 0.1) + 2.0 + 3.0 + 4.0) / 4
+    assert trial.value == pytest.approx(expected)
     assert trial.user_attrs["steps_per_s"] == 1234.0
     assert set(trial.user_attrs["holdout"]) == set(hpo_prelim.HOLDOUT_TRACKS)
 

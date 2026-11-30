@@ -10,7 +10,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from experiments import car_timing_retrain
+from experiments.scripts import car_timing_retrain
 
 VARIANT = "car_timing_fs2"
 
@@ -234,7 +234,7 @@ def _without(spec_dict, *paths):
 
 
 def test_livestd_is_fs2_except_the_std_init_and_the_algorithm_class():
-    from experiments.live_std import INIT_STD, PPOLiveStd
+    from experiments.scripts.live_std import INIT_STD, PPOLiveStd
 
     fs2 = car_timing_retrain.car_timing_spec("car_timing_fs2")
     live = car_timing_retrain.car_timing_spec("car_timing_fs2_livestd")
@@ -247,7 +247,7 @@ def test_livestd_is_fs2_except_the_std_init_and_the_algorithm_class():
 
 
 def test_livestd_reaches_the_rsl_rl_runner_config():
-    from experiments.live_std import PPOLiveStd
+    from experiments.scripts.live_std import PPOLiveStd
 
     spec = car_timing_retrain.car_timing_spec("car_timing_fs2_livestd")
     cfg = car_timing_retrain.spec_to_train_cfg(spec)

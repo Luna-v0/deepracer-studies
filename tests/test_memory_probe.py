@@ -8,8 +8,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from experiments import memory_probe  # noqa: E402
-from experiments.memory_probe import GRIDS, config_name, predicted_bytes  # noqa: E402
+from experiments.scripts import memory_probe  # noqa: E402
+from experiments.scripts.memory_probe import GRIDS, config_name, predicted_bytes  # noqa: E402
 
 
 def _line(cfg: dict) -> tuple:

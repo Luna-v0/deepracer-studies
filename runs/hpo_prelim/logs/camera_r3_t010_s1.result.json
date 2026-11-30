@@ -1,0 +1,52 @@
+{
+ "name": "camera_r3_t010_s1",
+ "kind": "camera",
+ "rank": 3,
+ "source_trial": 10,
+ "source_value": 0.7720449565649032,
+ "source": "complete",
+ "params": {
+  "lr": 8.527953771774038e-05,
+  "desired_kl": 0.005774482510769021,
+  "entropy_coef": 0.0006284664945205192,
+  "epochs": 6,
+  "clip": 0.27222677592919264,
+  "minibatches": 8,
+  "horizon": 24,
+  "horizon_s": 7.348140722375665,
+  "lam_horizon_s": 1.006939034817731,
+  "num_envs": 256
+ },
+ "seed": 1,
+ "spec_id": "611743681ef8",
+ "run_dir": "runs/hpo_prelim/hpo_prelim_camera_final/camera_r3_t010_s1-1-611743681ef8",
+ "free_vram_mib_at_start": 15901,
+ "vram_wait_s": 0.0,
+ "pred_peak_gib": 10.289,
+ "provenance": {
+  "hpo_prelim": "36bfa127a3a7",
+  "car_timing_retrain": "b07e8dee187b",
+  "live_std": "fa2642c49ed6",
+  "studies_diff": "e3b0c44298fc",
+  "genesis_diff": "e3b0c44298fc"
+ },
+ "takeoff": false,
+ "reason": "camera_r3_t010_s1: 2.34 m at 4,374,528 steps (< 4.0 m)",
+ "history": [
+  {
+   "frames": 4374528,
+   "episodes": 591,
+   "completion_rate": 0.0,
+   "mean_progress_m": 2.3433773517608643,
+   "mean_return": 2.4431111812591553,
+   "offtrack_rate": 0.7664974331855774,
+   "lap_time_s": NaN,
+   "mean_speed_mps": 0.13480283319950104,
+   "mean_laps": 0.10452613979578018
+  }
+ ],
+ "wall_h": 0.632,
+ "proc_peak_mib": 6840,
+ "train_sps": 1961.0,
+ "torch_peak_mib": 3985
+}

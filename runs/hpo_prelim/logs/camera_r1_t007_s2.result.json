@@ -1,0 +1,200 @@
+{
+ "name": "camera_r1_t007_s2",
+ "kind": "camera",
+ "rank": 1,
+ "source_trial": 7,
+ "source_value": 1.0235655913352966,
+ "source": "complete",
+ "params": {
+  "lr": 0.00010136372903995223,
+  "desired_kl": 0.007886040108132325,
+  "entropy_coef": 0.0037043988141726974,
+  "epochs": 4,
+  "clip": 0.18613320513186274,
+  "minibatches": 8,
+  "horizon": 24,
+  "horizon_s": 7.347253845976498,
+  "lam_horizon_s": 2.7405694401770733,
+  "num_envs": 256
+ },
+ "seed": 2,
+ "spec_id": "f25080e8acf2",
+ "run_dir": "runs/hpo_prelim/hpo_prelim_camera_final/camera_r1_t007_s2-2-f25080e8acf2",
+ "free_vram_mib_at_start": 15821,
+ "vram_wait_s": 0.0,
+ "pred_peak_gib": 10.289,
+ "provenance": {
+  "hpo_prelim": "36bfa127a3a7",
+  "car_timing_retrain": "b07e8dee187b",
+  "live_std": "fa2642c49ed6",
+  "studies_diff": "e3b0c44298fc",
+  "genesis_diff": "e3b0c44298fc"
+ },
+ "takeoff": true,
+ "metrics": {
+  "episodes": 348,
+  "completion_rate": 0.7844827771186829,
+  "mean_progress_m": 41.704410552978516,
+  "mean_return": 412.23876953125,
+  "offtrack_rate": 0.3247126340866089,
+  "lap_time_s": 13.402100563049316,
+  "mean_speed_mps": 1.671351671218872,
+  "mean_laps": 1.8385332822799683
+ },
+ "history": [
+  {
+   "frames": 4374528,
+   "episodes": 370,
+   "mean_return": 278.9768371582031,
+   "mean_progress_m": 28.501745223999023,
+   "mean_episode_s": 22.815082550048828,
+   "completion_rate": 0.6351351737976074,
+   "mean_laps": 1.2671425342559814,
+   "offtrack_rate": 0.3891891837120056,
+   "lap_time_s": 18.100658416748047,
+   "mean_speed_mps": 1.1796519756317139
+  },
+  {
+   "frames": 8749056,
+   "episodes": 367,
+   "mean_return": 366.96832275390625,
+   "mean_progress_m": 37.2558708190918,
+   "mean_episode_s": 22.72844696044922,
+   "completion_rate": 0.7002724409103394,
+   "mean_laps": 1.6467398405075073,
+   "offtrack_rate": 0.3896457850933075,
+   "lap_time_s": 14.013870239257812,
+   "mean_speed_mps": 1.5574228763580322
+  },
+  {
+   "frames": 13123584,
+   "episodes": 367,
+   "mean_return": 323.19720458984375,
+   "mean_progress_m": 32.65558624267578,
+   "mean_episode_s": 22.647382736206055,
+   "completion_rate": 0.6866484880447388,
+   "mean_laps": 1.4402292966842651,
+   "offtrack_rate": 0.36239781975746155,
+   "lap_time_s": 16.27276039123535,
+   "mean_speed_mps": 1.381402850151062
+  },
+  {
+   "frames": 17498112,
+   "episodes": 309,
+   "mean_return": 388.1254577636719,
+   "mean_progress_m": 38.849735260009766,
+   "mean_episode_s": 26.04702377319336,
+   "completion_rate": 0.8381877541542053,
+   "mean_laps": 1.7119232416152954,
+   "offtrack_rate": 0.20711974799633026,
+   "lap_time_s": 15.53247356414795,
+   "mean_speed_mps": 1.4366254806518555
+  },
+  {
+   "frames": 21872640,
+   "episodes": 305,
+   "mean_return": 410.27740478515625,
+   "mean_progress_m": 40.8199577331543,
+   "mean_episode_s": 26.297279357910156,
+   "completion_rate": 0.8557376861572266,
+   "mean_laps": 1.8009469509124756,
+   "offtrack_rate": 0.1836065649986267,
+   "lap_time_s": 15.116097450256348,
+   "mean_speed_mps": 1.511268138885498
+  },
+  {
+   "frames": 26247168,
+   "episodes": 324,
+   "mean_return": 406.03240966796875,
+   "mean_progress_m": 40.72749710083008,
+   "mean_episode_s": 25.285987854003906,
+   "completion_rate": 0.8086419701576233,
+   "mean_laps": 1.7993274927139282,
+   "offtrack_rate": 0.2530864179134369,
+   "lap_time_s": 14.4406156539917,
+   "mean_speed_mps": 1.568838119506836
+  },
+  {
+   "frames": 30621696,
+   "episodes": 342,
+   "mean_return": 422.8376159667969,
+   "mean_progress_m": 42.610145568847656,
+   "mean_episode_s": 24.183977127075195,
+   "completion_rate": 0.780701756477356,
+   "mean_laps": 1.8761179447174072,
+   "offtrack_rate": 0.3040935695171356,
+   "lap_time_s": 13.166434288024902,
+   "mean_speed_mps": 1.7056838274002075
+  },
+  {
+   "frames": 34996224,
+   "episodes": 338,
+   "mean_return": 416.341064453125,
+   "mean_progress_m": 42.11444854736328,
+   "mean_episode_s": 24.310712814331055,
+   "completion_rate": 0.7928994297981262,
+   "mean_laps": 1.84381902217865,
+   "offtrack_rate": 0.30177515745162964,
+   "lap_time_s": 13.451807022094727,
+   "mean_speed_mps": 1.674965262413025
+  }
+ ],
+ "holdout": {
+  "Bowtie_track": {
+   "episodes": 101,
+   "completion_rate": 0.801980197429657,
+   "mean_progress_m": 35.04203414916992,
+   "mean_return": 343.6596374511719,
+   "offtrack_rate": 0.5049504637718201,
+   "lap_time_s": 11.085960388183594,
+   "mean_speed_mps": 1.5508249998092651,
+   "mean_laps": 2.0106256008148193
+  },
+  "New_York_Track": {
+   "episodes": 182,
+   "completion_rate": 0.4065934121608734,
+   "mean_progress_m": 22.441356658935547,
+   "mean_return": 212.31640625,
+   "offtrack_rate": 0.901098906993866,
+   "lap_time_s": 13.130348205566406,
+   "mean_speed_mps": 1.6052652597427368,
+   "mean_laps": 1.0256696939468384
+  },
+  "thunder_hill_open": {
+   "episodes": 136,
+   "completion_rate": 0.3897058963775635,
+   "mean_progress_m": 36.64739990234375,
+   "mean_return": 355.3528137207031,
+   "offtrack_rate": 0.7426470518112183,
+   "lap_time_s": 19.71196937561035,
+   "mean_speed_mps": 1.9789990186691284,
+   "mean_laps": 0.8958218693733215
+  },
+  "arctic_open": {
+   "episodes": 155,
+   "completion_rate": 0.36129030585289,
+   "mean_progress_m": 36.989192962646484,
+   "mean_return": 359.91204833984375,
+   "offtrack_rate": 0.7935483455657959,
+   "lap_time_s": 18.195592880249023,
+   "mean_speed_mps": 2.151662588119507,
+   "mean_laps": 0.8761786818504333
+  }
+ },
+ "holdout_value": 0.506282450914383,
+ "train": {
+  "wall_clock_s": 14060.0,
+  "total_env_steps": 34996224,
+  "steps_per_s": 2489.1,
+  "checkpoint": "runs/hpo_prelim/hpo_prelim_camera_final/camera_r1_t007_s2-2-f25080e8acf2/model.pt",
+  "backend": "rsl_rl",
+  "best_checkpoint": "runs/hpo_prelim/hpo_prelim_camera_final/camera_r1_t007_s2-2-f25080e8acf2/model_best.pt",
+  "best_metric": "mean_progress_m",
+  "best_value": 42.610145568847656,
+  "best_frames": 30621696
+ },
+ "wall_h": 3.933,
+ "proc_peak_mib": 8360,
+ "train_sps": 2532.0,
+ "torch_peak_mib": 3985
+}

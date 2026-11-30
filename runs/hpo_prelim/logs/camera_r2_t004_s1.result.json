@@ -1,0 +1,291 @@
+{
+ "name": "camera_r2_t004_s1",
+ "kind": "camera",
+ "rank": 2,
+ "source_trial": 4,
+ "source_value": 0.9682965936660767,
+ "source": "complete",
+ "params": {
+  "lr": 9.206405920907794e-05,
+  "desired_kl": 0.005167209822711592,
+  "entropy_coef": 0.0029300457038386957,
+  "epochs": 3,
+  "clip": 0.1872855139202758,
+  "minibatches": 8,
+  "horizon": 24,
+  "horizon_s": 2.562576380999476,
+  "lam_horizon_s": 2.3309723397949216,
+  "num_envs": 256
+ },
+ "seed": 1,
+ "spec_id": "01d0784fec7b",
+ "run_dir": "runs/hpo_prelim/hpo_prelim_camera_final/camera_r2_t004_s1-1-01d0784fec7b",
+ "free_vram_mib_at_start": 15821,
+ "vram_wait_s": null,
+ "pred_peak_gib": 10.289,
+ "provenance": {
+  "hpo_prelim": "36bfa127a3a7",
+  "car_timing_retrain": "b07e8dee187b",
+  "live_std": "fa2642c49ed6",
+  "studies_diff": "e3b0c44298fc",
+  "genesis_diff": "e3b0c44298fc"
+ },
+ "takeoff": true,
+ "metrics": {
+  "episodes": 565,
+  "completion_rate": 0.5610619187355042,
+  "mean_progress_m": 36.23583221435547,
+  "mean_return": 349.2614440917969,
+  "offtrack_rate": 0.6672566533088684,
+  "lap_time_s": 10.194120407104492,
+  "mean_speed_mps": 2.0324974060058594,
+  "mean_laps": 1.6060887575149536
+ },
+ "history": [
+  {
+   "frames": 4374528,
+   "episodes": 559,
+   "mean_return": 257.44012451171875,
+   "mean_progress_m": 27.036800384521484,
+   "mean_episode_s": 16.21645736694336,
+   "completion_rate": 0.4669051766395569,
+   "mean_laps": 1.1976488828659058,
+   "offtrack_rate": 0.6762074828147888,
+   "lap_time_s": 13.56797981262207,
+   "mean_speed_mps": 1.571762204170227
+  },
+  {
+   "frames": 8749056,
+   "episodes": 447,
+   "mean_return": 364.6605224609375,
+   "mean_progress_m": 37.83629608154297,
+   "mean_episode_s": 19.957988739013672,
+   "completion_rate": 0.6666666865348816,
+   "mean_laps": 1.6771714687347412,
+   "offtrack_rate": 0.5234899520874023,
+   "lap_time_s": 12.06008243560791,
+   "mean_speed_mps": 1.799482822418213
+  },
+  {
+   "frames": 13123584,
+   "episodes": 503,
+   "mean_return": 331.68719482421875,
+   "mean_progress_m": 34.35207748413086,
+   "mean_episode_s": 17.636798858642578,
+   "completion_rate": 0.5646123290061951,
+   "mean_laps": 1.5225266218185425,
+   "offtrack_rate": 0.6103379726409912,
+   "lap_time_s": 11.609848022460938,
+   "mean_speed_mps": 1.8093645572662354
+  },
+  {
+   "frames": 17498112,
+   "episodes": 368,
+   "mean_return": 419.13226318359375,
+   "mean_progress_m": 43.02866744995117,
+   "mean_episode_s": 23.025245666503906,
+   "completion_rate": 0.75,
+   "mean_laps": 1.908610224723816,
+   "offtrack_rate": 0.375,
+   "lap_time_s": 12.449597358703613,
+   "mean_speed_mps": 1.808486819267273
+  },
+  {
+   "frames": 21872640,
+   "episodes": 669,
+   "mean_return": 290.56390380859375,
+   "mean_progress_m": 30.426990509033203,
+   "mean_episode_s": 14.361824035644531,
+   "completion_rate": 0.47832584381103516,
+   "mean_laps": 1.3411837816238403,
+   "offtrack_rate": 0.7877429127693176,
+   "lap_time_s": 10.720155715942383,
+   "mean_speed_mps": 1.9952354431152344
+  },
+  {
+   "frames": 26247168,
+   "episodes": 746,
+   "mean_return": 268.8978271484375,
+   "mean_progress_m": 28.09847068786621,
+   "mean_episode_s": 13.237977027893066,
+   "completion_rate": 0.41957107186317444,
+   "mean_laps": 1.2362966537475586,
+   "offtrack_rate": 0.788203775882721,
+   "lap_time_s": 10.518084526062012,
+   "mean_speed_mps": 1.9388768672943115
+  },
+  {
+   "frames": 30621696,
+   "episodes": 542,
+   "mean_return": 364.01361083984375,
+   "mean_progress_m": 37.646549224853516,
+   "mean_episode_s": 16.956661224365234,
+   "completion_rate": 0.562730610370636,
+   "mean_laps": 1.6528960466384888,
+   "offtrack_rate": 0.6476014852523804,
+   "lap_time_s": 10.330059051513672,
+   "mean_speed_mps": 2.0833804607391357
+  },
+  {
+   "frames": 34996224,
+   "episodes": 543,
+   "mean_return": 364.80908203125,
+   "mean_progress_m": 37.819217681884766,
+   "mean_episode_s": 16.961273193359375,
+   "completion_rate": 0.5819521546363831,
+   "mean_laps": 1.672511100769043,
+   "offtrack_rate": 0.6464088559150696,
+   "lap_time_s": 10.250137329101562,
+   "mean_speed_mps": 2.052849292755127
+  }
+ ],
+ "holdout": {
+  "Bowtie_track": {
+   "episodes": 274,
+   "completion_rate": 0.3686131238937378,
+   "mean_progress_m": 19.066688537597656,
+   "mean_return": 176.2314910888672,
+   "offtrack_rate": 0.9197080135345459,
+   "lap_time_s": 8.22407341003418,
+   "mean_speed_mps": 1.4700613021850586,
+   "mean_laps": 1.0939997434616089
+  },
+  "New_York_Track": {
+   "episodes": 363,
+   "completion_rate": 0.25344353914260864,
+   "mean_progress_m": 15.325241088867188,
+   "mean_return": 138.67869567871094,
+   "offtrack_rate": 0.997245192527771,
+   "lap_time_s": 10.192659378051758,
+   "mean_speed_mps": 1.6241896152496338,
+   "mean_laps": 0.7004315853118896
+  },
+  "thunder_hill_open": {
+   "episodes": 193,
+   "completion_rate": 0.33678755164146423,
+   "mean_progress_m": 35.54874038696289,
+   "mean_return": 337.8580017089844,
+   "offtrack_rate": 0.9585492014884949,
+   "lap_time_s": 15.689823150634766,
+   "mean_speed_mps": 2.369044065475464,
+   "mean_laps": 0.8689658641815186
+  },
+  "arctic_open": {
+   "episodes": 253,
+   "completion_rate": 0.17391304671764374,
+   "mean_progress_m": 28.089181900024414,
+   "mean_return": 266.1845703125,
+   "offtrack_rate": 1.0,
+   "lap_time_s": 15.609504699707031,
+   "mean_speed_mps": 2.4096274375915527,
+   "mean_laps": 0.6653603315353394
+  }
+ },
+ "holdout_value": 0.2954430468380451,
+ "train": {
+  "wall_clock_s": 14938.3,
+  "total_env_steps": 34996224,
+  "steps_per_s": 2342.7,
+  "checkpoint": "runs/hpo_prelim/hpo_prelim_camera_final/camera_r2_t004_s1-1-01d0784fec7b/model.pt",
+  "backend": "rsl_rl",
+  "best_checkpoint": "runs/hpo_prelim/hpo_prelim_camera_final/camera_r2_t004_s1-1-01d0784fec7b/model_best.pt",
+  "best_metric": "mean_progress_m",
+  "best_value": 43.02866744995117,
+  "best_frames": 17498112
+ },
+ "wall_h": 4.177,
+ "proc_peak_mib": null,
+ "train_sps": 2497.0,
+ "torch_peak_mib": null,
+ "holdout_recovered": true,
+ "holdout_recovery_reason": "CUDA OOM at 10:55:18 from an 8.7 GB ollama model loaded concurrently; trained checkpoint unchanged",
+ "holdout_recovery_script": "/home/lunav0/.SecretProjects/deepracer-studies/runs/hpo_prelim/resume_20261028/recover_holdout.py",
+ "holdout_recovery_script_sha256": "e438d35a90e4ee5d51976c16d012c529d7636225e83e96dd2300a5b47e5dd364",
+ "holdout_recovery_job": "d6427234",
+ "holdout_recovery_started": "2026-10-28 20:31:34",
+ "holdout_recovery_wall_s": 63.3,
+ "holdout_recovery_eval_wall_s": 54.3,
+ "holdout_recovery_checkpoint": "runs/hpo_prelim/hpo_prelim_camera_final/camera_r2_t004_s1-1-01d0784fec7b/model.pt",
+ "holdout_recovery_checkpoint_sha256": "00db2883165eead1d1cf538bd3f9605e77902ecf1c45bc030dfb0a8da1163c5e",
+ "holdout_recovery_checkpoint_iter": 5688,
+ "holdout_recovery_checkpoint_note": "final weights (model.pt), the policy the original in-process holdout eval used; model_best.pt not used",
+ "holdout_recovery_eval_seed": 1,
+ "holdout_recovery_eval_seed_note": "seed_everything(eval_seed) right before _holdout_eval; the original eval drew spawns from the post-training RNG state, so this is a fresh draw of the same eval, not a replay",
+ "holdout_recovery_eval": {
+  "tracks": [
+   "Bowtie_track",
+   "New_York_Track",
+   "thunder_hill_open",
+   "arctic_open"
+  ],
+  "num_envs": 64,
+  "dr": "none (build_single_track_sim strips it)"
+ },
+ "holdout_recovery_free_vram_mib": 15869,
+ "holdout_recovery_vram_wait_s": 0.0,
+ "holdout_recovery_proc_peak_mib": 7150,
+ "holdout_recovery_torch_peak_mib": 3233,
+ "holdout_recovery_provenance_now": {
+  "hpo_prelim": "36bfa127a3a7",
+  "car_timing_retrain": "b07e8dee187b",
+  "live_std": "fa2642c49ed6",
+  "studies_diff": "e3b0c44298fc",
+  "genesis_diff": "e3b0c44298fc"
+ },
+ "holdout_recovery_versions": {
+  "torch": "2.12.1+cu130",
+  "cuda_device": "NVIDIA GeForce RTX 4060 Ti",
+  "rsl_rl": "5.4.1",
+  "genesis_world": "1.3.2",
+  "python": "3.12.12"
+ },
+ "holdout_recovery_log": "/home/lunav0/.SecretProjects/deepracer-studies/runs/hpo_prelim/resume_20261028/recover_holdout/camera_r2_t004_s1.recover.log",
+ "holdout_recovery_child_log": "/home/lunav0/.SecretProjects/deepracer-studies/runs/hpo_prelim/resume_20261028/recover_holdout/camera_r2_t004_s1_seed1_d6427234/child.log",
+ "holdout_recovery_field_sources": {
+  "name..seed, spec_id, run_dir, pred_peak_gib": "recomputed by the frozen code (freeze_picks, hpo_spec, predicted_peak_gib) with run_retrain's arguments",
+  "free_vram_mib_at_start": "the original log's '[hpo] retrain' line",
+  "provenance": "<run_dir>/_launch/provenance.json (written at the original start)",
+  "takeoff": "true: all evals ran and the first one cleared the takeoff guard",
+  "metrics, history, train": "<run_dir>/eval_record.json of the original run (metrics through the frozen _compact)",
+  "holdout, holdout_value": "this recovery's eval (frozen _holdout_eval + _compact + holdout_value)",
+  "wall_h": "ledger.jsonl gpu_s of the original job (run_retrain's own timer, written in its finally block); excludes this recovery's eval",
+  "train_sps": "frozen train_sps() over the original job's log"
+ },
+ "holdout_recovery_unrecorded_fields": {
+  "vram_wait_s": "not recorded: the original process died before writing it (its log shows no wait)",
+  "proc_peak_mib": "not recorded: the original process's peak sampler died with it",
+  "torch_peak_mib": "not recorded: the original process died before reading it"
+ },
+ "holdout_recovery_validation": {
+  "target": "camera_r1_t007_s2",
+  "recorded_holdout_value": 0.506282450914383,
+  "n_distinct_seeds": 7,
+  "mean": 0.530758226266929,
+  "sd": 0.02029810994529078,
+  "min": 0.4962898843288422,
+  "max": 0.5508148509860039,
+  "pi95": [
+   0.47765932393375565,
+   0.5838571286001024
+  ],
+  "recorded_minus_mean": -0.02447577535254608,
+  "z": -1.2058154881668937,
+  "pass": true,
+  "criterion": "recorded value inside the 95 % prediction interval of the draws over distinct eval seeds: mean +- t(0.975, n-1) * sd * sqrt(1+1/n) (pre-registered before any draw)",
+  "determinism": {
+   "2": {
+    "values": [
+     0.5396259595155716,
+     0.5396259595155716
+    ],
+    "identical": true,
+    "max_abs_diff": 0.0
+   }
+  }
+ },
+ "holdout_recovery_validation_summary": "/home/lunav0/.SecretProjects/deepracer-studies/runs/hpo_prelim/resume_20261028/recover_validate/validation_summary.json",
+ "original_job": "5f7fa1e3",
+ "original_exit": 1,
+ "original_log": "/home/lunav0/.SecretProjects/deepracer-studies/runs/hpo_prelim/resume_20261028/logs/camera_r2_t004_s1_1028-064443_5f7fa1e3.log",
+ "frozen_manifest_sha256": "30e2bbec3c17d8033f1787ad0e9bebb37505e1fa1cafba3f29ca5a7bc89c36af"
+}
