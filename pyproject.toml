@@ -5,22 +5,34 @@ description = "Experiment sweeps and study notebooks built on deepracer-genesis"
 # Mirrors deepracer-genesis exactly; anything wider makes the git dep unresolvable.
 requires-python = ">=3.10,<3.13"
 dependencies = [
-    "deepracer-genesis[analysis,export,hpo,nyx,vision]",
+    "deepracer-genesis[analysis,export,hpo,nyx,tracking,vision]",
     "matplotlib>=3.10.9",
     "numpy>=2.2.6",
     "optuna>=4.9.0",
     "pandas>=2.0",
+    "scikit-learn>=1.5",
     "seaborn>=0.13.2",
     "torch>=2.5",
 ]
+
+[project.optional-dependencies]
+# Forwarded genesis extras so a subset install reads `uv sync --extra <name>`.
+# The base dependency above already carries all of them for the full stack:
+# hpo (optuna), tracking (mlflow), vision/nyx (the GPU renderers), analysis
+# (telemetry + trackplots).
+analysis = ["deepracer-genesis[analysis]"]
+hpo = ["deepracer-genesis[hpo]"]
+nyx = ["deepracer-genesis[nyx]"]
+tracking = ["deepracer-genesis[tracking]"]
+vision = ["deepracer-genesis[vision]"]
 
 [build-system]
 requires = ["setuptools>=64"]
 build-backend = "setuptools.build_meta"
 
-# Installed editable by `uv sync` so `from experiments.baselines.camera import ...`
-# resolves no matter the cwd — including `uv run python experiments/camera_std_sweep.py`,
-# which puts experiments/ (not the repo root) on sys.path.
+# Installed editable by `uv sync` so `from experiments.scripts.baselines.camera import ...`
+# resolves no matter the cwd — running `uv run python experiments/scripts/<module>.py`
+# directly puts that dir (not the repo root) on sys.path.
 [tool.setuptools.packages.find]
 include = ["experiments*"]
 
@@ -28,7 +40,15 @@ include = ["experiments*"]
 line-length = 88
 
 [tool.uv.sources]
-deepracer-genesis = { git = "https://github.com/Luna-v0/deepracer-genesis.git", rev = "dev" }
+# Dev loop: track the genesis working tree (editable) so studies never lags genesis.
+# Freeze ritual before a dissertation run: flip back to the git source, commit+push
+# genesis, then `uv lock --upgrade-package deepracer-genesis && uv sync`. Rationale:
+# maintenance/dissertation/deepracer-genesis/reports/2026-11-23-packaging-tree-audit.md
+deepracer-genesis = { path = "../deepracer-genesis", editable = true }
+# Strangers without the sibling checkout: clone deepracer-genesis next to this
+# repo, or comment the line above and pin the git URL instead —
+# deepracer-genesis = { git = "https://github.com/Luna-v0/deepracer-genesis", branch = "dev" }
+# (dev carries the analysis package; see README) — then re-lock and sync.
 
 [dependency-groups]
 dev = [

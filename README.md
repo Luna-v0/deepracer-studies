@@ -11,35 +11,53 @@ git dependency.
 Needs `uv`, Python `>=3.10,<3.13`, and an NVIDIA GPU — every camera study renders through
 Madrona or Nyx.
 
+The default `[tool.uv.sources]` consumes `deepracer-genesis` as an **editable sibling
+checkout** (the dev loop: studies never lags genesis), so clone the two side by side:
+
 ```bash
-uv sync
+git clone -b dev https://github.com/Luna-v0/deepracer-genesis   # dev carries analysis
+git clone https://github.com/Luna-v0/deepracer-studies
+cd deepracer-studies
+uv sync                     # base deps carry the genesis extras the notebooks need:
+                            # analysis, export, hpo, nyx, tracking (mlflow), vision
+uv run pytest tests/ -q     # CPU-only; the executed-notebook suites dominate (~25 min)
 ```
 
-The genesis dependency is pinned to its `dev` branch with five extras: `vision` and
-`nyx` (the two GPU renderers, which `best_camera.ipynb` benchmarks against each other),
-`hpo` (optuna), `analysis` (the telemetry and trackplot modules), and `export` (the
-`python -m deepracer_genesis.deploy.onnx` subprocess the camera notebooks end on, which
-runs in this venv).
-
-> The pin is `dev` because `main` does not yet carry the `analysis` package. Repoint the
-> `[tool.uv.sources]` rev to `main` (or to a commit SHA) once `dev` is merged.
->
-> Separately, `from deepracer_genesis.experiment import rollout_video` / `view_zoo` — used
-> by `best_camera*.ipynb` — fails on `dev` as well: both functions exist, but at
-> `deepracer_genesis.experiment.visualize` and `deepracer_genesis.tools.zoo`. They need
-> re-exporting upstream, or those cells need the fully qualified paths.
+Subset installs forward the genesis extras individually: `uv sync --extra hpo`,
+`--extra tracking`, `--extra vision`, `--extra analysis`. Without a sibling checkout,
+comment the path source in `pyproject.toml` and use the git-URL line written right below
+it (the freeze ritual before dissertation runs), then `uv lock && uv sync`.
 
 Use `uv` for everything: never `pip`, never bare `python`, never activate a venv by hand.
+
+### Data and checkpoint locations
+
+Every filesystem constant resolves **env override first, repo-relative second** — no
+machine-specific paths are baked into the code, and `tests/test_portability.py` enforces
+it. Set the env vars when your data lives elsewhere:
+
+| Env var | What it points at | Default when unset |
+|---|---|---|
+| `DR_TEACHER_CKPT` | pre-registered distill teacher | `runs/safe_recipe_20261111/ckpt/stage1/safe_wide_s4/model_008978432.pt` (gitignored — bring your own copy) |
+| `DR_BACKGROUND_BANK` | BG-20k background-photo leaf dir | `data/bg20k` |
+| `DR_NOTIFY_SCRIPT` | optional phone-notify hook (`hpo_prelim`) | `tools/notify.sh` (absent → log-only) |
+| `DR_FEATURE_EVAL_DIR` | car-timing eval battery checkout | `~/.cache/claude-agent-scratch/car-timing-eval/feature_hpo` |
+
+A missing teacher fails loudly at spec-build time: `spec_for` raises through
+`require_path` with a message naming `DR_TEACHER_CKPT`. A missing bank blocks only the
+background group's plan rows, with a reason naming `DR_BACKGROUND_BANK` — the other
+groups are untouched. On the original machine the BG-20k bank lives at
+`/mnt/hd/data/bg20k/testval` (62 jpgs, testval split), exported via `DR_BACKGROUND_BANK`.
 
 ## Layout
 
 ```
 experiments/
-├── camera_std_sweep.py       feature_vector_proof.py    tight_oval.py
-├── baselines/camera.py       copied from genesis examples/ (see below)
-└── best_camera.ipynb         best_camera_diverse.ipynb  best_camera_completion.ipynb
-    ablation_individual.ipynb proof_feature.ipynb        proof_camera.ipynb
-    proof_cnn.ipynb           analysis_feature.ipynb     analysis_camera.ipynb
+├── scripts/                  importable pipeline modules (dr_*, hpo_*, …)
+│   ├── dr_optimization/      shared protocol package for the dr_* notebooks
+│   └── baselines/camera.py   copied from genesis examples/ (see below)
+├── notebooks/                dr_*.ipynb static study drafts (RUN=False, unexecuted)
+├── archive/                  retired artifacts (see archive/README.md)
 runs/                         generated; almost entirely gitignored
 ```
 
@@ -49,13 +67,14 @@ Run from the repo root — `ROOT = "runs/<study>"` and every artifact path is re
 the CWD. An experiment is referenced by its class; there is no name registry.
 
 ```bash
-uv run python experiments/camera_std_sweep.py entropy_0 entropy_1e3
-uv run python -m deepracer_genesis.experiment experiments.my_run:MyRun
-uv run papermill experiments/best_camera.ipynb /tmp/out.ipynb -p REUSE True
+uv run python -m deepracer_genesis.experiment experiments.scripts.my_run:MyRun
+uv run python -m experiments.scripts.hpo_prelim status    # study CLIs likewise
 ```
 
 Or `MyRun().run()` / `run(MyRun)` from a notebook. `uv sync` installs this project
-editable, so `experiments.*` resolves however a file is launched.
+editable, so `experiments.scripts.*` resolves however a file is launched. The
+`dr_*.ipynb` drafts in `experiments/notebooks/` put `experiments/scripts/` on
+`sys.path` themselves (first cell), so their bare `import dr_optimization` works.
 
 Opening a notebook in JupyterLab with a per-notebook working directory resolves `runs/`
 to `experiments/runs/`, misses every cached record, and silently starts training from
@@ -63,20 +82,11 @@ scratch.
 
 ## The studies
 
-| Study | What it asks |
-| --- | --- |
-| `camera_std_sweep.py` | Why the camera policy's action-std drifts from ~1.3 to 18 while eval stays at 0%. Five short variants isolating entropy bonus, std ceiling, frame stack, DR. |
-| `feature_vector_proof.py` | Can a policy race on the feature vector alone, no camera? Needs a display (`view="gui"`). |
-| `tight_oval.py` | Is the 1.5 x 1.6 m home-room oval drivable at all? `TightOvalLive` renders through Nyx with the viewer open; needs a display. |
-| `best_camera.ipynb` | Round 1 of the vision study, and the first camera policy off 0%. Renderer bench, 16-trial HPO on one track, scaled final run, ONNX export. |
-| `best_camera_diverse.ipynb` | Round 2, generalization: trains on seven circuits, holds out four. Where the "takeoff lottery" was characterized — same config and seed can park or fly. |
-| `best_camera_completion.ipynb` | Round 3, completion over speed, after the `off_track` reward sign bug. Searches reward *families*; `speed_target` won, `safe_progress` hacked itself into parking. |
-| `ablation_individual.ipynb` | Scaffold only — tabulates the 31 DR knobs by layer, runs nothing. |
-| `proof_feature.ipynb` | Can a policy lap one track (`reinvent_base`, no DR) from the state vector alone? 200-trial HPO over PPO knobs, MLP and reward, then a long final run. The recorded HPO answers yes: best trial 100% completion, 0% off-track. |
-| `proof_camera.ipynb` | The same question from camera pixels, adding resolution, frame stack and CNN trunk to the search, with a VRAM preflight. Unanswered: the recorded study has no completed trial and no final run. |
-| `proof_cnn.ipynb` | Can a CNN read the driving state out of the image? Trains on expert rollouts from six tracks, HPO over trunk, resolution, frame stack and optimizer, ranked on two held-out tracks. Best of 41 trials scored 1.34 sigma-normalized MSE; below 1.0 would beat the stock network. |
-| `analysis_feature.ipynb` | Loader only — reads `proof_feature`'s `study.db` and every `eval_record.json` into `trials`, `curves`, `evals` and `finals` dataframes, analyzes nothing. |
-| `analysis_camera.ipynb` | The same loader for `proof_camera`. |
+The historical camera rounds, `proof_*`/`analysis_*` notebooks, and the standalone demo
+scripts that used to be listed here have been retired and deleted (see
+`experiments/archive/README.md`); their committed `runs/` records stay behind for
+provenance. The active studies are the `dr_*` notebooks in `experiments/notebooks/`,
+driven by the `experiments/dr_optimization/` package and `dr_perception.py`.
 
 ## runs/
 
@@ -86,28 +96,17 @@ is what makes the notebooks replay in seconds. **A missing record does not raise
 `recorded()` returns `None` and the step retrains, turning a 20-second replay into hours
 of GPU. `study.db` is also the only place each study's winning hyperparameters exist.
 
-Not committed: the final run directory per study. Two cells need one — the telemetry read
-(`load_telemetry(<RUN_DIR>/telemetry/final.parquet)`) and the ONNX export
-(`subprocess.run(..., check=True)`) are both unguarded and fail without it. Copy the dir
-out of the genesis working tree if you need those cells:
-
-- `best_camera/best_camera/final-0-fc7ff6377a6c/`
-- `best_camera_diverse/best_camera_diverse/final-0-f25d6d245c08/`
-- `best_camera_completion/best_camera_completion/final_d1-0-75f935de3139/` (model,
-  telemetry) and `final_d1-0-62fd8667fee0/` (video, export)
-
 Only `model.pt`, `eval_record.json` and `telemetry/{final,holdout_*}.parquet` are read.
 Runs written before genesis ADR 0004 also hold periodic `model_NNNN.pt` checkpoints,
 which is what made those dirs multi-gigabyte. Newer runs keep only `model.pt` +
 `model_best.pt` and record periodic telemetry for a 64-env subset
 (`Evaluation(keep_checkpoints=..., telemetry_envs=...)`).
 
-## experiments/baselines/camera.py
+## experiments/scripts/baselines/camera.py
 
 Copied from genesis `examples/camera.py`, because the genesis wheel packages only
 `deepracer_genesis*` — the repo-root `examples/` is not importable from a git install.
-`camera_std_sweep.py` subclasses `CameraMadronaDr` from it. Two edits: the docstring
-records provenance, and `group = "examples"` became `"baselines"`. No sync mechanism —
-re-copy by hand if upstream changes.
+Two edits: the docstring records provenance, and `group = "examples"` became
+`"baselines"`. No sync mechanism — re-copy by hand if upstream changes.
 
 `CONVENTIONS.md` is binding for Python written here.
