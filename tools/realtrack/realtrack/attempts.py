@@ -75,8 +75,10 @@ def _runs(mask: np.ndarray, t: np.ndarray, min_s: float):
     return out
 
 
-def score_attempt(fr, i0: int, i1: int, spec, t_video_end: float) -> dict:
-    """fr: dict of per-frame numpy arrays (t, valid, s, d, speed, curvature, jerk ...)."""
+def score_attempt(fr, i0: int, i1: int, spec, t_video_end: float, rule: str = "led") -> dict:
+    """fr: dict of per-frame numpy arrays (t, valid, s, d, speed, curvature, jerk ...). Optional footprint arrays
+    (fp_off, fp_src, fp_max, fp_worst_d; footprint.py) add the footprint columns; rule = "footprint" makes the
+    footprint departures (not the point rule's) the ones the departure-based scores (progress, bend clean, completion) use."""
     sel = np.arange(i0, i1 + 1)
     v = sel[fr["valid"][sel]]
     t, s, d = fr["t"][v], fr["s"][v], fr["d"][v]
@@ -111,6 +113,26 @@ def score_attempt(fr, i0: int, i1: int, spec, t_video_end: float) -> dict:
         dep_list.append(dict(t=float(t[a]), s=float(s[a]), d_max=float(d[a:b + 1][np.argmax(np.abs(d[a:b + 1]))]),
                              duration_s=float(t[b] - t[a]),
                              wheels_off=bool(np.any(np.abs(d[a:b + 1]) > spec.half_width + spec.car_half_width))))
+    fp_runs = None
+    if "fp_off" in fr:
+        fo = fr["fp_off"][v]
+        fp_runs = _runs(fo, t, DEP_MIN_S)
+        led_first_t = dep_list[0]["t"] if dep_list else None
+        out["footprint_departure"] = bool(fp_runs)
+        out["footprint_n_departures"] = len(fp_runs)
+        out["footprint_first_off_t"] = float(t[fp_runs[0][0]]) if fp_runs else None
+        out["footprint_off_frames"] = int(np.sum(fo))
+        out["footprint_max_abs_d_m"] = float(np.nanmax(fr["fp_max"][v])) if np.isfinite(fr["fp_max"][v]).any() else None
+        out["footprint_nohead_frames"] = int(np.sum(fr["fp_src"][v] == 0))
+        out["footprint_lead_s"] = (float(led_first_t - t[fp_runs[0][0]]) if (fp_runs and led_first_t is not None) else None)
+        out["footprint_departures"] = [dict(t=float(t[a]), s=float(s[a]), d_worst=float(fr["fp_worst_d"][v][a:b + 1][np.nanargmax(np.abs(fr["fp_worst_d"][v][a:b + 1]))]),
+                                            duration_s=float(t[b] - t[a])) for a, b in fp_runs]
+        if rule == "footprint":
+            out["led_n_departures"] = len(dep_list)
+            dep_list = [dict(t=dd["t"], s=dd["s"], d_max=dd["d_worst"], duration_s=dd["duration_s"],
+                             wheels_off=bool(np.any(fr["fp_min"][v][a:b + 1] > spec.half_width)))
+                        for dd, (a, b) in zip(out["footprint_departures"], fp_runs)]
+    out["departures_rule"] = "footprint" if (rule == "footprint" and fp_runs is not None) else "led"
     out["departures"] = dep_list
     out["n_departures"] = len(dep_list)
     first_dep_s = dep_list[0]["s"] if dep_list else None

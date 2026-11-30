@@ -33,6 +33,14 @@ Other commands:
 | `realtrack calibrate <video>` | register one video to the track design, print every check, write an overlay |
 | `realtrack pick <video>` + `realtrack calibrate <video> --clicks <file>` | manual fallback: click the white lines / dashes / tape crosses |
 | `realtrack twin` | export the genesis track twin to `twin/` |
+| `realtrack ingest/calibrate ... --distortion k1\|k1k2 [--free-pp]` | OPTIONAL lens model in the per-video fit (default off; see "Lens model") |
+| `realtrack ingest/rescore ... --ref-offset-long M [--ref-offset-lat M]` | OPTIONAL reference point ahead of the LED (default 0; see "Reference point") |
+| `realtrack sections [--refresh] [--show VIDEO]` | per-section metrics: `sections.csv` per video, `runs/sections_all.csv`, `runs/sections_agg.csv` (see "Per-section metrics") |
+| `realtrack check-distortion VIDEO... \| --survey \| --joint VIDEO...` | re-fit from the cached background with / without distortion and report the effect on (s, d) and the metrics |
+| `realtrack check-offset VIDEO... --offsets 0.10 0.15` | the effect of an ASSUMED LED -> car-centre offset |
+| `realtrack ingest/rescore ... --footprint [--departure-rule footprint]` | OPTIONAL footprint on/off-track test (car rectangle oriented by the heading; see "Footprint on / off-track test") |
+| `realtrack check-footprint [VIDEO...]` | footprint vs LED-point departures on cached runs (all videos by default) with a sensitivity sweep |
+| `realtrack accuracy --synthetic` / `--marks marks.csv --frames ... --calib ...` | marked-pose accuracy test of the projection (see "Accuracy test") |
 | `realtrack sysid --telemetry ~/deepracer-runs [--n-boot 200] [--n-perturb 200]` | command -> response system ID over every scored video with a command log (see below) |
 
 ## System ID (`realtrack sysid`)
@@ -46,7 +54,7 @@ sync event: the GO anchor (motion onset from rest) where accepted, else the boot
 by the median GO - wall offset, then a per-run steering cross-correlation inside that clock's error.
 There is no absolute latency (the anchor's own delay is unknown). The steering map is fitted with
 and without L/R locks; the locks are only identified where the samples reach them (`coverage_u`).
-`--h-led-alt` repeats every fit at other LED heights (the height is not measured).
+`--h-led-alt` repeats every fit at other LED heights (default base +-3 cm: 0.06 and 0.12 m; the base height is `geometry.H_LED_M`).
 
 What the numbers do and do not support (the tool writes the same wording into `sysid.md` and the `claims` field of
 `sysid.json`):
@@ -78,7 +86,8 @@ What the numbers do and do not support (the tool writes the same wording into `s
 2. **Calibration (re-fit for every video)**: the track DESIGN
    (`~/.SecretProjects/physical_track/render_quarter.py`: a stadium, R_MID 1.17 m, 0.66 m asphalt,
    0.04 m white lines, a 1.25 m half-straight, 8 dashes per quarter) is registered to the image: a
-   pinhole camera (focal length + pose; square pixels, centred principal point) is fitted with a
+   pinhole camera (focal length + pose; square pixels, centred principal point, no lens distortion
+   unless `--distortion` asks for it, see "Lens model") is fitted with a
    robust loss to the skeletons of the detected white lines and to the yellow dash centroids (each
    dash to its nearest design dash, which fixes the position along the track). Initialisation:
    the known placements in `calib/`, else a search seeded by the long straight's two edge lines.
@@ -96,8 +105,9 @@ What the numbers do and do not support (the tool writes the same wording into `s
    car projects there), or faster than 2.2 m/s (carried by hand close to the floor). An operator
    walking next to the car is NOT an occlusion.
 4. **Metric position**: the LED's viewing ray is intersected with the plane z = h_led (default
-   0.12 m, `--h-led`), not the floor: ignoring the height would put the car 0.1-0.3 m too far
-   from the camera (column `parallax_m`).
+   0.09 m = `geometry.H_LED_M`, the user's ruler measurement of 2026-11-09 -- whether it is the LED's centre
+   or its top is to be confirmed; 0.12 m was assumed before; `--h-led`), not the floor: ignoring the height would put the car 0.03-0.23 m too far
+   from the camera (median 0.10 m on the valid frames of the 41 videos at 0.09 m; was 0.04-0.30 m, median 0.14 m at 0.12 m; column `parallax_m`).
 5. **Track coordinates (s, d)**, attempts (placed -> driving -> picked up), kinematics, telemetry
    alignment, command->response latency, scores (definitions in `realtrack/attempts.py`).
 
@@ -122,7 +132,10 @@ the infield**; white-line centres at d = +-0.35, outer edges at +-0.37. A depart
 | attempt | - | attempt id (-1 outside attempts) |
 | x_m, y_m | m | LED position at z = h_led, design frame |
 | x_floor_m, y_floor_m, parallax_m | m | the ray's floor intersection and its distance to (x, y): the error if the LED height were ignored |
-| s_m, d_m | m | track coordinates |
+| s_m, d_m | m | track coordinates of the LED |
+| x_ref_m, y_ref_m, s_ref_m, d_ref_m | m | the car's REFERENCE point (LED + the reference offset along the heading, see "Reference point"); equal to x_m, y_m, s_m, d_m when no offset is set. `on_track` / `off_track`, the attempt scores and `sections.csv` use these |
+| footprint_off, footprint_max_abs_d_m, footprint_min_abs_d_m, footprint_worst_corner, footprint_worst_d_m, footprint_heading_rad, footprint_heading_src | bool, m, m, FL/FR/RR/RL, m, rad, 0/1/2 | only with `--footprint`: any corner of the car rectangle beyond the line (`footprint_off`), the largest / smallest corner \|d\|, the corner with the largest and its signed d, the heading used and where it came from (0 none, 1 the LED velocity, 2 held from the last valid heading). Untested frames (no heading yet, or not valid) have `footprint_off` False and NaN distances |
+| ref_offset_applied | bool | the offset was applied in this frame (False where the heading is undefined, < 0.15 m/s, or when no offset is set) |
 | on_track, off_track | bool | \|d\| <= / > 0.27 |
 | x_smooth_m, y_smooth_m | m | smoothed position |
 | heading_rad, heading_raw_rad | rad | direction of travel (world frame, CCW +) |
@@ -162,12 +175,129 @@ The camera id field is a hook for more cameras (one shared track frame).
 ## Manual overrides (`overrides.yaml`)
 
 Per video stem: `model`, `throttle`, `run` (or null for an unlogged run; a maneuver's run_id),
-`align_video_t`, `skip`, `placement` (use that saved placement as is, no per-video fit).
+`align_video_t`, `skip`, `placement` (use that saved placement as is, no per-video fit),
+`ref_offset_long_m` / `ref_offset_lat_m` / `ref_offset_source` (the reference point of that run, see
+"Reference point").
+
+## Lens model (optional; default unchanged)
+
+By default the camera is a pinhole (focal length + pose, principal point at the image centre) and the
+phone is assumed to have removed the lens distortion. `--distortion k1` (or `k1k2`) and `--free-pp` add,
+to the per-video fit only, radial distortion on the normalised coordinates, `x_d = x_n (1 + k1 r^2 + k2 r^4)`
+(k1 > 0 pincushion, < 0 barrel), and a free principal point. The pinhole registration is done first and
+the extended fit starts from it; the extended camera is kept when it is valid and does not fit worse
+(`metrics.json` -> `calibration.distortion` has both fits). Border pixels farther than 6 px from the
+pinhole fit are left out of the extended fit (a free k1 would bend to wall / monitor pixels). k1, k2 are
+written to the camera dict only when non-zero, so calibrations without them are unchanged and old
+`calib/*.json` load as before; `Camera.pinhole()` drops them, `Camera.undistort_px()` undoes them.
+`H_floor`, ECC and selfcal are the pinhole camera.
+
+What `realtrack check-distortion` found on the 2026-10-17 morning videos (R21 112927, R22 113344, R23 113815,
+R32 121318; `runs/checks/distortion_check.md`, `distortion_survey.md`, `distortion_joint.md`):
+
+- k1 lowers the border-line residual (median 0.62-0.77 -> 0.39-0.49 px) and the dash residual (R23 1.9 -> 0.8,
+  R32 2.1 -> 0.65 px) and lands the held-out inner line closer to its design offset in 3 of 4 videos. k1 is
+  +0.07 on the two 4K placements, +0.16 on the two 720p videos, and +0.057 shared by six independent 4K placements
+  of that session; the other sessions give 0.00-0.02.
+- The **principal point is not identified** from one view of the planar track (it ends on the +-5 % bound in 3 of 4
+  videos); fitted jointly over six placements with k1 it stays at the image centre (offset (-0.3, +4.4) px).
+  `--free-pp` is for experiments only.
+- k2 is not identified on one placement either (R21, R22 end on the bound).
+- The change of the LED's (s, d) over the clean full-arc passes is at most 0.5 cm in d and 1.2 cm in s (2.3 cm at the
+  far end of R32), speeds change by < 1 % and mean |d| by < 0.2 cm; no departure or clean-pass decision changed.
+  The default stays the pinhole fit.
+
+## Reference point (LED vs car centre)
+
+The LED marks the REAR of the car. `ref_offset_long_m` (m ahead of the LED along the heading) and
+`ref_offset_lat_m` (m to the left of the heading) define the car's reference point; both default to 0, so the
+reference point is the LED until someone measures the offset. Set them per run in `overrides.yaml`
+(`ref_offset_long_m`, `ref_offset_lat_m`, `ref_offset_source: "measured 2026-11-12"` or `"ASSUMED"`) or for every run
+with `--ref-offset-long` / `--ref-offset-lat` (`ingest`, `rescore`). The offset is applied after the heading is known: the
+heading is the direction of the LED's smoothed velocity and is undefined below 0.15 m/s, where the LED position is kept.
+`frames.parquet` / `.csv` get `x_ref_m, y_ref_m, s_ref_m, d_ref_m, ref_offset_applied`; `on_track` / `off_track`, the
+attempt scores (departures, clean pass, completion, mean |d|) and `sections.csv` use the reference point; the kinematics
+(speed, heading, jerk) stay those of the LED, and `valid` / the walls test stay LED-based. Reversing would flip the sign
+(the heading cannot tell). `metrics.json` -> `ref_offset` records what was applied. `realtrack check-offset` quantifies
+the effect of an assumed offset on cached runs.
+
+## Footprint on / off-track test (optional; default unchanged)
+
+The default departure rule is a point rule: the reference point's |d| > 0.37 - 0.10 = 0.27 m for >= 0.15 s, i.e. a fixed car
+half-width that ignores the heading; an angled car's front corner crosses the line before the LED does. `--footprint` puts the car's
+rectangle on the track at every frame, oriented by the heading (the smoothed direction of the LED's velocity; below 0.15 m/s the last
+valid heading of the attempt is held, `--footprint-max-hold S` limits that; before the first heading a frame is not tested), and calls a
+frame OFF when any corner is beyond |d| `--footprint-limit` for THAT corner's own (x, y): `outer` = the outer edge of the white line,
+0.37 m (default), `centre` = the line centre 0.35 m, or a number. A footprint departure is OFF for >= 0.15 s, as for the point rule.
+`--footprint-points wheels` tests the four outer wheel contact points instead of the body corners.
+
+Position of the rectangle: it extends `front` ahead of and `rear` behind the reference point. `--footprint-anchor rear` = the LED is at the
+rear edge of the body (rear 0, front L); `centre` = the reference point is the car centre (use it once the reference offset is the measured
+LED -> centre distance); `auto` (default) = `centre` when a reference offset is set, else `rear`.
+
+Dimensions, from the URDF / mesh assets of the AWS DeepRacer Evo and **not measured on the lab car**
+(`deepracer-genesis/deepracer_genesis/assets/urdf/deepracer/deepracer_processed.urdf`; the same joint origins and the same meshes are in
+`deepracer-env/simulation/urdf/deepracer/deepracer_single_cam.urdf`): length 0.3242 m and width 0.1877 m of the body shell
+(`meshes/deepracer/car_body_link_v3.STL` bounding box), width over the wheels 0.1962 m (rear axle y = +-0.08105 plus half the 0.034 m wheel;
+the default `--footprint-width`), wheelbase 0.163974 m (also `physics/limits.py` WHEELBASE_M), the shell 0.0767 m behind the rear axle and
+0.0835 m ahead of the front axle. Where the LED sits on the car is not known (assumed: at the rear edge on the centre line); measure it.
+
+Outputs next to the departure columns: per frame the `footprint_*` columns above; per DRIVE attempt (`attempts.csv`, `attempts_all.csv`)
+`footprint_departure` (a run of OFF frames >= 0.15 s), `footprint_n_departures`, `footprint_first_off_t` (video time of the first), `footprint_off_frames`,
+`footprint_max_abs_d_m`, `footprint_nohead_frames`, `footprint_lead_s` (the point rule's first departure time minus the footprint's, when both),
+`footprint_departures` (list). They change no decision: `n_departures`, `bend_clean`, `completion`, the leaderboard and `on_track` / `off_track`
+stay the point rule's, unless `--departure-rule footprint`, which makes the footprint departures the ones those scores use (`departures_rule`, and
+`led_n_departures` keeps the point rule's count). `metrics.json` -> `footprint` records the settings. `realtrack check-footprint` compares the two rules on
+cached runs and sweeps the dimensions, the LED position and heading noise (`runs/checks/footprint_check.md`).
+
+## Per-section metrics (`sections.csv`)
+
+The visible tile is cut into sections of `--section-width` (default 0.5 m) of s, aligned to the arc/straight joint
+(s = -1.838 is an edge; edges run from it in steps of the width toward both ends; the two end sections are what is left).
+Default edges (m): -3.088 | -2.838 | -2.338 | -1.838 | -1.338 | -0.838 | -0.338 | 0.000, i.e. section 0 = [-3.088, -2.838)
+(0.25 m) ... section 6 = [-0.338, 0.000] (0.34 m); sections 0-2 are the straight, 3-6 the arc. A frame past either end of the tile
+goes into the end section. Written by `ingest` / `rescore` / `realtrack sections`:
+
+- `<run>/<video>/sections.csv`: one row per (attempt, section) with at least one valid frame, every attempt;
+- `runs/sections_all.csv`: all of them with `session, model, throttle, run`;
+- `runs/sections_agg.csv`: DRIVE attempts with a direction pooled per run (`level = run`: run, video, model, direction) and per
+  model and direction (`level = model`); every section is listed for every group (`n_covered = 0` where nothing was driven).
+
+| column | meaning |
+|---|---|
+| video, attempt, drive, direction, section, part | the attempt (placed -> driving -> picked up), whether it is a drive attempt, its direction (CCW / CW), the section index and `straight` / `arc` |
+| s_lo_m, s_hi_m, length_m | the section's edges and length |
+| n_valid | valid frames of the attempt in the section (every speed) |
+| n_moving | of those, the frames faster than `--section-min-speed` (default 0.10 m/s; 0 = all): the base of every statistic below, a parked car is not driving through the section |
+| n_required, covered | frames needed (`--section-min-frames`, default 8 for a full-width section, proportionally fewer, at least 3, for the shorter end sections) and `n_moving >= n_required` |
+| s_extent_m | span of s of the moving frames (small = the car loitered) |
+| off_track_frames | moving frames with \|d\| > 0.27 |
+| abs_d_mean_m, abs_d_max_m, d_mean_m | mean and max of \|d\| and the signed mean d (+ = infield) of the reference point |
+| speed_mean_mps | mean speed of the moving frames |
+| jerk_rms_mps3, n_jerk | rms of the path jerk (magnitude of the third derivative of the LED path) |
+| steer_rate_rms_1ps, n_steer | rms of d(steer command)/dt between consecutive frames: only for runs whose command log is aligned to the video by the GO anchor (`alignment.fine`), else empty (the commands would land in the wrong sections) |
+
+`sections_agg.csv` columns: `level, run, video, model, direction, section, part, s_lo_m, s_hi_m, length_m, n_attempts` (attempts with a
+valid frame there), `n_covered`, `covered` (`n_covered >= 1`), `n_valid`, `n_moving` (of the covered attempts), `abs_d_mean_m` / `d_mean_m` /
+`speed_mean_mps` (weighted by n_moving), `abs_d_max_m` (max over attempts), `d_mean_sd_between_attempts_m` (spread of the attempts' mean d),
+`jerk_rms_mps3` / `steer_rate_rms_1ps` (pooled rms), `off_track_frames`.
+
+## Accuracy test (marked poses)
+
+`realtrack/accuracy.py` is the analysis of an independent accuracy test: tape marks at known (s, d) on the mat, the LED held
+exactly above each mark at the LED height, a few seconds of video per mark, several camera placements. `standard_marks()` gives the
+12 marks (seven on the arc, five on the straight, d = 0 / +0.20 / -0.20 m four times each, every s at a dash or gap centre so it can
+be measured from the print). `marks.csv`: `mark, s_m, d_m` (or `x_m, y_m`), `t0_s, t1_s` (video time window with the LED on the mark),
+optional `h_led_m` (measured). `realtrack accuracy --marks marks.csv --frames <run>/frames.parquet --calib <run>/metrics.json` writes the
+per-mark error (design frame, (s, d), along / across the line of sight), per-region statistics, the LED height the data imply and the
+proposed acceptance verdict (`DEFAULT_CRITERIA`: d bias 1 cm, d rms 1.5 cm, d max 2.5 cm, s rms 2.5 cm, s max 4 cm, p95 error 3 cm).
+`realtrack accuracy --synthetic` runs the same analysis on synthetic data (known camera, pixel noise, a camera fitted from the design,
+unmodelled lens distortion or a wrong LED height): the self-test and the noise floor of the method.
 
 ## Limits of a single camera
 
 Only the walled quarter tile exists physically and only what the camera sees is measured (the
 2026-10 placements see 2.4-3.1 m of the 3.09 m tile). Hands on the car, the LED hidden behind the
 car body, and the far end (3-4 m away: ~1 cm per px) limit what is measured. The LED marks the rear
-of the car, not its centre; heading comes from the LED's velocity, so it is undefined when the car
-is slow.
+of the car, not its centre (see "Reference point": the offset is a parameter, 0 until measured); heading
+comes from the LED's velocity, so it is undefined when the car is slow.

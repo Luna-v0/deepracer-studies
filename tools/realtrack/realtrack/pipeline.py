@@ -23,7 +23,9 @@ import yaml
 
 from . import attempts as att
 from . import calibrate as cal
-from . import detect, ecc, kinematics, ocr, placement, selfcal, telemetry
+from . import detect, ecc, footprint, kinematics, ocr, placement, sections, selfcal, telemetry
+from .footprint import BODY_LENGTH_M, WIDTH_OVER_WHEELS_M
+from .geometry import H_LED_M
 from .trackmodel import Centreline, TrackSpec
 from .video import background_median, iter_frames, probe
 
@@ -37,8 +39,23 @@ class Config:
     telemetry: str | None = None          # dir with R*/ run folders and RUNS.md (lcc ~/Deepracer/stats/runs)
     models_json: str | None = None        # lcc ~/Deepracer/models/models.json
     overrides: str = os.path.join(HERE, "overrides.yaml")
-    h_led: float = 0.12                   # LED height above the floor (m) -- QUESTION for the user
+    h_led: float = H_LED_M                # LED height above the floor (m): geometry.H_LED_M, 0.09 = the user's ruler measurement of 2026-11-09 (was assumed 0.12)
     camera_id: str = "phone"              # hook for more cameras later
+    distortion: str = "none"              # OPTIONAL lens model in the per-video fit: none | k1 | k1k2
+    free_pp: bool = False                 # OPTIONAL: fit the principal point too (default: image centre)
+    ref_offset_long_m: float = 0.0        # reference point = LED + this along the heading (m); 0 = the LED
+    ref_offset_lat_m: float = 0.0         # ... + this to the left of the heading (m)
+    footprint: bool = False               # OPTIONAL footprint on/off-track test (footprint.py): adds columns, same decisions
+    footprint_length_m: float = BODY_LENGTH_M          # URDF body shell (not measured on the lab car)
+    footprint_width_m: float = WIDTH_OVER_WHEELS_M     # URDF, over the wheels
+    footprint_anchor: str = "auto"        # rear | centre | auto (centre when a reference offset is set)
+    footprint_limit: object = "outer"     # outer (|d| 0.37, outer edge of the white line) | centre (0.35) | metres
+    footprint_points: str = "corners"     # corners | wheels
+    footprint_max_hold_s: float | None = None  # hold the last valid heading at most this long (None = for the rest of the attempt)
+    departure_rule: str = "led"           # led (default) | footprint: which departures the scores (bend clean, ...) use
+    section_width_m: float = 0.5          # width of the sections of s (sections.csv)
+    section_min_frames: int = 8           # moving frames a full-width section needs to be 'covered'
+    section_min_speed_mps: float = 0.10   # sections.csv statistics use frames faster than this (0 = all valid frames)
     min_duration_s: float = 3.0
     redo: bool = False
     log: object = field(default=print)
@@ -50,6 +67,16 @@ OCC_FRAC_R2 = 0.30
 OCC_SKIN_R1 = 0.03
 QUALITY_GOOD = dict(border_median_px=1.5, border_inlier_frac_3px=0.70, dash_inliers_4px=3, road_iou=0.50)
 QUALITY_FAIR = dict(border_median_px=3.0, border_inlier_frac_3px=0.50, dash_inliers_4px=2, road_iou=0.40)
+
+
+def fit_opts(cfg: "Config") -> dict | None:
+    """The optional extras of the per-video fit chosen by Config.distortion / Config.free_pp
+    (None = the default pinhole fit, unchanged)."""
+    if cfg.distortion not in ("none", "k1", "k1k2"):
+        raise ValueError(f"distortion must be none, k1 or k1k2, not {cfg.distortion!r}")
+    if cfg.distortion == "none" and not cfg.free_pp:
+        return None
+    return dict(fit_k1=cfg.distortion in ("k1", "k1k2"), fit_k2=cfg.distortion == "k1k2", free_pp=bool(cfg.free_pp))
 
 
 def fit_quality(st: dict) -> str:
@@ -119,10 +146,13 @@ def calibrate_video(bg: np.ndarray, cfg: Config, spec: TrackSpec, video_name: st
     if same:  # try the matching placement first
         j = [k.placement_id for k in known].index(same[0]["placement"])
         inits.insert(0, inits.pop(j))
-    cam, F, st, extra = cal.register(bg, spec, init_cams=inits, log=lambda *a: None)
+    fo = fit_opts(cfg)
+    cam, F, st, extra = cal.register(bg, spec, init_cams=inits, log=lambda *a: None, fit_opts=fo)
     q = fit_quality(st)
     res = dict(quality=q, residuals=st, camera=cam.to_dict(), mode=extra["mode"], fit=extra["fit"],
                movement_vs_placements=moved, same_placement=same[0]["placement"] if same else None)
+    if fo:
+        res["distortion"] = extra.get("distortion")
     if same:
         k = known[[kk.placement_id for kk in known].index(same[0]["placement"])]
         res["agreement_with_placement"] = cal.compare_cameras(k.camera.scaled(rw / k.camera.width), cam, spec.R, spec)
@@ -134,7 +164,7 @@ def calibrate_video(bg: np.ndarray, cfg: Config, spec: TrackSpec, video_name: st
         res["free_radius"] = dict(error=str(ex))
     tpl = ecc.Template(spec)
     try:
-        e = ecc.ecc_refine(bg, cam, tpl, tpl.render(mirror=False))
+        e = ecc.ecc_refine(bg, cam.pinhole(), tpl, tpl.render(mirror=False))  # homography: no distortion model
         if e["ok"]:
             st_e = cal.residual_stats(e["camera"], spec.R, spec, F)
             res["ecc"] = dict(rho_initial=e["rho_initial"], rho=e["rho"], f_from_H=e["f_from_H"],
@@ -153,7 +183,7 @@ def calibrate_video(bg: np.ndarray, cfg: Config, spec: TrackSpec, video_name: st
         res["selfcal"] = dict(error=str(ex))
     if q != "failed":
         try:
-            res["validation"] = cal.validate(cam, spec.R, spec, F)
+            res["validation"] = cal.validate(cam, spec.R, spec, F, fit_opts=fo)
         except Exception as ex:  # noqa: BLE001
             res["validation"] = dict(error=str(ex))
     # new placement?
@@ -296,7 +326,8 @@ def process_video(video: str, cfg: Config, spec: TrackSpec | None = None, runs=N
     raw.to_parquet(os.path.join(out_dir, "raw_detections.parquet"), index=False)
     frames, summary = analyse(raw, summary, cam_ref, meta.width, meta.height, meta.duration_s, spec, cfg, run_row, ovr)
     summary["processing_s"] = round(time.time() - t_start, 1)
-    write_outputs(out_dir, summary, frames)
+    write_outputs(out_dir, summary, frames, sections.attempt_sections(frames, summary, spec, cfg.section_width_m,
+                                                                      cfg.section_min_frames, cfg.section_min_speed_mps))
     cam_full = cam_ref.scaled(meta.width / cam_ref.width)
     model = summary.get("model")
     throttle = summary.get("throttle")
@@ -333,6 +364,33 @@ def car_footprint_px(cam_det, xy: np.ndarray, size=(0.30, 0.30, 0.16)) -> np.nda
     return out
 
 
+def reference_point(xy: np.ndarray, heading: np.ndarray, off_long: float = 0.0, off_lat: float = 0.0) -> np.ndarray:
+    """Car reference point from the LED position: the LED marks the REAR of the car, so the point
+    `off_long` metres ahead of it along the heading and `off_lat` metres to the left of the heading
+    (both default 0 = the LED itself). The heading is the direction of the LED's smoothed velocity,
+    NaN below kinematics.MIN_SPEED (0.15 m/s): where it is undefined the LED position is kept."""
+    out = np.array(xy, float, copy=True)
+    if off_long == 0.0 and off_lat == 0.0:
+        return out
+    ok = np.isfinite(heading) & np.isfinite(out).all(axis=1)
+    c, s_ = np.cos(heading[ok]), np.sin(heading[ok])
+    out[ok, 0] += off_long * c - off_lat * s_
+    out[ok, 1] += off_long * s_ + off_lat * c
+    return out
+
+
+def ref_offset_for(cfg: "Config", ovr: dict) -> dict:
+    """The reference-point offset of one run: overrides.yaml (`ref_offset_long_m`, `ref_offset_lat_m`,
+    optional `ref_offset_source` text such as 'measured 2026-11-12' or 'ASSUMED') over Config."""
+    lo = float(ovr.get("ref_offset_long_m", cfg.ref_offset_long_m) or 0.0)
+    la = float(ovr.get("ref_offset_lat_m", cfg.ref_offset_lat_m) or 0.0)
+    src = ovr.get("ref_offset_source") or ("none: the reference point is the LED" if lo == 0 and la == 0
+                                           else "set by the caller (state whether measured or assumed)")
+    return dict(long_m=lo, lat_m=la, source=src,
+                note="reference point = LED + long_m along the heading + lat_m to its left (heading from the LED velocity, "
+                     "undefined below 0.15 m/s: the LED position is kept there)")
+
+
 def analyse(raw: pd.DataFrame, summary: dict, cam_ref, width: int, height: int, duration_s: float, spec: TrackSpec,
             cfg: Config, run_row: dict | None, ovr: dict):
     """Everything after the decode pass: occlusion, metric position, (s, d), attempts, kinematics,
@@ -352,6 +410,7 @@ def analyse(raw: pd.DataFrame, summary: dict, cam_ref, width: int, height: int, 
     xy0 = np.full((n, 2), np.nan)
     okp = np.isfinite(px).all(1)
     xy[okp] = cam_full.backproject(px[okp], z=cfg.h_led)
+    summary["h_led_m"] = cfg.h_led      # the height these positions are at (a rescore with another --h-led must say so: sysid reads it)
     xy0[okp] = cam_full.backproject(px[okp], z=0.0)
     # occlusion = a hand on the car. Measured per frame in a disk of 1 car length (0.30 m) and of 2
     # car lengths around the LED: the foreground fraction (pixels unlike the car-free background)
@@ -492,18 +551,49 @@ def analyse(raw: pd.DataFrame, summary: dict, cam_ref, width: int, height: int, 
                      "correlation sign")
     summary["alignment"] = align
     summary["latency"] = latency
+    ro = ref_offset_for(cfg, ovr)
+    summary["ref_offset"] = ro
+    xy_ref = reference_point(xy, kin["heading"], ro["long_m"], ro["lat_m"])
+    if cfg.departure_rule not in ("led", "footprint"):
+        raise ValueError(f"departure_rule must be led or footprint, not {cfg.departure_rule!r}")
+    fpr = None
+    if cfg.footprint or cfg.departure_rule == "footprint":
+        fpc = footprint.Footprint(cfg.footprint_length_m, cfg.footprint_width_m, cfg.footprint_anchor, cfg.footprint_limit,
+                                  cfg.footprint_points)
+        fpr = footprint.evaluate(xy_ref, kin["heading"], valid, attempt_id, spec, fpc,
+                                 ref_offset_set=bool(ro["long_m"] or ro["lat_m"]),
+                                 max_hold_s=cfg.footprint_max_hold_s, t=t)
+        front, rear = fpc.extents(bool(ro["long_m"] or ro["lat_m"]))
+        summary["footprint"] = dict(fpc.to_dict(), limit_m=fpr["limit"], front_m=front, rear_m=rear,
+                                    rule=cfg.departure_rule, dimensions_from="URDF/mesh assets of the DeepRacer Evo (footprint.py), not measured on the lab car")
+    summary["departure_rule"] = cfg.departure_rule
+    if ro["long_m"] == 0.0 and ro["lat_m"] == 0.0:
+        s_ref, d_ref = s, d
+    else:
+        s_ref, d_ref, _ = cl.project(xy_ref)
     frames = pd.DataFrame(dict(
         frame=raw["frame"].to_numpy(), t_video_s=t, t_car_s=t_car, led_u_px=u, led_v_px=v,
         detected=detd, occluded=occluded, jump=jump, carried=carried, valid=valid, attempt=attempt_id,
         fg_near_px=fg, fg_frac_r1=f1, fg_frac_r2=frac, skin_frac_r1=sk if "fg_r10_px" in raw else np.full(n, np.nan),
         car_footprint_px=car_px, x_m=xy[:, 0], y_m=xy[:, 1], x_floor_m=xy0[:, 0], y_floor_m=xy0[:, 1],
         parallax_m=parallax, s_m=s, d_m=d,
-        on_track=valid & (np.abs(d) <= spec.off_track_d), off_track=valid & (np.abs(d) > spec.off_track_d),
+        x_ref_m=xy_ref[:, 0], y_ref_m=xy_ref[:, 1], s_ref_m=s_ref, d_ref_m=d_ref,
+        ref_offset_applied=np.isfinite(kin["heading"]) & ((ro["long_m"] != 0.0) | (ro["lat_m"] != 0.0)),
+        on_track=valid & ~(fpr["off"] if (fpr is not None and cfg.departure_rule == "footprint") else (np.abs(d_ref) > spec.off_track_d)),
+        off_track=valid & (fpr["off"] if (fpr is not None and cfg.departure_rule == "footprint") else (np.abs(d_ref) > spec.off_track_d)),
         x_smooth_m=kin["x_s"], y_smooth_m=kin["y_s"], heading_rad=kin["heading"], heading_raw_rad=kin["heading_raw"],
         speed_mps=kin["speed"], speed_raw_mps=kin["speed_raw"], yaw_rate_radps=kin["yaw_rate"],
         yaw_rate_raw_radps=kin["yaw_rate_raw"], curvature_1pm=kin["curvature"], curvature_raw_1pm=kin["curvature_raw"],
         accel_long_mps2=kin["accel_long"], accel_lat_mps2=kin["accel_lat"], jerk_mps3=kin["jerk"],
         steer_cmd=steer, throttle_cmd=thr_cmd, cmd_age_s=age))
+    if fpr is not None:
+        frames["footprint_heading_rad"] = fpr["heading"]
+        frames["footprint_heading_src"] = fpr["src"]            # 0 none, 1 from the LED velocity, 2 held (last valid)
+        frames["footprint_off"] = fpr["off"]
+        frames["footprint_max_abs_d_m"] = fpr["max_abs_d"]
+        frames["footprint_min_abs_d_m"] = fpr["min_abs_d"]
+        frames["footprint_worst_corner"] = footprint.worst_name(fpr["worst"])
+        frames["footprint_worst_d_m"] = fpr["worst_d"]
     lag = latency.get("steer_to_curvature", {})
     frames["steer_cmd_lagged"] = (telemetry.command_at(run, t_car - lag["lag_s"])[0]
                                   if (run is not None and lag.get("ok")) else np.nan)
@@ -515,18 +605,26 @@ def score_video(summary: dict, frames: pd.DataFrame, spec: TrackSpec, duration_s
     """Attempts and their scores from the per-frame table (no video decoding: `realtrack rescore`)."""
     t = frames["t_video_s"].to_numpy()
     valid = frames["valid"].to_numpy()
-    s = frames["s_m"].to_numpy()
-    d = frames["d_m"].to_numpy()
+    # position of the car's reference point (== the LED unless a reference offset is set); frame tables
+    # written before the offset existed have no *_ref_* columns: the LED
+    ref = "_ref" if "d_ref_m" in frames else ""
+    s = frames[f"s{ref}_m"].to_numpy()
+    d = frames[f"d{ref}_m"].to_numpy()
     occluded = frames["occluded"].to_numpy()
     jump = frames["jump"].to_numpy()
     detd = frames["detected"].to_numpy()
     ranges = att.split(t, valid)
-    fr = dict(t=t, valid=valid, s=s, d=d, x=frames["x_m"].to_numpy(), y=frames["y_m"].to_numpy(),
+    fr = dict(t=t, valid=valid, s=s, d=d, x=frames[f"x{ref}_m"].to_numpy(), y=frames[f"y{ref}_m"].to_numpy(),
               speed=frames["speed_mps"].to_numpy(), curvature=frames["curvature_1pm"].to_numpy(),
               jerk=frames["jerk_mps3"].to_numpy(), steer_cmd=frames["steer_cmd"].to_numpy())
+    if "footprint_off" in frames:
+        fr.update(fp_off=frames["footprint_off"].to_numpy(bool), fp_src=frames["footprint_heading_src"].to_numpy(int),
+                  fp_max=frames["footprint_max_abs_d_m"].to_numpy(float), fp_min=frames["footprint_min_abs_d_m"].to_numpy(float),
+                  fp_worst_d=frames["footprint_worst_d_m"].to_numpy(float))
+    rule = summary.get("departure_rule", "led")
     rows = []
     for k, (i0, i1) in enumerate(ranges):
-        a = att.score_attempt(fr, i0, i1, spec, float(t[-1]))
+        a = att.score_attempt(fr, i0, i1, spec, float(t[-1]), rule)
         a["attempt"] = k
         a["start_reason"], a["end_reason"] = _reasons(k, ranges, t, detd, occluded, jump, valid, s, spec, duration_s)
         rows.append(a)
@@ -544,7 +642,10 @@ def score_video(summary: dict, frames: pd.DataFrame, spec: TrackSpec, duration_s
     return summary
 
 
-def write_outputs(out_dir: str, summary: dict, frames: pd.DataFrame | None = None) -> None:
+def write_outputs(out_dir: str, summary: dict, frames: pd.DataFrame | None = None,
+                  sections_df: pd.DataFrame | None = None) -> None:
+    if sections_df is not None:
+        sections_df.to_csv(os.path.join(out_dir, "sections.csv"), index=False, float_format="%.5g")
     if frames is not None:
         frames.to_parquet(os.path.join(out_dir, "frames.parquet"), index=False)
         frames.to_csv(os.path.join(out_dir, "frames.csv"), index=False, float_format="%.5g")
@@ -571,7 +672,8 @@ def rescore(out_dir: str, cfg: Config, figures: bool = True) -> dict:
     run_row = next((r for r in runs if r["run"] == run_id), None) if run_id else None
     _label(summary, ovr, run_row, cfg)
     frames, summary = analyse(raw, summary, cam, meta.width, meta.height, meta.duration_s, spec, cfg, run_row, ovr)
-    write_outputs(out_dir, summary, frames)
+    write_outputs(out_dir, summary, frames, sections.attempt_sections(frames, summary, spec, cfg.section_width_m,
+                                                                      cfg.section_min_frames, cfg.section_min_speed_mps))
     if figures:
         from . import plots
         plots.all_figures(out_dir, summary["video"], meta, summary, frames, spec, cam.scaled(meta.width / cam.width), None, cfg)

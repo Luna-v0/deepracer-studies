@@ -98,3 +98,16 @@ def test_scaled_camera_matches_resized_image():
     big = cam.scaled(2.0)
     P = np.array([[0.2, 1.0], [-0.5, 0.4]])
     assert np.allclose(big.project(P), 2 * cam.project(P), atol=1e-9)
+
+
+def test_led_height_is_one_constant_read_by_every_default():
+    """geometry.H_LED_M (0.09 m, the user's ruler measurement of 2026-11-09) is the only place the height lives."""
+    import inspect
+
+    from realtrack import accuracy, detect, geometry, pipeline
+    assert geometry.H_LED_M == pytest.approx(0.09)
+    assert pipeline.Config().h_led == geometry.H_LED_M
+    assert inspect.signature(detect.search_mask).parameters["h_led"].default == geometry.H_LED_M
+    for fn in (accuracy.evaluate, accuracy.summarise, accuracy.evaluate_session):
+        assert inspect.signature(fn).parameters["h_led"].default == geometry.H_LED_M
+    assert 0.12 in geometry.H_LED_ALT_M and geometry.H_LED_ASSUMED_BEFORE_MEASUREMENT_M == pytest.approx(0.12)

@@ -1,6 +1,6 @@
 """System identification of the car's actuators from the outside-camera runs: command -> response.
 
-    realtrack sysid --telemetry <runs_dir> [--out runs/] [--h-led-alt 0.09 0.15]
+    realtrack sysid --telemetry <runs_dir> [--out runs/] [--h-led-alt 0.06 0.12]
         -> <out>/sysid/{sysid.json, sysid.md, steering_response.png, speed_vs_throttle.png,
                         alignment.png, steer_samples.parquet, quasi_steady.parquet}
 
@@ -32,7 +32,8 @@ car-kit maneuver) has a command log, joined through the pipeline's alignment (te
 4. MANEUVERS (car-straight at a fixed throttle, zero steering): speed during the hold and the
    curvature at u = 0 (the steering bias), each with its own interval.
 5. LED HEIGHT: positions re-projected at other LED heights, kinematics recomputed, every fit
-   repeated: the parallax uncertainty of each number (the height is not measured).
+   repeated: the parallax uncertainty of each number (geometry.H_LED_M = 9 cm, the user's ruler
+   measurement of 2026-11-09; centre vs top of the LED not yet confirmed; 0.12 was the old assumption).
 """
 from __future__ import annotations
 
@@ -47,7 +48,7 @@ from scipy.optimize import least_squares
 from scipy.signal import lfilter
 
 from . import kinematics, telemetry
-from .geometry import Camera
+from .geometry import H_LED_ALT_M, H_LED_ASSUMED_BEFORE_MEASUREMENT_M, H_LED_M, Camera
 
 WHEELBASE_M = 0.163974      # deepracer-genesis physics/limits.py WHEELBASE_M
 SIM_LOCK_DEG = 30.0         # deepracer-genesis MAX_STEERING_DEG: command 1 = 30 deg
@@ -122,11 +123,12 @@ def collect(out_root: str, telemetry_dir: str, h_led: float | None = None) -> li
             continue
         d = os.path.dirname(mp)
         fr = pd.read_parquet(os.path.join(d, "frames.parquet"))
-        if h_led is not None and abs(h_led - (m.get("h_led_m") or 0.12)) > 1e-9:
+        h_run = float(m.get("h_led_m") or H_LED_ASSUMED_BEFORE_MEASUREMENT_M)   # the height the saved positions were projected at
+        if h_led is not None and abs(h_led - h_run) > 1e-9:
             cam = Camera.from_dict(m["calibration"]["camera"])
             cam = cam.scaled(m["resolution"][0] / cam.width)
             fr = _recompute_kinematics(fr, cam, h_led)
-        runs.append(dict(video=m["name"], session=m.get("session"), run=rid, model=m.get("model"),
+        runs.append(dict(video=m["name"], session=m.get("session"), run=rid, model=m.get("model"), h_led_m=h_led if h_led is not None else h_run,
                          throttle_scale=m.get("throttle"), kind=cmd.get("kind"), method=al.get("method", ""),
                          fine=bool(al.get("fine")), offset0=float(al["video_t_of_first_command"]), cmd=cmd,
                          t=fr["t_video_s"].to_numpy(float), valid=fr["valid"].to_numpy(bool),
@@ -881,7 +883,7 @@ def _perturbation_block(runs, aligns, align_info, wallcal, dyn_lin, n, log=print
                 base={k: b0.get(k) for k in PERTURB_KEYS})
 
 
-def run_sysid(out_root: str, telemetry_dir: str, h_led_alt=(0.09, 0.15), figures=True, n_boot=150, n_perturb=200,
+def run_sysid(out_root: str, telemetry_dir: str, h_led_alt=H_LED_ALT_M, figures=True, n_boot=150, n_perturb=200,
               log=print) -> dict:
     res_dir = os.path.join(out_root, "sysid")
     os.makedirs(res_dir, exist_ok=True)
@@ -946,7 +948,7 @@ def run_sysid(out_root: str, telemetry_dir: str, h_led_alt=(0.09, 0.15), figures
         settings=dict(LAG_MAX_GO=LAG_MAX_GO, LAG_WIN=LAG_WIN, HP_HALF_S=HP_HALF_S, MIN_PEAK_CORR=MIN_PEAK_CORR,
                       MIN_PEAK_CORR_GO=MIN_PEAK_CORR_GO, MAX_LAG_CI_S=MAX_LAG_CI_S, V_MIN=V_MIN, EDGE_S=EDGE_S,
                       D_MAX=D_MAX, HOLD_TOL=HOLD_TOL, HOLD_PRE=HOLD_PRE, HOLD_POST=HOLD_POST, wheelbase_m=WHEELBASE_M,
-                      sim_lock_deg=SIM_LOCK_DEG, n_boot=n_boot, h_led_m=0.12, h_led_alt=list(h_led_alt),
+                      sim_lock_deg=SIM_LOCK_DEG, n_boot=n_boot, h_led_m=(float(np.median([r["h_led_m"] for r in runs])) if runs else H_LED_M), h_led_alt=list(h_led_alt),
                       dyn_dl_grid_s=DYN_DL.tolist()),
         runs=[dict(video=r["video"], run=r["run"], model=r["model"], kind=r["kind"], method=r["method"],
                    fine=r["fine"], offset0=r["offset0"], wall0=r["wall0"], placement=r["placement"],
@@ -1060,6 +1062,9 @@ def write_summary(path: str, out: dict) -> None:
     cov = out["steer_samples"].get("coverage_u", {})
     wide = st["robustness"].get(f"held static, window -0.7/+0.4 s, tol {HOLD_TOL:.2f}", {})
     hs = out.get("h_led_sensitivity", {})
+    h0 = float((out.get("settings") or {}).get("h_led_m") or H_LED_ASSUMED_BEFORE_MEASUREMENT_M)   # the height the saved sysid.json was run at
+    h0_note = ("the user's ruler measurement of 2026-11-09, centre vs top of the LED to be confirmed" if abs(h0 - H_LED_M) < 1e-9
+               else "an assumption, not the 0.09 m measured on 2026-11-09" if abs(h0 - H_LED_ASSUMED_BEFORE_MEASUREMENT_M) < 1e-9 else "assumed")
     fsp = sp.get("fit", {})
     cl = out.get("claims") or build_claims(out)
     ap = (out.get("alignment_perturbation") or {})
@@ -1122,7 +1127,7 @@ def write_summary(path: str, out: dict) -> None:
          f"{(lin.get('n_boot') or 0)} / {(sp.get('n_boot') or 0)} refits) unless marked; the steering numbers also carry the alignment error "
          "(see the perturbation table). Angles are the kinematic-bicycle equivalent of "
          f"the tail LED's path curvature, delta = atan(kappa L), L = {WHEELBASE_M} m. Genesis units: b = bias / "
-         f"{SIM_LOCK_DEG:.0f} deg. LED height 0.12 m (unmeasured).", "",
+         f"{SIM_LOCK_DEG:.0f} deg. LED height {h0:.2f} m ({h0_note}).", "",
          "| knob | genesis now | from the videos |", "|---|---|---|"]
     L += [f"| {a} | {b} | {c} |" for a, b, c in rows]
     L += ["", "## Alignment (what the numbers rest on)", "",
@@ -1184,7 +1189,7 @@ def write_summary(path: str, out: dict) -> None:
         L.append(frow(f"LED height {h} m, no lock", dict(fit=v.get("steer_no_lock", {}),
                                                          derived=(v.get("steer_no_lock") or {}).get("derived"))))
     L += ["", "| LED height m | kv | T0 | lag s | car-straight bias deg |", "|---|---|---|---|---|"]
-    L.append(f"| 0.12 | {fsp.get('kv', float('nan')):.2f} | {fsp.get('T0', float('nan')):.3f} | {fsp.get('tau_s', float('nan')):.2f} | "
+    L.append(f"| {h0:.2f} | {fsp.get('kv', float('nan')):.2f} | {fsp.get('T0', float('nan')):.3f} | {fsp.get('tau_s', float('nan')):.2f} | "
              + ", ".join(f"{m['bias_deg']:.1f}" for m in man) + " |")
     for h, v in hs.items():
         s2 = v.get("speed") or {}

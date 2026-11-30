@@ -16,7 +16,7 @@ import math
 import cv2
 import numpy as np
 
-from .geometry import Camera
+from .geometry import H_LED_M, Camera
 from .trackmodel import quarter_point
 
 DET_W = 960  # detection width (px) of a landscape clip; the LED centroid is then refined at full resolution
@@ -36,7 +36,7 @@ LED_CORE_MIN_PX = 4
 
 
 def search_mask(cam_det: Camera, R: float, shape: tuple, s_range: tuple, d_max: float = 0.8,
-                h_led: float = 0.12, dilate_px: int = 25) -> np.ndarray:
+                h_led: float = H_LED_M, dilate_px: int = 25) -> np.ndarray:
     """Image mask (detection resolution) of the floor band |d| <= d_max around the track, seen at
     the floor and at the LED height (the LED appears displaced toward the image top)."""
     h, w = shape

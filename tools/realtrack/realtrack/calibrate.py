@@ -128,9 +128,28 @@ def load_all(calib_dir: str) -> list[Calibration]:
 # --------------------------------------------------------------------------------------
 
 
+# Parameter vector of `refine`: [f, rvec(3), tvec(3), R, k1, k2, dcx, dcy]. The last four are fixed
+# at the initial camera's values unless asked for (fit_k1 / fit_k2 / free_pp); dcx, dcy are offsets (px)
+# from the initial camera's principal point.
+PARAM_NAMES = ["f", "rx", "ry", "rz", "tx", "ty", "tz", "R", "k1", "k2", "dcx", "dcy"]
+K_BOUND = 0.5            # |k1|, |k2| limit (a phone lens that was NOT corrected is ~0.05-0.3)
+PP_BOUND_FRAC = 0.05     # principal point within 5 % of the width / height of the initial camera's (a phone: < 2 %)
+
+
 def _unpack(p, cx, cy, w, h):
-    cam = Camera.from_params(p[:7], cx, cy, w, h)
+    cam = Camera.from_params(p[:7], cx + (p[10] if len(p) > 10 else 0.0), cy + (p[11] if len(p) > 11 else 0.0),
+                             w, h, k1=(p[8] if len(p) > 8 else 0.0), k2=(p[9] if len(p) > 9 else 0.0))
     return cam, float(p[7])
+
+
+def _distortion_monotonic(cam: Camera) -> bool:
+    """r -> r (1 + k1 r^2 + k2 r^4) is increasing up to the image corner (with 20 % margin): the
+    distorted-to-ideal mapping is then one-to-one over the image."""
+    if not cam.has_distortion:
+        return True
+    rmax = 1.2 * math.hypot(cam.width / 2, cam.height / 2) / cam.f
+    r = np.linspace(0.0, rmax, 60)
+    return bool(np.all(1 + 3 * cam.k1 * r ** 2 + 5 * cam.k2 * r ** 4 > 0.05))
 
 
 def _line_points(cam: Camera, X: np.ndarray, r: float, spec: TrackSpec, R: float):
@@ -190,16 +209,29 @@ def model_residuals(cam: Camera, R: float, spec: TrackSpec, border_px: np.ndarra
 def refine(cam0: Camera, R0: float, spec: TrackSpec, border_px=None, dash_px=None, labelled=None,
            fix_f: float | None = None, fix_R: bool = True, f_scale_px: float = 3.0, max_border: int = 4000,
            seed: int = 0, measured_points: list | None = None, edge_set: tuple = ("inner", "outer"),
-           dash_pattern: bool = True):
+           dash_pattern: bool = True, fit_k1: bool = False, fit_k2: bool = False, free_pp: bool = False,
+           _pp_anchor: tuple | None = None):
     """Robust least squares on the camera (f, rvec, tvec) and optionally the radius R.
-    fix_R=True registers to the design (R = spec.R); fix_R=False also fits R (as-built check)."""
+    fix_R=True registers to the design (R = spec.R); fix_R=False also fits R (as-built check).
+    OPTIONAL extras (all off by default = the pinhole fit, unchanged): fit_k1 / fit_k2 fit the radial
+    distortion coefficients (started at cam0's, normally 0), free_pp fits the principal point
+    (started at cam0's). Without them cam0's k1, k2 and principal point are kept as they are."""
+    if fit_k2 and fit_k1 and not cam0.k2 and not cam0.k1:
+        # staged: k1 alone first (k1 and k2 together from zero can stall in a bad minimum)
+        _pp_anchor = (cam0.cx, cam0.cy)
+        cam0, R0, _ = refine(cam0, R0, spec, border_px, dash_px, labelled, fix_f, fix_R, f_scale_px, max_border,
+                             seed, measured_points, edge_set, dash_pattern, fit_k1=True, fit_k2=False,
+                             free_pp=free_pp)
     rng = np.random.default_rng(seed)
     bp = border_px
     if bp is not None and len(bp) > max_border:
         bp = bp[rng.choice(len(bp), max_border, replace=False)]
     cx, cy, w, h = cam0.cx, cam0.cy, cam0.width, cam0.height
-    p0 = np.concatenate([cam0.params(), [R0]])
-    free = np.ones(8, bool)
+    p0 = np.concatenate([cam0.params(), [R0, cam0.k1, cam0.k2, 0.0, 0.0]])
+    free = np.ones(12, bool)
+    free[8:] = [fit_k1, fit_k2, free_pp, free_pp]
+    if fit_k2 and not fit_k1:
+        raise ValueError("fit_k2 needs fit_k1")
     if fix_f is not None:
         p0[0] = fix_f
         free[0] = False
@@ -227,12 +259,27 @@ def refine(cam0: Camera, R0: float, spec: TrackSpec, border_px=None, dash_px=Non
             r = np.concatenate([r, 5.0 * rp.ravel()])
         C = cam.center
         pen = [max(0.0, 0.2 - C[2]) * 1e3, max(0.0, 0.3 - R) * 1e3]
+        if free[8:].any():
+            pen.append(0.0 if _distortion_monotonic(cam) else 1e3)
         return np.concatenate([r, pen])
 
-    sol = least_squares(fun, p0[free], loss="soft_l1", f_scale=f_scale_px, x_scale="jac", max_nfev=400)
+    lo = np.full(12, -np.inf)
+    hi = np.full(12, np.inf)
+    lo[8:10], hi[8:10] = -K_BOUND, K_BOUND
+    ax, ay = (_pp_anchor[0] - cx, _pp_anchor[1] - cy) if _pp_anchor else (0.0, 0.0)  # bound about the ORIGINAL pp
+    lo[10], hi[10] = ax - PP_BOUND_FRAC * w, ax + PP_BOUND_FRAC * w
+    lo[11], hi[11] = ay - PP_BOUND_FRAC * h, ay + PP_BOUND_FRAC * h
+    x0 = p0[free]
+    kw = {}
+    if free[8:].any():  # bounds only when the extras are fitted (the default call is the old one)
+        kw["bounds"] = (lo[free], hi[free])
+        x0 = np.clip(x0, lo[free] + 1e-9, hi[free] - 1e-9)
+    sol = least_squares(fun, x0, loss="soft_l1", f_scale=f_scale_px, x_scale="jac", max_nfev=400, **kw)
     cam, R = _unpack(full(sol.x), cx, cy, w, h)
     info = dict(cost=float(sol.cost), nfev=int(sol.nfev), success=bool(sol.success),
-                free=[n for n, f in zip(["f", "rx", "ry", "rz", "tx", "ty", "tz", "R"], free) if f])
+                free=[n for n, f in zip(PARAM_NAMES, free) if f])
+    if free[8:].any():
+        info["distortion"] = dict(k1=float(cam.k1), k2=float(cam.k2), cx=float(cam.cx), cy=float(cam.cy))
     try:
         J = sol.jac
         s2 = float(np.median(np.abs(sol.fun)) / 0.6745) ** 2
@@ -244,6 +291,16 @@ def refine(cam0: Camera, R0: float, spec: TrackSpec, border_px=None, dash_px=Non
     except Exception as ex:  # noqa: BLE001
         info["param_sd_error"] = str(ex)
     return cam, R, info
+
+
+def inlier_border(cam: Camera, R: float, spec: TrackSpec, border_px: np.ndarray, gate_px: float = 6.0) -> np.ndarray:
+    """Border pixels within `gate_px` of the projected design under `cam` (the rest are not white
+    lines of the tile: wall, monitor, glare). Used to fit the optional lens model on clean data: a
+    free k1 would otherwise bend to the outliers (video 20261017_121318: 17 % of the pixels)."""
+    if border_px is None or not len(border_px):
+        return border_px
+    r = model_residuals(cam, R, spec, border_px, None).reshape(-1, 2)
+    return border_px[np.linalg.norm(r, axis=1) < gate_px]
 
 
 def residual_stats(cam: Camera, R: float, spec: TrackSpec, F: feat.TrackFeatures) -> dict:
@@ -459,10 +516,15 @@ def _fits_well(st: dict) -> bool:
 
 
 def register(bg: np.ndarray, spec: TrackSpec | None = None, init_cams: list | None = None,
-             f_hint: float | None = None, log=print):
+             f_hint: float | None = None, log=print, fit_opts: dict | None = None):
     """Register a background image to the design. `init_cams` (e.g. the calibrations of known
     placements, scaled to REF_WIDTH) are tried first; the coarse straight-line search runs when
-    none of them fits. Returns (camera, features, stats, extra)."""
+    none of them fits. Returns (camera, features, stats, extra).
+    `fit_opts` (OPTIONAL, default None = unchanged): {"fit_k1": .., "fit_k2": .., "free_pp": ..}.
+    The pinhole registration above is done first; then one more `refine` with those extras starts
+    from it. The extended camera replaces it when it is valid (camera above the floor, f in range,
+    invertible distortion) and does not fit worse; `extra["distortion"]` records the pinhole fit,
+    the extended fit and which one was kept."""
     spec = spec or TrackSpec()
     rw = ref_width(bg.shape[1], bg.shape[0])
     if bg.shape[1] != rw:
@@ -520,6 +582,21 @@ def register(bg: np.ndarray, spec: TrackSpec | None = None, init_cams: list | No
         raise RuntimeError("registration failed: no straight edge-line pair and no usable placement init")
     score, cam, info, st, mode = best
     extra = dict(mode=mode, fit=info, candidates=tried, n_lines=n_lines, n_pairs=n_pairs)
+    if fit_opts and any(fit_opts.get(k) for k in ("fit_k1", "fit_k2", "free_pp")):
+        try:
+            cam_x, _, info_x = refine(cam, spec.R, spec, inlier_border(cam, spec.R, spec, F.border_px),
+                                      F.dash_centroids, **fit_opts)
+            st_x = residual_stats(cam_x, spec.R, spec, F)
+            ok = (cam_x.center[2] > 0.3 and 0.3 * w < cam_x.f < 4 * w and _distortion_monotonic(cam_x)
+                  and (st_x["border_median_px"] or 99) <= (st["border_median_px"] or 99) + 0.05)
+            extra["distortion"] = dict(
+                opts=dict(fit_opts), kept=bool(ok), pinhole=dict(camera=cam.to_dict(), residuals=st),
+                extended=dict(camera=cam_x.to_dict(), residuals=st_x, fit=info_x))
+            if ok:
+                cam, st, extra["fit"] = cam_x, st_x, info_x
+                extra["mode"] = mode + " + " + "/".join(n for n in info_x["free"] if n in ("k1", "k2", "dcx", "dcy"))
+        except Exception as ex:  # noqa: BLE001
+            extra["distortion"] = dict(opts=dict(fit_opts), kept=False, error=str(ex))
     return cam, F, st, extra
 
 
@@ -584,7 +661,8 @@ def classify_border(cam: Camera, R: float, spec: TrackSpec, px: np.ndarray):
     return X, s, d, np.where(d > 0, "inner", "outer")
 
 
-def validate(cam: Camera, R: float, spec: TrackSpec, F: feat.TrackFeatures, holdout_refit: bool = True) -> dict:
+def validate(cam: Camera, R: float, spec: TrackSpec, F: feat.TrackFeatures, holdout_refit: bool = True,
+             fit_opts: dict | None = None) -> dict:
     """Calibration tests measured from the DETECTED features in metric space.
     1. lane width per station, near vs far: white-line centre to centre (design 0.70 m) and the
        outer edges from the thick line mask (design 0.74 m); beside it what the 2026-10-17
@@ -593,6 +671,7 @@ def validate(cam: Camera, R: float, spec: TrackSpec, F: feat.TrackFeatures, hold
     3. hold-out: refit WITHOUT the inner line; where does the inner line land? (design d = +0.35);
     4. as-built deviation map: per station, each line's lateral offset from its design position,
        and each dash's along-track offset from its design centre (the print is hand-laid).
+    `fit_opts` (default None): the extras (fit_k1 / fit_k2 / free_pp) the hold-out refit also fits.
     """
     e = spec.e
     X, s, d, side = classify_border(cam, R, spec, F.border_px)
@@ -657,7 +736,7 @@ def validate(cam: Camera, R: float, spec: TrackSpec, F: feat.TrackFeatures, hold
     out["straightness"] = straight
     if holdout_refit and ok.sum() > 50:
         cam_h, _, _ = refine(cam, R, spec, F.border_px[ok & (side == "outer")], F.dash_centroids,
-                             edge_set=("outer",))
+                             edge_set=("outer",), **(fit_opts or {}))
         Xh = cam_h.backproject(F.border_px[ok & (side == "inner")])
         okh = np.all(np.isfinite(Xh), axis=1)
         _, _, d_h = quarter_nearest(Xh[okh], R, spec.straight, R)

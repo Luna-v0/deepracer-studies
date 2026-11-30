@@ -3,6 +3,9 @@
 #   align_video_t: <video time (s) of the run's first command>   skip: <reason>
 #   placement: <placement id in calib/>: use that camera as is, no per-video fit (a fixed camera
 #              whose own line features fail; the dash centroids are the check)
+#   ref_offset_long_m / ref_offset_lat_m: the car's reference point = LED + this many m ahead along the heading /
+#              to its left (default 0 = the LED, which is at the REAR of the car); ref_offset_source: free text
+#              ("measured <date>" or "ASSUMED"), written to metrics.json
 # Seeded from the hand-verified identification table of the 2026-10-17 video batch
 # (maintenance reports/2026-10-17-video-batch.md), for the videos with no RUNS.md row.
 "20261017_114940": {model: night0, throttle: 0.80, run: null}   # unlogged run (monitor: night0 0.80)

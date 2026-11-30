@@ -2,10 +2,15 @@
 
     realtrack ingest <video_dir> --telemetry <runs_dir> [--models models.json] [--jobs 3]
     realtrack leaderboard [--out runs/]
-    realtrack calibrate <video_or_image> [--clicks file.clicks.json]
+    realtrack calibrate <video_or_image> [--clicks file.clicks.json] [--distortion k1|k1k2] [--free-pp]
+    realtrack sections [--out runs/] [--section-width 0.5] [--refresh] [--show VIDEO ...]
+    realtrack check-distortion <video ...> [--out-dir DIR]        (re-fit with / without lens distortion)
+    realtrack check-offset <video ...> --offsets 0.10 0.15        (effect of the LED -> car-centre offset)
+    realtrack check-footprint [video ...]                         (footprint on/off-track test vs the LED point rule)
+    realtrack accuracy --synthetic | --marks marks.csv --frames frames.parquet --calib calib.json
     realtrack pick <video_or_image> [--out file.clicks.json]
     realtrack twin [--out twin/]
-    realtrack sysid --telemetry <runs_dir> [--out runs/] [--h-led-alt 0.09 0.15]
+    realtrack sysid --telemetry <runs_dir> [--out runs/] [--h-led-alt 0.06 0.12]
 """
 from __future__ import annotations
 
@@ -20,7 +25,8 @@ import numpy as np
 import pandas as pd
 
 from . import attempts as att
-from . import pipeline
+from . import pipeline, sections
+from .geometry import H_LED_ALT_M, H_LED_M
 
 
 def _cfg(a) -> pipeline.Config:
@@ -37,6 +43,31 @@ def _cfg(a) -> pipeline.Config:
         c.overrides = a.overrides
     if getattr(a, "h_led", None) is not None:
         c.h_led = a.h_led
+    if getattr(a, "distortion", None):
+        c.distortion = a.distortion
+    if getattr(a, "free_pp", False):
+        c.free_pp = True
+    if getattr(a, "ref_offset_long", None) is not None:
+        c.ref_offset_long_m = a.ref_offset_long
+    if getattr(a, "ref_offset_lat", None) is not None:
+        c.ref_offset_lat_m = a.ref_offset_lat
+    if getattr(a, "footprint", False):
+        c.footprint = True
+    for flag, field in (("footprint_length", "footprint_length_m"), ("footprint_width", "footprint_width_m"),
+                        ("footprint_anchor", "footprint_anchor"), ("footprint_points", "footprint_points"),
+                        ("departure_rule", "departure_rule")):
+        if getattr(a, flag, None) is not None:
+            setattr(c, field, getattr(a, flag))
+    if getattr(a, "footprint_max_hold", None) is not None:
+        c.footprint_max_hold_s = a.footprint_max_hold
+    if getattr(a, "footprint_limit", None) is not None:
+        c.footprint_limit = a.footprint_limit if a.footprint_limit in ("outer", "centre") else float(a.footprint_limit)
+    if getattr(a, "section_width", None) is not None:
+        c.section_width_m = a.section_width
+    if getattr(a, "section_min_frames", None) is not None:
+        c.section_min_frames = a.section_min_frames
+    if getattr(a, "section_min_speed", None) is not None:
+        c.section_min_speed_mps = a.section_min_speed
     c.redo = getattr(a, "redo", False)
     return c
 
@@ -80,7 +111,7 @@ def cmd_ingest(a):
     for r in res:
         if r.get("status") == "error":
             print(r.get("trace", ""), file=sys.stderr)
-    build_leaderboard(cfg.out, cfg.models_json)
+    build_leaderboard(cfg.out, cfg.models_json, cfg.section_width_m, cfg.section_min_frames, cfg.section_min_speed_mps)
     print(f"leaderboard: {os.path.join(cfg.out, 'leaderboard.md')}")
 
 
@@ -123,7 +154,8 @@ def _md_table(rows: list[dict], cols: list[str]) -> str:
     return "\n".join(out)
 
 
-def build_leaderboard(out_root: str, models_json: str | None = None) -> dict:
+def build_leaderboard(out_root: str, models_json: str | None = None, sec_width: float = sections.DEFAULT_WIDTH,
+                      sec_min_frames: int = sections.DEFAULT_MIN_FRAMES, sec_min_speed: float = sections.DEFAULT_MIN_SPEED) -> dict:
     rows, vids = collect_attempts(out_root, models_json)
     # maneuvers (car-straight etc.) are system-ID runs, not models: kept in the video table only
     drive = [r for r in rows if r.get("drive") and not str(r.get("model") or "").startswith("maneuver")]
@@ -156,7 +188,8 @@ def build_leaderboard(out_root: str, models_json: str | None = None) -> dict:
           "## By model, throttle and direction", "", _md_table(by_mtd, ["throttle"] + cols), "",
           "## Videos", "", _md_table(vrows, vid_cols), ""]
     open(os.path.join(out_root, "leaderboard.md"), "w").write("\n".join(md))
-    return dict(by_model_direction=by_md, by_session=by_mds, by_throttle=by_mtd)
+    sec = sections.build_tables(out_root, models_json, width=sec_width, min_frames=sec_min_frames, min_speed=sec_min_speed)
+    return dict(by_model_direction=by_md, by_session=by_mds, by_throttle=by_mtd, sections=sec)
 
 
 def cmd_rescore(a):
@@ -168,7 +201,7 @@ def cmd_rescore(a):
             continue
         r = pipeline.rescore(d, cfg, figures=not a.no_figures)
         print(_line(r), flush=True)
-    build_leaderboard(cfg.out, cfg.models_json)
+    build_leaderboard(cfg.out, cfg.models_json, cfg.section_width_m, cfg.section_min_frames, cfg.section_min_speed_mps)
 
 
 def cmd_leaderboard(a):
@@ -208,10 +241,14 @@ def cmd_calibrate(a):
         st = cal.residual_stats(cam, spec.R, spec, F)
         mode = "manual clicks"
     else:
-        cam, F, st, extra = cal.register(bg, spec, init_cams=inits)
+        fo = pipeline.fit_opts(cfg)
+        cam, F, st, extra = cal.register(bg, spec, init_cams=inits, fit_opts=fo)
         mode = extra["mode"]
-    V = cal.validate(cam, spec.R, spec, F)
+    V = cal.validate(cam, spec.R, spec, F, fit_opts=pipeline.fit_opts(cfg))
     q = pipeline.fit_quality(st)
+    if cam.has_distortion or cfg.free_pp or cfg.distortion != "none":
+        print(f"lens model: k1 = {cam.k1:+.4f}, k2 = {cam.k2:+.4f}, principal point ({cam.cx:.1f}, {cam.cy:.1f}) px "
+              f"(image centre ({cam.width / 2:.1f}, {cam.height / 2:.1f})); see extra['distortion'] for the pinhole fit")
     print(json.dumps(cal._jsonable(dict(mode=mode, quality=q, camera=cam.to_dict(), residuals=st,
                                         width_summary=V.get("width_summary"), straightness=V.get("straightness"),
                                         holdout=V.get("holdout_inner_line"), dash_period=V.get("dash_period_summary"))),
@@ -224,6 +261,49 @@ def cmd_calibrate(a):
         cv2.imwrite(os.path.join(cfg.calib_dir, c.ref_image), cv2.resize(bg, (960, int(round(bg.shape[0] * 960 / bg.shape[1])))),
                     [cv2.IMWRITE_JPEG_QUALITY, 85])
         print("saved", c.save(cfg.calib_dir))
+
+
+def cmd_sections(a):
+    cfg = _cfg(a)
+    info = sections.build_tables(cfg.out, cfg.models_json, width=cfg.section_width_m, min_frames=cfg.section_min_frames,
+                                 refresh=a.refresh, only=a.only, min_speed=cfg.section_min_speed_mps)
+    print(f"sections: {info}")
+    e = sections.edges_table(width=cfg.section_width_m, min_frames=cfg.section_min_frames)
+    print("edges (m of s):", ", ".join(f"{x:.3f}" for x in [e['s_lo_m'].iloc[0]] + list(e['s_hi_m'])))
+    for v in a.show or []:
+        df = pd.read_csv(os.path.join(cfg.out, "sections_all.csv"))
+        df = df[df["video"].str.contains(v) & df["drive"]]
+        cols = ["video", "attempt", "direction", "section", "part", "s_lo_m", "s_hi_m", "n_valid", "n_moving", "covered",
+                "abs_d_mean_m", "abs_d_max_m", "d_mean_m", "speed_mean_mps", "jerk_rms_mps3"]
+        print(_md_table(df[cols].to_dict("records"), cols))
+
+
+def cmd_check_distortion(a):
+    from . import checks
+    if a.survey:
+        checks.run_distortion_survey(_cfg(a).out, out_dir=a.out_dir)
+        return
+    if a.joint:
+        checks.run_joint(_cfg(a).out, a.videos, out_dir=a.out_dir)
+        return
+    if not a.videos:
+        raise SystemExit("check-distortion: give video names, or --survey")
+    checks.run_distortion_check(a.videos, runs_dir=_cfg(a).out, out_dir=a.out_dir)
+
+
+def cmd_check_offset(a):
+    from . import checks
+    checks.run_offset_check(a.videos, runs_dir=_cfg(a).out, offsets=a.offsets, out_dir=a.out_dir)
+
+
+def cmd_check_footprint(a):
+    from . import checks
+    checks.run_footprint_check(a.videos or None, runs_dir=_cfg(a).out, out_dir=a.out_dir, sweep=not a.no_sweep)
+
+
+def cmd_accuracy(a):
+    from . import accuracy
+    accuracy.cli(a)
 
 
 def cmd_pick(a):
@@ -291,6 +371,42 @@ def main(argv=None):
     ap = argparse.ArgumentParser(prog="realtrack", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
 
+    def fit_flags(p):
+        p.add_argument("--distortion", choices=["none", "k1", "k1k2"], default=None,
+                       help="OPTIONAL lens model in the per-video fit (default none = the pinhole fit): radial k1 or k1 + k2")
+        p.add_argument("--free-pp", action="store_true",
+                       help="OPTIONAL: fit the principal point too (default: image centre). Not identifiable from one view of "
+                            "the planar track: see README")
+
+    def offset_flags(p):
+        p.add_argument("--ref-offset-long", type=float, default=None,
+                       help="reference point = LED + this many m ahead along the heading (default 0 = the LED; the LED is at "
+                            "the REAR of the car). Per-run values: overrides.yaml ref_offset_long_m")
+        p.add_argument("--ref-offset-lat", type=float, default=None,
+                       help="... + this many m to the left of the heading (default 0)")
+
+    def footprint_flags(p):
+        p.add_argument("--footprint", action="store_true",
+                       help="OPTIONAL footprint on/off-track test (car rectangle oriented by the heading): adds per-frame and "
+                            "per-attempt columns; the decisions stay the LED point's unless --departure-rule footprint")
+        p.add_argument("--departure-rule", choices=["led", "footprint"], default=None,
+                       help="which departures the scores (bend clean, completion, progress) use (default led; footprint implies --footprint)")
+        p.add_argument("--footprint-length", type=float, default=None, help="car length, m (default 0.324, URDF body shell)")
+        p.add_argument("--footprint-width", type=float, default=None, help="car width, m (default 0.196, URDF, over the wheels)")
+        p.add_argument("--footprint-anchor", choices=["auto", "rear", "centre"], default=None,
+                       help="rear: the LED is the rear edge; centre: the reference point is the car centre; auto: centre when a reference offset is set")
+        p.add_argument("--footprint-limit", default=None, help="outer (|d| 0.37, outer edge of the white line; default), centre (0.35) or metres")
+        p.add_argument("--footprint-points", choices=["corners", "wheels"], default=None, help="test the body corners (default) or the outer wheel contact points")
+        p.add_argument("--footprint-max-hold", type=float, default=None,
+                       help="hold the last valid heading at most this many seconds below 0.15 m/s (default: for the rest of the attempt; 0 = never)")
+
+    def section_flags(p):
+        p.add_argument("--section-width", type=float, default=None, help="width of the sections of s, m (default 0.5)")
+        p.add_argument("--section-min-frames", type=int, default=None,
+                       help="moving frames a full-width section needs to be 'covered' (default 8)")
+        p.add_argument("--section-min-speed", type=float, default=None,
+                       help="section statistics use frames faster than this, m/s (default 0.10; 0 = every valid frame)")
+
     def common(p):
         p.add_argument("--out", default=None, help="data root (default tools/realtrack/runs/, git-ignored)")
         p.add_argument("--calib", default=None, help="placement calibrations (default tools/realtrack/calib/)")
@@ -301,10 +417,14 @@ def main(argv=None):
     p.add_argument("--telemetry", help="folder with R*/ run dirs + RUNS.md (rsync of lcc:~/Deepracer/stats/runs)")
     p.add_argument("--models", help="lcc ~/Deepracer/models/models.json (model short names for OCR)")
     p.add_argument("--overrides", help="overrides YAML (default tools/realtrack/overrides.yaml)")
-    p.add_argument("--h-led", type=float, default=None, help="LED height above the floor, m (default 0.12)")
+    p.add_argument("--h-led", type=float, default=None, help=f"LED height above the floor, m (default {H_LED_M}: geometry.H_LED_M)")
     p.add_argument("--only", nargs="*", help="substrings of the video names to process")
     p.add_argument("--jobs", type=int, default=1)
     p.add_argument("--redo", action="store_true", help="recompute cached backgrounds")
+    fit_flags(p)
+    offset_flags(p)
+    footprint_flags(p)
+    section_flags(p)
     p.set_defaults(func=cmd_ingest)
 
     p = sub.add_parser("rescore", help="re-run the analysis (occlusion .. scores, figures) from the saved detections")
@@ -315,6 +435,9 @@ def main(argv=None):
     p.add_argument("--models")
     p.add_argument("--only", nargs="*")
     p.add_argument("--no-figures", action="store_true")
+    offset_flags(p)
+    footprint_flags(p)
+    section_flags(p)
     p.set_defaults(func=cmd_rescore)
 
     p = sub.add_parser("leaderboard", help="rebuild leaderboard.{csv,md} from every metrics.json")
@@ -328,6 +451,7 @@ def main(argv=None):
     p.add_argument("--clicks", help="use a `realtrack pick` file instead of the automatic registration")
     p.add_argument("--overlay", help="where to write the overlay jpg")
     p.add_argument("--save", help="save as placement <id> in the calib folder")
+    fit_flags(p)
     p.set_defaults(func=cmd_calibrate)
 
     p = sub.add_parser("pick", help="click tool: label the white lines / dashes / tape crosses on a frame")
@@ -343,7 +467,7 @@ def main(argv=None):
     p = sub.add_parser("sysid", help="command -> response system ID (steering map, throttle -> speed, alignment)")
     common(p)
     p.add_argument("--telemetry", required=True)
-    p.add_argument("--h-led-alt", type=float, nargs="*", default=[0.09, 0.15],
+    p.add_argument("--h-led-alt", type=float, nargs="*", default=list(H_LED_ALT_M),
                    help="other LED heights (m) to repeat every fit at (the parallax uncertainty)")
     p.add_argument("--n-boot", type=int, default=150, help="bootstrap refits per model (cluster bootstrap over videos)")
     p.add_argument("--no-figures", action="store_true")
@@ -353,6 +477,51 @@ def main(argv=None):
     p.add_argument("--alignment-only", action="store_true",
                    help="add the alignment perturbation to the saved sysid.json, rewrite sysid.md and the figures (no other refit)")
     p.set_defaults(func=cmd_sysid)
+
+    p = sub.add_parser("sections", help="per-section metrics along s: sections.csv per video, sections_all.csv, sections_agg.csv")
+    common(p)
+    p.add_argument("--models", help="models.json, to map folder names to short names")
+    p.add_argument("--only", nargs="*", help="substrings of the video folders to (re)compute")
+    p.add_argument("--refresh", action="store_true", help="recompute every video's sections.csv from its frames.parquet")
+    p.add_argument("--show", nargs="*", help="print the drive-attempt rows of these videos (substring of the name)")
+    section_flags(p)
+    p.set_defaults(func=cmd_sections)
+
+    p = sub.add_parser("check-distortion", help="re-fit videos from their cached background with / without lens distortion "
+                                                "and report the effect on the LED's (s, d) and the metrics")
+    common(p)
+    p.add_argument("videos", nargs="*", help="video names (e.g. 20261017_112927)")
+    p.add_argument("--survey", action="store_true", help="instead: fit k1 / k1+k2 to every well-registered video on its own")
+    p.add_argument("--joint", action="store_true", help="instead: ONE lens model (k1 [+ k2] [+ principal point]) shared by the given "
+                                                         "videos (different placements of the same camera mode)")
+    p.add_argument("--out-dir", default=None, help="where to write distortion_check.{json,md} (default runs/checks/)")
+    p.set_defaults(func=cmd_check_distortion)
+
+    p = sub.add_parser("check-offset", help="effect of an LED -> car-centre offset on (s, d) and on the departure decisions")
+    common(p)
+    p.add_argument("videos", nargs="+")
+    p.add_argument("--offsets", type=float, nargs="+", default=[0.10, 0.15], help="longitudinal offsets to try (m, ASSUMED)")
+    p.add_argument("--out-dir", default=None)
+    p.set_defaults(func=cmd_check_offset)
+
+    p = sub.add_parser("check-footprint", help="footprint on/off-track test vs the LED point rule on cached runs (all videos if none named), "
+                                               "with a sensitivity sweep over the car dimensions and the heading noise")
+    common(p)
+    p.add_argument("videos", nargs="*", help="video names; default: every processed video")
+    p.add_argument("--out-dir", default=None)
+    p.add_argument("--no-sweep", action="store_true")
+    p.set_defaults(func=cmd_check_footprint)
+
+    p = sub.add_parser("accuracy", help="marked-pose accuracy test of the projection (real marks, or a synthetic self-test)")
+    p.add_argument("--synthetic", action="store_true", help="project known poses through a known camera, add noise, report")
+    p.add_argument("--marks", help="marks.csv of a lab session (columns in accuracy.py)")
+    p.add_argument("--frames", help="frames.parquet / raw_detections.parquet / frames.csv of the video with the marks")
+    p.add_argument("--calib", help="metrics.json of that video or a calib/*.json (the camera)")
+    p.add_argument("--h-led", type=float, default=H_LED_M)
+    p.add_argument("--noise-px", type=float, default=0.3, help="LED centroid noise per frame, px (synthetic)")
+    p.add_argument("--seed", type=int, default=0)
+    p.add_argument("--out-dir", default=None)
+    p.set_defaults(func=cmd_accuracy)
 
     a = ap.parse_args(argv)
     a.func(a)
