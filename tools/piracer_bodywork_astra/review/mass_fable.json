@@ -1,0 +1,1056 @@
+{
+  "settings": {
+    "tag": "estimate",
+    "line_width_mm": 0.4,
+    "perimeters": 4,
+    "layer_mm": 0.2,
+    "top_layers": 4,
+    "bottom_layers": 4,
+    "infill_fraction": 0.2,
+    "voxel_steps_mm": [
+      0.2,
+      0.4
+    ],
+    "ray_epsilon_mm": 0.0001,
+    "density_PETG_g_cm3": 1.27,
+    "density_PLA_g_cm3": 1.24,
+    "uncertainty_relative": 0.05
+  },
+  "hardware_g": 11.44,
+  "variants": {
+    "fable/astra": {
+      "parts": 6,
+      "closed": false,
+      "volume_mm3": 107297.76510493812,
+      "printed_PETG_g": 120.05917844236653,
+      "hardware_g": 11.44,
+      "total_g": 131.49917844236654,
+      "solid_total_g": 147.7081616832714,
+      "uncertainty_print_g": 6.002958922118327,
+      "grid_disagreement_g": 0.37843312943193874,
+      "bed_pass": true,
+      "axis_wall_min_mm": 0.05500146543979645,
+      "support_flag_parts": [
+        "CAGE",
+        "NOSE",
+        "BUMPER_LOWER",
+        "BUMPER_UPPER",
+        "KEEPER_L"
+      ]
+    },
+    "fable/fable": {
+      "parts": 6,
+      "closed": false,
+      "volume_mm3": 104126.46409296825,
+      "printed_PETG_g": 116.3565827695359,
+      "hardware_g": 11.44,
+      "total_g": 127.7965827695359,
+      "solid_total_g": 143.6806093980697,
+      "uncertainty_print_g": 5.817829138476796,
+      "grid_disagreement_g": 0.4027855204625313,
+      "bed_pass": true,
+      "axis_wall_min_mm": 0.05500146543979645,
+      "support_flag_parts": [
+        "CAGE",
+        "NOSE",
+        "BUMPER_LOWER",
+        "BUMPER_UPPER",
+        "KEEPER_L"
+      ]
+    },
+    "fable/roll4": {
+      "parts": 6,
+      "closed": false,
+      "volume_mm3": 106627.2010212444,
+      "printed_PETG_g": 119.17819273967723,
+      "hardware_g": 11.44,
+      "total_g": 130.61819273967723,
+      "solid_total_g": 146.85654529698039,
+      "uncertainty_print_g": 5.9589096369838614,
+      "grid_disagreement_g": 0.33385319525580553,
+      "bed_pass": true,
+      "axis_wall_min_mm": 0.05500146543979645,
+      "support_flag_parts": [
+        "CAGE",
+        "NOSE",
+        "BUMPER_LOWER",
+        "BUMPER_UPPER",
+        "KEEPER_L"
+      ]
+    }
+  },
+  "parts": {
+    "fable/astra/CAGE": {
+      "path": "review/recovered_fable/astra/stl/CAGE.stl",
+      "sha256": "062be0c8151e866ed005810249976f1cb541b995040724d683ca685fd751f786",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 47907.56403336672,
+        "size_mm": [
+          135.0,
+          129.6999969482422,
+          74.80583953857422
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 5993796,
+          "infill_core_voxels": 550254,
+          "infill_core_fraction": 0.09180392525871751,
+          "voxel_volume_mm3": 47950.36800000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 749812,
+          "infill_core_voxels": 70513,
+          "infill_core_fraction": 0.0940409062538343,
+          "voxel_volume_mm3": 47987.96800000001
+        }
+      ],
+      "fraction": 0.926556859793026,
+      "PETG_g": 56.37413425568377,
+      "solid_PETG_g": 60.84260632237573,
+      "grid_disagreement_g": 0.10888300322922463,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 0.05500146543979645,
+          "samples": 2023,
+          "wall_1p6_pass": false,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": false,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 0.05500146543979645,
+        "normal_ray_p05_mm": 1.4338588247299193,
+        "sampled_face_area_under_1p6_mm2": 782.5075616781819,
+        "sampled_face_area_under_1p2_mm2": 238.3711681395627,
+        "overhang_55_area_mm2": 233.4849934577942,
+        "unresolved_support_faces": 17,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/astra/NOSE": {
+      "path": "review/recovered_fable/astra/stl/NOSE.stl",
+      "sha256": "022496ba72fc8528e48365bcc5854a53c5af70a3f24f52748c65c6b978434ca6",
+      "topology": {
+        "closed_edges": false,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 23,
+        "inconsistent_winding_edges": 13,
+        "signed_volume_mm3": 32690.22651496369,
+        "size_mm": [
+          90.66148376464844,
+          94.20978546142578,
+          80.4166259765625
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 4073984,
+          "infill_core_voxels": 337447,
+          "infill_core_fraction": 0.08282973129005906,
+          "voxel_volume_mm3": 32591.872000000007
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 513068,
+          "infill_core_voxels": 43421,
+          "infill_core_fraction": 0.08463010751011561,
+          "voxel_volume_mm3": 32836.352000000006
+        }
+      ],
+      "fraction": 0.9337362149679528,
+      "PETG_g": 38.765541433109554,
+      "solid_PETG_g": 41.51658767400389,
+      "grid_disagreement_g": 0.0597963817489383,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 0.33325876092910767,
+          "samples": 958,
+          "wall_1p6_pass": false,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": false,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 0.10158729350566864,
+        "normal_ray_p05_mm": 1.3330354223251342,
+        "sampled_face_area_under_1p6_mm2": 1099.7129427577354,
+        "sampled_face_area_under_1p2_mm2": 639.3650678809583,
+        "overhang_55_area_mm2": 1284.0247740835875,
+        "unresolved_support_faces": 216,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/astra/BUMPER_LOWER": {
+      "path": "review/recovered_fable/astra/stl/BUMPER_LOWER.stl",
+      "sha256": "81e310665fe3b43f52140783aed494a35b4f87481c1072b2bf3187d51b935cd7",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 6993.138308109005,
+        "size_mm": [
+          12.5,
+          11.0,
+          58.0
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 865952,
+          "infill_core_voxels": 192854,
+          "infill_core_fraction": 0.22270749417981597,
+          "voxel_volume_mm3": 6927.616000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 105680,
+          "infill_core_voxels": 24210,
+          "infill_core_fraction": 0.2290878122634368,
+          "voxel_volume_mm3": 6763.520000000001
+        }
+      ],
+      "fraction": 0.8218340046561472,
+      "PETG_g": 7.298942553301772,
+      "solid_PETG_g": 8.881285651298436,
+      "grid_disagreement_g": 0.045332341957425276,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 0.5558949241638184,
+          "samples": 370,
+          "wall_1p6_pass": false,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": false,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 0.05217563530802727,
+        "normal_ray_p05_mm": 2.4781554470062255,
+        "sampled_face_area_under_1p6_mm2": 6.022004010604316,
+        "sampled_face_area_under_1p2_mm2": 6.022004010604316,
+        "overhang_55_area_mm2": 72.01929842228495,
+        "unresolved_support_faces": 8,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/astra/BUMPER_UPPER": {
+      "path": "review/recovered_fable/astra/stl/BUMPER_UPPER.stl",
+      "sha256": "c3c3cd2734c84debb37f8ad6ef04d4b71dd0a6d6b7c88feb09342d0feac32dff",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 13081.231393441762,
+        "size_mm": [
+          12.5,
+          19.397369384765625,
+          58.0
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 1624664,
+          "infill_core_voxels": 732450,
+          "infill_core_fraction": 0.45083167965807086,
+          "voxel_volume_mm3": 12997.312000000004
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 200085,
+          "infill_core_voxels": 92259,
+          "infill_core_fraction": 0.46109903291101284,
+          "voxel_volume_mm3": 12805.440000000002
+        }
+      ],
+      "fraction": 0.6393346562735434,
+      "PETG_g": 10.621371412232183,
+      "solid_PETG_g": 16.613163869671038,
+      "grid_disagreement_g": 0.13645857767914155,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 0.5559011826515198,
+          "samples": 376,
+          "wall_1p6_pass": false,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": false,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 0.052175642758607865,
+        "normal_ray_p05_mm": 1.850472886323929,
+        "sampled_face_area_under_1p6_mm2": 525.8832736165508,
+        "sampled_face_area_under_1p2_mm2": 513.5220858602964,
+        "overhang_55_area_mm2": 72.01929638709244,
+        "unresolved_support_faces": 8,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/astra/KEEPER_L": {
+      "path": "review/recovered_fable/astra/stl/KEEPER_L.stl",
+      "sha256": "22a05b4ed1213cc7253e8da80d7ad0207040f4fef80538695d0eef7ee2b0a7eb",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 4949.067612192714,
+        "size_mm": [
+          86.0,
+          18.0,
+          7.40000057220459
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 618686,
+          "infill_core_voxels": 126088,
+          "infill_core_fraction": 0.20379966574320416,
+          "voxel_volume_mm3": 4949.488000000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 80392,
+          "infill_core_voxels": 16810,
+          "infill_core_fraction": 0.2091004080007961,
+          "voxel_volume_mm3": 5145.088000000002
+        }
+      ],
+      "fraction": 0.8369602674054366,
+      "PETG_g": 5.260559649177668,
+      "solid_PETG_g": 6.285315867484747,
+      "grid_disagreement_g": 0.02665347153687096,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 2.3999999294281005,
+          "samples": 212,
+          "wall_1p6_pass": true,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": true,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 2.009578300476074,
+        "normal_ray_p05_mm": 2.233421910762787,
+        "sampled_face_area_under_1p6_mm2": 0.0,
+        "sampled_face_area_under_1p2_mm2": 0.0,
+        "overhang_55_area_mm2": 1273.2269900671126,
+        "unresolved_support_faces": 48,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/astra/KEEPER_R": {
+      "path": "review/recovered_fable/astra/stl/KEEPER_R.stl",
+      "sha256": "8484e218ef67b3b7b4fd88a5e255c3fc81faa63f95bc5955a1b233eb73b2538d",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 1676.5372428642406,
+        "size_mm": [
+          40.0,
+          18.0,
+          2.4000000953674316
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 209616,
+          "infill_core_voxels": 48064,
+          "infill_core_fraction": 0.22929547362796734,
+          "voxel_volume_mm3": 1676.9280000000003
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 26184,
+          "infill_core_voxels": 6024,
+          "infill_core_fraction": 0.23006416131989002,
+          "voxel_volume_mm3": 1675.7760000000003
+        }
+      ],
+      "fraction": 0.8165636210976261,
+      "PETG_g": 1.7386291388615833,
+      "solid_PETG_g": 2.1292022984375856,
+      "grid_disagreement_g": 0.00130935328033805,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 2.3999999294281005,
+          "samples": 205,
+          "wall_1p6_pass": true,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": true,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 2.009578300476074,
+        "normal_ray_p05_mm": 2.2279455909729005,
+        "sampled_face_area_under_1p6_mm2": 0.0,
+        "sampled_face_area_under_1p2_mm2": 0.0,
+        "overhang_55_area_mm2": 0.0,
+        "unresolved_support_faces": 0,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/fable/CAGE": {
+      "path": "review/recovered_fable/fable/stl/CAGE.stl",
+      "sha256": "de15bd2d89147bd0ad6ba118aa3520badee5437b5b18ab667d7587c5ceb9912e",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 46495.20483025922,
+        "size_mm": [
+          135.0,
+          129.6999969482422,
+          74.80045318603516
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 5819530,
+          "infill_core_voxels": 547438,
+          "infill_core_fraction": 0.0940691086737245,
+          "voxel_volume_mm3": 46556.24000000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 724823,
+          "infill_core_voxels": 70115,
+          "infill_core_fraction": 0.0967339612567482,
+          "voxel_volume_mm3": 46388.67200000001
+        }
+      ],
+      "fraction": 0.9247447130610204,
+      "PETG_g": 54.605167458828724,
+      "solid_PETG_g": 59.04891013442922,
+      "grid_disagreement_g": 0.1258853125571709,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 0.05500146543979645,
+          "samples": 2048,
+          "wall_1p6_pass": false,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": false,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 0.05500146543979645,
+        "normal_ray_p05_mm": 1.4472766587734225,
+        "sampled_face_area_under_1p6_mm2": 1073.1427519442677,
+        "sampled_face_area_under_1p2_mm2": 490.0866676253121,
+        "overhang_55_area_mm2": 233.4849934577942,
+        "unresolved_support_faces": 17,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/fable/NOSE": {
+      "path": "review/recovered_fable/fable/stl/NOSE.stl",
+      "sha256": "05186c0bb3e6687ba9a1bdc61fa3b287151147b16f89ad251c50f0d3565c0cd2",
+      "topology": {
+        "closed_edges": false,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 23,
+        "inconsistent_winding_edges": 13,
+        "signed_volume_mm3": 31338.115819575807,
+        "size_mm": [
+          90.66148376464844,
+          94.20978546142578,
+          76.71237182617188
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 3927130,
+          "infill_core_voxels": 334039,
+          "infill_core_fraction": 0.08505931812799677,
+          "voxel_volume_mm3": 31417.040000000008
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 489976,
+          "infill_core_voxels": 42558,
+          "infill_core_fraction": 0.08685731546034908,
+          "voxel_volume_mm3": 31358.464000000007
+        }
+      ],
+      "fraction": 0.9319525454976025,
+      "PETG_g": 37.0911587476235,
+      "solid_PETG_g": 39.79940709086128,
+      "grid_disagreement_g": 0.05724738222285769,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 0.3331547210216522,
+          "samples": 951,
+          "wall_1p6_pass": false,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": false,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 0.10158727860450745,
+        "normal_ray_p05_mm": 0.9819128165245058,
+        "sampled_face_area_under_1p6_mm2": 1051.1701671054443,
+        "sampled_face_area_under_1p2_mm2": 650.7954103578841,
+        "overhang_55_area_mm2": 1288.5146618233139,
+        "unresolved_support_faces": 209,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/fable/BUMPER_LOWER": {
+      "path": "review/recovered_fable/fable/stl/BUMPER_LOWER.stl",
+      "sha256": "d3985a9ba080b6be2f9541d2db6b26f3de0f206330ce486f90af3624b6e5a119",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 6874.39997856447,
+        "size_mm": [
+          12.5,
+          10.836222648620605,
+          58.0
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 851704,
+          "infill_core_voxels": 187956,
+          "infill_core_fraction": 0.22068230277185502,
+          "voxel_volume_mm3": 6813.632000000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 105614,
+          "infill_core_voxels": 24130,
+          "infill_core_fraction": 0.22847349783172685,
+          "voxel_volume_mm3": 6759.296000000001
+        }
+      ],
+      "fraction": 0.823454157782516,
+      "PETG_g": 7.1891566206533675,
+      "solid_PETG_g": 8.730487972776876,
+      "grid_disagreement_g": 0.05441674781101531,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 0.5558949241638184,
+          "samples": 368,
+          "wall_1p6_pass": false,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": false,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 0.052176227629184724,
+        "normal_ray_p05_mm": 2.393295813560486,
+        "sampled_face_area_under_1p6_mm2": 6.022008779123778,
+        "sampled_face_area_under_1p2_mm2": 6.022008779123778,
+        "overhang_55_area_mm2": 72.01929510240927,
+        "unresolved_support_faces": 8,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/fable/BUMPER_UPPER": {
+      "path": "review/recovered_fable/fable/stl/BUMPER_UPPER.stl",
+      "sha256": "c9ca860c7c7cdf2e74bd2a6615a7d4e43053fe2dc57a79b871f26d1cc4a677d9",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 12793.138605987937,
+        "size_mm": [
+          12.5,
+          19.0,
+          58.0
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 1588900,
+          "infill_core_voxels": 706002,
+          "infill_core_fraction": 0.44433381584744164,
+          "voxel_volume_mm3": 12711.200000000003
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 195704,
+          "infill_core_voxels": 89016,
+          "infill_core_fraction": 0.4548501819073703,
+          "voxel_volume_mm3": 12525.056000000002
+        }
+      ],
+      "fraction": 0.6445329473220467,
+      "PETG_g": 10.471911150645418,
+      "solid_PETG_g": 16.24728602960468,
+      "grid_disagreement_g": 0.13668992589414963,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 0.5558973679542542,
+          "samples": 375,
+          "wall_1p6_pass": false,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": false,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 0.052173731684684754,
+        "normal_ray_p05_mm": 2.023359085083008,
+        "sampled_face_area_under_1p6_mm2": 518.4663854495244,
+        "sampled_face_area_under_1p2_mm2": 513.5219143900218,
+        "overhang_55_area_mm2": 72.01931860949881,
+        "unresolved_support_faces": 8,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/fable/KEEPER_L": {
+      "path": "review/recovered_fable/fable/stl/KEEPER_L.stl",
+      "sha256": "88af3c1252b433e545986f52765b9cfbb017721f1c441a7dd633cb3c82eafb61",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 4949.067615716564,
+        "size_mm": [
+          86.0,
+          18.0,
+          7.40000057220459
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 618686,
+          "infill_core_voxels": 126088,
+          "infill_core_fraction": 0.20379966574320416,
+          "voxel_volume_mm3": 4949.488000000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 80400,
+          "infill_core_voxels": 16821,
+          "infill_core_fraction": 0.20921641791044776,
+          "voxel_volume_mm3": 5145.600000000001
+        }
+      ],
+      "fraction": 0.8369602674054366,
+      "PETG_g": 5.260559652923307,
+      "solid_PETG_g": 6.285315871960036,
+      "grid_disagreement_g": 0.027236798696999704,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 2.3999999294281005,
+          "samples": 212,
+          "wall_1p6_pass": true,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": true,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 2.009578300476074,
+        "normal_ray_p05_mm": 2.2334216723442077,
+        "sampled_face_area_under_1p6_mm2": 0.0,
+        "sampled_face_area_under_1p2_mm2": 0.0,
+        "overhang_55_area_mm2": 1273.2269906344045,
+        "unresolved_support_faces": 48,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/fable/KEEPER_R": {
+      "path": "review/recovered_fable/fable/stl/KEEPER_R.stl",
+      "sha256": "52def07a92eac221bed32e49d98b6750a452bc70537e807b5790c322d80a0b72",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 1676.5372428642465,
+        "size_mm": [
+          40.0,
+          18.0,
+          2.4000000953674316
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 209616,
+          "infill_core_voxels": 48064,
+          "infill_core_fraction": 0.22929547362796734,
+          "voxel_volume_mm3": 1676.9280000000003
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 26184,
+          "infill_core_voxels": 6024,
+          "infill_core_fraction": 0.23006416131989002,
+          "voxel_volume_mm3": 1675.7760000000003
+        }
+      ],
+      "fraction": 0.8165636210976261,
+      "PETG_g": 1.7386291388615895,
+      "solid_PETG_g": 2.129202298437593,
+      "grid_disagreement_g": 0.0013093532803380547,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 2.3999999294281005,
+          "samples": 205,
+          "wall_1p6_pass": true,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": true,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 2.009578300476074,
+        "normal_ray_p05_mm": 2.2279455909729005,
+        "sampled_face_area_under_1p6_mm2": 0.0,
+        "sampled_face_area_under_1p2_mm2": 0.0,
+        "overhang_55_area_mm2": 0.0,
+        "unresolved_support_faces": 0,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/roll4/CAGE": {
+      "path": "review/recovered_fable/roll4/stl/CAGE.stl",
+      "sha256": "27e5677b84c2516505db892be4c170a067523c19e1ae0b05d8a0ca713ecf9aa2",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 47395.28951624045,
+        "size_mm": [
+          135.0,
+          129.6999969482422,
+          74.802490234375
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 5929299,
+          "infill_core_voxels": 549894,
+          "infill_core_fraction": 0.09274182327455573,
+          "voxel_volume_mm3": 47434.392000000014
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 741819,
+          "infill_core_voxels": 70486,
+          "infill_core_fraction": 0.09501778735783258,
+          "voxel_volume_mm3": 47476.41600000001
+        }
+      ],
+      "fraction": 0.9258065413803555,
+      "PETG_g": 55.72616371223401,
+      "solid_PETG_g": 60.19201768562537,
+      "grid_disagreement_g": 0.10959589628195993,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 0.05500146543979645,
+          "samples": 2053,
+          "wall_1p6_pass": false,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": false,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 0.05500146543979645,
+        "normal_ray_p05_mm": 1.3939455876350402,
+        "sampled_face_area_under_1p6_mm2": 929.2724460594994,
+        "sampled_face_area_under_1p2_mm2": 328.4389949893183,
+        "overhang_55_area_mm2": 233.4852437973168,
+        "unresolved_support_faces": 17,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/roll4/NOSE": {
+      "path": "review/recovered_fable/roll4/stl/NOSE.stl",
+      "sha256": "16117007f30b67109a466692de7e615c8ad226cc142c302c354750c1e2248e41",
+      "topology": {
+        "closed_edges": false,
+        "boundary_edges": 9,
+        "nonmanifold_edges": 39,
+        "inconsistent_winding_edges": 22,
+        "signed_volume_mm3": 32530.740476325325,
+        "size_mm": [
+          90.66148376464844,
+          94.20978546142578,
+          80.41375732421875
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 4077830,
+          "infill_core_voxels": 337741,
+          "infill_core_fraction": 0.08282370770728549,
+          "voxel_volume_mm3": 32622.640000000007
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 513203,
+          "infill_core_voxels": 43421,
+          "infill_core_fraction": 0.08460784523862877,
+          "voxel_volume_mm3": 32844.992000000006
+        }
+      ],
+      "fraction": 0.9337410338341716,
+      "PETG_g": 38.576614799569036,
+      "solid_PETG_g": 41.314040404933166,
+      "grid_disagreement_g": 0.05896794404630148,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 0.33319385147094727,
+          "samples": 958,
+          "wall_1p6_pass": false,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": false,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 0.10158727115392685,
+        "normal_ray_p05_mm": 1.1160242149829864,
+        "sampled_face_area_under_1p6_mm2": 1053.4474669357905,
+        "sampled_face_area_under_1p2_mm2": 662.48845369111,
+        "overhang_55_area_mm2": 1312.462173912676,
+        "unresolved_support_faces": 227,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/roll4/BUMPER_LOWER": {
+      "path": "review/recovered_fable/roll4/stl/BUMPER_LOWER.stl",
+      "sha256": "9dd4333fb03fa1903b219b2284de4b85dd495b131a463e114320b97b47e3b424",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 6993.139116318049,
+        "size_mm": [
+          12.5,
+          11.0,
+          58.000003814697266
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 869192,
+          "infill_core_voxels": 199088,
+          "infill_core_fraction": 0.22904950804885457,
+          "voxel_volume_mm3": 6953.536000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 105680,
+          "infill_core_voxels": 24210,
+          "infill_core_fraction": 0.2290878122634368,
+          "voxel_volume_mm3": 6763.520000000001
+        }
+      ],
+      "fraction": 0.8167603935609163,
+      "PETG_g": 7.253883202225114,
+      "solid_PETG_g": 8.881286677723923,
+      "grid_disagreement_g": 0.0002721525685360665,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 0.5558989176750183,
+          "samples": 371,
+          "wall_1p6_pass": false,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": false,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 0.05217623880505562,
+        "normal_ray_p05_mm": 2.478154588699341,
+        "sampled_face_area_under_1p6_mm2": 6.022053195187118,
+        "sampled_face_area_under_1p2_mm2": 6.022053195187118,
+        "overhang_55_area_mm2": 72.01929879160835,
+        "unresolved_support_faces": 8,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/roll4/BUMPER_UPPER": {
+      "path": "review/recovered_fable/roll4/stl/BUMPER_UPPER.stl",
+      "sha256": "1c720f2d58daafe59fa4dca3168abc7f2f1efafdcada7cd971bb0b191ac11057",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 13082.427056863025,
+        "size_mm": [
+          12.5,
+          19.399017333984375,
+          58.000003814697266
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 1624664,
+          "infill_core_voxels": 732450,
+          "infill_core_fraction": 0.45083167965807086,
+          "voxel_volume_mm3": 12997.312000000004
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 200085,
+          "infill_core_voxels": 92259,
+          "infill_core_fraction": 0.46109903291101284,
+          "voxel_volume_mm3": 12805.440000000002
+        }
+      ],
+      "fraction": 0.6393346562735434,
+      "PETG_g": 10.622342237141497,
+      "solid_PETG_g": 16.614682362216044,
+      "grid_disagreement_g": 0.13647105039863877,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 0.5559042820930481,
+          "samples": 376,
+          "wall_1p6_pass": false,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": false,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 0.05217470771074295,
+        "normal_ray_p05_mm": 1.8504753539562229,
+        "sampled_face_area_under_1p6_mm2": 525.8833033760945,
+        "sampled_face_area_under_1p2_mm2": 513.5221154244492,
+        "overhang_55_area_mm2": 72.01931237573554,
+        "unresolved_support_faces": 8,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/roll4/KEEPER_L": {
+      "path": "review/recovered_fable/roll4/stl/KEEPER_L.stl",
+      "sha256": "29af43aa3e5827e7764b308dd40692b778c67984e991a68b75fa1b41b090c0c8",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 4949.0676126333055,
+        "size_mm": [
+          86.0,
+          18.0,
+          7.40000057220459
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 618686,
+          "infill_core_voxels": 126088,
+          "infill_core_fraction": 0.20379966574320416,
+          "voxel_volume_mm3": 4949.488000000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 80400,
+          "infill_core_voxels": 16821,
+          "infill_core_fraction": 0.20921641791044776,
+          "voxel_volume_mm3": 5145.600000000001
+        }
+      ],
+      "fraction": 0.8369602674054366,
+      "PETG_g": 5.260559649645989,
+      "solid_PETG_g": 6.2853158680442975,
+      "grid_disagreement_g": 0.027236798680031236,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 2.3999999294281005,
+          "samples": 212,
+          "wall_1p6_pass": true,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": true,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 2.009578300476074,
+        "normal_ray_p05_mm": 2.2334216723442077,
+        "sampled_face_area_under_1p6_mm2": 0.0,
+        "sampled_face_area_under_1p2_mm2": 0.0,
+        "overhang_55_area_mm2": 1273.2269899264247,
+        "unresolved_support_faces": 48,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    },
+    "fable/roll4/KEEPER_R": {
+      "path": "review/recovered_fable/roll4/stl/KEEPER_R.stl",
+      "sha256": "44cef06369dd2b791e6b08b83f82a9cc5c32608217e77aa87f2d113d0e5447f0",
+      "topology": {
+        "closed_edges": true,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "signed_volume_mm3": 1676.5372428642438,
+        "size_mm": [
+          40.0,
+          18.0,
+          2.4000000953674316
+        ]
+      },
+      "process_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 209616,
+          "infill_core_voxels": 48064,
+          "infill_core_fraction": 0.22929547362796734,
+          "voxel_volume_mm3": 1676.9280000000003
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 26184,
+          "infill_core_voxels": 6024,
+          "infill_core_fraction": 0.23006416131989002,
+          "voxel_volume_mm3": 1675.7760000000003
+        }
+      ],
+      "fraction": 0.8165636210976261,
+      "PETG_g": 1.7386291388615867,
+      "solid_PETG_g": 2.1292022984375896,
+      "grid_disagreement_g": 0.0013093532803380525,
+      "printing": {
+        "stock": {
+          "tag": "CAD",
+          "axis_face_min_ray_thickness_mm": 2.3999999294281005,
+          "samples": 205,
+          "wall_1p6_pass": true,
+          "loaded_2p4_nominal_mm": 2.4,
+          "loaded_stock_ray_pass": true,
+          "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+        },
+        "normal_ray_all_faces_min_mm": 2.009578300476074,
+        "normal_ray_p05_mm": 2.2279455909729005,
+        "sampled_face_area_under_1p6_mm2": 0.0,
+        "sampled_face_area_under_1p2_mm2": 0.0,
+        "overhang_55_area_mm2": 0.0,
+        "unresolved_support_faces": 0,
+        "note": "Normal rays are local samples, not exhaustive minimum ligaments. Axis-face stock matches Astra audit. Overhang screen includes bridges; slicer must decide support."
+      }
+    }
+  }
+}

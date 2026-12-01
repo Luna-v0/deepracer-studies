@@ -1,0 +1,157 @@
+{
+ "s2": 3.2142114396840893,
+ "formal_sd": {
+  "7 photos": {
+   "wheel_width": 0.4383914862613447,
+   "front_track": 0.897583297722903,
+   "rear_track": 0.7501619216176258,
+   "wheel_radius": 0.20001960493345458,
+   "deck_bottom_z": 1.0154552122276488,
+   "deck_pitch_deg": 0.5891472711359642,
+   "rail_top_z": 1.031626451660971,
+   "tub_bottom_z": 1.14858432822144,
+   "tower_front_z": 1.3937412028620149,
+   "pin_rear_top_z": 1.2517780673073375,
+   "focal_px": 23.21742077657638,
+   "plate_top_z": 1.0157700050583518,
+   "lens_z": 2.0350126742783323
+  },
+  "+side_1m": {
+   "wheel_width": 0.43451011853441956,
+   "front_track": 0.8773893860068951,
+   "rear_track": 0.7395843580867699,
+   "wheel_radius": 0.19456063454836758,
+   "deck_bottom_z": 0.9264163693038143,
+   "deck_pitch_deg": 0.5211663768503517,
+   "rail_top_z": 0.9881567471530381,
+   "tub_bottom_z": 1.0915576218199672,
+   "tower_front_z": 1.3555315889977804,
+   "pin_rear_top_z": 1.2410839943830698,
+   "focal_px": 22.941966807378694,
+   "plate_top_z": 0.9266277196213898,
+   "lens_z": 1.7807232018789898
+  },
+  "+side_0.5m": {
+   "wheel_width": 0.4259559966409384,
+   "front_track": 0.8219789551077362,
+   "rear_track": 0.706688177247509,
+   "wheel_radius": 0.17815601424286412,
+   "deck_bottom_z": 0.757715521464889,
+   "deck_pitch_deg": 0.39539092189625585,
+   "rail_top_z": 0.8877787715706311,
+   "tub_bottom_z": 0.9670803566052348,
+   "tower_front_z": 1.2608312692907488,
+   "pin_rear_top_z": 1.2128275645907693,
+   "focal_px": 21.825283698330715,
+   "plate_top_z": 0.7578029192220779,
+   "lens_z": 1.342297291821074
+  },
+  "+front_1m": {
+   "wheel_width": 0.434224492835003,
+   "front_track": 0.8788320453170876,
+   "rear_track": 0.7446646631516051,
+   "wheel_radius": 0.1961595720504379,
+   "deck_bottom_z": 0.9178167979092129,
+   "deck_pitch_deg": 0.5133613269494887,
+   "rail_top_z": 1.0299057638531661,
+   "tub_bottom_z": 1.1471906949037989,
+   "tower_front_z": 1.3910168609330613,
+   "pin_rear_top_z": 1.24709781657506,
+   "focal_px": 23.01245172209695,
+   "plate_top_z": 0.9178513878043001,
+   "lens_z": 1.6534639687662143
+  }
+ },
+ "leverage": {
+  "side_1m": {
+   "R+1mm": {
+    "plate_top_z": 1.3109467622311826,
+    "lens_z": 2.2848617863199934,
+    "rail_top_z": 1.3387469615437055,
+    "tub_bottom_z": 1.3312656447665958,
+    "tower_front_z": 1.7319689396939282,
+    "wheel_width": -12.551718385807915
+   },
+   "tape 2mm higher": {
+    "plate_top_z": -0.46782486381746935,
+    "lens_z": -1.5415803164705153,
+    "rail_top_z": -0.7425898855303785,
+    "tub_bottom_z": -0.8009219699075238,
+    "tower_front_z": -1.309216173225579,
+    "wheel_width": 2.8714404788135397
+   },
+   "tracks+2%": {
+    "plate_top_z": 8.868238001014106e-05,
+    "lens_z": 0.24434388398691453,
+    "rail_top_z": 0.012545743314902325,
+    "tub_bottom_z": 0.003368458875954161,
+    "tower_front_z": 0.03064306259322791,
+    "wheel_width": -1.5641007132533034
+   }
+  },
+  "side_0.5m": {
+   "R+1mm": {
+    "plate_top_z": 1.24376706089636,
+    "lens_z": 2.02574723476107,
+    "rail_top_z": 1.389250945809465,
+    "tub_bottom_z": 1.4223572863130585,
+    "tower_front_z": 1.6738442078835334,
+    "wheel_width": -12.551718385807915
+   },
+   "tape 2mm higher": {
+    "plate_top_z": -0.5779780963010097,
+    "lens_z": -2.003472739713345,
+    "rail_top_z": -0.8734107197323411,
+    "tub_bottom_z": -0.9561473372854365,
+    "tower_front_z": -1.4591735517280782,
+    "wheel_width": 1.9950213236921357
+   },
+   "tracks+2%": {
+    "plate_top_z": -0.057271064647224534,
+    "lens_z": -0.06789847870766152,
+    "rail_top_z": -0.15741015430853622,
+    "tub_bottom_z": -0.17892547544660786,
+    "tower_front_z": -0.14109522268695684,
+    "wheel_width": -1.164368585145585
+   }
+  },
+  "front_1m": {
+   "R+1mm": {
+    "plate_top_z": 1.384980757842598,
+    "lens_z": 0.46056775674762207,
+    "rail_top_z": -27.171383648706843,
+    "tub_bottom_z": -19.718966808627314,
+    "tower_front_z": -0.07288724028585136,
+    "wheel_width": -1.011023387600705
+   },
+   "tape 2mm higher": {
+    "plate_top_z": -2.661842364245828,
+    "lens_z": 2.8223480561959207,
+    "rail_top_z": 57.67753199589549,
+    "tub_bottom_z": 46.58802213669772,
+    "tower_front_z": 0.10938746531950017,
+    "wheel_width": 0.04485709772739099
+   },
+   "tracks+2%": {
+    "plate_top_z": -0.109029650666983,
+    "lens_z": 1.8409754837339847,
+    "rail_top_z": 36.069313086842385,
+    "tub_bottom_z": 47.555654541770366,
+    "tower_front_z": -0.07043256838960588,
+    "wheel_width": 0.7333465315624679
+   }
+  },
+  "current deck photos (plate_top_z shift vs that class's own unperturbed value)": {
+   "tyre-anchored #3 #6 / R+1mm": 3.129940098572959,
+   "tape-anchored #5 / R+1mm": 0.0,
+   "tyre-anchored #3 #6 / tape 2mm higher": 0.0,
+   "tape-anchored #5 / tape 2mm higher": 2.000017084701504,
+   "tyre-anchored #3 #6 / tracks+2%": 0.8399583260167987,
+   "tape-anchored #5 / tracks+2%": 0.0
+  },
+  "current deck photos reference values": {
+   "tyre-anchored #3 #6": 76.91718921482169,
+   "tape-anchored #5": 56.53380221332554
+  }
+ }
+}

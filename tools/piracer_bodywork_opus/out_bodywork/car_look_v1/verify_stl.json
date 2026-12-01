@@ -1,0 +1,1236 @@
+{
+ "C1": {
+  "ok": true,
+  "files": [
+   {
+    "file": "C1_BUMPER_F.stl",
+    "triangles": 914,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 11.13,
+    "dims_mm": [
+     22.0,
+     160.0,
+     8.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 11.13,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C1_BUMPER_R.stl",
+    "triangles": 920,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 11.14,
+    "dims_mm": [
+     22.0,
+     160.0,
+     8.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 11.14,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C1_FRONT.stl",
+    "triangles": 10224,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 104.67,
+    "dims_mm": [
+     121.0,
+     168.0,
+     123.4
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 104.67,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C1_REAR.stl",
+    "triangles": 14616,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 128.42,
+    "dims_mm": [
+     121.0,
+     168.0,
+     171.1
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 128.42,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C1_BUMPER_F.stl",
+    "triangles": 914,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 11.13,
+    "dims_mm": [
+     22.0,
+     160.0,
+     8.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C1_BUMPER_R.stl",
+    "triangles": 920,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 11.14,
+    "dims_mm": [
+     22.0,
+     160.0,
+     8.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C1_FRONT.stl",
+    "triangles": 9212,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 87.87,
+    "dims_mm": [
+     105.8,
+     168.0,
+     113.1
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C1_REAR.stl",
+    "triangles": 13244,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 113.07,
+    "dims_mm": [
+     105.8,
+     168.0,
+     171.1
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C1_on_car_mm.stl",
+    "triangles": 26674,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 255.36,
+    "dims_mm": [
+     311.8,
+     168.0,
+     127.0
+    ],
+    "watertight": true,
+    "fits_180": null,
+    "on_bed": null,
+    "ok": true,
+    "set": "on_car"
+   },
+   {
+    "file": "C1_on_car_mm_fable.stl",
+    "triangles": 24290,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 223.21,
+    "dims_mm": [
+     301.5,
+     168.0,
+     111.8
+    ],
+    "watertight": true,
+    "fits_180": null,
+    "on_bed": null,
+    "ok": true,
+    "set": "on_car"
+   }
+  ]
+ },
+ "C2": {
+  "ok": false,
+  "files": [
+   {
+    "file": "C2_BUMPER_F.stl",
+    "triangles": 790,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 5.49,
+    "dims_mm": [
+     20.0,
+     88.0,
+     7.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 5.49,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C2_BUMPER_R.stl",
+    "triangles": 846,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 7.68,
+    "dims_mm": [
+     20.0,
+     124.0,
+     7.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 7.68,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C2_FRONT.stl",
+    "triangles": 29006,
+    "non_manifold_edges": 1,
+    "orientation_conflicts": 2,
+    "degenerate": 0,
+    "volume_cm3": 111.34,
+    "dims_mm": [
+     108.8,
+     176.0,
+     143.6
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "build_volume_cm3": 111.34,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C2_REAR.stl",
+    "triangles": 34742,
+    "non_manifold_edges": 6,
+    "orientation_conflicts": 12,
+    "degenerate": 0,
+    "volume_cm3": 118.33,
+    "dims_mm": [
+     105.7,
+     174.7,
+     162.1
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "build_volume_cm3": 118.33,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C2_BUMPER_F.stl",
+    "triangles": 790,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 5.49,
+    "dims_mm": [
+     20.0,
+     88.0,
+     7.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C2_BUMPER_R.stl",
+    "triangles": 846,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 7.68,
+    "dims_mm": [
+     20.0,
+     124.0,
+     7.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C2_FRONT.stl",
+    "triangles": 27858,
+    "non_manifold_edges": 3,
+    "orientation_conflicts": 6,
+    "degenerate": 0,
+    "volume_cm3": 94.22,
+    "dims_mm": [
+     93.6,
+     175.9,
+     133.3
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C2_REAR.stl",
+    "triangles": 33922,
+    "non_manifold_edges": 4,
+    "orientation_conflicts": 8,
+    "degenerate": 0,
+    "volume_cm3": 109.3,
+    "dims_mm": [
+     92.6,
+     174.7,
+     162.1
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C2_on_car_mm.stl",
+    "triangles": 65384,
+    "non_manifold_edges": 7,
+    "orientation_conflicts": 14,
+    "degenerate": 0,
+    "volume_cm3": 242.84,
+    "dims_mm": [
+     321.8,
+     176.0,
+     122.8
+    ],
+    "watertight": false,
+    "fits_180": null,
+    "on_bed": null,
+    "ok": false,
+    "set": "on_car"
+   },
+   {
+    "file": "C2_on_car_mm_fable.stl",
+    "triangles": 63416,
+    "non_manifold_edges": 7,
+    "orientation_conflicts": 14,
+    "degenerate": 0,
+    "volume_cm3": 216.7,
+    "dims_mm": [
+     311.5,
+     175.9,
+     107.6
+    ],
+    "watertight": false,
+    "fits_180": null,
+    "on_bed": null,
+    "ok": false,
+    "set": "on_car"
+   }
+  ]
+ },
+ "C3": {
+  "ok": false,
+  "files": [
+   {
+    "file": "C3_BUMPER_F.stl",
+    "triangles": 790,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 7.03,
+    "dims_mm": [
+     20.0,
+     120.0,
+     6.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 7.03,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C3_BUMPER_R.stl",
+    "triangles": 780,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 9.64,
+    "dims_mm": [
+     22.0,
+     152.0,
+     6.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 9.64,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C3_FRONT.stl",
+    "triangles": 14212,
+    "non_manifold_edges": 1,
+    "orientation_conflicts": 2,
+    "degenerate": 0,
+    "volume_cm3": 71.88,
+    "dims_mm": [
+     109.6,
+     165.2,
+     139.6
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "build_volume_cm3": 71.88,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C3_REAR.stl",
+    "triangles": 14228,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 79.41,
+    "dims_mm": [
+     102.6,
+     165.4,
+     162.1
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 79.41,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C3_ROOF_F.stl",
+    "triangles": 4262,
+    "non_manifold_edges": 1,
+    "orientation_conflicts": 2,
+    "degenerate": 0,
+    "volume_cm3": 29.66,
+    "dims_mm": [
+     128.1,
+     132.8,
+     21.2
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "build_volume_cm3": 29.66,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C3_ROOF_R.stl",
+    "triangles": 4080,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 24.82,
+    "dims_mm": [
+     127.9,
+     134.3,
+     16.5
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 24.82,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "C3_BUMPER_F.stl",
+    "triangles": 790,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 7.03,
+    "dims_mm": [
+     20.0,
+     120.0,
+     6.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C3_BUMPER_R.stl",
+    "triangles": 780,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 9.64,
+    "dims_mm": [
+     22.0,
+     152.0,
+     6.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C3_FRONT.stl",
+    "triangles": 13136,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 56.27,
+    "dims_mm": [
+     94.4,
+     164.6,
+     129.3
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C3_REAR.stl",
+    "triangles": 14006,
+    "non_manifold_edges": 1,
+    "orientation_conflicts": 2,
+    "degenerate": 0,
+    "volume_cm3": 71.21,
+    "dims_mm": [
+     92.8,
+     165.4,
+     162.1
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C3_ROOF_F.stl",
+    "triangles": 3974,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 27.96,
+    "dims_mm": [
+     117.8,
+     134.8,
+     20.1
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C3_ROOF_R.stl",
+    "triangles": 4020,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 28.31,
+    "dims_mm": [
+     128.2,
+     135.8,
+     19.2
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "C3_on_car_mm.stl",
+    "triangles": 38352,
+    "non_manifold_edges": 2,
+    "orientation_conflicts": 4,
+    "degenerate": 0,
+    "volume_cm3": 222.44,
+    "dims_mm": [
+     315.8,
+     165.4,
+     120.8
+    ],
+    "watertight": false,
+    "fits_180": null,
+    "on_bed": null,
+    "ok": false,
+    "set": "on_car"
+   },
+   {
+    "file": "C3_on_car_mm_fable.stl",
+    "triangles": 36706,
+    "non_manifold_edges": 1,
+    "orientation_conflicts": 2,
+    "degenerate": 0,
+    "volume_cm3": 200.42,
+    "dims_mm": [
+     305.5,
+     165.4,
+     105.6
+    ],
+    "watertight": false,
+    "fits_180": null,
+    "on_bed": null,
+    "ok": false,
+    "set": "on_car"
+   }
+  ]
+ },
+ "H1": {
+  "ok": false,
+  "files": [
+   {
+    "file": "H1_BUMPER_F.stl",
+    "triangles": 910,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 13.24,
+    "dims_mm": [
+     26.0,
+     160.0,
+     9.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 13.24,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "H1_BUMPER_R.stl",
+    "triangles": 846,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 10.92,
+    "dims_mm": [
+     22.0,
+     164.0,
+     7.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 10.92,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "H1_FRONT.stl",
+    "triangles": 32052,
+    "non_manifold_edges": 1,
+    "orientation_conflicts": 2,
+    "degenerate": 0,
+    "volume_cm3": 118.27,
+    "dims_mm": [
+     110.8,
+     177.2,
+     158.9
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "build_volume_cm3": 118.27,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "H1_REAR.stl",
+    "triangles": 30870,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 115.91,
+    "dims_mm": [
+     106.2,
+     177.2,
+     156.1
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 115.91,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "H1_BUMPER_F.stl",
+    "triangles": 910,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 13.24,
+    "dims_mm": [
+     26.0,
+     160.0,
+     9.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "H1_BUMPER_R.stl",
+    "triangles": 846,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 10.92,
+    "dims_mm": [
+     22.0,
+     164.0,
+     7.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "H1_FRONT.stl",
+    "triangles": 29328,
+    "non_manifold_edges": 2,
+    "orientation_conflicts": 4,
+    "degenerate": 0,
+    "volume_cm3": 94.46,
+    "dims_mm": [
+     95.6,
+     177.2,
+     135.5
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "set": "stl_fable"
+   },
+   {
+    "file": "H1_REAR.stl",
+    "triangles": 30104,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 106.43,
+    "dims_mm": [
+     88.3,
+     177.2,
+     156.1
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "H1_on_car_mm.stl",
+    "triangles": 64678,
+    "non_manifold_edges": 1,
+    "orientation_conflicts": 2,
+    "degenerate": 0,
+    "volume_cm3": 258.35,
+    "dims_mm": [
+     333.1,
+     177.2,
+     124.8
+    ],
+    "watertight": false,
+    "fits_180": null,
+    "on_bed": null,
+    "ok": false,
+    "set": "on_car"
+   },
+   {
+    "file": "H1_on_car_mm_fable.stl",
+    "triangles": 61188,
+    "non_manifold_edges": 2,
+    "orientation_conflicts": 4,
+    "degenerate": 0,
+    "volume_cm3": 225.06,
+    "dims_mm": [
+     309.4,
+     177.2,
+     109.6
+    ],
+    "watertight": false,
+    "fits_180": null,
+    "on_bed": null,
+    "ok": false,
+    "set": "on_car"
+   }
+  ]
+ },
+ "H2": {
+  "ok": false,
+  "files": [
+   {
+    "file": "H2_BUMPER_F.stl",
+    "triangles": 770,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 3.81,
+    "dims_mm": [
+     10.0,
+     104.0,
+     7.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 3.81,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "H2_BUMPER_R.stl",
+    "triangles": 822,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 4.55,
+    "dims_mm": [
+     10.0,
+     124.0,
+     7.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 4.55,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "H2_FRONT.stl",
+    "triangles": 39976,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 122.64,
+    "dims_mm": [
+     112.8,
+     178.8,
+     145.6
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 122.64,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "H2_REAR.stl",
+    "triangles": 38560,
+    "non_manifold_edges": 26,
+    "orientation_conflicts": 52,
+    "degenerate": 0,
+    "volume_cm3": 114.06,
+    "dims_mm": [
+     101.9,
+     178.3,
+     150.1
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "build_volume_cm3": 114.06,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "H2_BUMPER_F.stl",
+    "triangles": 770,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 3.81,
+    "dims_mm": [
+     10.0,
+     104.0,
+     7.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "H2_BUMPER_R.stl",
+    "triangles": 822,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 4.55,
+    "dims_mm": [
+     10.0,
+     124.0,
+     7.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "H2_FRONT.stl",
+    "triangles": 37632,
+    "non_manifold_edges": 2,
+    "orientation_conflicts": 4,
+    "degenerate": 0,
+    "volume_cm3": 104.98,
+    "dims_mm": [
+     109.0,
+     178.7,
+     135.3
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "set": "stl_fable"
+   },
+   {
+    "file": "H2_REAR.stl",
+    "triangles": 37634,
+    "non_manifold_edges": 26,
+    "orientation_conflicts": 52,
+    "degenerate": 0,
+    "volume_cm3": 106.36,
+    "dims_mm": [
+     84.0,
+     178.3,
+     150.1
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "set": "stl_fable"
+   },
+   {
+    "file": "H2_on_car_mm.stl",
+    "triangles": 80128,
+    "non_manifold_edges": 26,
+    "orientation_conflicts": 52,
+    "degenerate": 0,
+    "volume_cm3": 245.07,
+    "dims_mm": [
+     311.8,
+     178.8,
+     116.8
+    ],
+    "watertight": false,
+    "fits_180": null,
+    "on_bed": null,
+    "ok": false,
+    "set": "on_car"
+   },
+   {
+    "file": "H2_on_car_mm_fable.stl",
+    "triangles": 76858,
+    "non_manifold_edges": 28,
+    "orientation_conflicts": 56,
+    "degenerate": 0,
+    "volume_cm3": 219.7,
+    "dims_mm": [
+     301.5,
+     178.7,
+     113.0
+    ],
+    "watertight": false,
+    "fits_180": null,
+    "on_bed": null,
+    "ok": false,
+    "set": "on_car"
+   }
+  ]
+ },
+ "H3": {
+  "ok": false,
+  "files": [
+   {
+    "file": "H3_BUMPER_F.stl",
+    "triangles": 914,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 9.9,
+    "dims_mm": [
+     24.0,
+     132.0,
+     8.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 9.9,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "H3_BUMPER_R.stl",
+    "triangles": 846,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 10.11,
+    "dims_mm": [
+     20.0,
+     164.0,
+     7.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "build_volume_cm3": 10.11,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "H3_FRONT.stl",
+    "triangles": 42850,
+    "non_manifold_edges": 6,
+    "orientation_conflicts": 12,
+    "degenerate": 0,
+    "volume_cm3": 129.86,
+    "dims_mm": [
+     118.3,
+     177.2,
+     166.6
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "build_volume_cm3": 129.86,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "H3_REAR.stl",
+    "triangles": 48950,
+    "non_manifold_edges": 5,
+    "orientation_conflicts": 10,
+    "degenerate": 0,
+    "volume_cm3": 123.28,
+    "dims_mm": [
+     111.1,
+     178.0,
+     165.8
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "build_volume_cm3": 123.28,
+    "volume_match": true,
+    "set": "stl"
+   },
+   {
+    "file": "H3_BUMPER_F.stl",
+    "triangles": 914,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 9.9,
+    "dims_mm": [
+     24.0,
+     132.0,
+     8.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "H3_BUMPER_R.stl",
+    "triangles": 846,
+    "non_manifold_edges": 0,
+    "orientation_conflicts": 0,
+    "degenerate": 0,
+    "volume_cm3": 10.11,
+    "dims_mm": [
+     20.0,
+     164.0,
+     7.7
+    ],
+    "watertight": true,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": true,
+    "set": "stl_fable"
+   },
+   {
+    "file": "H3_FRONT.stl",
+    "triangles": 40352,
+    "non_manifold_edges": 5,
+    "orientation_conflicts": 10,
+    "degenerate": 0,
+    "volume_cm3": 114.0,
+    "dims_mm": [
+     103.1,
+     177.2,
+     156.3
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "set": "stl_fable"
+   },
+   {
+    "file": "H3_REAR.stl",
+    "triangles": 48682,
+    "non_manifold_edges": 1,
+    "orientation_conflicts": 2,
+    "degenerate": 0,
+    "volume_cm3": 122.86,
+    "dims_mm": [
+     95.0,
+     178.0,
+     165.8
+    ],
+    "watertight": false,
+    "fits_180": true,
+    "on_bed": true,
+    "ok": false,
+    "set": "stl_fable"
+   },
+   {
+    "file": "H3_on_car_mm.stl",
+    "triangles": 93560,
+    "non_manifold_edges": 11,
+    "orientation_conflicts": 22,
+    "degenerate": 0,
+    "volume_cm3": 273.14,
+    "dims_mm": [
+     341.8,
+     178.0,
+     128.3
+    ],
+    "watertight": false,
+    "fits_180": null,
+    "on_bed": null,
+    "ok": false,
+    "set": "on_car"
+   },
+   {
+    "file": "H3_on_car_mm_fable.stl",
+    "triangles": 90794,
+    "non_manifold_edges": 6,
+    "orientation_conflicts": 12,
+    "degenerate": 0,
+    "volume_cm3": 256.86,
+    "dims_mm": [
+     331.5,
+     178.0,
+     113.1
+    ],
+    "watertight": false,
+    "fits_180": null,
+    "on_bed": null,
+    "ok": false,
+    "set": "on_car"
+   }
+  ]
+ }
+}

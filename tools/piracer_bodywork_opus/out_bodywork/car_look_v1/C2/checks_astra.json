@@ -1,0 +1,463 @@
+{
+ "concept": "C2",
+ "name": "rally-raid buggy",
+ "family": "C",
+ "variant": "astra",
+ "parts": {
+  "REAR": {
+   "manifold": true,
+   "bad_edges": 0,
+   "volume_cm3": 118.33,
+   "mass_g": 150.3,
+   "print_dims_mm": [
+    105.7,
+    174.7,
+    162.1
+   ],
+   "fits_180": true,
+   "overhang_gt55_cm2": 132.4,
+   "bed_contact_cm2": 9.2
+  },
+  "FRONT": {
+   "manifold": true,
+   "bad_edges": 0,
+   "volume_cm3": 111.34,
+   "mass_g": 141.4,
+   "print_dims_mm": [
+    108.8,
+    176.0,
+    143.6
+   ],
+   "fits_180": true,
+   "overhang_gt55_cm2": 100.1,
+   "bed_contact_cm2": 9.2
+  },
+  "BUMPER_F": {
+   "manifold": true,
+   "bad_edges": 0,
+   "volume_cm3": 5.49,
+   "mass_g": 7.0,
+   "print_dims_mm": [
+    20.0,
+    88.0,
+    7.7
+   ],
+   "fits_180": true,
+   "overhang_gt55_cm2": 14.0,
+   "bed_contact_cm2": 2.9
+  },
+  "BUMPER_R": {
+   "manifold": true,
+   "bad_edges": 0,
+   "volume_cm3": 7.68,
+   "mass_g": 9.8,
+   "print_dims_mm": [
+    20.0,
+    124.0,
+    7.7
+   ],
+   "fits_180": true,
+   "overhang_gt55_cm2": 20.5,
+   "bed_contact_cm2": 3.8
+  }
+ },
+ "plastic_g": 308.4,
+ "mass_common_basis_g": 319.8,
+ "mass_note": "PETG 1.27 g/cm3; every wall <= 3.2 mm prints solid with 4 perimeters / 4+4 skins, so mass = volume x 1.27 + 11.44 g hardware; mounts (4 plate keepers) not modelled, ESTIMATE +6 g",
+ "lens": [
+  228.83881628513336,
+  0.0,
+  133.14461708068848
+ ],
+ "vents": {
+  "scoop_mouth": [
+   150.0,
+   "intake",
+   "roof scoop mouth 30 x 5 (ram air)"
+  ],
+  "deck_louvres": [
+   2576.0,
+   "exhaust",
+   "transverse louvres in the rear deck, both sides of the fin"
+  ],
+  "canopy_rear": [
+   420.0,
+   "exhaust",
+   "slots in the canopy back wall"
+  ],
+  "tail_led_slot": [
+   160.0,
+   "exhaust",
+   "slot at the rear LED (centre tail light)"
+  ]
+ },
+ "notes": {
+  "arches": {
+   "F": {
+    "cx": 156.3,
+    "ax": 43.1,
+    "top": 79.9,
+    "yin": 41.2,
+    "n": 2.6
+   },
+   "R": {
+    "cx": 0.0,
+    "ax": 35.5,
+    "top": 79.9,
+    "yin": 56.4,
+    "n": 2.6
+   }
+  },
+  "mouth_cutter_deg": {
+   "h": 65.3,
+   "v_up": 45.3,
+   "v_down": 45.3,
+   "apex_back": 0.5
+  }
+ },
+ "camera": {
+  "min_margin_deg_all": 5.41,
+  "pass": true
+ },
+ "camera_from_barrel_front": {
+  "min_margin_deg_all": 6.67,
+  "pass": true
+ },
+ "arches": {
+  "strict_tyre_min_mm": 5.47,
+  "wheel": "FR",
+  "at": [
+   129.6,
+   -76.5,
+   73.6
+  ],
+  "screen": "35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0",
+  "suspension_swept_min_mm": 27.95,
+  "pass": true
+ },
+ "static": {
+  "fragile": {
+   "min_mm": 5.19,
+   "object": "Camera_lens_barrel",
+   "need_mm": 5.0,
+   "pass_": true,
+   "at": [
+    230.9,
+    -0.8,
+    136.8
+   ]
+  },
+  "cable": {
+   "min_mm": 3.89,
+   "object": "Tail_LED_jumper_G",
+   "need_mm": 3.0,
+   "pass_": true,
+   "at": [
+    17.3,
+    1.7,
+    126.1
+   ]
+  },
+  "mount": {
+   "min_mm": 2.51,
+   "object": "PiMount_front_exact_STL",
+   "need_mm": 1.5,
+   "pass_": true,
+   "at": [
+    228.3,
+    21.3,
+    156.7
+   ]
+  },
+  "hard": {
+   "min_mm": 13.55,
+   "object": "Tail_LED_jumper_housing_B",
+   "need_mm": 1.5,
+   "pass_": true,
+   "at": [
+    11.5,
+    -2.4,
+    116.5
+   ]
+  },
+  "tub": {
+   "min_mm": 30.68,
+   "object": "LiPo_blue_wrapped_pack",
+   "need_mm": 1.5,
+   "pass_": true,
+   "at": [
+    38.0,
+    36.5,
+    41.3
+   ]
+  },
+  "tyre": {
+   "min_mm": 11.82,
+   "object": "Tyre_RR_pin_spikes",
+   "need_mm": 5.0,
+   "pass_": true,
+   "at": [
+    -23.8,
+    -72.4,
+    45.4
+   ]
+  }
+ },
+ "sweep_smoke": {
+  "cases": 14,
+  "failed": 0,
+  "failed_cases": [],
+  "worst": "sphere front: eff 5.49 vs 5.0 (Camera_lens_glass)",
+  "rows": [
+   {
+    "kind": "wall",
+    "dir": "front_0",
+    "n": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "req_mm": 5.0,
+    "raw_mm": 38.88,
+    "eff_mm": 37.88,
+    "passed": true,
+    "object": "Camera_lens_barrel",
+    "centre": null
+   },
+   {
+    "kind": "wall",
+    "dir": "front_30",
+    "n": [
+     0.866,
+     0.0,
+     0.5
+    ],
+    "req_mm": 5.0,
+    "raw_mm": 19.95,
+    "eff_mm": 18.95,
+    "passed": true,
+    "object": "Camera_lens_barrel",
+    "centre": null
+   },
+   {
+    "kind": "wall",
+    "dir": "left",
+    "n": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "req_mm": 5.0,
+    "raw_mm": 23.48,
+    "eff_mm": 22.48,
+    "passed": true,
+    "object": "CSI_white_16mm_ribbon",
+    "centre": null
+   },
+   {
+    "kind": "wall",
+    "dir": "right",
+    "n": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "req_mm": 5.0,
+    "raw_mm": 47.47,
+    "eff_mm": 46.47,
+    "passed": true,
+    "object": "Pi_USB3_blue_tongue_14",
+    "centre": null
+   },
+   {
+    "kind": "wall",
+    "dir": "rear",
+    "n": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "req_mm": 5.0,
+    "raw_mm": 108.92,
+    "eff_mm": 107.92,
+    "passed": true,
+    "object": "Balance_JST_XH_3pin_pair",
+    "centre": null
+   },
+   {
+    "kind": "sphere",
+    "dir": "front",
+    "n": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "req_mm": 5.0,
+    "raw_mm": 6.49,
+    "eff_mm": 5.49,
+    "passed": true,
+    "object": "Camera_lens_glass",
+    "centre": [
+     255.4,
+     -1.5,
+     125.3
+    ]
+   },
+   {
+    "kind": "sphere",
+    "dir": "left",
+    "n": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "req_mm": 5.0,
+    "raw_mm": 8.58,
+    "eff_mm": 7.58,
+    "passed": true,
+    "object": "CSI_white_16mm_ribbon",
+    "centre": [
+     74.9,
+     92.9,
+     85.3
+    ]
+   },
+   {
+    "kind": "sphere",
+    "dir": "right",
+    "n": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "req_mm": 5.0,
+    "raw_mm": 24.34,
+    "eff_mm": 23.34,
+    "passed": true,
+    "object": "Pi_USB2_stack",
+    "centre": [
+     85.0,
+     -83.1,
+     113.3
+    ]
+   },
+   {
+    "kind": "sphere",
+    "dir": "rear",
+    "n": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "req_mm": 5.0,
+    "raw_mm": 24.58,
+    "eff_mm": 23.58,
+    "passed": true,
+    "object": "Jumper_housing_ch3_G",
+    "centre": [
+     54.8,
+     25.4,
+     169.3
+    ]
+   },
+   {
+    "kind": "sphere",
+    "dir": "roof",
+    "n": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "req_mm": 10.0,
+    "raw_mm": 13.58,
+    "eff_mm": 12.58,
+    "passed": true,
+    "object": "Camera_Module_2_nominal_PCB",
+    "centre": [
+     225.0,
+     -2.6,
+     180.8
+    ]
+   },
+   {
+    "kind": "edge",
+    "dir": "front_horizontal",
+    "n": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "req_mm": 5.0,
+    "raw_mm": 12.31,
+    "eff_mm": 11.31,
+    "passed": true,
+    "object": "Camera_lens_glass",
+    "centre": [
+     249.1,
+     -2.1,
+     127.5
+    ]
+   },
+   {
+    "kind": "edge",
+    "dir": "front_vertical",
+    "n": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "req_mm": 5.0,
+    "raw_mm": 13.38,
+    "eff_mm": 12.38,
+    "passed": true,
+    "object": "CSI_white_16mm_ribbon",
+    "centre": [
+     70.4,
+     78.0,
+     127.5
+    ]
+   },
+   {
+    "kind": "edge",
+    "dir": "roof_along_x",
+    "n": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "req_mm": 10.0,
+    "raw_mm": 13.54,
+    "eff_mm": 12.54,
+    "passed": true,
+    "object": "Camera_Module_2_nominal_PCB",
+    "centre": [
+     243.4,
+     -2.1,
+     168.3
+    ]
+   },
+   {
+    "kind": "edge",
+    "dir": "roof_across",
+    "n": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "req_mm": 10.0,
+    "raw_mm": 13.58,
+    "eff_mm": 12.58,
+    "passed": true,
+    "object": "Camera_Module_2_nominal_PCB",
+    "centre": [
+     224.5,
+     41.9,
+     168.3
+    ]
+   }
+  ],
+  "note": "effective = raw clearance from the impactor (stopped by body or car) to the nearest fragile sample - 1.0 mm assumed hull deflection; roof-ish (n_z >= 0.7) needs 10, the rest 5"
+ },
+ "elapsed_s": 205.4,
+ "csg_failures": []
+}

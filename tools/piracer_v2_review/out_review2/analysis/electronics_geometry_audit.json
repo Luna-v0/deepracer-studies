@@ -1,0 +1,747 @@
+{
+  "method": "Actual spline/mesh geometry; named anchors identify intended contact axes. BVH surfaces independently rebuilt. No v2 check results consumed.",
+  "contacts": [
+    {
+      "wire": "Balance_black",
+      "end": "b",
+      "contact": "JST_bat_black",
+      "lateral_mm": 9.795645608315229e-06,
+      "axial_mm": -4.802303981895679e-06,
+      "pass": true
+    },
+    {
+      "wire": "Balance_red",
+      "end": "b",
+      "contact": "JST_bat_red",
+      "lateral_mm": 8.777801274828922e-06,
+      "axial_mm": -4.802303981895679e-06,
+      "pass": true
+    },
+    {
+      "wire": "Balance_white_UNCONNECTED",
+      "end": "b",
+      "contact": "JST_bat_white",
+      "lateral_mm": 8.739114090464607e-06,
+      "axial_mm": -4.802303981895679e-06,
+      "pass": true
+    },
+    {
+      "wire": "CSI_white_16mm_ribbon",
+      "end": "a",
+      "contact": "CSI_pi",
+      "lateral_mm": 8.355555967503715e-06,
+      "axial_mm": 5.74004278926008e-07,
+      "pass": true
+    },
+    {
+      "wire": "CSI_white_16mm_ribbon",
+      "end": "b",
+      "contact": "CSI_camera",
+      "lateral_mm": 4.370277394697193e-06,
+      "axial_mm": 4.226477091815254e-06,
+      "pass": true
+    },
+    {
+      "wire": "ESC_motor_lead_neg",
+      "end": "a",
+      "contact": "bullet_neg_esc_side",
+      "lateral_mm": 6.903355947076381e-07,
+      "axial_mm": 2.8014183044433594e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 6.903355947076381e-07
+    },
+    {
+      "wire": "ESC_motor_lead_pos",
+      "end": "a",
+      "contact": "bullet_pos_esc_side",
+      "lateral_mm": 6.573692744685961e-07,
+      "axial_mm": 2.8014183044433594e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 6.573692744685961e-07
+    },
+    {
+      "wire": "Motor_lead_neg",
+      "end": "b",
+      "contact": "bullet_neg_motor_side",
+      "lateral_mm": 9.378265725111701e-07,
+      "axial_mm": -7.450580596923828e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 1.3215070252311832e-06
+    },
+    {
+      "wire": "Motor_lead_pos",
+      "end": "b",
+      "contact": "bullet_pos_motor_side",
+      "lateral_mm": 6.573692744685961e-07,
+      "axial_mm": -7.450580596923828e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 6.573692744685961e-07
+    },
+    {
+      "wire": "PWM0_ESC_lead_0",
+      "end": "b",
+      "contact": "Plug_JR_ch0_ESC_GND",
+      "lateral_mm": 8.706677063316944e-06,
+      "axial_mm": -9.635638730248707e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 6.532176071412013e-06
+    },
+    {
+      "wire": "PWM0_ESC_lead_1",
+      "end": "b",
+      "contact": "Plug_JR_ch0_ESC_PWM",
+      "lateral_mm": 8.620867942637279e-06,
+      "axial_mm": -4.331584291988524e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 6.570736620255831e-06
+    },
+    {
+      "wire": "PWM1_steering_lead_0",
+      "end": "b",
+      "contact": "Plug_JR_ch1_servo_GND",
+      "lateral_mm": 8.330667235473836e-06,
+      "axial_mm": -9.635638730248707e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 6.713705776593196e-06
+    },
+    {
+      "wire": "PWM1_steering_lead_1",
+      "end": "b",
+      "contact": "Plug_JR_ch1_servo_V+",
+      "lateral_mm": 8.351837949239266e-06,
+      "axial_mm": -1.0887157193208976e-05,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 6.733908351055083e-06
+    },
+    {
+      "wire": "PWM1_steering_lead_2",
+      "end": "b",
+      "contact": "Plug_JR_ch1_servo_PWM",
+      "lateral_mm": 8.240943828694566e-06,
+      "axial_mm": -4.331584291988524e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 6.751229573900163e-06
+    },
+    {
+      "wire": "Tail_LED_jumper_B",
+      "end": "a",
+      "contact": "LED_B",
+      "lateral_mm": 4.499669628130537e-07,
+      "axial_mm": -6.72869008273121e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 3.974703852206189e-07
+    },
+    {
+      "wire": "Tail_LED_jumper_B",
+      "end": "b",
+      "contact": "Jumper_housing_ch4_B",
+      "lateral_mm": 5.023164452883501e-06,
+      "axial_mm": 2.667822206634184e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 3.2574562561722957e-06
+    },
+    {
+      "wire": "Tail_LED_jumper_G",
+      "end": "a",
+      "contact": "LED_G",
+      "lateral_mm": 4.499669628130537e-07,
+      "axial_mm": -6.72869008273121e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 3.974703852206189e-07
+    },
+    {
+      "wire": "Tail_LED_jumper_G",
+      "end": "b",
+      "contact": "Jumper_housing_ch3_G",
+      "lateral_mm": 4.697711101136441e-06,
+      "axial_mm": 2.667822206634184e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 2.728979613317802e-06
+    },
+    {
+      "wire": "Tail_LED_jumper_GND",
+      "end": "a",
+      "contact": "LED_GND",
+      "lateral_mm": 5.260343102748351e-07,
+      "axial_mm": -6.72869008273121e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 4.818968095874308e-07
+    },
+    {
+      "wire": "Tail_LED_jumper_GND",
+      "end": "b",
+      "contact": "Jumper_housing_ch5_GND",
+      "lateral_mm": 4.438998519074486e-06,
+      "axial_mm": -3.284462992152024e-05,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 9.72603125238232e-06
+    },
+    {
+      "wire": "Tail_LED_jumper_R",
+      "end": "a",
+      "contact": "LED_R",
+      "lateral_mm": 5.260343102748351e-07,
+      "axial_mm": -6.72869008273121e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 4.818968095874308e-07
+    },
+    {
+      "wire": "Tail_LED_jumper_R",
+      "end": "b",
+      "contact": "Jumper_housing_ch2_R",
+      "lateral_mm": 5.205512059546367e-06,
+      "axial_mm": 2.667822206634184e-06,
+      "pass": true,
+      "physical_pin_axis_lateral_mm": 3.532165899592811e-06
+    },
+    {
+      "wire": "VIN_pigtail_black",
+      "end": "a",
+      "contact": "JST_hat_black",
+      "lateral_mm": 1.0509807518325884e-05,
+      "axial_mm": -1.0094259923429018e-05,
+      "pass": true
+    },
+    {
+      "wire": "VIN_pigtail_black",
+      "end": "b",
+      "contact": "VIN_minus",
+      "lateral_mm": 1.2056356309202366e-05,
+      "axial_mm": 4.649162292480469e-06,
+      "pass": true
+    },
+    {
+      "wire": "VIN_pigtail_red",
+      "end": "a",
+      "contact": "JST_hat_red",
+      "lateral_mm": 9.568237894667026e-06,
+      "axial_mm": -1.0094259923429018e-05,
+      "pass": true
+    },
+    {
+      "wire": "VIN_pigtail_red",
+      "end": "b",
+      "contact": "VIN_plus",
+      "lateral_mm": 1.0500064932857127e-05,
+      "axial_mm": 4.649162292480469e-06,
+      "pass": true
+    }
+  ],
+  "contact_summary": {
+    "count": 26,
+    "pass": 26,
+    "max_lateral_mm": 1.2056356309202366e-05
+  },
+  "bends": [
+    {
+      "wire": "Balance_black",
+      "OD_mm": 1.0999999940395355,
+      "min_radius_mm": 2.3677767496369047,
+      "required_mm": 1.6499999910593033,
+      "pass": true,
+      "at_mm": [
+        25.253817439079285,
+        37.96960785984993,
+        35.6941893696785
+      ],
+      "max_stored_sample_difference_mm": 3.711362211333835e-06
+    },
+    {
+      "wire": "Balance_red",
+      "OD_mm": 1.0999999940395355,
+      "min_radius_mm": 2.3677767496369047,
+      "required_mm": 1.6499999910593033,
+      "pass": true,
+      "at_mm": [
+        25.253817439079285,
+        33.56960788369179,
+        35.6941893696785
+      ],
+      "max_stored_sample_difference_mm": 3.6831953593718936e-06
+    },
+    {
+      "wire": "Balance_white_UNCONNECTED",
+      "OD_mm": 1.0999999940395355,
+      "min_radius_mm": 2.3677767496369047,
+      "required_mm": 1.6499999910593033,
+      "pass": true,
+      "at_mm": [
+        25.253817439079285,
+        35.76960787177086,
+        35.6941893696785
+      ],
+      "max_stored_sample_difference_mm": 3.644213364850657e-06
+    },
+    {
+      "wire": "Battery_main_neg",
+      "OD_mm": 2.0000000949949026,
+      "min_radius_mm": 4.105186355224884,
+      "required_mm": 3.000000142492354,
+      "pass": true,
+      "at_mm": [
+        34.83643755316734,
+        23.977553471922874,
+        51.91563442349434
+      ],
+      "max_stored_sample_difference_mm": 1.860255139263245e-06
+    },
+    {
+      "wire": "Battery_main_pos",
+      "OD_mm": 2.0000000949949026,
+      "min_radius_mm": 4.105036594583246,
+      "required_mm": 3.000000142492354,
+      "pass": true,
+      "at_mm": [
+        34.83643755316734,
+        20.022448152303696,
+        51.91563442349434
+      ],
+      "max_stored_sample_difference_mm": 1.860255139263245e-06
+    },
+    {
+      "wire": "ESC_motor_lead_neg",
+      "OD_mm": 2.199999988079071,
+      "min_radius_mm": 3.885266274519336,
+      "required_mm": 3.2999999821186066,
+      "pass": true,
+      "at_mm": [
+        122.0490112900734,
+        0.253016478382051,
+        37.721145898103714
+      ],
+      "max_stored_sample_difference_mm": 3.584281898838526e-06
+    },
+    {
+      "wire": "ESC_motor_lead_pos",
+      "OD_mm": 2.199999988079071,
+      "min_radius_mm": 3.3411124104687424,
+      "required_mm": 3.2999999821186066,
+      "pass": true,
+      "at_mm": [
+        112.8000020980835,
+        0.6000000284984708,
+        39.000000804662704
+      ],
+      "max_stored_sample_difference_mm": 3.543847796549926e-06
+    },
+    {
+      "wire": "ESC_power_lead_neg",
+      "OD_mm": 2.0000000949949026,
+      "min_radius_mm": 3.233694364638769,
+      "required_mm": 3.000000142492354,
+      "pass": true,
+      "at_mm": [
+        99.50000047683716,
+        21.99999988079071,
+        45.755598694086075
+      ],
+      "max_stored_sample_difference_mm": 3.718818433640081e-06
+    },
+    {
+      "wire": "ESC_power_lead_pos",
+      "OD_mm": 2.0000000949949026,
+      "min_radius_mm": 3.233694364638769,
+      "required_mm": 3.000000142492354,
+      "pass": true,
+      "at_mm": [
+        99.50000047683716,
+        17.999999225139618,
+        45.755598694086075
+      ],
+      "max_stored_sample_difference_mm": 3.718818433640081e-06
+    },
+    {
+      "wire": "Motor_lead_neg",
+      "OD_mm": 2.199999988079071,
+      "min_radius_mm": 2.3235648963331084,
+      "required_mm": 3.2999999821186066,
+      "pass": false,
+      "at_mm": [
+        90.51810204982758,
+        -7.272382266819477,
+        39.81190174818039
+      ],
+      "max_stored_sample_difference_mm": 3.647958607189139e-06
+    },
+    {
+      "wire": "Motor_lead_pos",
+      "OD_mm": 2.199999988079071,
+      "min_radius_mm": 3.450385832876106,
+      "required_mm": 3.2999999821186066,
+      "pass": true,
+      "at_mm": [
+        87.23652362823486,
+        -1.3229722389951348,
+        39.56257551908493
+      ],
+      "max_stored_sample_difference_mm": 3.6765961510809575e-06
+    },
+    {
+      "wire": "PWM0_ESC_lead_0",
+      "OD_mm": 1.3000000035390258,
+      "min_radius_mm": 2.311213687323683,
+      "required_mm": 1.9500000053085387,
+      "pass": true,
+      "at_mm": [
+        97.60406613349915,
+        42.500000447034836,
+        80.39210736751556
+      ],
+      "max_stored_sample_difference_mm": 7.348431665832322e-06
+    },
+    {
+      "wire": "PWM0_ESC_lead_1",
+      "OD_mm": 1.3000000035390258,
+      "min_radius_mm": 2.311156603825784,
+      "required_mm": 1.9500000053085387,
+      "pass": true,
+      "at_mm": [
+        92.52479672431946,
+        42.500000447034836,
+        80.47803491353989
+      ],
+      "max_stored_sample_difference_mm": 7.4246071619654685e-06
+    },
+    {
+      "wire": "PWM1_steering_lead_0",
+      "OD_mm": 1.3000000035390258,
+      "min_radius_mm": 2.7579969422438078,
+      "required_mm": 1.9500000053085387,
+      "pass": true,
+      "at_mm": [
+        73.89787584543228,
+        18.99999938905239,
+        142.30194687843323
+      ],
+      "max_stored_sample_difference_mm": 7.43539055747533e-06
+    },
+    {
+      "wire": "PWM1_steering_lead_1",
+      "OD_mm": 1.3000000035390258,
+      "min_radius_mm": 2.757020548242966,
+      "required_mm": 1.9500000053085387,
+      "pass": true,
+      "at_mm": [
+        71.35824114084244,
+        18.99999938905239,
+        142.34492182731628
+      ],
+      "max_stored_sample_difference_mm": 7.300285119526961e-06
+    },
+    {
+      "wire": "PWM1_steering_lead_2",
+      "OD_mm": 1.3000000035390258,
+      "min_radius_mm": 2.757020548242966,
+      "required_mm": 1.9500000053085387,
+      "pass": true,
+      "at_mm": [
+        68.8186064362526,
+        18.99999938905239,
+        142.38788187503815
+      ],
+      "max_stored_sample_difference_mm": 7.42884344617778e-06
+    },
+    {
+      "wire": "Tail_LED_jumper_B",
+      "OD_mm": 1.0999999940395355,
+      "min_radius_mm": 2.419502960352828,
+      "required_mm": 1.6499999910593033,
+      "pass": true,
+      "at_mm": [
+        15.813367441296577,
+        -1.2700000079348683,
+        125.38202106952667
+      ],
+      "max_stored_sample_difference_mm": 7.31892259864253e-06
+    },
+    {
+      "wire": "Tail_LED_jumper_G",
+      "OD_mm": 1.0999999940395355,
+      "min_radius_mm": 2.3994068549174155,
+      "required_mm": 1.6499999910593033,
+      "pass": true,
+      "at_mm": [
+        15.813367441296577,
+        1.2700000079348683,
+        125.38202106952667
+      ],
+      "max_stored_sample_difference_mm": 7.404308689729078e-06
+    },
+    {
+      "wire": "Tail_LED_jumper_GND",
+      "OD_mm": 1.0999999940395355,
+      "min_radius_mm": 2.4223391379162447,
+      "required_mm": 1.6499999910593033,
+      "pass": true,
+      "at_mm": [
+        15.813367441296577,
+        -3.809999907389283,
+        125.38202106952667
+      ],
+      "max_stored_sample_difference_mm": 7.273355123516012e-06
+    },
+    {
+      "wire": "Tail_LED_jumper_R",
+      "OD_mm": 1.0999999940395355,
+      "min_radius_mm": 2.3687958188137546,
+      "required_mm": 1.6499999910593033,
+      "pass": true,
+      "at_mm": [
+        15.813367441296577,
+        3.809999907389283,
+        125.38202106952667
+      ],
+      "max_stored_sample_difference_mm": 7.31892259864253e-06
+    },
+    {
+      "wire": "VIN_pigtail_black",
+      "OD_mm": 1.0999999940395355,
+      "min_radius_mm": 2.251780989309607,
+      "required_mm": 1.6499999910593033,
+      "pass": true,
+      "at_mm": [
+        73.05709272623062,
+        54.80000004172325,
+        112.11185157299042
+      ],
+      "max_stored_sample_difference_mm": 3.722173119058425e-06
+    },
+    {
+      "wire": "VIN_pigtail_red",
+      "OD_mm": 1.0999999940395355,
+      "min_radius_mm": 2.510339457084435,
+      "required_mm": 1.6499999910593033,
+      "pass": true,
+      "at_mm": [
+        75.41799545288086,
+        47.49999940395355,
+        83.76786857843399
+      ],
+      "max_stored_sample_difference_mm": 3.723423617429944e-06
+    }
+  ],
+  "ribbon_geometry": {
+    "components": 4,
+    "fold_route_turn_deg": [
+      90.00000763712889,
+      37.723429738376815,
+      37.561697110185776
+    ],
+    "legs": [
+      {
+        "mesh_sections": 176,
+        "length_mm": 74.20486376314109,
+        "min_flatwise_radius_mm": 2.046405613788236,
+        "net_parallel_transport_twist_deg": -5.7153770727992825e-06,
+        "max_step_twist_deg": 3.609043812295047e-05,
+        "regular_width_minmax_mm": [
+          15.999996733303627,
+          16.00000493900757
+        ]
+      },
+      {
+        "mesh_sections": 21,
+        "length_mm": 38.74999721507987,
+        "min_flatwise_radius_mm": 203862.91422759564,
+        "net_parallel_transport_twist_deg": 0.0,
+        "max_step_twist_deg": 0.0,
+        "regular_width_minmax_mm": [
+          15.999995172023773,
+          15.999995172023773
+        ]
+      },
+      {
+        "mesh_sections": 66,
+        "length_mm": 104.51676986808646,
+        "min_flatwise_radius_mm": 8.737655039309837,
+        "net_parallel_transport_twist_deg": 1.060375123775178e-05,
+        "max_step_twist_deg": 3.4136948671956393e-05,
+        "regular_width_minmax_mm": [
+          15.999996290726857,
+          16.00000831817491
+        ]
+      },
+      {
+        "mesh_sections": 54,
+        "length_mm": 31.59351858919943,
+        "min_flatwise_radius_mm": 5.778415026394699,
+        "net_parallel_transport_twist_deg": 0.0,
+        "max_step_twist_deg": 0.0,
+        "regular_width_minmax_mm": [
+          16.00000075995922,
+          16.00000075995922
+        ]
+      }
+    ],
+    "mesh_centerline_length_mm": 249.06514943550684,
+    "min_flatwise_radius_mm": 2.046405613788236,
+    "max_net_twist_deg": 1.060375123775178e-05,
+    "note": "Fold angle is route heading change, not material dihedral; no physical crease radius is modeled."
+  },
+  "ribbon_design_path": {
+    "note": "Recomputed from defining path samples, not the stored claimed length/fold/twist fields; trimmed curved parts of this path are absent from final sheet mesh.",
+    "length_mm": 249.86617112694694,
+    "fold_route_turn_deg": [
+      89.99999999999402,
+      37.526251091462775,
+      37.65359316842763
+    ],
+    "max_mesh_section_distance_to_design_sample_mm": 7.380046379532443e-06
+  },
+  "ribbon_native_clearance": {
+    "total_samples": 2853,
+    "tested_after_terminal_trim": 2466,
+    "violations": []
+  },
+  "ribbon_dense_clearance": {
+    "total_samples": 35037,
+    "tested_after_terminal_trim": 31922,
+    "violations": []
+  },
+  "cable_vs_cable": {
+    "violations_directed": [],
+    "sibling_penetrations_directed": [
+      {
+        "wire": "PWM0_ESC_lead_0",
+        "object": "PWM0_ESC_lead_1",
+        "samples_below_margin": 65,
+        "inside": 0,
+        "minimum_surface_distance_mm": 0.004338496830314398,
+        "required_mm": 0.6500000017695129,
+        "at_mm": [
+          80.31094819307327,
+          37.012480199337006,
+          79.90717142820358
+        ]
+      },
+      {
+        "wire": "PWM0_ESC_lead_1",
+        "object": "PWM0_ESC_lead_0",
+        "samples_below_margin": 62,
+        "inside": 0,
+        "minimum_surface_distance_mm": 0.0024163268972188234,
+        "required_mm": 0.6500000017695129,
+        "at_mm": [
+          80.24324178695679,
+          37.551870942115784,
+          80.19942194223404
+        ]
+      },
+      {
+        "wire": "PWM1_steering_lead_0",
+        "object": "PWM1_steering_lead_1",
+        "samples_below_margin": 179,
+        "inside": 0,
+        "minimum_surface_distance_mm": 0.00018042349256575108,
+        "required_mm": 0.6500000017695129,
+        "at_mm": [
+          75.65500835577647,
+          -34.71417352557182,
+          68.9635972181956
+        ]
+      },
+      {
+        "wire": "PWM1_steering_lead_0",
+        "object": "PWM1_steering_lead_2",
+        "samples_below_margin": 111,
+        "inside": 0,
+        "minimum_surface_distance_mm": 0.01332222018390894,
+        "required_mm": 0.6500000017695129,
+        "at_mm": [
+          67.5504744052887,
+          -35.167716443538666,
+          70.36276906728745
+        ]
+      },
+      {
+        "wire": "PWM1_steering_lead_1",
+        "object": "PWM1_steering_lead_0",
+        "samples_below_margin": 181,
+        "inside": 0,
+        "minimum_surface_distance_mm": 0.004173252731561661,
+        "required_mm": 0.6500000017695129,
+        "at_mm": [
+          75.4035289088885,
+          -34.48996817072233,
+          68.43680888414383
+        ]
+      },
+      {
+        "wire": "PWM1_steering_lead_1",
+        "object": "PWM1_steering_lead_2",
+        "samples_below_margin": 179,
+        "inside": 0,
+        "minimum_surface_distance_mm": 0.000186920166015625,
+        "required_mm": 0.6500000017695129,
+        "at_mm": [
+          73.11536744236946,
+          -34.71417352557182,
+          69.0065585076809
+        ]
+      },
+      {
+        "wire": "PWM1_steering_lead_2",
+        "object": "PWM1_steering_lead_0",
+        "samples_below_margin": 114,
+        "inside": 0,
+        "minimum_surface_distance_mm": 0.013864249922335148,
+        "required_mm": 0.6500000017695129,
+        "at_mm": [
+          49.96292210287518,
+          -35.11970655785667,
+          70.53899599446191
+        ]
+      },
+      {
+        "wire": "PWM1_steering_lead_2",
+        "object": "PWM1_steering_lead_1",
+        "samples_below_margin": 181,
+        "inside": 0,
+        "minimum_surface_distance_mm": 0.004183248151093721,
+        "required_mm": 0.6500000017695129,
+        "at_mm": [
+          72.86389420429866,
+          -34.48996817072233,
+          68.47977638244629
+        ]
+      },
+      {
+        "wire": "VIN_pigtail_black",
+        "object": "VIN_pigtail_red",
+        "samples_below_margin": 77,
+        "inside": 0,
+        "minimum_surface_distance_mm": 7.864199869800359e-05,
+        "required_mm": 0.5499999970197678,
+        "at_mm": [
+          78.70779186487198,
+          54.38734591007233,
+          112.3163029551506
+        ]
+      },
+      {
+        "wire": "VIN_pigtail_red",
+        "object": "VIN_pigtail_black",
+        "samples_below_margin": 61,
+        "inside": 0,
+        "minimum_surface_distance_mm": 0.021321363747119904,
+        "required_mm": 0.5499999970197678,
+        "at_mm": [
+          77.17138156294823,
+          54.60119992494583,
+          111.87929660081863
+        ]
+      }
+    ],
+    "margin_mm": 0.5,
+    "dense_ribbon_samples": 35037
+  },
+  "summary": {
+    "contacts_on_axis": 26,
+    "contacts": 26,
+    "ordinary_wire_bend_pass": 21,
+    "ordinary_wire_count": 22,
+    "ribbon_native_violating_objects": 0,
+    "ribbon_dense_violating_objects": 0,
+    "cable_vs_cable_violations_directed": 0
+  }
+}

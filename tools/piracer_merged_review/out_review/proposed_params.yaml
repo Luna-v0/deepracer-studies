@@ -1,0 +1,457 @@
+{
+  "format": "PiRacer review change list (JSON syntax, valid YAML 1.2)",
+  "target": "merged/piracer_params.yaml",
+  "apply_status": "NOT APPLIED. Some changes require builder/checker support; not a drop-in complete parameter file.",
+  "dispute_set_recommendation": "retain astra provisionally",
+  "uncertainty_policy": "Every engineering sigma is an explicit assumption. Conditional formal covariance values are archived separately. Do not average the competing ground-reference branches.",
+  "changes": [
+    {
+      "path": "dimensions.deck_roll_deg",
+      "value": 0.0,
+      "sd": 4.0,
+      "unit": "deg",
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "engineering allowance, assumed; not calibrated probability",
+      "reason": "Add the missing rotation. Retain zero as the provisional build default: joint optimum 0.888 deg is not significant; photo-specific tilts disagree. Positive about vehicle +X raises left edge. Use Ry(-pitch) Rx(roll) around existing deck datum.",
+      "source_photos": [
+        3,
+        5,
+        6
+      ],
+      "assumptions": [
+        "Fixed common deck pose across photos is unproven.",
+        "Zero build default is a retention decision, not a measurement.",
+        "Photo #5 tape need not be perfectly flat."
+      ]
+    },
+    {
+      "path": "dimensions.deck_bottom_z",
+      "value": 69.7834,
+      "sd": 12.0,
+      "unit": "mm",
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "engineering allowance, assumed; not calibrated probability",
+      "reason": "Retain provisional geometry; enlarge uncertainty for tape/tyre disagreement, variable deck roll and unobserved camera mounting. Plate and lens uncertainties are correlated.",
+      "source_photos": [
+        3,
+        5,
+        6
+      ],
+      "assumptions": [
+        "Ground reference and fixed deck pose are unverified."
+      ]
+    },
+    {
+      "path": "dimensions.plate_top_z",
+      "value": 77.7822,
+      "sd": 12.0,
+      "unit": "mm",
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "engineering allowance, assumed; not calibrated probability",
+      "reason": "Retain provisional geometry; enlarge uncertainty for tape/tyre disagreement, variable deck roll and unobserved camera mounting. Plate and lens uncertainties are correlated.",
+      "source_photos": [
+        3,
+        5,
+        6
+      ],
+      "assumptions": [
+        "Ground reference and fixed deck pose are unverified."
+      ]
+    },
+    {
+      "path": "dimensions.camera_z",
+      "value": 133.1446,
+      "sd": 15.0,
+      "unit": "mm",
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "engineering allowance, assumed; not calibrated probability",
+      "reason": "Retain provisional geometry; enlarge uncertainty for tape/tyre disagreement, variable deck roll and unobserved camera mounting. Plate and lens uncertainties are correlated.",
+      "source_photos": [
+        3,
+        5,
+        6,
+        13
+      ],
+      "assumptions": [
+        "Planar tape z and idealised rolling radius.",
+        "Camera optical-centre offset and installed camera variant are unobserved."
+      ]
+    },
+    {
+      "path": "dimensions.camera_y",
+      "value": 0.0,
+      "sd": 6.0,
+      "unit": "mm",
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "engineering allowance, assumed; not calibrated probability",
+      "reason": "Retain provisional geometry; enlarge uncertainty for tape/tyre disagreement, variable deck roll and unobserved camera mounting. Plate and lens uncertainties are correlated.",
+      "source_photos": [
+        3,
+        5,
+        6,
+        13
+      ],
+      "assumptions": [
+        "Planar tape z and idealised rolling radius.",
+        "Camera optical-centre offset and installed camera variant are unobserved."
+      ]
+    },
+    {
+      "path": "dimensions.camera_roll_deg",
+      "value": 0.0,
+      "sd": 5.0,
+      "unit": "deg",
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "engineering allowance, assumed; not calibrated probability",
+      "reason": "Retain provisional geometry; enlarge uncertainty for tape/tyre disagreement, variable deck roll and unobserved camera mounting. Plate and lens uncertainties are correlated.",
+      "source_photos": [
+        3,
+        5,
+        6,
+        13
+      ],
+      "assumptions": [
+        "Planar tape z and idealised rolling radius.",
+        "Camera optical-centre offset and installed camera variant are unobserved."
+      ]
+    },
+    {
+      "path": "disputed.deck_bottom_z.astra_sd",
+      "value": 12.0,
+      "sd": null,
+      "unit": "mm",
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "not applicable to categorical value",
+      "reason": "Keep dispute metadata consistent with dimensions.deck_bottom_z.sd.",
+      "source_photos": [
+        3,
+        5,
+        6
+      ],
+      "assumptions": [
+        "Engineering uncertainty allowance."
+      ]
+    },
+    {
+      "path": "disputed.camera_z.astra_sd",
+      "value": 15.0,
+      "sd": null,
+      "unit": "mm",
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "not applicable to categorical value",
+      "reason": "Keep dispute metadata consistent with dimensions.camera_z.sd.",
+      "source_photos": [
+        3,
+        5,
+        6
+      ],
+      "assumptions": [
+        "Engineering uncertainty allowance including lens installation."
+      ]
+    },
+    {
+      "path": "wiring.nets.PWM1_steering.opening",
+      "value": "rear_right slot",
+      "sd": null,
+      "unit": null,
+      "status": "confirmed_code_metadata_correction",
+      "rests_on_assumptions": false,
+      "sd_status": "not applicable to categorical value",
+      "reason": "Correct stale window metadata to the route actually built. Central window is blocked by adapter bar.",
+      "source_photos": [],
+      "assumptions": []
+    },
+    {
+      "path": "wiring.nets.PWM1_steering.source",
+      "value": "Doc assigns channel 1; replacement three-wire JR servo is an assumption. Stock photo #14 does not establish that pinout. Rear-right-slot route is illustrative.",
+      "sd": null,
+      "unit": null,
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "not applicable to categorical value",
+      "reason": "Remove unsupported assertion that the stock harness proves brown/red/orange three-wire pinout.",
+      "source_photos": [
+        14,
+        15
+      ],
+      "assumptions": [
+        "Final servo and ESC are unspecified."
+      ]
+    },
+    {
+      "path": "stack.pi_csi_connector",
+      "value": {
+        "from_non_usb_end": 45.0,
+        "from_hdmi_edge": 12.25,
+        "length_along_short_axis": 21.5
+      },
+      "sd": 3.0,
+      "unit": "mm",
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "engineering allowance, assumed; not calibrated probability",
+      "reason": "Retain plausible nominal Pi 4 position, but widen the unverified 1 mm claim. Verify board/drawing before dimensioning.",
+      "source_photos": [],
+      "assumptions": [
+        "Standard Pi 4 B nominal component layout, no archived manufacturer drawing."
+      ]
+    },
+    {
+      "path": "stack.pi_port_order_from_gpio_edge",
+      "value": [
+        "USB2",
+        "USB3",
+        "Ethernet"
+      ],
+      "sd": null,
+      "unit": null,
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "not applicable to categorical value",
+      "reason": "New builder input: correct reversed end-port ordering for standard Pi 4 B. Keep exact box dimensions/centres illustrative until checked.",
+      "source_photos": [],
+      "assumptions": [
+        "Standard Pi 4 B board revision; local mechanical drawing unavailable."
+      ]
+    },
+    {
+      "path": "stack.pi_standoff_height",
+      "value": 8.0,
+      "sd": 3.0,
+      "unit": "mm",
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "engineering allowance, assumed; not calibrated probability",
+      "reason": "Retain height but explicitly flag its unsourced assumption.",
+      "source_photos": [],
+      "assumptions": [
+        "Unphotographed installed stack."
+      ]
+    },
+    {
+      "path": "stack.hat_stack_height",
+      "value": 22.0,
+      "sd": 5.0,
+      "unit": "mm",
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "engineering allowance, assumed; not calibrated probability",
+      "reason": "Retain illustrative board separation; actual active cooler and stackable header must fit.",
+      "source_photos": [],
+      "assumptions": [
+        "Unphotographed installed cooler/header."
+      ]
+    },
+    {
+      "path": "stack.pi_usb_end_direction",
+      "value": "+x_plate",
+      "sd": null,
+      "unit": null,
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "not applicable to categorical value",
+      "reason": "Retain car-right USB end as a mounting assumption consistent with nominal registration, pending assembly photo.",
+      "source_photos": [
+        3
+      ],
+      "assumptions": [
+        "No board installed in reference photo."
+      ]
+    },
+    {
+      "path": "stack.hat_pwm_channel0_end",
+      "value": "-x_plate",
+      "sd": null,
+      "unit": null,
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "not applicable to categorical value",
+      "reason": "Retain only as an explicitly unverified hardware-layout placeholder. Shortest routing cannot establish the channel order.",
+      "source_photos": [],
+      "assumptions": [
+        "Real HAT silkscreen and revision need checking."
+      ]
+    },
+    {
+      "path": "stack.hat_vin_terminal_plate_xy",
+      "value": [
+        -41.0,
+        8.0
+      ],
+      "sd": [
+        5.0,
+        5.0
+      ],
+      "unit": "mm",
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "engineering allowance, assumed; not calibrated probability",
+      "reason": "Mark terminal location as guessed and supply wide position allowances.",
+      "source_photos": [],
+      "assumptions": [
+        "Exact HAT layout/polarity orientation not documented locally."
+      ]
+    },
+    {
+      "path": "wiring.connector_contact_anchors",
+      "value": "individual_per_conductor",
+      "sd": null,
+      "unit": null,
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "not applicable to categorical value",
+      "reason": "New builder capability: replace shared-centre JR anchors. Fan ch0 brown/orange to GND/PWM, leave V+ empty; ch1 brown/red/orange to GND/V+/PWM. Align at existing 2.54 mm row pitch, not flat 1.5 mm bundles.",
+      "source_photos": [],
+      "assumptions": [
+        "Within-model row order is assumed until real HAT is identified."
+      ]
+    },
+    {
+      "path": "wiring.ribbon_clearance_method",
+      "value": "full_width_and_thickness",
+      "sd": null,
+      "unit": null,
+      "status": "confirmed_checker_correction",
+      "rests_on_assumptions": false,
+      "sd_status": "not applicable to categorical value",
+      "reason": "New checker capability: sweep ribbon strip surface/edges against solids, excluding only insertion regions. Centreline-radius check missed upright and cooler clearances.",
+      "source_photos": [],
+      "assumptions": []
+    },
+    {
+      "path": "wiring.ribbon_reroute_required",
+      "value": true,
+      "sd": null,
+      "unit": null,
+      "status": "confirmed_geometry_repair_required",
+      "rests_on_assumptions": false,
+      "sd_status": "not applicable to categorical value",
+      "reason": "Raise/move locally around front upright and cooler, maintain slack and specified length, then rerun full-strip checks. No untested replacement waypoint coordinates proposed.",
+      "source_photos": [],
+      "assumptions": []
+    },
+    {
+      "path": "wiring.bend_radius_repair_required",
+      "value": true,
+      "sd": null,
+      "unit": null,
+      "status": "proposed",
+      "rests_on_assumptions": true,
+      "sd_status": "not applicable to categorical value",
+      "reason": "Ten archived wire bends violate the model's own heuristic. Smooth/broaden loops and provide strain relief; actual material limits remain unknown.",
+      "source_photos": [
+        14,
+        15
+      ],
+      "assumptions": [
+        "Existing 1.5 x OD limit is a heuristic, not manufacturer specification."
+      ]
+    }
+  ],
+  "retained_disputed_geometry": {
+    "wheel_width": {
+      "value": 20.5517,
+      "sd": 4.0,
+      "unit": "mm",
+      "rests_on_assumptions": true,
+      "reason": "Seven-photo fit retained; #13 does not independently settle the dispute.",
+      "source_photos": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        13
+      ]
+    },
+    "front_track": {
+      "value": 150.5003,
+      "sd": 5.0,
+      "unit": "mm",
+      "rests_on_assumptions": true,
+      "reason": "Seven-photo fit retained; #13 does not independently settle the dispute.",
+      "source_photos": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        13
+      ]
+    },
+    "rear_track": {
+      "value": 150.0565,
+      "sd": 4.0,
+      "unit": "mm",
+      "rests_on_assumptions": true,
+      "reason": "Seven-photo fit retained; #13 does not independently settle the dispute.",
+      "source_photos": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12,
+        13
+      ]
+    }
+  },
+  "new_evidence_not_default_overrides": {
+    "photo13_tyre_width": {
+      "value": 23,
+      "sd": 4,
+      "unit": "mm",
+      "rests_on_assumptions": true,
+      "sd_status": "assumed engineering allowance",
+      "reason": "Rounded synthesis of 18.7\u201322.7 silhouette fits and 23.2\u201325.9 direct tread chords; not a pooled posterior or maximum-sidewall measurement.",
+      "source_photos": [
+        13
+      ]
+    },
+    "photo13_rear_outer_width": {
+      "value": 164,
+      "sd": 10,
+      "unit": "mm",
+      "rests_on_assumptions": true,
+      "sd_status": "assumed engineering allowance",
+      "reason": "Tape/pose/rolling-surface sensitivity spans approximately 157\u2013171 mm.",
+      "source_photos": [
+        13
+      ]
+    },
+    "shared_roll_fit": {
+      "value": 0.8879969874,
+      "sd_formal": 1.354394655,
+      "unit": "deg",
+      "rests_on_assumptions": true,
+      "reason": "Conditional seven-photo optimum, weak improvement over zero.",
+      "source_photos": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        12
+      ]
+    }
+  },
+  "implementation_requirements": [
+    "Derive plate edge heights, camera pose/orientation and all deck-mounted anchors from the same roll/pitch transform. Do not merely roll the plate mesh.",
+    "Preserve the original default geometry for review renders. Apply proposed changes only in a subsequent explicitly chosen rebuild.",
+    "Do not use this visual model or its contact labels as an authoritative electrical wiring diagram. Actual connector identities and polarity require hardware verification."
+  ]
+}

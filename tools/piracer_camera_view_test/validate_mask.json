@@ -1,0 +1,112 @@
+[
+ {
+  "concept": "opus_H1",
+  "lens": "pin120x80",
+  "rays": 1500,
+  "agree_pct_all": 97.33333333333334,
+  "agree_pct_random": 99.8888888888889,
+  "agree_pct_edge_band": 93.5,
+  "mask_pct": 14.378580729166668,
+  "hits_random": 127,
+  "mismatch_random": 1
+ },
+ {
+  "concept": "opus_H1",
+  "lens": "fish120x80",
+  "rays": 1500,
+  "agree_pct_all": 99.2,
+  "agree_pct_random": 100.0,
+  "agree_pct_edge_band": 98.0,
+  "mask_pct": 18.229817708333336,
+  "hits_random": 179,
+  "mismatch_random": 0
+ },
+ {
+  "concept": "fable_H1",
+  "lens": "pin120x80",
+  "rays": 1500,
+  "agree_pct_all": 99.86666666666667,
+  "agree_pct_random": 99.77777777777777,
+  "agree_pct_edge_band": 100.0,
+  "mask_pct": 15.416666666666668,
+  "hits_random": 129,
+  "mismatch_random": 2
+ },
+ {
+  "concept": "fable_H1",
+  "lens": "fish120x80",
+  "rays": 1500,
+  "agree_pct_all": 98.53333333333333,
+  "agree_pct_random": 99.77777777777777,
+  "agree_pct_edge_band": 96.66666666666667,
+  "mask_pct": 20.136067708333332,
+  "hits_random": 190,
+  "mismatch_random": 2
+ },
+ {
+  "concept": "styled_v1",
+  "lens": "pin120x80",
+  "rays": 900,
+  "agree_pct_all": 100.0,
+  "agree_pct_random": 100.0,
+  "agree_pct_edge_band": null,
+  "mask_pct": 0.0,
+  "hits_random": 0,
+  "mismatch_random": 0
+ },
+ {
+  "concept": "styled_v1",
+  "lens": "fish120x80",
+  "rays": 1500,
+  "agree_pct_all": 99.33333333333333,
+  "agree_pct_random": 100.0,
+  "agree_pct_edge_band": 98.33333333333333,
+  "mask_pct": 5.720052083333333,
+  "hits_random": 58,
+  "mismatch_random": 0
+ },
+ {
+  "concept": "opus_C2",
+  "lens": "pin120x80",
+  "rays": 900,
+  "agree_pct_all": 100.0,
+  "agree_pct_random": 100.0,
+  "agree_pct_edge_band": null,
+  "mask_pct": 0.0,
+  "hits_random": 0,
+  "mismatch_random": 0
+ },
+ {
+  "concept": "opus_C2",
+  "lens": "fish120x80",
+  "rays": 1500,
+  "agree_pct_all": 99.93333333333332,
+  "agree_pct_random": 100.0,
+  "agree_pct_edge_band": 99.83333333333333,
+  "mask_pct": 4.319661458333333,
+  "hits_random": 37,
+  "mismatch_random": 0
+ },
+ {
+  "concept": "astra_C3",
+  "lens": "pin120x80",
+  "rays": 900,
+  "agree_pct_all": 100.0,
+  "agree_pct_random": 100.0,
+  "agree_pct_edge_band": null,
+  "mask_pct": 0.0,
+  "hits_random": 0,
+  "mismatch_random": 0
+ },
+ {
+  "concept": "astra_C3",
+  "lens": "fish120x80",
+  "rays": 1500,
+  "agree_pct_all": 99.4,
+  "agree_pct_random": 100.0,
+  "agree_pct_edge_band": 98.5,
+  "mask_pct": 4.412760416666667,
+  "hits_random": 37,
+  "mismatch_random": 0
+ }
+]

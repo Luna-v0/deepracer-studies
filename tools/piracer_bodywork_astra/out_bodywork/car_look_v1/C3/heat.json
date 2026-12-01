@@ -1,0 +1,86 @@
+{
+  "concept": "C3",
+  "status": "ESTIMATE ONLY; no thermal acceptance claimed",
+  "vent_intake_cm2": 59.760000000000005,
+  "vent_exhaust_cm2": 66.48000000000002,
+  "nominal_stationary": {
+    "air_rise_C": 8.59056415341276,
+    "airflow_L_s": 0.48625022090941084,
+    "ambient_C": 25,
+    "internal_air_C": 33.59056415341276,
+    "SoC_C": 69.59056415341276,
+    "open_car_comparator_SoC_C": 61,
+    "assumed": {
+      "discharge_coefficient": 0.55,
+      "vent_height_m": 0.07,
+      "skin_UA_W_K": 0.18,
+      "total_heat_W": 6.5,
+      "SoC_heat_W": 4,
+      "SoC_to_local_air_K_W": 9,
+      "speed_m_s": 0,
+      "pressure_coefficient_difference": 0.08
+    }
+  },
+  "nominal_moving": {
+    "air_rise_C": 3.4936321947708597,
+    "airflow_L_s": 1.4170906915734722,
+    "ambient_C": 25,
+    "internal_air_C": 28.49363219477086,
+    "SoC_C": 64.49363219477087,
+    "open_car_comparator_SoC_C": 61,
+    "assumed": {
+      "discharge_coefficient": 0.55,
+      "vent_height_m": 0.07,
+      "skin_UA_W_K": 0.18,
+      "total_heat_W": 6.5,
+      "SoC_heat_W": 4,
+      "SoC_to_local_air_K_W": 9,
+      "speed_m_s": 2,
+      "pressure_coefficient_difference": 0.08
+    }
+  },
+  "adverse_stationary": {
+    "air_rise_C": 19.60131895999161,
+    "airflow_L_s": 0.30285249624668703,
+    "ambient_C": 25,
+    "internal_air_C": 44.60131895999161,
+    "SoC_C": 104.6013189599916,
+    "open_car_comparator_SoC_C": 85,
+    "assumed": {
+      "discharge_coefficient": 0.3,
+      "vent_height_m": 0.04,
+      "skin_UA_W_K": 0.1,
+      "total_heat_W": 9,
+      "SoC_heat_W": 5,
+      "SoC_to_local_air_K_W": 12,
+      "speed_m_s": 0,
+      "pressure_coefficient_difference": 0.08
+    }
+  },
+  "favourable_stationary": {
+    "air_rise_C": 5.470134313506259,
+    "airflow_L_s": 0.559958123144529,
+    "ambient_C": 25,
+    "internal_air_C": 30.470134313506257,
+    "SoC_C": 51.47013431350626,
+    "open_car_comparator_SoC_C": 46,
+    "assumed": {
+      "discharge_coefficient": 0.7,
+      "vent_height_m": 0.09,
+      "skin_UA_W_K": 0.25,
+      "total_heat_W": 5,
+      "SoC_heat_W": 3,
+      "SoC_to_local_air_K_W": 7,
+      "speed_m_s": 0,
+      "pressure_coefficient_difference": 0.08
+    }
+  },
+  "method": "Solve Q = UA*dT + rho*cp*Aeff*sqrt(2*g*H*dT/T + deltaCp*v^2)*dT. Inlet and outlet discharge areas in series. All loads, coefficients, height and cooler resistance are assumptions, not measured Pi data.",
+  "limitations": [
+    "No CFD, transient solution, fan credit, solar loading, dust filter or measured resistance.",
+    "Straight slots may short-circuit around the cooler; represented only by coefficient sensitivity.",
+    "Open-car comparator uses the same assumed cooler resistance and is not a model measurement.",
+    "Actual ambient increase adds approximately one-for-one to temperatures.",
+    "Physical thermal test is required after fit, impact and manufacturing defects are resolved."
+  ]
+}

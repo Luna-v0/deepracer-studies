@@ -15,7 +15,7 @@ cd tools/realtrack
 uv sync                                   # once
 rsync -a lcc:Deepracer/stats/runs/ ~/deepracer-runs/          # the kit's telemetry + RUNS.md
 scp lcc:Deepracer/models/models.json ~/deepracer-runs/
-uv run realtrack ingest "/mnt/nas/MyPhotos/deepracer/Physical test" \
+uv run realtrack ingest "/path/to/photos/deepracer/Physical test" \
     --telemetry ~/deepracer-runs --models ~/deepracer-runs/models.json --jobs 3
 ```
 

@@ -1,0 +1,86 @@
+[
+  {
+    "name": "H3_rear_R",
+    "size_print_mm": [
+      174.8000030517578,
+      143.12734985351562,
+      90.8500747680664
+    ],
+    "fits_180": true,
+    "solid_volume_mm3": 46889.20473418534,
+    "nonmanifold_edges": 0,
+    "print_orientation": "centre split face down; automatic support required under windows/arches"
+  },
+  {
+    "name": "H3_rear_L",
+    "size_print_mm": [
+      174.8000030517578,
+      143.12734985351562,
+      90.8500747680664
+    ],
+    "fits_180": true,
+    "solid_volume_mm3": 46889.19875083141,
+    "nonmanifold_edges": 0,
+    "print_orientation": "centre split face down; automatic support required under windows/arches"
+  },
+  {
+    "name": "H3_front_R",
+    "size_print_mm": [
+      165.79998779296875,
+      143.0108184814453,
+      89.86033630371094
+    ],
+    "fits_180": true,
+    "solid_volume_mm3": 63743.60189894334,
+    "nonmanifold_edges": 0,
+    "print_orientation": "centre split face down; automatic support required under windows/arches"
+  },
+  {
+    "name": "H3_front_L",
+    "size_print_mm": [
+      165.79998779296875,
+      143.0108184814453,
+      89.86033630371094
+    ],
+    "fits_180": true,
+    "solid_volume_mm3": 63743.61345422586,
+    "nonmanifold_edges": 0,
+    "print_orientation": "centre split face down; automatic support required under windows/arches"
+  },
+  {
+    "name": "H3_keeper_-1",
+    "size_print_mm": [
+      67.0,
+      10.5,
+      2.399993896484375
+    ],
+    "fits_180": true,
+    "solid_volume_mm3": 1645.0963627162837,
+    "nonmanifold_edges": 0,
+    "print_orientation": "flat"
+  },
+  {
+    "name": "H3_keeper_1",
+    "size_print_mm": [
+      67.0,
+      10.5,
+      2.399993896484375
+    ],
+    "fits_180": true,
+    "solid_volume_mm3": 1645.096362716277,
+    "nonmanifold_edges": 0,
+    "print_orientation": "flat"
+  },
+  {
+    "name": "H3_splice",
+    "size_print_mm": [
+      18.038493071351525,
+      98.00003051757812,
+      2.3997834255719965
+    ],
+    "fits_180": true,
+    "solid_volume_mm3": 4146.9648670165525,
+    "nonmanifold_edges": 0,
+    "print_orientation": "flat"
+  }
+]

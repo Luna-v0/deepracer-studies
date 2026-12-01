@@ -1,0 +1,262 @@
+{
+  "astra": {
+    "failed_modelled": 4461,
+    "failed_dressed": 2306,
+    "trajectories": 7431,
+    "camera_only_failed": 8,
+    "static_groups_min_mm": {
+      "Pi": {
+        "min_clearance_lower_bound_mm": 3.9331004412350064,
+        "sample_gap_mm": 5.087800979614258,
+        "object": "Pi_M2p5_standoff_-43_-4",
+        "pass": true
+      },
+      "Pi_connectors": {
+        "min_clearance_lower_bound_mm": 11.654148796337545,
+        "sample_gap_mm": 12.808849334716797,
+        "object": "Pi_USB2_stack",
+        "pass": true
+      },
+      "cooler": {
+        "min_clearance_lower_bound_mm": 30.802979210155904,
+        "sample_gap_mm": 31.957679748535156,
+        "object": "Pi_cooler_base",
+        "pass": true
+      },
+      "HAT": {
+        "min_clearance_lower_bound_mm": 0.0,
+        "sample_gap_mm": 10.456727981567383,
+        "object": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+        "pass": false
+      },
+      "camera": {
+        "min_clearance_lower_bound_mm": 7.3262164385494595,
+        "sample_gap_mm": 8.480916976928711,
+        "object": "Camera_lens_barrel",
+        "pass": true
+      },
+      "battery": {
+        "min_clearance_lower_bound_mm": 23.656061867016255,
+        "sample_gap_mm": 24.810762405395508,
+        "object": "Battery_centre_strap",
+        "pass": true
+      },
+      "ESC": {
+        "min_clearance_lower_bound_mm": 32.6444213183102,
+        "sample_gap_mm": 33.79912185668945,
+        "object": "ESC_case",
+        "pass": true
+      },
+      "servo": {
+        "min_clearance_lower_bound_mm": 27.894688347118795,
+        "sample_gap_mm": 29.049388885498047,
+        "object": "Steering_servo_output",
+        "pass": true
+      },
+      "wiring": {
+        "min_clearance_lower_bound_mm": 0.0,
+        "sample_gap_mm": 0.0007965412805788219,
+        "object": "PWM0_ESC_lead_1",
+        "pass": false
+      },
+      "ribbon": {
+        "min_clearance_lower_bound_mm": 0.0,
+        "sample_gap_mm": 9.5367431640625e-05,
+        "object": "CSI_white_16mm_ribbon",
+        "pass": false
+      }
+    },
+    "intersections": null,
+    "fov": {
+      "tag": "CAD",
+      "pass": false,
+      "min_angular_margin_deg": -5.815839470744483,
+      "min_halfspace_separation_bound_mm": -1.608272343420952,
+      "intruding_sample_count": 7328,
+      "surface_sample_error_mm": 1.1547005383792517,
+      "method": "Rectangular perspective frustum half-angles 65/45 deg including requested margin. Each triangle coverage ball must lie outside a normalized frustum halfspace, including back plane. Separate projected-plane angular errors reported; bodywork only, no lens window."
+    },
+    "motion_min_mm": 4.564257606911076,
+    "motion_failed": [],
+    "walls": {
+      "as_modelled": false,
+      "dressed_filtered": false
+    },
+    "elapsed_s": 58
+  },
+  "fable": {
+    "failed_modelled": 3772,
+    "failed_dressed": 1897,
+    "trajectories": 6390,
+    "camera_only_failed": 5,
+    "static_groups_min_mm": {
+      "Pi": {
+        "min_clearance_lower_bound_mm": 3.758804538982809,
+        "sample_gap_mm": 4.9135050773620605,
+        "object": "Pi_M2p5_standoff_-43_-4",
+        "pass": true
+      },
+      "Pi_connectors": {
+        "min_clearance_lower_bound_mm": 11.654138305920064,
+        "sample_gap_mm": 12.808838844299316,
+        "object": "Pi_USB3_stack",
+        "pass": true
+      },
+      "cooler": {
+        "min_clearance_lower_bound_mm": 30.802965858715474,
+        "sample_gap_mm": 31.957666397094727,
+        "object": "Pi_cooler_base",
+        "pass": true
+      },
+      "HAT": {
+        "min_clearance_lower_bound_mm": 0.0,
+        "sample_gap_mm": 10.450000762939453,
+        "object": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+        "pass": false
+      },
+      "camera": {
+        "min_clearance_lower_bound_mm": 7.249158600109518,
+        "sample_gap_mm": 8.40385913848877,
+        "object": "Camera_lens_barrel",
+        "pass": true
+      },
+      "battery": {
+        "min_clearance_lower_bound_mm": 0.8419071228680017,
+        "sample_gap_mm": 1.9966076612472534,
+        "object": "Battery_main_pos",
+        "pass": true
+      },
+      "ESC": {
+        "min_clearance_lower_bound_mm": 15.41633866144985,
+        "sample_gap_mm": 16.5710391998291,
+        "object": "ESC_case",
+        "pass": true
+      },
+      "servo": {
+        "min_clearance_lower_bound_mm": 11.536411979931295,
+        "sample_gap_mm": 12.691112518310547,
+        "object": "Steering_servo_white_horn",
+        "pass": true
+      },
+      "wiring": {
+        "min_clearance_lower_bound_mm": 0.0,
+        "sample_gap_mm": 0.0037025464698672295,
+        "object": "PWM0_ESC_lead_1",
+        "pass": false
+      },
+      "ribbon": {
+        "min_clearance_lower_bound_mm": 0.0,
+        "sample_gap_mm": 0.0002288818359375,
+        "object": "CSI_white_16mm_ribbon",
+        "pass": false
+      }
+    },
+    "intersections": null,
+    "fov": {
+      "tag": "CAD",
+      "pass": false,
+      "min_angular_margin_deg": -5.838922247768033,
+      "min_halfspace_separation_bound_mm": -1.6081205217504784,
+      "intruding_sample_count": 12107,
+      "surface_sample_error_mm": 1.1547005383792517,
+      "method": "Rectangular perspective frustum half-angles 65/45 deg including requested margin. Each triangle coverage ball must lie outside a normalized frustum halfspace, including back plane. Separate projected-plane angular errors reported; bodywork only, no lens window."
+    },
+    "motion_min_mm": -0.04195547103881836,
+    "motion_failed": [
+      [
+        "tyre_RL",
+        -0.04
+      ]
+    ],
+    "walls": {
+      "as_modelled": false,
+      "dressed_filtered": false
+    },
+    "elapsed_s": 52
+  },
+  "roll4": {
+    "failed_modelled": 4869,
+    "failed_dressed": 3148,
+    "trajectories": 8202,
+    "camera_only_failed": 11,
+    "static_groups_min_mm": {
+      "Pi": {
+        "min_clearance_lower_bound_mm": 3.7941853792843228,
+        "sample_gap_mm": 4.948885917663574,
+        "object": "Pi_M2p5_standoff_-43_45",
+        "pass": true
+      },
+      "Pi_connectors": {
+        "min_clearance_lower_bound_mm": 11.654141166943013,
+        "sample_gap_mm": 12.808841705322266,
+        "object": "Pi_Ethernet_RJ45",
+        "pass": true
+      },
+      "cooler": {
+        "min_clearance_lower_bound_mm": 30.802988746899068,
+        "sample_gap_mm": 31.95768928527832,
+        "object": "Pi_cooler_base",
+        "pass": true
+      },
+      "HAT": {
+        "min_clearance_lower_bound_mm": 0.0,
+        "sample_gap_mm": 10.562060356140137,
+        "object": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+        "pass": false
+      },
+      "camera": {
+        "min_clearance_lower_bound_mm": 7.329820373791159,
+        "sample_gap_mm": 8.48452091217041,
+        "object": "Camera_lens_barrel",
+        "pass": true
+      },
+      "battery": {
+        "min_clearance_lower_bound_mm": 26.461333015697896,
+        "sample_gap_mm": 27.61603355407715,
+        "object": "Battery_main_2pin_connector_pair",
+        "pass": true
+      },
+      "ESC": {
+        "min_clearance_lower_bound_mm": 35.585762718456685,
+        "sample_gap_mm": 36.74046325683594,
+        "object": "ESC_case",
+        "pass": true
+      },
+      "servo": {
+        "min_clearance_lower_bound_mm": 24.930582741039693,
+        "sample_gap_mm": 26.085283279418945,
+        "object": "Steering_servo_output",
+        "pass": true
+      },
+      "wiring": {
+        "min_clearance_lower_bound_mm": 0.0,
+        "sample_gap_mm": 0.0008391380542889237,
+        "object": "PWM0_ESC_lead_1",
+        "pass": false
+      },
+      "ribbon": {
+        "min_clearance_lower_bound_mm": 0.0,
+        "sample_gap_mm": 0.0001146949507528916,
+        "object": "CSI_white_16mm_ribbon",
+        "pass": false
+      }
+    },
+    "intersections": null,
+    "fov": {
+      "tag": "CAD",
+      "pass": false,
+      "min_angular_margin_deg": -5.817334233917169,
+      "min_halfspace_separation_bound_mm": -1.608268427191793,
+      "intruding_sample_count": 8554,
+      "surface_sample_error_mm": 1.1547005383792517,
+      "method": "Rectangular perspective frustum half-angles 65/45 deg including requested margin. Each triangle coverage ball must lie outside a normalized frustum halfspace, including back plane. Separate projected-plane angular errors reported; bodywork only, no lens window."
+    },
+    "motion_min_mm": 4.089806167986542,
+    "motion_failed": [],
+    "walls": {
+      "as_modelled": false,
+      "dressed_filtered": false
+    },
+    "elapsed_s": 60
+  }
+}

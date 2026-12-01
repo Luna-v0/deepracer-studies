@@ -1,0 +1,41 @@
+{
+ "wheelbase_m": 0.1562759,
+ "front_track_m": 0.1505003,
+ "rear_track_m": 0.1500565,
+ "wheel_radius_m": 0.0289545,
+ "wheel_width_m": 0.0205517,
+ "camera_position_m": [
+  0.228836,
+  -0.004601,
+  0.132984
+ ],
+ "camera_pitch_deg": 15.9316,
+ "camera_pitch_rad": 0.2780588751107286,
+ "mass_kg": null,
+ "steering_lock_deg": null,
+ "collision_stl_units": "metres; STL itself is unitless; do not auto-rescale as mm",
+ "visual_glb_units": "metres; glTF uses Y-up, importer converts Blender Z-up",
+ "camera_roll_deg": 4.1595,
+ "camera_yaw_deg": 1.0758,
+ "camera_pose_note": "YAML lens pose (fitted with roll 0) carried rigidly through dimensions.deck_roll_deg about the deck datum; camera_link = x optical, pitch down positive",
+ "deck_roll_deg": 4.0,
+ "plate_top_centre_z_m": 0.077763,
+ "plate_top_left_edge_z_m": 0.081512,
+ "plate_top_right_edge_z_m": 0.074014,
+ "dispute_set": "astra",
+ "mass_placeholder_kg": 1.1,
+ "steering_lock_placeholder_deg": 25,
+ "placeholder_note": "mass, centre of mass and steering lock are NOT measured; see piracer_params.yaml:placeholders",
+ "com_placeholder_m": [
+  0.0839,
+  0.0003,
+  0.0558
+ ],
+ "com_placeholder_note": "NOT MEASURED. Volume centroid with every piece at the same density; the battery/motor sit low-left/low-right so the real CoM is lower than the deck-heavy centroid.",
+ "tail_led_marker_m": [
+  -0.009025,
+  -0.002407,
+  0.105615
+ ],
+ "tail_led_marker_note": "ESTIMATE (not photographed): LED tip on the back bracket, derived from the placement (dimensions.tail_led_x/y/z are written from it, sd 15.0/10.0/15.0 mm); follows the deck roll"
+}

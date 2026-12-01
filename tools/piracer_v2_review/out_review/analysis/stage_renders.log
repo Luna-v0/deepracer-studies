@@ -1,0 +1,20 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+00:00.999  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/piracer_review.blend"
+00:01.232  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+DEVICE [{'backend': 'OPTIX', 'devices': []}, {'backend': 'CUDA', 'devices': []}] CPU
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/stage_renders.py:39: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=bpy.data.materials.new('Review neutral matte surface');mat.diffuse_color=(.31,.35,.37,1);mat.use_nodes=True
+RENDER stage_1_normal.png
+00:47.714  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/renders/stage_1_normal.png'
+RENDER_DONE stage_1_normal.png 46.38414857001044
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/stage_renders.py:96: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  gm=bpy.data.materials.new('Review guide slate');gm.diffuse_color=(.09,.18,.23,1);gm.use_nodes=True;gb=gm.node_tree.nodes.get('Principled BSDF');gb.inputs['Base Color'].default_value=(.09,.18,.23,1);gb.inputs['Roughness'].default_value=.6;guide.data.materials.append(gm)
+RENDER stage_2_exploded.png
+01:36.660  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/renders/stage_2_exploded.png'
+RENDER_DONE stage_2_exploded.png 48.79285745500238
+RENDER stage_3_complete.png
+02:19.299  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/renders/stage_3_complete.png'
+RENDER_DONE stage_3_complete.png 42.61421025102027
+Info: Saved as "piracer_review.blend"
+RENDER hero_complete.png

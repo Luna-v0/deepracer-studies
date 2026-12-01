@@ -1,0 +1,4038 @@
+{
+  "method": "Exact pairwise segment minimum; surface gap uses the sum of nominal circular wire radii. Negative gap means volumetric overlap, not just touching.",
+  "round_wire_pairs": 231,
+  "inter_lead_margin_violations": [],
+  "same_lead_penetrations": [
+    {
+      "a": "PWM0_ESC_lead_0",
+      "b": "PWM0_ESC_lead_1",
+      "same_lead": true,
+      "centerline_distance_mm": 0.21575051166083442,
+      "surface_gap_mm": -1.0842494918781913,
+      "a_point_mm": [
+        74.49827019425398,
+        37.1583450344971,
+        79.80915604538207
+      ],
+      "b_point_mm": [
+        74.49357832473592,
+        36.999086768115966,
+        79.95463138429423
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_0",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": true,
+      "centerline_distance_mm": 0.020206816066696238,
+      "surface_gap_mm": -1.2797931874723294,
+      "a_point_mm": [
+        63.929809239331156,
+        -35.20339873244845,
+        70.43918351999372
+      ],
+      "b_point_mm": [
+        63.92975966913314,
+        -35.184291307534295,
+        70.44575765655289
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_0",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": true,
+      "centerline_distance_mm": 0.03797516930329419,
+      "surface_gap_mm": -1.2620248342357316,
+      "a_point_mm": [
+        62.49141247787755,
+        -35.202569641671566,
+        70.43360704347458
+      ],
+      "b_point_mm": [
+        62.49140434835146,
+        -35.16740664783181,
+        70.4479484967395
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_1",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": true,
+      "centerline_distance_mm": 0.02020660114502937,
+      "surface_gap_mm": -1.2797934023939965,
+      "a_point_mm": [
+        61.39015440381342,
+        -35.2033988087421,
+        70.48214937969864
+      ],
+      "b_point_mm": [
+        61.39010485472227,
+        -35.18429157704749,
+        70.48872341739934
+      ]
+    },
+    {
+      "a": "VIN_pigtail_black",
+      "b": "VIN_pigtail_red",
+      "same_lead": true,
+      "centerline_distance_mm": 0.2547795342054046,
+      "surface_gap_mm": -0.8452204598341309,
+      "a_point_mm": [
+        70.9025727143117,
+        52.72206646679162,
+        110.54013154506751
+      ],
+      "b_point_mm": [
+        70.91041485462594,
+        52.547731665827285,
+        110.72576152394468
+      ]
+    }
+  ],
+  "minimum_inter_lead_gap": {
+    "a": "Tail_LED_jumper_B",
+    "b": "Tail_LED_jumper_G",
+    "same_lead": false,
+    "centerline_distance_mm": 2.050309757929251,
+    "surface_gap_mm": 0.9503097638897153,
+    "a_point_mm": [
+      57.27194994688034,
+      20.532896742224693,
+      134.72497463226318
+    ],
+    "b_point_mm": [
+      56.57766084217887,
+      22.149005324209984,
+      133.67144447427708
+    ]
+  },
+  "all_pairs": [
+    {
+      "a": "Balance_black",
+      "b": "Balance_red",
+      "same_lead": true,
+      "centerline_distance_mm": 3.9787505181455307,
+      "surface_gap_mm": 2.878750524105995,
+      "a_point_mm": [
+        27.099635173380197,
+        36.93533665417614,
+        34.50028055462173
+      ],
+      "b_point_mm": [
+        25.60016626394447,
+        33.337508701204726,
+        35.298830926293135
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "Balance_white_UNCONNECTED",
+      "same_lead": true,
+      "centerline_distance_mm": 1.9893753577193722,
+      "surface_gap_mm": 0.8893753636798367,
+      "a_point_mm": [
+        26.678212737054018,
+        37.14400964307303,
+        34.64912540043105
+      ],
+      "b_point_mm": [
+        25.92846395106024,
+        35.34509403609766,
+        35.048366819602904
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "Battery_main_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 10.470912589732073,
+      "surface_gap_mm": 8.920912545214854,
+      "a_point_mm": [
+        32.999999821186066,
+        34.20000150799751,
+        33.255599439144135
+      ],
+      "b_point_mm": [
+        32.999999821186066,
+        25.00000037252903,
+        38.25559839606285
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "Battery_main_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 16.001251638078955,
+      "surface_gap_mm": 14.451251593561736,
+      "a_point_mm": [
+        32.999999821186066,
+        34.20000150799751,
+        33.255599439144135
+      ],
+      "b_point_mm": [
+        32.999999821186066,
+        18.99999938905239,
+        38.25559839606285
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "ESC_motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 78.45288608615164,
+      "surface_gap_mm": 76.80288609509233,
+      "a_point_mm": [
+        56.97525292634964,
+        34.49999913573265,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "ESC_motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 75.45101279013203,
+      "surface_gap_mm": 73.80101279907272,
+      "a_point_mm": [
+        56.97525292634964,
+        34.49999913573265,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "ESC_power_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 21.682766014815332,
+      "surface_gap_mm": 20.132765970298113,
+      "a_point_mm": [
+        38.85511217921354,
+        37.8904400255575,
+        58.97371827808838
+      ],
+      "b_point_mm": [
+        52.000001072883606,
+        24.000000208616257,
+        48.75560104846954
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "ESC_power_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 24.437777684033964,
+      "surface_gap_mm": 22.887777639516745,
+      "a_point_mm": [
+        38.99605553139625,
+        37.87521354948693,
+        59.17573075336535
+      ],
+      "b_point_mm": [
+        52.000001072883606,
+        19.999999552965164,
+        48.75560104846954
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "Motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 68.39943994019312,
+      "surface_gap_mm": 66.74943994913382,
+      "a_point_mm": [
+        56.97525292634964,
+        34.49999913573265,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        89.44179117679596,
+        -7.871299982070923,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "Motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 63.517043993921,
+      "surface_gap_mm": 61.8670440028617,
+      "a_point_mm": [
+        56.97525292634964,
+        34.49999913573265,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        86.1055976010911,
+        -1.926541770786889,
+        39.46416535991191
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "PWM0_ESC_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 9.083816085476908,
+      "surface_gap_mm": 7.883816086687627,
+      "a_point_mm": [
+        56.97525292634964,
+        34.49999913573265,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        64.1765221953392,
+        39.500001817941666,
+        84.95818078517914
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "PWM0_ESC_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 5.6075267850304575,
+      "surface_gap_mm": 4.407526786241177,
+      "a_point_mm": [
+        56.97525292634964,
+        34.49999913573265,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        60.043575162042956,
+        39.06750868017235,
+        83.6602108874405
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "PWM1_steering_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 26.926880420912045,
+      "surface_gap_mm": 25.726880422122765,
+      "a_point_mm": [
+        56.97525292634964,
+        34.49999913573265,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        58.47597122192383,
+        13.950801454484463,
+        99.91560131311417
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 26.765511330179628,
+      "surface_gap_mm": 25.565511331390347,
+      "a_point_mm": [
+        54.70741167664528,
+        34.38930585980415,
+        82.72052556276321
+      ],
+      "b_point_mm": [
+        55.936336517333984,
+        13.950801454484463,
+        99.95856136083603
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": false,
+      "centerline_distance_mm": 26.766685478514525,
+      "surface_gap_mm": 25.566685479725244,
+      "a_point_mm": [
+        54.04030904173851,
+        34.39020738005638,
+        82.7309787273407
+      ],
+      "b_point_mm": [
+        53.39669808745384,
+        13.950801454484463,
+        100.00152885913849
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 46.92095303227441,
+      "surface_gap_mm": 45.820953038234876,
+      "a_point_mm": [
+        56.97525292634964,
+        34.49999913573265,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        22.690000012516975,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 46.34687305453757,
+      "surface_gap_mm": 45.24687306049803,
+      "a_point_mm": [
+        56.97525292634964,
+        34.49999913573265,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        25.22999979555607,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 49.02918468517799,
+      "surface_gap_mm": 47.92918469113845,
+      "a_point_mm": [
+        56.97525292634964,
+        34.49999913573265,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        73.62893223762512,
+        20.150000229477882,
+        126.40422582626343
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 45.549533015668366,
+      "surface_gap_mm": 44.44953302162883,
+      "a_point_mm": [
+        53.34129184484482,
+        34.44533050060272,
+        82.6917514204979
+      ],
+      "b_point_mm": [
+        47.83123731613159,
+        15.26960451155901,
+        123.63916635513306
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 11.499999620771963,
+      "surface_gap_mm": 10.399999626732427,
+      "a_point_mm": [
+        56.97525292634964,
+        34.49999913573265,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        68.47360730171204,
+        34.49999913573265,
+        82.38513022661209
+      ]
+    },
+    {
+      "a": "Balance_black",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 12.539935440302056,
+      "surface_gap_mm": 11.43993544626252,
+      "a_point_mm": [
+        56.97525292634964,
+        34.49999913573265,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        68.47360730171204,
+        29.500000178813934,
+        82.38513022661209
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "Balance_white_UNCONNECTED",
+      "same_lead": true,
+      "centerline_distance_mm": 1.9893753577193722,
+      "surface_gap_mm": 0.8893753636798367,
+      "a_point_mm": [
+        25.92846395106024,
+        33.14509404801859,
+        35.048366819602904
+      ],
+      "b_point_mm": [
+        26.678212737054018,
+        34.94400965499396,
+        34.64912540043105
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "Battery_main_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 6.931088140918033,
+      "surface_gap_mm": 5.381088096400814,
+      "a_point_mm": [
+        32.999999821186066,
+        29.79999966919422,
+        33.255599439144135
+      ],
+      "b_point_mm": [
+        32.999999821186066,
+        25.00000037252903,
+        38.25559839606285
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "Battery_main_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 11.90126025344593,
+      "surface_gap_mm": 10.35126020892871,
+      "a_point_mm": [
+        32.999999821186066,
+        29.79999966919422,
+        33.255599439144135
+      ],
+      "b_point_mm": [
+        32.999999821186066,
+        18.99999938905239,
+        38.25559839606285
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "ESC_motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 75.92664497970146,
+      "surface_gap_mm": 74.27664498864216,
+      "a_point_mm": [
+        56.97525292634964,
+        29.500000178813934,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "ESC_motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 73.23151918984286,
+      "surface_gap_mm": 71.58151919878355,
+      "a_point_mm": [
+        56.97525292634964,
+        29.500000178813934,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "ESC_power_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 19.163586650371403,
+      "surface_gap_mm": 17.613586605854184,
+      "a_point_mm": [
+        38.828130811452866,
+        33.49335491657257,
+        58.93504619598389
+      ],
+      "b_point_mm": [
+        52.000001072883606,
+        24.000000208616257,
+        48.75560104846954
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "ESC_power_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 21.428705034978712,
+      "surface_gap_mm": 19.878704990461493,
+      "a_point_mm": [
+        38.84101787024801,
+        33.49196269417027,
+        58.95351706818843
+      ],
+      "b_point_mm": [
+        52.000001072883606,
+        19.999999552965164,
+        48.75560104846954
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "Motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 65.41401880356925,
+      "surface_gap_mm": 63.764018812509946,
+      "a_point_mm": [
+        56.97525292634964,
+        29.500000178813934,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        89.22825008630753,
+        -8.045408874750137,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "Motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 60.78291522288494,
+      "surface_gap_mm": 59.132915231825635,
+      "a_point_mm": [
+        56.97525292634964,
+        29.500000178813934,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        85.95450967550278,
+        -2.037260914221406,
+        39.45000097155571
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "PWM0_ESC_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 12.51438580944015,
+      "surface_gap_mm": 11.314385810650869,
+      "a_point_mm": [
+        56.97525292634964,
+        29.500000178813934,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        64.49522823095322,
+        39.33990001678467,
+        84.37859266996384
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "PWM0_ESC_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 10.039746584667425,
+      "surface_gap_mm": 8.839746585878144,
+      "a_point_mm": [
+        56.97525292634964,
+        29.500000178813934,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        60.75165048241615,
+        38.79403695464134,
+        82.9748883843422
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "PWM1_steering_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 23.328276941523256,
+      "surface_gap_mm": 22.128276942733976,
+      "a_point_mm": [
+        55.44420531913957,
+        29.412644582598425,
+        82.67173824175318
+      ],
+      "b_point_mm": [
+        57.99851204272474,
+        13.142611476283937,
+        99.19354337744231
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 23.15555483899931,
+      "surface_gap_mm": 21.95555484021003,
+      "a_point_mm": [
+        54.7030009329319,
+        29.36752699315548,
+        82.71846175193787
+      ],
+      "b_point_mm": [
+        55.73970875566064,
+        13.61797398056689,
+        99.66120464368534
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": false,
+      "centerline_distance_mm": 23.161608164980088,
+      "surface_gap_mm": 21.961608166190807,
+      "a_point_mm": [
+        54.03593182563782,
+        29.368609189987183,
+        82.72892981767654
+      ],
+      "b_point_mm": [
+        53.39669808745384,
+        13.950801454484463,
+        100.00152885913849
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 45.91814299850889,
+      "surface_gap_mm": 44.818143004469356,
+      "a_point_mm": [
+        56.97525292634964,
+        29.500000178813934,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        22.690000012516975,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 44.76913175158493,
+      "surface_gap_mm": 43.669131757545394,
+      "a_point_mm": [
+        53.33911255002022,
+        29.434574767947197,
+        82.69073814153671
+      ],
+      "b_point_mm": [
+        47.832705080509186,
+        12.1951624751091,
+        123.63896518945694
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 47.35831901809172,
+      "surface_gap_mm": 46.258319024052184,
+      "a_point_mm": [
+        53.691986948251724,
+        29.391858726739883,
+        82.71712809801102
+      ],
+      "b_point_mm": [
+        49.298424273729324,
+        7.000000216066837,
+        124.21546131372452
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 43.67552616466614,
+      "surface_gap_mm": 42.5755261706266,
+      "a_point_mm": [
+        53.33911255002022,
+        29.434574767947197,
+        82.69073814153671
+      ],
+      "b_point_mm": [
+        47.422339057621485,
+        15.111734163807357,
+        123.52454293889164
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 12.539935440302056,
+      "surface_gap_mm": 11.43993544626252,
+      "a_point_mm": [
+        56.97525292634964,
+        29.500000178813934,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        68.47360730171204,
+        34.49999913573265,
+        82.38513022661209
+      ]
+    },
+    {
+      "a": "Balance_red",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 11.499999620771963,
+      "surface_gap_mm": 10.399999626732427,
+      "a_point_mm": [
+        56.97525292634964,
+        29.500000178813934,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        68.47360730171204,
+        29.500000178813934,
+        82.38513022661209
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "Battery_main_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 8.602325594433248,
+      "surface_gap_mm": 7.052325549916029,
+      "a_point_mm": [
+        32.999999821186066,
+        32.00000151991844,
+        33.255599439144135
+      ],
+      "b_point_mm": [
+        32.999999821186066,
+        25.00000037252903,
+        38.25559839606285
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "Battery_main_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 13.928389891574335,
+      "surface_gap_mm": 12.378389847057116,
+      "a_point_mm": [
+        32.999999821186066,
+        32.00000151991844,
+        33.255599439144135
+      ],
+      "b_point_mm": [
+        32.999999821186066,
+        18.99999938905239,
+        38.25559839606285
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "ESC_motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 77.1596107069896,
+      "surface_gap_mm": 75.5096107159303,
+      "a_point_mm": [
+        56.97525292634964,
+        32.00000151991844,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "ESC_motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 74.30750629981321,
+      "surface_gap_mm": 72.65750630875391,
+      "a_point_mm": [
+        56.97525292634964,
+        32.00000151991844,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "ESC_power_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 20.343397300906002,
+      "surface_gap_mm": 18.793397256388783,
+      "a_point_mm": [
+        38.828130811452866,
+        35.69335490465164,
+        58.93504619598389
+      ],
+      "b_point_mm": [
+        52.000001072883606,
+        24.000000208616257,
+        48.75560104846954
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "ESC_power_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 22.877403980575966,
+      "surface_gap_mm": 21.327403936058747,
+      "a_point_mm": [
+        38.91853670082213,
+        35.6835881218286,
+        59.06462391077689
+      ],
+      "b_point_mm": [
+        52.000001072883606,
+        19.999999552965164,
+        48.75560104846954
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "Motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 66.87806897775226,
+      "surface_gap_mm": 65.22806898669296,
+      "a_point_mm": [
+        56.97525292634964,
+        32.00000151991844,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        89.33327347040176,
+        -7.956904359161854,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "Motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 62.11658468660827,
+      "surface_gap_mm": 60.46658469554897,
+      "a_point_mm": [
+        56.97525292634964,
+        32.00000151991844,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        86.08744293451309,
+        -1.9390881061553955,
+        39.46249932050705
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "PWM0_ESC_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 10.65791905350202,
+      "surface_gap_mm": 9.45791905471274,
+      "a_point_mm": [
+        56.97525292634964,
+        32.00000151991844,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        64.37212708780999,
+        39.401739808126386,
+        84.60246028325763
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "PWM0_ESC_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 7.759069515159417,
+      "surface_gap_mm": 6.559069516370136,
+      "a_point_mm": [
+        56.97525292634964,
+        32.00000151991844,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        60.31648840812534,
+        38.95794999253891,
+        83.37101478615
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "PWM1_steering_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 25.07111858017393,
+      "surface_gap_mm": 23.87111858138465,
+      "a_point_mm": [
+        56.97525292634964,
+        32.00000151991844,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        58.47597122192383,
+        13.950801454484463,
+        99.91560131311417
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 24.901669629417466,
+      "surface_gap_mm": 23.701669630628185,
+      "a_point_mm": [
+        54.70527336001396,
+        31.87824785709381,
+        82.71952718496323
+      ],
+      "b_point_mm": [
+        55.936336517333984,
+        13.950801454484463,
+        99.95856136083603
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": false,
+      "centerline_distance_mm": 24.90274362920915,
+      "surface_gap_mm": 23.70274363041987,
+      "a_point_mm": [
+        54.038189351558685,
+        31.8792425096035,
+        82.72998780012131
+      ],
+      "b_point_mm": [
+        53.39669808745384,
+        13.950801454484463,
+        100.00152885913849
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 46.35489059672522,
+      "surface_gap_mm": 45.254890602685684,
+      "a_point_mm": [
+        56.97525292634964,
+        32.00000151991844,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        22.690000012516975,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 45.79148370061735,
+      "surface_gap_mm": 44.69148370657781,
+      "a_point_mm": [
+        53.340233862400055,
+        31.93986788392067,
+        82.6912596821785
+      ],
+      "b_point_mm": [
+        48.000237276834426,
+        12.287155705319417,
+        123.70485889018644
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 48.35660257779926,
+      "surface_gap_mm": 47.25660258375972,
+      "a_point_mm": [
+        56.97525292634964,
+        32.00000151991844,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        73.62893223762512,
+        20.150000229477882,
+        126.40422582626343
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 44.55308950844708,
+      "surface_gap_mm": 43.453089514407544,
+      "a_point_mm": [
+        53.340233862400055,
+        31.93986788392067,
+        82.6912596821785
+      ],
+      "b_point_mm": [
+        47.83123731613159,
+        15.26960451155901,
+        123.63916635513306
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 11.76860141889562,
+      "surface_gap_mm": 10.668601424856085,
+      "a_point_mm": [
+        56.97525292634964,
+        32.00000151991844,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        68.47360730171204,
+        34.49999913573265,
+        82.38513022661209
+      ]
+    },
+    {
+      "a": "Balance_white_UNCONNECTED",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 11.76860221025758,
+      "surface_gap_mm": 10.668602216218044,
+      "a_point_mm": [
+        56.97525292634964,
+        32.00000151991844,
+        82.57964998483658
+      ],
+      "b_point_mm": [
+        68.47360730171204,
+        29.500000178813934,
+        82.38513022661209
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "Battery_main_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 3.905016928911209,
+      "surface_gap_mm": 1.9050168339163065,
+      "a_point_mm": [
+        35.797517746686935,
+        23.952508345246315,
+        51.65364220738411
+      ],
+      "b_point_mm": [
+        35.797517746686935,
+        20.047491416335106,
+        51.65364220738411
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "ESC_motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 75.26612974034684,
+      "surface_gap_mm": 73.16612969880985,
+      "a_point_mm": [
+        39.99999910593033,
+        24.000000208616257,
+        48.75560104846954
+      ],
+      "b_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "ESC_motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 72.99993337370971,
+      "surface_gap_mm": 70.89993333217272,
+      "a_point_mm": [
+        39.99999910593033,
+        24.000000208616257,
+        48.75560104846954
+      ],
+      "b_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "ESC_power_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 12.000001966953278,
+      "surface_gap_mm": 10.000001871958375,
+      "a_point_mm": [
+        39.99999910593033,
+        24.000000208616257,
+        48.75560104846954
+      ],
+      "b_point_mm": [
+        52.000001072883606,
+        24.000000208616257,
+        48.75560104846954
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "ESC_power_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 12.64911271402432,
+      "surface_gap_mm": 10.649112619029417,
+      "a_point_mm": [
+        39.99999910593033,
+        24.000000208616257,
+        48.75560104846954
+      ],
+      "b_point_mm": [
+        52.000001072883606,
+        19.999999552965164,
+        48.75560104846954
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "Motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 59.27464444496153,
+      "surface_gap_mm": 57.174644403424544,
+      "a_point_mm": [
+        39.99999910593033,
+        24.000000208616257,
+        48.75560104846954
+      ],
+      "b_point_mm": [
+        88.50974589586258,
+        -8.867889642715454,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "Motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 53.300223135183245,
+      "surface_gap_mm": 51.20022309364626,
+      "a_point_mm": [
+        39.99999910593033,
+        24.000000208616257,
+        48.75560104846954
+      ],
+      "b_point_mm": [
+        84.75510030984879,
+        -3.3627948723733425,
+        39.31250050663948
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "PWM0_ESC_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 45.13766266585737,
+      "surface_gap_mm": 43.487662616590406,
+      "a_point_mm": [
+        38.727547973394394,
+        24.000000208616257,
+        49.9194860458374
+      ],
+      "b_point_mm": [
+        66.3822814822197,
+        38.602396845817566,
+        82.46782422065735
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "PWM0_ESC_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 42.223554463180236,
+      "surface_gap_mm": 40.57355441391327,
+      "a_point_mm": [
+        38.38089480996132,
+        24.000000208616257,
+        50.19613355398178
+      ],
+      "b_point_mm": [
+        61.89723312854767,
+        38.41199353337288,
+        82.16650784015656
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "PWM1_steering_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 52.8227146152054,
+      "surface_gap_mm": 51.172714565938435,
+      "a_point_mm": [
+        36.10167279839516,
+        23.954547941684723,
+        51.52922123670578
+      ],
+      "b_point_mm": [
+        57.245150208473206,
+        10.785184800624847,
+        98.1099084019661
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 51.8947914695186,
+      "surface_gap_mm": 50.24479142025164,
+      "a_point_mm": [
+        35.797517746686935,
+        23.952508345246315,
+        51.65364220738411
+      ],
+      "b_point_mm": [
+        54.70551177859306,
+        10.785184800624847,
+        98.15287590026855
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": false,
+      "centerline_distance_mm": 51.063464380954585,
+      "surface_gap_mm": 49.41346433168762,
+      "a_point_mm": [
+        35.797517746686935,
+        23.952508345246315,
+        51.65364220738411
+      ],
+      "b_point_mm": [
+        52.16587707400322,
+        10.785184800624847,
+        98.19583594799042
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 72.19986164652917,
+      "surface_gap_mm": 70.64986160201195,
+      "a_point_mm": [
+        31.798042356967926,
+        24.388441815972328,
+        51.71729624271393
+      ],
+      "b_point_mm": [
+        12.66156230121851,
+        -1.2700000079348683,
+        116.43406003713608
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 71.33671294919637,
+      "surface_gap_mm": 69.78671290467915,
+      "a_point_mm": [
+        31.78743266436309,
+        24.390328069544797,
+        51.714834705154836
+      ],
+      "b_point_mm": [
+        12.66156230121851,
+        1.2700000079348683,
+        116.43406003713608
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 73.14107259654418,
+      "surface_gap_mm": 71.59107255202696,
+      "a_point_mm": [
+        31.798042356967926,
+        24.388441815972328,
+        51.71729624271393
+      ],
+      "b_point_mm": [
+        12.66156230121851,
+        -3.809999907389283,
+        116.43406003713608
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 70.5530940625951,
+      "surface_gap_mm": 69.00309401807787,
+      "a_point_mm": [
+        31.371400537372082,
+        24.46429270876923,
+        51.61831176669471
+      ],
+      "b_point_mm": [
+        12.66156230121851,
+        3.809999907389283,
+        116.43406003713608
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 45.26220953776878,
+      "surface_gap_mm": 43.712209493251564,
+      "a_point_mm": [
+        38.89159858226776,
+        24.000000208616257,
+        49.776505678892136
+      ],
+      "b_point_mm": [
+        68.47360730171204,
+        34.49999913573265,
+        82.38513022661209
+      ]
+    },
+    {
+      "a": "Battery_main_neg",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 44.36967020886696,
+      "surface_gap_mm": 42.81967016434974,
+      "a_point_mm": [
+        38.89159858226776,
+        24.000000208616257,
+        49.776505678892136
+      ],
+      "b_point_mm": [
+        68.47360730171204,
+        29.500000178813934,
+        82.38513022661209
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "ESC_motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 73.70882068849087,
+      "surface_gap_mm": 71.60882064695389,
+      "a_point_mm": [
+        39.99999910593033,
+        19.999999552965164,
+        48.75560104846954
+      ],
+      "b_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "ESC_motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 71.72858734827977,
+      "surface_gap_mm": 69.62858730674279,
+      "a_point_mm": [
+        39.99999910593033,
+        19.999999552965164,
+        48.75560104846954
+      ],
+      "b_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "ESC_power_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 12.64911271402432,
+      "surface_gap_mm": 10.649112619029417,
+      "a_point_mm": [
+        39.99999910593033,
+        19.999999552965164,
+        48.75560104846954
+      ],
+      "b_point_mm": [
+        52.000001072883606,
+        24.000000208616257,
+        48.75560104846954
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "ESC_power_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 12.000001966953278,
+      "surface_gap_mm": 10.000001871958375,
+      "a_point_mm": [
+        39.99999910593033,
+        19.999999552965164,
+        48.75560104846954
+      ],
+      "b_point_mm": [
+        52.000001072883606,
+        19.999999552965164,
+        48.75560104846954
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "Motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 57.148601729119356,
+      "surface_gap_mm": 55.04860168758237,
+      "a_point_mm": [
+        39.99999910593033,
+        19.999999552965164,
+        48.75560104846954
+      ],
+      "b_point_mm": [
+        88.3626863360405,
+        -9.103666990995407,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "Motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 51.352649992651095,
+      "surface_gap_mm": 49.25264995111411,
+      "a_point_mm": [
+        39.99999910593033,
+        19.999999552965164,
+        48.75560104846954
+      ],
+      "b_point_mm": [
+        84.58950370550156,
+        -3.6479560658335686,
+        39.2875000834465
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "PWM0_ESC_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 46.5857036914514,
+      "surface_gap_mm": 44.935703642184436,
+      "a_point_mm": [
+        38.727547973394394,
+        19.999999552965164,
+        49.9194860458374
+      ],
+      "b_point_mm": [
+        66.3822814822197,
+        38.602396845817566,
+        82.46782422065735
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "PWM0_ESC_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 43.75070881993671,
+      "surface_gap_mm": 42.10070877066975,
+      "a_point_mm": [
+        38.38089480996132,
+        19.999999552965164,
+        50.19613355398178
+      ],
+      "b_point_mm": [
+        61.89723312854767,
+        38.41199353337288,
+        82.16650784015656
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "PWM1_steering_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 51.97950375104609,
+      "surface_gap_mm": 50.329503701779124,
+      "a_point_mm": [
+        36.10167279839516,
+        20.045451819896698,
+        51.52922123670578
+      ],
+      "b_point_mm": [
+        57.127749198261455,
+        9.971667241794018,
+        97.9866402965931
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 51.04145378213814,
+      "surface_gap_mm": 49.39145373287118,
+      "a_point_mm": [
+        35.797517746686935,
+        20.047491416335106,
+        51.65364220738411
+      ],
+      "b_point_mm": [
+        54.63470277292503,
+        10.294521480689196,
+        98.07852822680049
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": false,
+      "centerline_distance_mm": 50.19827814855775,
+      "surface_gap_mm": 48.54827809929078,
+      "a_point_mm": [
+        35.797517746686935,
+        20.047491416335106,
+        51.65364220738411
+      ],
+      "b_point_mm": [
+        52.144840251569015,
+        10.639412422675399,
+        98.17374781399688
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 70.54648531785551,
+      "surface_gap_mm": 68.9964852733383,
+      "a_point_mm": [
+        30.24312361022155,
+        19.334796860458525,
+        51.2946891570576
+      ],
+      "b_point_mm": [
+        12.66156230121851,
+        -1.2700000079348683,
+        116.43406003713608
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 69.845612238811,
+      "surface_gap_mm": 68.29561219429378,
+      "a_point_mm": [
+        30.615774914622307,
+        19.40058544278145,
+        51.41608044505119
+      ],
+      "b_point_mm": [
+        12.66156230121851,
+        1.2700000079348683,
+        116.43406003713608
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 71.32877354827332,
+      "surface_gap_mm": 69.7787735037561,
+      "a_point_mm": [
+        30.036814510822296,
+        19.29837465286255,
+        51.22748389840126
+      ],
+      "b_point_mm": [
+        12.66156230121851,
+        -3.809999907389283,
+        116.43406003713608
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 69.22974633884235,
+      "surface_gap_mm": 67.67974629432513,
+      "a_point_mm": [
+        30.615774914622307,
+        19.40058544278145,
+        51.41608044505119
+      ],
+      "b_point_mm": [
+        12.66156230121851,
+        3.809999907389283,
+        116.43406003713608
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 46.35372285665628,
+      "surface_gap_mm": 44.803722812139064,
+      "a_point_mm": [
+        38.89159858226776,
+        19.999999552965164,
+        49.776505678892136
+      ],
+      "b_point_mm": [
+        68.47360730171204,
+        34.49999913573265,
+        82.38513022661209
+      ]
+    },
+    {
+      "a": "Battery_main_pos",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 45.04073319410519,
+      "surface_gap_mm": 43.49073314958797,
+      "a_point_mm": [
+        38.89159858226776,
+        19.999999552965164,
+        49.776505678892136
+      ],
+      "b_point_mm": [
+        68.47360730171204,
+        29.500000178813934,
+        82.38513022661209
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "ESC_motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 5.918015940737283,
+      "surface_gap_mm": 3.718015952658212,
+      "a_point_mm": [
+        110.01618708759885,
+        -6.716960880955922,
+        39.72564383372211
+      ],
+      "b_point_mm": [
+        109.2664897441864,
+        -0.8470723987556994,
+        39.798278361558914
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "ESC_power_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 26.50471364107862,
+      "surface_gap_mm": 24.404713599541633,
+      "a_point_mm": [
+        120.99999934434891,
+        5.49999950453639,
+        35.75560078024864
+      ],
+      "b_point_mm": [
+        101.00000351667404,
+        21.99999988079071,
+        41.25560075044632
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "ESC_power_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 24.21775847997224,
+      "surface_gap_mm": 22.117758438435253,
+      "a_point_mm": [
+        120.99999934434891,
+        5.49999950453639,
+        35.75560078024864
+      ],
+      "b_point_mm": [
+        101.00000351667404,
+        17.999999225139618,
+        41.25560075044632
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "Motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 16.000002622604395,
+      "surface_gap_mm": 13.800002634525324,
+      "a_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        92.00000017881393,
+        -7.000001147389412,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "Motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 17.088010005444737,
+      "surface_gap_mm": 14.888010017365666,
+      "a_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        92.00000017881393,
+        -1.0000000474974513,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "PWM0_ESC_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 31.98589060212197,
+      "surface_gap_mm": 30.23589060631292,
+      "a_point_mm": [
+        120.99999934434891,
+        5.49999950453639,
+        35.75560078024864
+      ],
+      "b_point_mm": [
+        107.53963887691498,
+        34.49999913573265,
+        36.712635308504105
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "PWM0_ESC_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 34.43553253140805,
+      "surface_gap_mm": 32.685532535599,
+      "a_point_mm": [
+        120.99999934434891,
+        5.49999950453639,
+        35.75560078024864
+      ],
+      "b_point_mm": [
+        102.4603620171547,
+        34.49999913573265,
+        36.79856285452843
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "PWM1_steering_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 19.61694165776739,
+      "surface_gap_mm": 17.866941661958343,
+      "a_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        101.52782924608293,
+        -23.56166767443498,
+        31.526580965476995
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 20.52955989072214,
+      "surface_gap_mm": 18.779559894913092,
+      "a_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        99.72699181566676,
+        -23.29548076876515,
+        30.458964664407578
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": false,
+      "centerline_distance_mm": 21.61717391174116,
+      "surface_gap_mm": 19.86717391593211,
+      "a_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        97.88173950596911,
+        -23.0306653809805,
+        29.42244891442386
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 99.75443158893295,
+      "surface_gap_mm": 98.10443159787364,
+      "a_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        22.690000012516975,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 100.53966087473644,
+      "surface_gap_mm": 98.88966088367714,
+      "a_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        25.22999979555607,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 97.03980423072836,
+      "surface_gap_mm": 95.38980423966906,
+      "a_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        73.62893223762512,
+        20.150000229477882,
+        126.40422582626343
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 101.38246097712657,
+      "surface_gap_mm": 99.73246098606727,
+      "a_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        27.76999957859516,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 68.8137489295028,
+      "surface_gap_mm": 67.16374893844349,
+      "a_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        74.6602937579155,
+        35.7794351875782,
+        82.16418325901031
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_neg",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 65.69036689345836,
+      "surface_gap_mm": 64.04036690239906,
+      "a_point_mm": [
+        108.0000028014183,
+        -7.000000216066837,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        75.07362961769104,
+        30.866244807839394,
+        82.20560103654861
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "ESC_power_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 21.71404895925158,
+      "surface_gap_mm": 19.614048917714594,
+      "a_point_mm": [
+        114.00000005960464,
+        5.49999950453639,
+        35.75560078024864
+      ],
+      "b_point_mm": [
+        101.00000351667404,
+        21.99999988079071,
+        41.25560075044632
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "ESC_power_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 18.854705057450854,
+      "surface_gap_mm": 16.754705015913867,
+      "a_point_mm": [
+        114.00000005960464,
+        5.49999950453639,
+        35.75560078024864
+      ],
+      "b_point_mm": [
+        101.00000351667404,
+        17.999999225139618,
+        41.25560075044632
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "Motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 17.088010332453905,
+      "surface_gap_mm": 14.888010344374834,
+      "a_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        92.00000017881393,
+        -7.000001147389412,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "Motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 16.00000262260437,
+      "surface_gap_mm": 13.800002634525299,
+      "a_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        92.00000017881393,
+        -1.0000000474974513,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "PWM0_ESC_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 29.726287361667953,
+      "surface_gap_mm": 27.976287365858905,
+      "a_point_mm": [
+        114.00000005960464,
+        5.49999950453639,
+        35.75560078024864
+      ],
+      "b_point_mm": [
+        107.53963887691498,
+        34.49999913573265,
+        36.712635308504105
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "PWM0_ESC_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 31.229008864332013,
+      "surface_gap_mm": 29.479008868522964,
+      "a_point_mm": [
+        114.00000005960464,
+        5.49999950453639,
+        35.75560078024864
+      ],
+      "b_point_mm": [
+        102.4603620171547,
+        34.49999913573265,
+        36.79856285452843
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "PWM1_steering_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 24.863728557552566,
+      "surface_gap_mm": 23.113728561743518,
+      "a_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        102.16179519774381,
+        -23.333941755007242,
+        30.575269376714743
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 25.52648436169296,
+      "surface_gap_mm": 23.776484365883913,
+      "a_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        100.34790321536667,
+        -23.05932497281512,
+        29.495266655662938
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": false,
+      "centerline_distance_mm": 26.369009883934027,
+      "surface_gap_mm": 24.619009888124978,
+      "a_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        97.96036034822464,
+        -23.000000044703484,
+        29.298564419150352
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 98.13595982564841,
+      "surface_gap_mm": 96.48595983458911,
+      "a_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        22.690000012516975,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 98.77987345519523,
+      "surface_gap_mm": 97.12987346413593,
+      "a_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        25.22999979555607,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 95.53493388630709,
+      "surface_gap_mm": 93.88493389524778,
+      "a_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        73.62893223762512,
+        20.150000229477882,
+        126.40422582626343
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 99.48448817048397,
+      "surface_gap_mm": 97.83448817942467,
+      "a_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        27.76999957859516,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 65.23639279246376,
+      "surface_gap_mm": 63.58639280140446,
+      "a_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        74.94799792766571,
+        36.02013736963272,
+        82.15409517288208
+      ]
+    },
+    {
+      "a": "ESC_motor_lead_pos",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 62.411711861919244,
+      "surface_gap_mm": 60.76171187085994,
+      "a_point_mm": [
+        108.0000028014183,
+        -1.0000000474974513,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        75.34393668174744,
+        31.119663268327713,
+        82.20447599887848
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "ESC_power_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 3.5402139657757377,
+      "surface_gap_mm": 1.540213870780835,
+      "a_point_mm": [
+        98.6041212410724,
+        22.549833767238884,
+        46.82517397530553
+      ],
+      "b_point_mm": [
+        97.42607176303864,
+        19.379377365112305,
+        47.87088930606842
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "Motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 30.39875633188116,
+      "surface_gap_mm": 28.298756290344173,
+      "a_point_mm": [
+        101.00000351667404,
+        21.99999988079071,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        92.00000017881393,
+        -7.000001147389412,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "Motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 24.740337984592937,
+      "surface_gap_mm": 22.64033794305595,
+      "a_point_mm": [
+        101.00000351667404,
+        21.99999988079071,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        92.00000017881393,
+        -1.0000000474974513,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "PWM0_ESC_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 14.820774170911042,
+      "surface_gap_mm": 13.170774121644078,
+      "a_point_mm": [
+        101.00000351667404,
+        21.99999988079071,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        107.53963887691498,
+        34.49999913573265,
+        36.712635308504105
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "PWM0_ESC_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 13.350948098510584,
+      "surface_gap_mm": 11.70094804924362,
+      "a_point_mm": [
+        101.00000351667404,
+        21.99999988079071,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        102.4603620171547,
+        34.49999913573265,
+        36.79856285452843
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "PWM1_steering_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 46.5872496591678,
+      "surface_gap_mm": 44.93724960990084,
+      "a_point_mm": [
+        101.00000351667404,
+        21.99999988079071,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        101.91118941305352,
+        -23.424629946943718,
+        30.952951766754353
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 46.573039813672736,
+      "surface_gap_mm": 44.92303976440577,
+      "a_point_mm": [
+        101.00000351667404,
+        21.99999988079071,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        100.26429246095294,
+        -23.091936578426502,
+        29.627013859239263
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": false,
+      "centerline_distance_mm": 46.66058445533993,
+      "surface_gap_mm": 45.010584406072965,
+      "a_point_mm": [
+        101.00000351667404,
+        21.99999988079071,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        97.96036034822464,
+        -23.000000044703484,
+        29.298564419150352
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 73.68083071408748,
+      "surface_gap_mm": 72.13083066957026,
+      "a_point_mm": [
+        68.38483199519635,
+        24.000000208616257,
+        52.821160914787875
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        22.690000012516975,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 73.67945177040956,
+      "surface_gap_mm": 72.12945172589234,
+      "a_point_mm": [
+        68.38483199519635,
+        24.000000208616257,
+        52.821160914787875
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        25.22999979555607,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 73.79928401621211,
+      "surface_gap_mm": 72.2492839716949,
+      "a_point_mm": [
+        70.95003185591206,
+        24.000000208616257,
+        52.75413883234988
+      ],
+      "b_point_mm": [
+        73.62893223762512,
+        20.150000229477882,
+        126.40422582626343
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 73.45711966668408,
+      "surface_gap_mm": 71.90711962216686,
+      "a_point_mm": [
+        62.9822313785553,
+        24.000000208616257,
+        52.28116735816002
+      ],
+      "b_point_mm": [
+        46.62439616186609,
+        14.80365869560198,
+        123.30086152481493
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 31.320873390497677,
+      "surface_gap_mm": 29.77087334598046,
+      "a_point_mm": [
+        69.77532726384644,
+        24.000000208616257,
+        52.79686677346344
+      ],
+      "b_point_mm": [
+        70.85008919239044,
+        34.332189708948135,
+        82.34492689371109
+      ]
+    },
+    {
+      "a": "ESC_power_lead_neg",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 30.040168156442178,
+      "surface_gap_mm": 28.49016811192496,
+      "a_point_mm": [
+        69.1547766327858,
+        24.000000208616257,
+        52.81943827867508
+      ],
+      "b_point_mm": [
+        70.16173050324576,
+        29.381017718999164,
+        82.35657418117992
+      ]
+    },
+    {
+      "a": "ESC_power_lead_pos",
+      "b": "Motor_lead_neg",
+      "same_lead": false,
+      "centerline_distance_mm": 26.609854293420856,
+      "surface_gap_mm": 24.50985425188387,
+      "a_point_mm": [
+        101.00000351667404,
+        17.999999225139618,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        92.00000017881393,
+        -7.000001147389412,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "ESC_power_lead_pos",
+      "b": "Motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 21.073307743466515,
+      "surface_gap_mm": 18.973307701929528,
+      "a_point_mm": [
+        101.00000351667404,
+        17.999999225139618,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        92.00000017881393,
+        -1.0000000474974513,
+        39.81190174818039
+      ]
+    },
+    {
+      "a": "ESC_power_lead_pos",
+      "b": "PWM0_ESC_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 18.320899614952452,
+      "surface_gap_mm": 16.670899565685488,
+      "a_point_mm": [
+        101.00000351667404,
+        17.999999225139618,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        107.53963887691498,
+        34.49999913573265,
+        36.712635308504105
+      ]
+    },
+    {
+      "a": "ESC_power_lead_pos",
+      "b": "PWM0_ESC_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 17.153653570162373,
+      "surface_gap_mm": 15.503653520895408,
+      "a_point_mm": [
+        101.00000351667404,
+        17.999999225139618,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        102.4603620171547,
+        34.49999913573265,
+        36.79856285452843
+      ]
+    },
+    {
+      "a": "ESC_power_lead_pos",
+      "b": "PWM1_steering_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 42.68823497604489,
+      "surface_gap_mm": 41.038234926777925,
+      "a_point_mm": [
+        101.00000351667404,
+        17.999999225139618,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        101.45223343455247,
+        -23.588584749220594,
+        31.639438497292176
+      ]
+    },
+    {
+      "a": "ESC_power_lead_pos",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 42.7024667215229,
+      "surface_gap_mm": 41.05246667225594,
+      "a_point_mm": [
+        101.00000351667404,
+        17.999999225139618,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        99.76045157737094,
+        -23.28298959082782,
+        30.40760510547814
+      ]
+    },
+    {
+      "a": "ESC_power_lead_pos",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": false,
+      "centerline_distance_mm": 42.81600271565023,
+      "surface_gap_mm": 41.166002666383264,
+      "a_point_mm": [
+        101.00000351667404,
+        17.999999225139618,
+        41.25560075044632
+      ],
+      "b_point_mm": [
+        97.96036034822464,
+        -23.000000044703484,
+        29.298564419150352
+      ]
+    },
+    {
+      "a": "ESC_power_lead_pos",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 73.71828007134069,
+      "surface_gap_mm": 72.16828002682347,
+      "a_point_mm": [
+        68.38483199519635,
+        19.999999552965164,
+        52.821160914787875
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        22.690000012516975,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "ESC_power_lead_pos",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 73.35292477770362,
+      "surface_gap_mm": 71.8029247331864,
+      "a_point_mm": [
+        62.9822313785553,
+        19.999999552965164,
+        52.28116735816002
+      ],
+      "b_point_mm": [
+        46.6770478416636,
+        11.679637022520115,
+        123.31330185117443
+      ]
+    },
+    {
+      "a": "ESC_power_lead_pos",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 73.69894383007893,
+      "surface_gap_mm": 72.14894378556171,
+      "a_point_mm": [
+        70.95003185591206,
+        19.999999552965164,
+        52.75413883234988
+      ],
+      "b_point_mm": [
+        73.62893223762512,
+        20.150000229477882,
+        126.40422582626343
+      ]
+    },
+    {
+      "a": "ESC_power_lead_pos",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 73.05654816988265,
+      "surface_gap_mm": 71.50654812536543,
+      "a_point_mm": [
+        62.9822313785553,
+        19.999999552965164,
+        52.28116735816002
+      ],
+      "b_point_mm": [
+        46.18583619594574,
+        14.634336344897747,
+        123.1779232621193
+      ]
+    },
+    {
+      "a": "ESC_power_lead_pos",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 32.858098617237005,
+      "surface_gap_mm": 31.308098572719786,
+      "a_point_mm": [
+        69.77532726384644,
+        19.999999552965164,
+        52.79686677346344
+      ],
+      "b_point_mm": [
+        70.85008919239044,
+        34.332189708948135,
+        82.34492689371109
+      ]
+    },
+    {
+      "a": "ESC_power_lead_pos",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 31.00508107119992,
+      "surface_gap_mm": 29.455081026682702,
+      "a_point_mm": [
+        69.43713113027668,
+        19.999999552965164,
+        52.809168099752284
+      ],
+      "b_point_mm": [
+        70.51165401935577,
+        29.352053999900818,
+        82.35065639019012
+      ]
+    },
+    {
+      "a": "Motor_lead_neg",
+      "b": "Motor_lead_pos",
+      "same_lead": false,
+      "centerline_distance_mm": 3.8062237598642925,
+      "surface_gap_mm": 1.6062237717852215,
+      "a_point_mm": [
+        87.80201078880998,
+        -16.41201282099346,
+        38.64794767938083
+      ],
+      "b_point_mm": [
+        83.99999886751175,
+        -16.422653937353108,
+        38.82664134771905
+      ]
+    },
+    {
+      "a": "Motor_lead_neg",
+      "b": "PWM0_ESC_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 44.422244954873165,
+      "surface_gap_mm": 42.672244959064116,
+      "a_point_mm": [
+        92.00000017881393,
+        -7.000001147389412,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        107.53963887691498,
+        34.49999913573265,
+        36.712635308504105
+      ]
+    },
+    {
+      "a": "Motor_lead_neg",
+      "b": "PWM0_ESC_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 42.90395558192907,
+      "surface_gap_mm": 41.15395558612002,
+      "a_point_mm": [
+        92.00000017881393,
+        -7.000001147389412,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        102.4603620171547,
+        34.49999913573265,
+        36.79856285452843
+      ]
+    },
+    {
+      "a": "Motor_lead_neg",
+      "b": "PWM1_steering_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 11.332730381387591,
+      "surface_gap_mm": 9.582730385578543,
+      "a_point_mm": [
+        87.61809656152683,
+        -20.864484287691415,
+        35.034241852488506
+      ],
+      "b_point_mm": [
+        97.44700311064503,
+        -25.347000998010717,
+        38.45921161697329
+      ]
+    },
+    {
+      "a": "Motor_lead_neg",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 9.150092231836148,
+      "surface_gap_mm": 7.400092236027099,
+      "a_point_mm": [
+        87.55457419971214,
+        -21.229311028924418,
+        34.72459424230072
+      ],
+      "b_point_mm": [
+        95.42825122571637,
+        -25.04201060660042,
+        37.40651890039064
+      ]
+    },
+    {
+      "a": "Motor_lead_neg",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": false,
+      "centerline_distance_mm": 7.031025288489703,
+      "surface_gap_mm": 5.2810252926806545,
+      "a_point_mm": [
+        87.47345971795131,
+        -21.61231567468046,
+        34.4091237004692
+      ],
+      "b_point_mm": [
+        93.28763650828749,
+        -24.836945996948796,
+        36.69657296609357
+      ]
+    },
+    {
+      "a": "Motor_lead_neg",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 94.25092590158928,
+      "surface_gap_mm": 92.60092591052998,
+      "a_point_mm": [
+        89.59408662609172,
+        -7.760752860389154,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        22.690000012516975,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "Motor_lead_neg",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 95.10053087093685,
+      "surface_gap_mm": 93.45053087987755,
+      "a_point_mm": [
+        89.77554926813008,
+        -7.640226919124343,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        25.22999979555607,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "Motor_lead_neg",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 92.3639025082883,
+      "surface_gap_mm": 90.713902517229,
+      "a_point_mm": [
+        89.90366756916046,
+        -7.562684360891581,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        73.62893223762512,
+        20.150000229477882,
+        126.40422582626343
+      ]
+    },
+    {
+      "a": "Motor_lead_neg",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 96.00785541060847,
+      "surface_gap_mm": 94.35785541954917,
+      "a_point_mm": [
+        89.8450186219752,
+        -7.597997376660468,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        27.76999957859516,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "Motor_lead_neg",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 62.23815976119089,
+      "surface_gap_mm": 60.58815977013159,
+      "a_point_mm": [
+        90.39273113012314,
+        -7.319706957787275,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        73.11281561851501,
+        34.761201590299606,
+        82.28766173124313
+      ]
+    },
+    {
+      "a": "Motor_lead_neg",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 58.929784835896996,
+      "surface_gap_mm": 57.27978484483769,
+      "a_point_mm": [
+        90.26917815208435,
+        -7.373455446213484,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        73.80997389554977,
+        30.041713267564774,
+        82.26092159748077
+      ]
+    },
+    {
+      "a": "Motor_lead_pos",
+      "b": "PWM0_ESC_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 38.8759021161048,
+      "surface_gap_mm": 37.12590212029575,
+      "a_point_mm": [
+        92.00000017881393,
+        -1.0000000474974513,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        107.53963887691498,
+        34.49999913573265,
+        36.712635308504105
+      ]
+    },
+    {
+      "a": "Motor_lead_pos",
+      "b": "PWM0_ESC_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 37.13151388088492,
+      "surface_gap_mm": 35.38151388507587,
+      "a_point_mm": [
+        92.00000017881393,
+        -1.0000000474974513,
+        39.81190174818039
+      ],
+      "b_point_mm": [
+        102.4603620171547,
+        34.49999913573265,
+        36.79856285452843
+      ]
+    },
+    {
+      "a": "Motor_lead_pos",
+      "b": "PWM1_steering_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 12.595722764482444,
+      "surface_gap_mm": 10.845722768673395,
+      "a_point_mm": [
+        84.10197880259864,
+        -26.20824032096861,
+        37.92991075540088
+      ],
+      "b_point_mm": [
+        95.95702771308262,
+        -26.408115916271697,
+        42.18080443039864
+      ]
+    },
+    {
+      "a": "Motor_lead_pos",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 10.21992744362113,
+      "surface_gap_mm": 8.469927447812081,
+      "a_point_mm": [
+        84.09642647818254,
+        -26.00908075444939,
+        37.95475969835595
+      ],
+      "b_point_mm": [
+        93.71538538758058,
+        -26.171255972175537,
+        41.4038531518518
+      ]
+    },
+    {
+      "a": "Motor_lead_pos",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": false,
+      "centerline_distance_mm": 7.857500437671163,
+      "surface_gap_mm": 6.107500441862115,
+      "a_point_mm": [
+        84.09250527620316,
+        -25.868428871035576,
+        37.972308695316315
+      ],
+      "b_point_mm": [
+        91.39355621145785,
+        -26.006589465617694,
+        40.873322314540424
+      ]
+    },
+    {
+      "a": "Motor_lead_pos",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 92.09467720243414,
+      "surface_gap_mm": 90.44467721137484,
+      "a_point_mm": [
+        86.9394913315773,
+        -1.4445888809859753,
+        39.53750059008598
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        22.690000012516975,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "Motor_lead_pos",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 92.79188270436053,
+      "surface_gap_mm": 91.14188271330123,
+      "a_point_mm": [
+        87.08658069372177,
+        -1.3806023634970188,
+        39.54999893903732
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        25.22999979555607,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "Motor_lead_pos",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 90.48512202975841,
+      "surface_gap_mm": 88.83512203869911,
+      "a_point_mm": [
+        87.39113062620163,
+        -1.2717762729153037,
+        39.57527503371239
+      ],
+      "b_point_mm": [
+        73.62893223762512,
+        20.150000229477882,
+        126.40422582626343
+      ]
+    },
+    {
+      "a": "Motor_lead_pos",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 93.55194782653491,
+      "surface_gap_mm": 91.90194783547561,
+      "a_point_mm": [
+        87.08658069372177,
+        -1.3806023634970188,
+        39.54999893903732
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        27.76999957859516,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "Motor_lead_pos",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 57.67663088763998,
+      "surface_gap_mm": 56.02663089658068,
+      "a_point_mm": [
+        87.39113062620163,
+        -1.2717762729153037,
+        39.57527503371239
+      ],
+      "b_point_mm": [
+        73.11281561851501,
+        34.761201590299606,
+        82.28766173124313
+      ]
+    },
+    {
+      "a": "Motor_lead_pos",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 54.653882459631696,
+      "surface_gap_mm": 53.00388246857239,
+      "a_point_mm": [
+        87.39113062620163,
+        -1.2717762729153037,
+        39.57527503371239
+      ],
+      "b_point_mm": [
+        73.80997389554977,
+        30.041713267564774,
+        82.26092159748077
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_0",
+      "b": "PWM0_ESC_lead_1",
+      "same_lead": true,
+      "centerline_distance_mm": 0.21575051166083442,
+      "surface_gap_mm": -1.0842494918781913,
+      "a_point_mm": [
+        74.49827019425398,
+        37.1583450344971,
+        79.80915604538207
+      ],
+      "b_point_mm": [
+        74.49357832473592,
+        36.999086768115966,
+        79.95463138429423
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_0",
+      "b": "PWM1_steering_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 2.4576779608732915,
+      "surface_gap_mm": 1.1576779573342657,
+      "a_point_mm": [
+        73.63893836736679,
+        32.8209288418293,
+        126.99592113494873
+      ],
+      "b_point_mm": [
+        73.64082864517758,
+        30.365796501629475,
+        127.10773606381349
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_0",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 3.534371226395894,
+      "surface_gap_mm": 2.2343712228568684,
+      "a_point_mm": [
+        73.63893836736679,
+        32.8209288418293,
+        126.99592113494873
+      ],
+      "b_point_mm": [
+        71.10119330790872,
+        30.365794796911025,
+        127.15066867339304
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_0",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": false,
+      "centerline_distance_mm": 5.643277740081055,
+      "surface_gap_mm": 4.34327773654203,
+      "a_point_mm": [
+        73.63893836736679,
+        32.8209288418293,
+        126.99592113494873
+      ],
+      "b_point_mm": [
+        68.56155758241117,
+        30.365798668813547,
+        127.19371863191336
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_0",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 11.317294235129859,
+      "surface_gap_mm": 10.117294236340578,
+      "a_point_mm": [
+        73.63642007112503,
+        32.81468152999878,
+        126.84698402881622
+      ],
+      "b_point_mm": [
+        68.60209864479656,
+        22.690000012516975,
+        127.32403827151397
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_0",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 9.114666590176157,
+      "surface_gap_mm": 7.914666591386876,
+      "a_point_mm": [
+        73.63893836736679,
+        32.8209288418293,
+        126.99592113494873
+      ],
+      "b_point_mm": [
+        68.62177648505767,
+        25.22999979555607,
+        127.52792669058059
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_0",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 12.662790374037176,
+      "surface_gap_mm": 11.462790375247895,
+      "a_point_mm": [
+        73.63392412662506,
+        32.81278908252716,
+        126.69958174228668
+      ],
+      "b_point_mm": [
+        73.64012610709123,
+        20.150000229477882,
+        126.69934650238183
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_0",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 7.137740960337729,
+      "surface_gap_mm": 5.937740961548449,
+      "a_point_mm": [
+        73.64150881767273,
+        32.83241391181946,
+        127.14780867099762
+      ],
+      "b_point_mm": [
+        68.6377317099926,
+        27.76999957859516,
+        127.67839494325163
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_0",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 2.457407570486339,
+      "surface_gap_mm": 1.2574075716970583,
+      "a_point_mm": [
+        75.73466443743533,
+        37.07900652570771,
+        79.7683160234548
+      ],
+      "b_point_mm": [
+        75.73184756894965,
+        36.75225716561251,
+        82.20390196700369
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_0",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 3.4495344994372013,
+      "surface_gap_mm": 2.2495345006479206,
+      "a_point_mm": [
+        75.95792963734931,
+        37.06770501543636,
+        79.76705807049618
+      ],
+      "b_point_mm": [
+        75.9392766671018,
+        36.32427578890899,
+        83.13547807320565
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_1",
+      "b": "PWM1_steering_lead_0",
+      "same_lead": false,
+      "centerline_distance_mm": 5.643272907914974,
+      "surface_gap_mm": 4.343272904375948,
+      "a_point_mm": [
+        68.5596689581871,
+        32.8209288418293,
+        127.08184123039246
+      ],
+      "b_point_mm": [
+        73.64082935825068,
+        30.365798422965373,
+        127.1077782387363
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_1",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": false,
+      "centerline_distance_mm": 3.5343693091639556,
+      "surface_gap_mm": 2.23436930562493,
+      "a_point_mm": [
+        68.5596689581871,
+        32.8209288418293,
+        127.08184123039246
+      ],
+      "b_point_mm": [
+        71.10119408075603,
+        30.36579687930518,
+        127.15071438556599
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_1",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": false,
+      "centerline_distance_mm": 2.457678636929075,
+      "surface_gap_mm": 1.157678633390049,
+      "a_point_mm": [
+        68.5596689581871,
+        32.8209288418293,
+        127.08184123039246
+      ],
+      "b_point_mm": [
+        68.56155652550247,
+        30.365795824504673,
+        127.19365619696518
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_1",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 10.122790971763429,
+      "surface_gap_mm": 8.922790972974148,
+      "a_point_mm": [
+        68.55465471744537,
+        32.81278908252716,
+        126.78550183773041
+      ],
+      "b_point_mm": [
+        68.56085525938202,
+        22.690000012516975,
+        126.78526651412571
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_1",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 7.582791825752642,
+      "surface_gap_mm": 6.382791826963361,
+      "a_point_mm": [
+        68.55465471744537,
+        32.81278908252716,
+        126.78550183773041
+      ],
+      "b_point_mm": [
+        68.56085525938202,
+        25.22999979555607,
+        126.78526651412571
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_1",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 13.645669181540871,
+      "surface_gap_mm": 12.44566918275159,
+      "a_point_mm": [
+        68.55465471744537,
+        32.81278908252716,
+        126.78550183773041
+      ],
+      "b_point_mm": [
+        73.63608346275608,
+        20.150000229477882,
+        126.59276424026856
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_1",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 5.04279332147018,
+      "surface_gap_mm": 3.8427933226808992,
+      "a_point_mm": [
+        68.55465471744537,
+        32.81278908252716,
+        126.78550183773041
+      ],
+      "b_point_mm": [
+        68.56085525938202,
+        27.76999957859516,
+        126.78526651412571
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_1",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 2.198489385081395,
+      "surface_gap_mm": 0.9984893862921145,
+      "a_point_mm": [
+        75.84609177048998,
+        37.04141131598737,
+        80.02719181399308
+      ],
+      "b_point_mm": [
+        75.7385641336441,
+        36.75886616110802,
+        82.20479637384415
+      ]
+    },
+    {
+      "a": "PWM0_ESC_lead_1",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 3.182823930483514,
+      "surface_gap_mm": 1.9828239316942335,
+      "a_point_mm": [
+        76.07423487011808,
+        37.052153983822045,
+        80.03985112671732
+      ],
+      "b_point_mm": [
+        75.93538760119884,
+        36.34704087725146,
+        83.14048092005198
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_0",
+      "b": "PWM1_steering_lead_1",
+      "same_lead": true,
+      "centerline_distance_mm": 0.020206816066696238,
+      "surface_gap_mm": -1.2797931874723294,
+      "a_point_mm": [
+        63.929809239331156,
+        -35.20339873244845,
+        70.43918351999372
+      ],
+      "b_point_mm": [
+        63.92975966913314,
+        -35.184291307534295,
+        70.44575765655289
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_0",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": true,
+      "centerline_distance_mm": 0.03797516930329419,
+      "surface_gap_mm": -1.2620248342357316,
+      "a_point_mm": [
+        62.49141247787755,
+        -35.202569641671566,
+        70.43360704347458
+      ],
+      "b_point_mm": [
+        62.49140434835146,
+        -35.16740664783181,
+        70.4479484967395
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_0",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 7.741202614786347,
+      "surface_gap_mm": 6.541202615997066,
+      "a_point_mm": [
+        72.23526062178837,
+        15.992646880831728,
+        125.2703276627009
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        22.690000012516975,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_0",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 7.079733810436556,
+      "surface_gap_mm": 5.8797338116472755,
+      "a_point_mm": [
+        73.69619582521113,
+        30.250553005621835,
+        130.3804928525025
+      ],
+      "b_point_mm": [
+        68.7340572476387,
+        25.22999979555607,
+        129.83840703964233
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_0",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 4.075326849876714,
+      "surface_gap_mm": 2.8753268510874337,
+      "a_point_mm": [
+        73.41440951805242,
+        16.09167986026533,
+        132.21942030085742
+      ],
+      "b_point_mm": [
+        73.07901908853327,
+        20.150000229477882,
+        132.05867835254423
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_0",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 5.557672653916414,
+      "surface_gap_mm": 4.357672655127133,
+      "a_point_mm": [
+        73.68449714776041,
+        30.332126573765763,
+        129.68885500239043
+      ],
+      "b_point_mm": [
+        68.75593960285187,
+        27.76999957859516,
+        129.50843572616577
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_0",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 18.825377139097597,
+      "surface_gap_mm": 17.625377140308316,
+      "a_point_mm": [
+        73.53589683771133,
+        30.309999361634254,
+        120.90501189231873
+      ],
+      "b_point_mm": [
+        80.5610939860344,
+        45.49999535083771,
+        112.28495091199875
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_0",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 21.284939161637617,
+      "surface_gap_mm": 20.084939162848336,
+      "a_point_mm": [
+        73.53589683771133,
+        30.309999361634254,
+        120.90501189231873
+      ],
+      "b_point_mm": [
+        85.64037084579468,
+        45.49999535083771,
+        112.19901591539383
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_1",
+      "b": "PWM1_steering_lead_2",
+      "same_lead": true,
+      "centerline_distance_mm": 0.02020660114502937,
+      "surface_gap_mm": -1.2797934023939965,
+      "a_point_mm": [
+        61.39015440381342,
+        -35.2033988087421,
+        70.48214937969864
+      ],
+      "b_point_mm": [
+        61.39010485472227,
+        -35.18429157704749,
+        70.48872341739934
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_1",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 6.856186311105211,
+      "surface_gap_mm": 5.65618631231593,
+      "a_point_mm": [
+        69.91857627604483,
+        15.983384732188961,
+        126.0968952779965
+      ],
+      "b_point_mm": [
+        68.54965537786484,
+        22.690000012516975,
+        126.49016082286835
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_1",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 5.583869143271256,
+      "surface_gap_mm": 4.3838691444819755,
+      "a_point_mm": [
+        71.1692487064393,
+        30.149281586344213,
+        131.1736133957679
+      ],
+      "b_point_mm": [
+        68.6173141002655,
+        25.22999979555607,
+        130.48958778381348
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_1",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 3.811253927291582,
+      "surface_gap_mm": 2.6112539285023013,
+      "a_point_mm": [
+        70.97781814051763,
+        16.428911827241237,
+        135.4876503409666
+      ],
+      "b_point_mm": [
+        70.84040890245487,
+        20.167928526906824,
+        134.76202694056366
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_1",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 3.5021681729014835,
+      "surface_gap_mm": 2.302168174112203,
+      "a_point_mm": [
+        71.15128366777498,
+        30.289431806740733,
+        130.1116461160219
+      ],
+      "b_point_mm": [
+        68.7340572476387,
+        27.76999957859516,
+        129.83840703964233
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_1",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 19.931634377239053,
+      "surface_gap_mm": 18.731634378449773,
+      "a_point_mm": [
+        70.99626213312149,
+        30.309999361634254,
+        120.94797939062119
+      ],
+      "b_point_mm": [
+        80.5610939860344,
+        45.49999535083771,
+        112.28495091199875
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_1",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 22.84141545595347,
+      "surface_gap_mm": 21.64141545716419,
+      "a_point_mm": [
+        70.99626213312149,
+        30.309999361634254,
+        120.94797939062119
+      ],
+      "b_point_mm": [
+        85.64037084579468,
+        45.49999535083771,
+        112.19901591539383
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_2",
+      "b": "Tail_LED_jumper_B",
+      "same_lead": false,
+      "centerline_distance_mm": 6.601666495874068,
+      "surface_gap_mm": 5.401666497084787,
+      "a_point_mm": [
+        68.35949979643473,
+        16.13243212878535,
+        133.0945679891867
+      ],
+      "b_point_mm": [
+        67.70693480195702,
+        22.690000012516975,
+        132.7015503038594
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_2",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 4.655943938352467,
+      "surface_gap_mm": 3.455943939563186,
+      "a_point_mm": [
+        68.68534144168066,
+        29.51864011215811,
+        134.51049218562295
+      ],
+      "b_point_mm": [
+        67.24532045009315,
+        25.22999979555607,
+        133.40971167358435
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_2",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 3.8273615551827525,
+      "surface_gap_mm": 2.627361556393472,
+      "a_point_mm": [
+        68.51626850305955,
+        16.69229529823279,
+        136.78502678235486
+      ],
+      "b_point_mm": [
+        68.58277909495517,
+        20.432297863762024,
+        135.9746851105328
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_2",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 2.2951390478379685,
+      "surface_gap_mm": 1.0951390490486879,
+      "a_point_mm": [
+        68.65436985842031,
+        29.9128341167406,
+        132.6800120276348
+      ],
+      "b_point_mm": [
+        67.92479008436203,
+        27.76999957859516,
+        132.30101764202118
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_2",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 21.284931877141585,
+      "surface_gap_mm": 20.084931878352304,
+      "a_point_mm": [
+        68.45662742853165,
+        30.309999361634254,
+        120.99093943834305
+      ],
+      "b_point_mm": [
+        80.5610939860344,
+        45.49999535083771,
+        112.28495091199875
+      ]
+    },
+    {
+      "a": "PWM1_steering_lead_2",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 24.215716954118033,
+      "surface_gap_mm": 23.015716955328752,
+      "a_point_mm": [
+        68.45662742853165,
+        30.309999361634254,
+        120.99093943834305
+      ],
+      "b_point_mm": [
+        68.72056424617767,
+        51.8285371363163,
+        109.88761484622955
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_B",
+      "b": "Tail_LED_jumper_G",
+      "same_lead": false,
+      "centerline_distance_mm": 2.050309757929251,
+      "surface_gap_mm": 0.9503097638897153,
+      "a_point_mm": [
+        57.27194994688034,
+        20.532896742224693,
+        134.72497463226318
+      ],
+      "b_point_mm": [
+        56.57766084217887,
+        22.149005324209984,
+        133.67144447427708
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_B",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 2.480491314266503,
+      "surface_gap_mm": 1.3804913202269673,
+      "a_point_mm": [
+        14.371843077242374,
+        -1.4065823052078485,
+        124.14377182722092
+      ],
+      "b_point_mm": [
+        14.376605924454429,
+        -3.886981031091429,
+        124.1646676658762
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_B",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 4.1286523851621535,
+      "surface_gap_mm": 3.028652391122618,
+      "a_point_mm": [
+        58.03645774722099,
+        21.44952304661274,
+        135.63112914562225
+      ],
+      "b_point_mm": [
+        56.540022846852,
+        24.71629758293529,
+        133.59774840525478
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_B",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 29.43396903891671,
+      "surface_gap_mm": 28.333969044877175,
+      "a_point_mm": [
+        68.54965537786484,
+        22.690000012516975,
+        126.49016082286835
+      ],
+      "b_point_mm": [
+        80.5610939860344,
+        45.49999535083771,
+        112.28495091199875
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_B",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 31.884561551107844,
+      "surface_gap_mm": 30.784561557068308,
+      "a_point_mm": [
+        68.54965537786484,
+        22.690000012516975,
+        126.49016082286835
+      ],
+      "b_point_mm": [
+        85.64037084579468,
+        45.49999535083771,
+        112.19901591539383
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_G",
+      "b": "Tail_LED_jumper_GND",
+      "same_lead": false,
+      "centerline_distance_mm": 4.965278898697609,
+      "surface_gap_mm": 3.8652789046580738,
+      "a_point_mm": [
+        14.383883215487003,
+        1.078262459486723,
+        124.1370141506195
+      ],
+      "b_point_mm": [
+        14.390161606672647,
+        -3.8868134642896313,
+        124.18146856313666
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_G",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 2.0729621870240247,
+      "surface_gap_mm": 0.9729621929844892,
+      "a_point_mm": [
+        57.27899819612503,
+        23.13329465687275,
+        134.7191482782364
+      ],
+      "b_point_mm": [
+        56.5896294433395,
+        24.785114362178028,
+        133.67347403991954
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_G",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 27.51245837544932,
+      "surface_gap_mm": 26.412458381409785,
+      "a_point_mm": [
+        68.54965537786484,
+        25.22999979555607,
+        126.49016082286835
+      ],
+      "b_point_mm": [
+        80.5610939860344,
+        45.49999535083771,
+        112.28495091199875
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_G",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 30.11979577924307,
+      "surface_gap_mm": 29.019795785203534,
+      "a_point_mm": [
+        68.54965537786484,
+        25.22999979555607,
+        126.49016082286835
+      ],
+      "b_point_mm": [
+        85.64037084579468,
+        45.49999535083771,
+        112.19901591539383
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_GND",
+      "b": "Tail_LED_jumper_R",
+      "same_lead": false,
+      "centerline_distance_mm": 7.424245477073807,
+      "surface_gap_mm": 6.324245483034272,
+      "a_point_mm": [
+        55.165689910388615,
+        11.76509751716882,
+        128.3772102384856
+      ],
+      "b_point_mm": [
+        51.595598459243774,
+        17.789408564567566,
+        125.91113150119781
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_GND",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 29.83338806209679,
+      "surface_gap_mm": 28.733388068057256,
+      "a_point_mm": [
+        73.62893223762512,
+        20.150000229477882,
+        126.40422582626343
+      ],
+      "b_point_mm": [
+        80.5610939860344,
+        45.49999535083771,
+        112.28495091199875
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_GND",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 31.44336016876474,
+      "surface_gap_mm": 30.343360174725206,
+      "a_point_mm": [
+        73.62893223762512,
+        20.150000229477882,
+        126.40422582626343
+      ],
+      "b_point_mm": [
+        85.64037084579468,
+        45.49999535083771,
+        112.19901591539383
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_R",
+      "b": "VIN_pigtail_black",
+      "same_lead": false,
+      "centerline_distance_mm": 25.698548521919143,
+      "surface_gap_mm": 24.598548527879608,
+      "a_point_mm": [
+        68.54965537786484,
+        27.76999957859516,
+        126.49016082286835
+      ],
+      "b_point_mm": [
+        80.5610939860344,
+        45.49999535083771,
+        112.28495091199875
+      ]
+    },
+    {
+      "a": "Tail_LED_jumper_R",
+      "b": "VIN_pigtail_red",
+      "same_lead": false,
+      "centerline_distance_mm": 28.472480187997494,
+      "surface_gap_mm": 27.37248019395796,
+      "a_point_mm": [
+        68.54965537786484,
+        27.76999957859516,
+        126.49016082286835
+      ],
+      "b_point_mm": [
+        85.64037084579468,
+        45.49999535083771,
+        112.19901591539383
+      ]
+    },
+    {
+      "a": "VIN_pigtail_black",
+      "b": "VIN_pigtail_red",
+      "same_lead": true,
+      "centerline_distance_mm": 0.2547795342054046,
+      "surface_gap_mm": -0.8452204598341309,
+      "a_point_mm": [
+        70.9025727143117,
+        52.72206646679162,
+        110.54013154506751
+      ],
+      "b_point_mm": [
+        70.91041485462594,
+        52.547731665827285,
+        110.72576152394468
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+00:00.253  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/model/out/piracer_merged.blend"
+[bw] car_look_v1 H1 variant astra: loaded /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/model/out/piracer_merged.blend
+[bw] body frame: deck pose {'deck_pitch_deg': -0.9692, 'deck_roll_deg': 0.0, 'rear_pin_x': 11.0932, 'deck_offset_x': 0.3881, 'deck_bottom_z': 69.7834} origin (vehicle mm): [74.52, 0.0, 77.78] check plate top in B: {'plate_top_mean_B': [0.147, 8.634, 0.0], 'plate_bb_B': [[-55.0, -53.75, -4.0], [55.0, 53.75, 0.0]]}
+[bw] model: 407 objects; classes: fragile=174, cable=22, tub=12, tyre=36, hard=163
+[bw] strict motion: {'strict_lock_deg': 35.0, 'strict_bump': 15.0, 'strict_droop': 10.0, 'tyre_widen_mm': 3.2, 'shock_tower_top_mid': -7.7249244707696505, 'MID_BOTTOM_Z': 8.27507552923035, 'env_bb': [[-100.83, -99.38, -87.23], [115.41, 99.38, -5.29]]}
+[bw] design (styled inner numbers): {"W": 56.75, "W_out": 58.35, "X_rear_in": -30.0, "X_rear_out": -32.4, "Z_roof_in": 69.01, "Z_roof_out": 71.41, "Wn": 30.8, "Wn_out": 33.2, "X_front_out": 166.42, "X_front_in": 163.22, "front_wall_ahead_of_lens_actual": 11.0, "profile": "carlook", "Z_nose_in": 88.31, "Z_nose_out": 90.71, "X_ramp0": 100.0, "X_ramp1": 135.0, "Z_foot": 0.3, "arch_z": -0.55, "arch_x": [51.68586674744344, 113.46113225994472], "need_arch": false, "mouth_d": 11.0}
+[bw]   step outer: vol 4771.94 cm3 bbox x[-114.0,166.4] y[-84.0,84.0] z[-28.0,90.0] verts 2460 mods 0
+[bw]   step void: vol 4638.80 cm3 bbox x[-111.6,163.2] y[-200.8,200.8] z[-489.4,639.6] verts 2380 mods 0
+[bw]   step after hood: vol 4612.53 cm3 bbox x[-114.0,191.4] y[-84.0,84.0] z[-28.0,90.0] verts 4393 mods 0
+[bw]   step after arches: vol 4361.00 cm3 bbox x[-114.0,191.4] y[-84.0,84.0] z[-28.0,90.0] verts 4577 mods 0
+[bw]   step after lips: vol 4361.01 cm3 bbox x[-114.0,191.4] y[-86.5,84.0] z[-28.0,90.0] verts 4602 mods 0
+[bw]   step after windows: vol 4307.20 cm3 bbox x[-114.0,191.4] y[-86.5,84.0] z[-28.0,90.0] verts 8343 mods 0
+[bw]   step after features: vol 4292.31 cm3 bbox x[-126.0,191.4] y[-86.5,84.0] z[-28.0,90.0] verts 8419 mods 0
+[bw]   step after mouth: vol 4284.47 cm3 bbox x[-126.0,191.4] y[-86.5,84.0] z[-28.0,90.0] verts 8467 mods 0
+[bw]   step cabin: vol 2220.01 cm3 bbox x[-40.0,100.0] y[-84.0,84.0] z[-28.0,86.0] verts 4888 mods 0
+[bw]   step tail: vol 1145.43 cm3 bbox x[-126.0,-30.0] y[-86.5,84.0] z[-28.0,86.0] verts 3198 mods 0
+[bw]   step nose: vol 721.79 cm3 bbox x[90.0,153.2] y[-84.0,84.0] z[-28.0,90.0] verts 1913 mods 0
+[bw]   step face: vol 95.38 cm3 bbox x[143.2,191.4] y[-78.0,78.0] z[-28.0,90.0] verts 1622 mods 0
+[bw] part TAIL: manifold=False bad_edges=364 vol=1145.41 cm3
+[bw] part CABIN: manifold=False bad_edges=1042 vol=222.97 cm3
+[bw] part NOSE: manifold=False bad_edges=84 vol=721.79 cm3
+[bw] part FACE: manifold=False bad_edges=10 vol=95.27 cm3
+[bw] part BUMPER_LOWER_0083: manifold=True bad_edges=0 vol=18.92 cm3
+[bw] part BUMPER_UPPER_0084: manifold=True bad_edges=0 vol=5.32 cm3
+[bw] part KEEPER_L: manifold=True bad_edges=0 vol=4.93 cm3
+[bw] part KEEPER_R: manifold=True bad_edges=0 vol=1.68 cm3
+[bw] stl TAIL: [170.5, 114.0, 96.0] mm, 1145.41 cm3, 1454.7 g, manifold=False, 6376 triangles, 318884 bytes
+[bw] stl CABIN: [140.0, 168.0, 114.0] mm, 222.97 cm3, 283.2 g, manifold=False, 9729 triangles, 486534 bytes
+[bw] stl NOSE: [168.0, 118.0, 63.2] mm, 721.79 cm3, 916.7 g, manifold=False, 3806 triangles, 190384 bytes
+[bw] stl FACE: [156.0, 118.0, 48.2] mm, 95.27 cm3, 121.0 g, manifold=False, 3650 triangles, 182584 bytes
+Traceback (most recent call last):
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/car_look_v1/build_carlook.py", line 633, in <module>
+    main()
+    ~~~~^^
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/car_look_v1/build_carlook.py", line 592, in main
+    stl_info = BB.export_stls(parts, outdir, m)
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/car_look_v1/build_bodywork.py", line 728, in export_stls
+    R, mat, note = PRINT_ORIENT[nm]
+                   ~~~~~~~~~~~~^^^^
+KeyError: 'BUMPER_LOWER_0083'
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+
+Blender quit
+H1 exit 0

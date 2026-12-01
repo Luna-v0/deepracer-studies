@@ -1,0 +1,20 @@
+00:00.624  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/model/out/piracer_merged.blend"
+[bw] body frame: deck pose {'deck_pitch_deg': -0.9692, 'deck_roll_deg': 0.0, 'rear_pin_x': 11.0932, 'deck_offset_x': 0.3881, 'deck_bottom_z': 69.7834} origin (vehicle mm): [74.52, 0.0, 77.78] check plate top in B: {'plate_top_mean_B': [0.147, 8.634, 0.0], 'plate_bb_B': [[-55.0, -53.75, -4.0], [55.0, 53.75, 0.0]]}
+[bw] model: 407 objects; classes: fragile=174, cable=22, tub=12, tyre=36, hard=163
+[bw] strict motion: {'strict_lock_deg': 35.0, 'strict_bump': 15.0, 'strict_droop': 10.0, 'tyre_widen_mm': 3.2, 'shock_tower_top_mid': -7.7249244707696505, 'MID_BOTTOM_Z': 8.27507552923035, 'env_bb': [[-100.83, -99.38, -87.23], [115.41, 99.38, -5.29]]}
+[bw] camera relocated by (B mm) [-40.01, 0.0, -52.49]
+[bw] shell F_body: solid 3985 cm3 -> shell 244 cm3
+[bw] notes: {"mode": "F", "ZR": 74.0, "ZN": 31.5, "ZC": 33.0, "ZBELT": 36.0, "XH": 48.42, "XC": 62.08, "XT": -116.83, "XN": 123.41, "XE": 126.41, "XRR": -108.13, "W0": 80.0, "zb": -43.78, "roof_ground_mm": 151.78, "hood_nose_ground_mm": 109.28, "cowl_ground_mm": 110.78, "belt_ground_mm": 113.78, "hood_length_mm": 61.33, "length_mm": 243.24, "windshield_deg": 71.57, "tailgate_glass_deg": 78.69, "lens_ground_mm": 83.0, "front_overhang_from_env_mm": 11.0, "rear_overhang_from_env_mm": 16.0, "brow_z_B": 15.91, "brow_overhang_mm": 5.91, "clean_nonmanifold_edges": {"REAR": 0, "CABIN": 0, "NOSE": 0, "BUMPER_F": 0, "BUMPER_R": 0, "KEEPER_L": 0, "KEEPER_R": 0, "RAIL_L": 0, "RAIL_R": 0, "CAM_BRACKET": 0}, "split_x": [-20.0, 62.083350158352516]}
+00:20.726  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/compact_suv_v1/F/renders/fable_F_front34.png'
+[chk] rendered fable_F_front34.png in 7 s
+00:24.895  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/compact_suv_v1/F/renders/fable_F_side.png'
+[chk] rendered fable_F_side.png in 4 s
+00:31.020  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/compact_suv_v1/F/renders/fable_F_rear34.png'
+[chk] rendered fable_F_rear34.png in 6 s
+00:34.677  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/compact_suv_v1/F/renders/fable_F_front.png'
+[chk] rendered fable_F_front.png in 4 s
+[bw] done in 34 s -> /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/compact_suv_v1/F
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+
+Blender quit
+exit 0

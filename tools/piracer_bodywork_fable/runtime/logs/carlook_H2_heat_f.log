@@ -1,0 +1,14 @@
+{
+ "inside_air_rise_still_K": 4.7,
+ "vent_flow_still_lps": 0.19,
+ "inside_air_rise_moving_K": 2.7,
+ "vent_flow_moving_lps": 1.06,
+ "inside_air_rise_sealed_K": 5.6,
+ "soc_open_air_C": 61.0,
+ "soc_in_shell_still_C": 71.1,
+ "soc_in_shell_moving_C": 63.7,
+ "soc_penalty_still_K": 10.1,
+ "soc_penalty_moving_K": 2.7,
+ "throttle_C": 80.0
+}
+vents {'intake_face_cm2': 19.5, 'exhaust_face_cm2': 129.3, 'intake_throat_cm2': 18.0, 'exhaust_throat_cm2': 101.0, 'A_eff_cm2': 10.5, 'stack_height_mm': 104.0}

@@ -1,0 +1,9852 @@
+[
+ {
+  "name": "anchor_battery_balance",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "LiPo_blue_wrapped_pack",
+  "loc_mm": [
+   33.0,
+   32.0,
+   33.256
+  ]
+ },
+ {
+  "name": "anchor_battery_main_neg",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "LiPo_blue_wrapped_pack",
+  "loc_mm": [
+   33.0,
+   25.0,
+   38.256
+  ]
+ },
+ {
+  "name": "anchor_battery_main_pos",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "LiPo_blue_wrapped_pack",
+  "loc_mm": [
+   33.0,
+   19.0,
+   38.256
+  ]
+ },
+ {
+  "name": "anchor_bullet_neg_esc_side",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Motor_bullet_heatshrink_neg",
+  "loc_mm": [
+   108.0,
+   -7.0,
+   39.812
+  ]
+ },
+ {
+  "name": "anchor_bullet_neg_motor_side",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Motor_bullet_heatshrink_neg",
+  "loc_mm": [
+   92.0,
+   -7.0,
+   39.812
+  ]
+ },
+ {
+  "name": "anchor_bullet_pos_esc_side",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Motor_bullet_heatshrink_pos",
+  "loc_mm": [
+   108.0,
+   -1.0,
+   39.812
+  ]
+ },
+ {
+  "name": "anchor_bullet_pos_motor_side",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Motor_bullet_heatshrink_pos",
+  "loc_mm": [
+   92.0,
+   -1.0,
+   39.812
+  ]
+ },
+ {
+  "name": "anchor_con2_bat_neg",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Battery_main_2pin_connector_pair",
+  "loc_mm": [
+   40.0,
+   24.0,
+   48.756
+  ]
+ },
+ {
+  "name": "anchor_con2_bat_pos",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Battery_main_2pin_connector_pair",
+  "loc_mm": [
+   40.0,
+   20.0,
+   48.756
+  ]
+ },
+ {
+  "name": "anchor_con2_esc_neg",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Battery_main_2pin_connector_pair",
+  "loc_mm": [
+   52.0,
+   24.0,
+   48.756
+  ]
+ },
+ {
+  "name": "anchor_con2_esc_pos",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Battery_main_2pin_connector_pair",
+  "loc_mm": [
+   52.0,
+   20.0,
+   48.756
+  ]
+ },
+ {
+  "name": "anchor_CSI_camera",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Camera_FFC_connector",
+  "loc_mm": [
+   214.877,
+   -4.047,
+   125.296
+  ]
+ },
+ {
+  "name": "anchor_CSI_pi",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Pi_CSI_connector",
+  "loc_mm": [
+   81.971,
+   -0.105,
+   89.8
+  ]
+ },
+ {
+  "name": "anchor_esc_motor_neg",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "ESC_case",
+  "loc_mm": [
+   121.0,
+   5.5,
+   35.756
+  ]
+ },
+ {
+  "name": "anchor_esc_motor_pos",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "ESC_case",
+  "loc_mm": [
+   114.0,
+   5.5,
+   35.756
+  ]
+ },
+ {
+  "name": "anchor_esc_power_neg",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "ESC_case",
+  "loc_mm": [
+   101.0,
+   22.0,
+   41.256
+  ]
+ },
+ {
+  "name": "anchor_esc_power_pos",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "ESC_case",
+  "loc_mm": [
+   101.0,
+   18.0,
+   41.256
+  ]
+ },
+ {
+  "name": "anchor_esc_signal",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "ESC_case",
+  "loc_mm": [
+   105.0,
+   34.5,
+   36.756
+  ]
+ },
+ {
+  "name": "anchor_JST_bat_black",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Balance_JST_XH_3pin_pair",
+  "loc_mm": [
+   57.015,
+   33.544,
+   84.955
+  ]
+ },
+ {
+  "name": "anchor_JST_bat_red",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Balance_JST_XH_3pin_pair",
+  "loc_mm": [
+   57.01,
+   28.556,
+   84.607
+  ]
+ },
+ {
+  "name": "anchor_JST_bat_white",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Balance_JST_XH_3pin_pair",
+  "loc_mm": [
+   57.013,
+   31.05,
+   84.781
+  ]
+ },
+ {
+  "name": "anchor_JST_hat_black",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Balance_JST_XH_3pin_pair",
+  "loc_mm": [
+   68.514,
+   33.544,
+   84.761
+  ]
+ },
+ {
+  "name": "anchor_JST_hat_red",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Balance_JST_XH_3pin_pair",
+  "loc_mm": [
+   68.508,
+   28.556,
+   84.412
+  ]
+ },
+ {
+  "name": "anchor_Jumper_housing_ch2_R",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+  "loc_mm": [
+   68.58,
+   23.754,
+   128.289
+  ]
+ },
+ {
+  "name": "anchor_Jumper_housing_ch3_G",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+  "loc_mm": [
+   68.577,
+   21.22,
+   128.112
+  ]
+ },
+ {
+  "name": "anchor_Jumper_housing_ch4_B",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+  "loc_mm": [
+   68.574,
+   18.687,
+   127.935
+  ]
+ },
+ {
+  "name": "anchor_Jumper_housing_ch5_GND",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+  "loc_mm": [
+   73.65,
+   16.153,
+   127.672
+  ]
+ },
+ {
+  "name": "anchor_LED_B",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Tail_LED_KY016_module_ESTIMATE",
+  "loc_mm": [
+   12.658,
+   -4.448,
+   116.234
+  ]
+ },
+ {
+  "name": "anchor_LED_G",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Tail_LED_KY016_module_ESTIMATE",
+  "loc_mm": [
+   12.661,
+   -1.914,
+   116.412
+  ]
+ },
+ {
+  "name": "anchor_LED_GND",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Tail_LED_KY016_module_ESTIMATE",
+  "loc_mm": [
+   12.655,
+   -6.982,
+   116.057
+  ]
+ },
+ {
+  "name": "anchor_LED_R",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Tail_LED_KY016_module_ESTIMATE",
+  "loc_mm": [
+   12.664,
+   0.62,
+   116.589
+  ]
+ },
+ {
+  "name": "anchor_motor_neg",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Motor_540_size_can",
+  "loc_mm": [
+   82.7,
+   -28.762,
+   28.755
+  ]
+ },
+ {
+  "name": "anchor_motor_pos",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Motor_540_size_can",
+  "loc_mm": [
+   82.7,
+   -36.501,
+   36.494
+  ]
+ },
+ {
+  "name": "anchor_Plug_JR_ch0_ESC",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+  "loc_mm": [
+   71.033,
+   29.205,
+   123.115
+  ]
+ },
+ {
+  "name": "anchor_Plug_JR_ch0_ESC_GND",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+  "loc_mm": [
+   73.573,
+   29.205,
+   123.072
+  ]
+ },
+ {
+  "name": "anchor_Plug_JR_ch0_ESC_PWM",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+  "loc_mm": [
+   68.493,
+   29.205,
+   123.158
+  ]
+ },
+ {
+  "name": "anchor_Plug_JR_ch0_ESC_V+",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+  "loc_mm": [
+   71.033,
+   29.205,
+   123.115
+  ]
+ },
+ {
+  "name": "anchor_Plug_JR_ch1_servo",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+  "loc_mm": [
+   71.03,
+   26.672,
+   122.938
+  ]
+ },
+ {
+  "name": "anchor_Plug_JR_ch1_servo_GND",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+  "loc_mm": [
+   73.57,
+   26.672,
+   122.895
+  ]
+ },
+ {
+  "name": "anchor_Plug_JR_ch1_servo_PWM",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+  "loc_mm": [
+   68.49,
+   26.672,
+   122.981
+  ]
+ },
+ {
+  "name": "anchor_Plug_JR_ch1_servo_V+",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+  "loc_mm": [
+   71.03,
+   26.672,
+   122.938
+  ]
+ },
+ {
+  "name": "anchor_servo_lead",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "Steering_servo",
+  "loc_mm": [
+   100.5,
+   -23.0,
+   29.256
+  ]
+ },
+ {
+  "name": "anchor_VIN_minus",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "HAT_VIN_screw_terminal",
+  "loc_mm": [
+   80.613,
+   42.418,
+   115.355
+  ]
+ },
+ {
+  "name": "anchor_VIN_plus",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "HAT_VIN_screw_terminal",
+  "loc_mm": [
+   85.692,
+   42.418,
+   115.269
+  ]
+ },
+ {
+  "name": "Arm_front_L_0",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   141.23,
+   10.522,
+   14.856
+  ],
+  "bbox_max_mm": [
+   158.322,
+   67.728,
+   21.053
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Arm_front_L_1",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   154.23,
+   10.522,
+   14.856
+  ],
+  "bbox_max_mm": [
+   171.322,
+   67.728,
+   21.053
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Arm_front_R_0",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   141.23,
+   -67.728,
+   14.856
+  ],
+  "bbox_max_mm": [
+   158.322,
+   -10.522,
+   21.053
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Arm_front_R_1",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   154.23,
+   -67.728,
+   14.856
+  ],
+  "bbox_max_mm": [
+   171.322,
+   -10.522,
+   21.053
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Arm_rear_L_0",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -15.046,
+   10.521,
+   14.856
+  ],
+  "bbox_max_mm": [
+   2.046,
+   67.508,
+   21.053
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Arm_rear_L_1",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -2.046,
+   10.521,
+   14.856
+  ],
+  "bbox_max_mm": [
+   15.046,
+   67.508,
+   21.053
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Arm_rear_R_0",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -15.046,
+   -67.508,
+   14.856
+  ],
+  "bbox_max_mm": [
+   2.046,
+   -10.521,
+   21.053
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Arm_rear_R_1",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -2.046,
+   -67.508,
+   14.856
+  ],
+  "bbox_max_mm": [
+   15.046,
+   -10.521,
+   21.053
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Arm_web_front_L",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   146.276,
+   12.0,
+   15.955
+  ],
+  "bbox_max_mm": [
+   166.276,
+   63.25,
+   18.955
+  ],
+  "verts": 16,
+  "faces": 16
+ },
+ {
+  "name": "Arm_web_front_R",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   146.276,
+   -63.25,
+   15.955
+  ],
+  "bbox_max_mm": [
+   166.276,
+   -12.0,
+   18.955
+  ],
+  "verts": 16,
+  "faces": 16
+ },
+ {
+  "name": "Arm_web_rear_L",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -10.0,
+   12.0,
+   15.955
+  ],
+  "bbox_max_mm": [
+   10.0,
+   63.028,
+   18.955
+  ],
+  "verts": 16,
+  "faces": 16
+ },
+ {
+  "name": "Arm_web_rear_R",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -10.0,
+   -63.028,
+   15.955
+  ],
+  "bbox_max_mm": [
+   10.0,
+   -12.0,
+   18.955
+  ],
+  "verts": 16,
+  "faces": 16
+ },
+ {
+  "name": "Axle_FL_hex_nut",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   154.024,
+   78.275,
+   26.355
+  ],
+  "bbox_max_mm": [
+   158.528,
+   80.275,
+   31.555
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "Axle_FR_hex_nut",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   154.024,
+   -80.275,
+   26.355
+  ],
+  "bbox_max_mm": [
+   158.528,
+   -78.275,
+   31.555
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "Axle_RL_hex_nut",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -2.252,
+   78.053,
+   26.355
+  ],
+  "bbox_max_mm": [
+   2.252,
+   80.053,
+   31.555
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "Axle_RR_hex_nut",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -2.252,
+   -80.053,
+   26.355
+  ],
+  "bbox_max_mm": [
+   2.252,
+   -78.053,
+   31.555
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "Balance_black",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   24.483,
+   32.888,
+   32.752
+  ],
+  "bbox_max_mm": [
+   57.034,
+   39.396,
+   85.653
+  ],
+  "verts": 610,
+  "faces": 600
+ },
+ {
+  "name": "Balance_JST_XH_3pin_pair",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   56.958,
+   26.9,
+   80.863
+  ],
+  "bbox_max_mm": [
+   68.566,
+   35.2,
+   88.504
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Balance_red",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   24.483,
+   27.867,
+   32.752
+  ],
+  "bbox_max_mm": [
+   57.028,
+   34.996,
+   85.284
+  ],
+  "verts": 610,
+  "faces": 600
+ },
+ {
+  "name": "Balance_white_UNCONNECTED",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   24.483,
+   30.377,
+   32.752
+  ],
+  "bbox_max_mm": [
+   57.031,
+   37.196,
+   85.469
+  ],
+  "verts": 610,
+  "faces": 600
+ },
+ {
+  "name": "base_link",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": null,
+  "loc_mm": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "name": "Battery_centre_strap",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   62.0,
+   7.0,
+   47.256
+  ],
+  "bbox_max_mm": [
+   70.0,
+   37.0,
+   49.256
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Battery_main_2pin_connector_pair",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   40.0,
+   18.0,
+   45.256
+  ],
+  "bbox_max_mm": [
+   52.0,
+   26.0,
+   52.256
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Battery_main_neg",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   23.358,
+   22.958,
+   37.308
+  ],
+  "bbox_max_mm": [
+   40.642,
+   26.065,
+   52.946
+  ],
+  "verts": 850,
+  "faces": 840
+ },
+ {
+  "name": "Battery_main_pos",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   23.358,
+   17.935,
+   37.308
+  ],
+  "bbox_max_mm": [
+   40.642,
+   21.042,
+   52.946
+  ],
+  "verts": 850,
+  "faces": 840
+ },
+ {
+  "name": "Battery_retainer_rail_16",
+  "type": "CURVE",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   34.863,
+   14.5,
+   44.836
+  ],
+  "bbox_max_mm": [
+   97.137,
+   17.5,
+   50.682
+  ],
+  "verts": 30,
+  "faces": 20
+ },
+ {
+  "name": "Battery_retainer_rail_28",
+  "type": "CURVE",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   34.863,
+   26.5,
+   44.836
+  ],
+  "bbox_max_mm": [
+   97.137,
+   29.5,
+   50.682
+  ],
+  "verts": 30,
+  "faces": 20
+ },
+ {
+  "name": "Body_pin_front_base",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   129.593,
+   -7.3,
+   40.955
+  ],
+  "bbox_max_mm": [
+   144.193,
+   7.3,
+   53.825
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Body_pin_front_shaft",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   134.893,
+   -2.0,
+   53.825
+  ],
+  "bbox_max_mm": [
+   138.893,
+   2.0,
+   68.825
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Body_pin_rear_base",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   3.793,
+   -7.3,
+   40.955
+  ],
+  "bbox_max_mm": [
+   18.393,
+   7.3,
+   53.825
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Body_pin_rear_shaft",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   9.093,
+   -2.0,
+   53.825
+  ],
+  "bbox_max_mm": [
+   13.093,
+   2.0,
+   66.825
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Camera_FFC_connector",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   213.48,
+   -13.271,
+   124.326
+  ],
+  "bbox_max_mm": [
+   217.238,
+   4.941,
+   129.624
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Camera_lens_barrel",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   222.876,
+   -8.891,
+   128.671
+  ],
+  "bbox_max_mm": [
+   230.95,
+   -0.384,
+   138.395
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Camera_lens_glass",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   228.796,
+   -7.885,
+   129.481
+  ],
+  "bbox_max_mm": [
+   230.896,
+   -1.28,
+   135.91
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "camera_link",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "base_link",
+  "loc_mm": [
+   228.836,
+   -4.601,
+   132.984
+  ]
+ },
+ {
+  "name": "Camera_Module_2_nominal_PCB",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   216.209,
+   -18.022,
+   122.992
+  ],
+  "bbox_max_mm": [
+   224.158,
+   8.494,
+   147.917
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Camera_mount_M2_-10.5_-8.5",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   215.498,
+   -16.201,
+   124.579
+  ],
+  "bbox_max_mm": [
+   220.167,
+   -13.13,
+   128.561
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Camera_mount_M2_-10.5_4.5",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   219.074,
+   -17.077,
+   137.046
+  ],
+  "bbox_max_mm": [
+   223.743,
+   -14.006,
+   141.029
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Camera_mount_M2_10.5_-8.5",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   215.523,
+   4.747,
+   126.043
+  ],
+  "bbox_max_mm": [
+   220.192,
+   7.819,
+   130.026
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Camera_mount_M2_10.5_4.5",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   219.099,
+   3.871,
+   138.511
+  ],
+  "bbox_max_mm": [
+   223.768,
+   6.943,
+   142.494
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "camera_optical_frame",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "camera_link",
+  "loc_mm": [
+   228.836,
+   -4.601,
+   132.984
+  ]
+ },
+ {
+  "name": "Chassis_central_upper_rail",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   15.5,
+   -2.5,
+   30.812
+  ],
+  "bbox_max_mm": [
+   140.776,
+   2.5,
+   35.812
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Chassis_tub_floor",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   22.0,
+   -40.174,
+   22.256
+  ],
+  "bbox_max_mm": [
+   141.0,
+   40.174,
+   25.256
+  ],
+  "verts": 98,
+  "faces": 89
+ },
+ {
+  "name": "COLLISION_adapter",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -22.04,
+   -30.206,
+   65.993
+  ],
+  "bbox_max_mm": [
+   174.87,
+   29.927,
+   77.496
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_arm_front_L",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   143.276,
+   11.0,
+   14.954
+  ],
+  "bbox_max_mm": [
+   169.276,
+   67.25,
+   22.955
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_arm_front_R",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   143.276,
+   -67.25,
+   14.954
+  ],
+  "bbox_max_mm": [
+   169.276,
+   -11.0,
+   22.955
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_arm_rear_L",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -13.0,
+   11.0,
+   14.954
+  ],
+  "bbox_max_mm": [
+   13.0,
+   67.028,
+   22.955
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_arm_rear_R",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -13.0,
+   -67.028,
+   14.954
+  ],
+  "bbox_max_mm": [
+   13.0,
+   -11.0,
+   22.955
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_back_0",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   24.519,
+   -27.663,
+   78.152
+  ],
+  "bbox_max_mm": [
+   36.577,
+   26.337,
+   81.854
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_back_1",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   10.809,
+   -28.151,
+   78.165
+  ],
+  "bbox_max_mm": [
+   27.527,
+   25.849,
+   96.195
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_back_2",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   4.278,
+   -28.726,
+   92.281
+  ],
+  "bbox_max_mm": [
+   14.339,
+   25.274,
+   98.874
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_back_3",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -7.698,
+   -28.814,
+   95.117
+  ],
+  "bbox_max_mm": [
+   6.859,
+   25.186,
+   98.862
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_battery",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   34.0,
+   6.5,
+   25.256
+  ],
+  "bbox_max_mm": [
+   98.0,
+   37.5,
+   48.256
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_body_pin_front_base",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   129.593,
+   -7.3,
+   40.955
+  ],
+  "bbox_max_mm": [
+   144.193,
+   7.3,
+   53.825
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "COLLISION_body_pin_front_shaft",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   134.893,
+   -2.0,
+   53.825
+  ],
+  "bbox_max_mm": [
+   138.893,
+   2.0,
+   68.825
+  ],
+  "verts": 24,
+  "faces": 14
+ },
+ {
+  "name": "COLLISION_body_pin_rear_base",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   3.793,
+   -7.3,
+   40.955
+  ],
+  "bbox_max_mm": [
+   18.393,
+   7.3,
+   53.825
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "COLLISION_body_pin_rear_shaft",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   9.093,
+   -2.0,
+   53.825
+  ],
+  "bbox_max_mm": [
+   13.093,
+   2.0,
+   66.825
+  ],
+  "verts": 24,
+  "faces": 14
+ },
+ {
+  "name": "COLLISION_camera_module",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   213.707,
+   -19.161,
+   119.575
+  ],
+  "bbox_max_mm": [
+   232.428,
+   9.742,
+   149.687
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_central_rail",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   15.5,
+   -2.5,
+   30.812
+  ],
+  "bbox_max_mm": [
+   140.776,
+   2.5,
+   35.812
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_differential_cap_front",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   138.276,
+   -11.0,
+   37.955
+  ],
+  "bbox_max_mm": [
+   174.276,
+   11.0,
+   41.954
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "COLLISION_differential_cap_rear",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -18.0,
+   -11.0,
+   37.955
+  ],
+  "bbox_max_mm": [
+   18.0,
+   11.0,
+   41.954
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "COLLISION_differential_front",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   142.776,
+   -11.0,
+   18.955
+  ],
+  "bbox_max_mm": [
+   169.776,
+   11.0,
+   40.955
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_differential_rear",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -13.5,
+   -11.0,
+   18.955
+  ],
+  "bbox_max_mm": [
+   13.5,
+   11.0,
+   40.955
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_esc",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   97.98,
+   6.5,
+   25.256
+  ],
+  "bbox_max_mm": [
+   128.0,
+   33.5,
+   40.256
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_front_0",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   112.507,
+   -27.663,
+   76.68
+  ],
+  "bbox_max_mm": [
+   123.564,
+   26.337,
+   80.366
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_front_1",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.554,
+   -28.151,
+   76.527
+  ],
+  "bbox_max_mm": [
+   136.75,
+   25.849,
+   94.128
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_front_2",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   133.74,
+   -28.639,
+   89.629
+  ],
+  "bbox_max_mm": [
+   183.792,
+   25.361,
+   93.975
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_front_3",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   180.967,
+   -29.424,
+   89.375
+  ],
+  "bbox_max_mm": [
+   218.933,
+   24.576,
+   115.284
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_front_4",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   215.163,
+   -31.674,
+   111.764
+  ],
+  "bbox_max_mm": [
+   231.319,
+   22.326,
+   156.459
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_front_gear_cover",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   161.276,
+   -10.0,
+   21.954
+  ],
+  "bbox_max_mm": [
+   183.276,
+   10.0,
+   33.955
+  ],
+  "verts": 10,
+  "faces": 7
+ },
+ {
+  "name": "COLLISION_motor_can",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   30.0,
+   -40.0,
+   25.256
+  ],
+  "bbox_max_mm": [
+   83.0,
+   -4.0,
+   61.256
+  ],
+  "verts": 40,
+  "faces": 22
+ },
+ {
+  "name": "COLLISION_motor_heatsink",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -46.0,
+   19.256
+  ],
+  "bbox_max_mm": [
+   61.0,
+   2.0,
+   67.256
+  ],
+  "verts": 40,
+  "faces": 22
+ },
+ {
+  "name": "COLLISION_pi_hat_stack",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.728,
+   -37.217,
+   74.588
+  ],
+  "bbox_max_mm": [
+   124.056,
+   50.617,
+   124.959
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_plate",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   19.393,
+   -54.177,
+   69.094
+  ],
+  "bbox_max_mm": [
+   129.572,
+   53.34,
+   82.442
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_propeller_shaft",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -10.0,
+   -1.6,
+   23.354
+  ],
+  "bbox_max_mm": [
+   166.276,
+   1.6,
+   26.555
+  ],
+  "verts": 24,
+  "faces": 14
+ },
+ {
+  "name": "COLLISION_rear_shell_support_-1",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -25.933,
+   -10.7,
+   57.81
+  ],
+  "bbox_max_mm": [
+   -8.647,
+   -3.3,
+   90.945
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_rear_shell_support_1",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -25.933,
+   3.3,
+   57.81
+  ],
+  "bbox_max_mm": [
+   -8.647,
+   10.7,
+   90.945
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_servo",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   101.5,
+   -30.0,
+   25.256
+  ],
+  "bbox_max_mm": [
+   128.5,
+   -16.0,
+   47.256
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_shock_front_L",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   158.688,
+   9.957,
+   29.619
+  ],
+  "bbox_max_mm": [
+   174.1,
+   45.341,
+   70.648
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_shock_front_R",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   158.688,
+   -45.341,
+   29.619
+  ],
+  "bbox_max_mm": [
+   174.1,
+   -9.957,
+   70.648
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_shock_rear_L",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -19.044,
+   9.782,
+   29.6
+  ],
+  "bbox_max_mm": [
+   -2.193,
+   45.516,
+   70.405
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_shock_rear_R",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -19.044,
+   -45.516,
+   29.6
+  ],
+  "bbox_max_mm": [
+   -2.193,
+   -9.782,
+   70.405
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_tower_front_crossbar",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   164.565,
+   -20.133,
+   57.64
+  ],
+  "bbox_max_mm": [
+   171.565,
+   20.133,
+   64.64
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_tower_front_L_post",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   164.865,
+   13.433,
+   35.954
+  ],
+  "bbox_max_mm": [
+   171.265,
+   19.833,
+   63.14
+  ],
+  "verts": 24,
+  "faces": 14
+ },
+ {
+  "name": "COLLISION_tower_front_R_post",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   164.865,
+   -19.833,
+   35.954
+  ],
+  "bbox_max_mm": [
+   171.265,
+   -13.433,
+   63.14
+  ],
+  "verts": 24,
+  "faces": 14
+ },
+ {
+  "name": "COLLISION_tower_rear_crossbar",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -16.29,
+   -20.133,
+   57.378
+  ],
+  "bbox_max_mm": [
+   -9.29,
+   20.133,
+   64.378
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "COLLISION_tower_rear_L_post",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -15.99,
+   13.433,
+   35.954
+  ],
+  "bbox_max_mm": [
+   -9.59,
+   19.833,
+   62.878
+  ],
+  "verts": 24,
+  "faces": 14
+ },
+ {
+  "name": "COLLISION_tower_rear_R_post",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -15.99,
+   -19.833,
+   35.954
+  ],
+  "bbox_max_mm": [
+   -9.59,
+   -13.433,
+   62.878
+  ],
+  "verts": 24,
+  "faces": 14
+ },
+ {
+  "name": "COLLISION_tub_hull",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   22.0,
+   -40.174,
+   22.256
+  ],
+  "bbox_max_mm": [
+   141.0,
+   40.174,
+   32.312
+  ],
+  "verts": 16,
+  "faces": 10
+ },
+ {
+  "name": "COLLISION_tyre_front_-1",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   127.321,
+   -85.526,
+   0.0
+  ],
+  "bbox_max_mm": [
+   185.23,
+   -64.974,
+   57.909
+  ],
+  "verts": 48,
+  "faces": 26
+ },
+ {
+  "name": "COLLISION_tyre_front_1",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   127.321,
+   64.974,
+   0.0
+  ],
+  "bbox_max_mm": [
+   185.23,
+   85.526,
+   57.909
+  ],
+  "verts": 48,
+  "faces": 26
+ },
+ {
+  "name": "COLLISION_tyre_rear_-1",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -28.955,
+   -85.304,
+   0.0
+  ],
+  "bbox_max_mm": [
+   28.955,
+   -64.752,
+   57.909
+  ],
+  "verts": 48,
+  "faces": 26
+ },
+ {
+  "name": "COLLISION_tyre_rear_1",
+  "type": "MESH",
+  "collections": [
+   "90_COLLISION"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -28.955,
+   64.752,
+   0.0
+  ],
+  "bbox_max_mm": [
+   28.955,
+   85.304,
+   57.909
+  ],
+  "verts": 48,
+  "faces": 26
+ },
+ {
+  "name": "CSI_blue_stiffener_0",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.971,
+   -2.08,
+   89.577
+  ],
+  "bbox_max_mm": [
+   90.051,
+   0.129,
+   94.709
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "CSI_blue_stiffener_1",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   214.349,
+   -12.029,
+   119.744
+  ],
+  "bbox_max_mm": [
+   215.136,
+   4.282,
+   125.868
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "CSI_white_16mm_ribbon",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.891,
+   -12.028,
+   83.811
+  ],
+  "bbox_max_mm": [
+   214.962,
+   63.533,
+   125.858
+  ],
+  "verts": 1268,
+  "faces": 1260
+ },
+ {
+  "name": "Deck_M2p5_screw_0",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.446,
+   -22.27,
+   67.531
+  ],
+  "bbox_max_mm": [
+   120.118,
+   -18.969,
+   79.68
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Deck_M2p5_screw_1",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   122.81,
+   -2.069,
+   68.854
+  ],
+  "bbox_max_mm": [
+   125.481,
+   1.232,
+   81.002
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Deck_M2p5_screw_2",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.494,
+   18.132,
+   70.356
+  ],
+  "bbox_max_mm": [
+   120.166,
+   21.433,
+   82.505
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Deck_M2p5_screw_3",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   28.799,
+   -22.27,
+   69.031
+  ],
+  "bbox_max_mm": [
+   31.471,
+   -18.969,
+   81.18
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Deck_M2p5_screw_4",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   23.484,
+   -2.069,
+   70.534
+  ],
+  "bbox_max_mm": [
+   26.156,
+   1.232,
+   82.682
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Deck_M2p5_screw_5",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   28.847,
+   18.132,
+   71.856
+  ],
+  "bbox_max_mm": [
+   31.519,
+   21.433,
+   84.004
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Deck_screw_cross_0_-1",
+  "type": "CURVE",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.576,
+   -22.376,
+   79.774
+  ],
+  "bbox_max_mm": [
+   120.204,
+   -19.755,
+   80.205
+  ],
+  "verts": 20,
+  "faces": 10
+ },
+ {
+  "name": "Deck_screw_cross_0_1",
+  "type": "CURVE",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.579,
+   -22.376,
+   79.733
+  ],
+  "bbox_max_mm": [
+   120.202,
+   -19.755,
+   80.245
+  ],
+  "verts": 20,
+  "faces": 10
+ },
+ {
+  "name": "Deck_screw_cross_1_-1",
+  "type": "CURVE",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   122.939,
+   -2.175,
+   81.096
+  ],
+  "bbox_max_mm": [
+   125.568,
+   0.445,
+   81.527
+  ],
+  "verts": 20,
+  "faces": 10
+ },
+ {
+  "name": "Deck_screw_cross_1_1",
+  "type": "CURVE",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   122.942,
+   -2.175,
+   81.055
+  ],
+  "bbox_max_mm": [
+   125.565,
+   0.445,
+   81.567
+  ],
+  "verts": 20,
+  "faces": 10
+ },
+ {
+  "name": "Deck_screw_cross_2_-1",
+  "type": "CURVE",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.624,
+   18.025,
+   82.598
+  ],
+  "bbox_max_mm": [
+   120.252,
+   20.646,
+   83.029
+  ],
+  "verts": 20,
+  "faces": 10
+ },
+ {
+  "name": "Deck_screw_cross_2_1",
+  "type": "CURVE",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.627,
+   18.025,
+   82.558
+  ],
+  "bbox_max_mm": [
+   120.25,
+   20.646,
+   83.07
+  ],
+  "verts": 20,
+  "faces": 10
+ },
+ {
+  "name": "Deck_screw_cross_3_-1",
+  "type": "CURVE",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   28.929,
+   -22.376,
+   81.273
+  ],
+  "bbox_max_mm": [
+   31.557,
+   -19.755,
+   81.704
+  ],
+  "verts": 20,
+  "faces": 10
+ },
+ {
+  "name": "Deck_screw_cross_3_1",
+  "type": "CURVE",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   28.931,
+   -22.376,
+   81.233
+  ],
+  "bbox_max_mm": [
+   31.554,
+   -19.755,
+   81.745
+  ],
+  "verts": 20,
+  "faces": 10
+ },
+ {
+  "name": "Deck_screw_cross_4_-1",
+  "type": "CURVE",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   23.613,
+   -2.175,
+   82.776
+  ],
+  "bbox_max_mm": [
+   26.242,
+   0.445,
+   83.207
+  ],
+  "verts": 20,
+  "faces": 10
+ },
+ {
+  "name": "Deck_screw_cross_4_1",
+  "type": "CURVE",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   23.616,
+   -2.175,
+   82.736
+  ],
+  "bbox_max_mm": [
+   26.239,
+   0.445,
+   83.247
+  ],
+  "verts": 20,
+  "faces": 10
+ },
+ {
+  "name": "Deck_screw_cross_5_-1",
+  "type": "CURVE",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   28.977,
+   18.025,
+   84.098
+  ],
+  "bbox_max_mm": [
+   31.605,
+   20.646,
+   84.529
+  ],
+  "verts": 20,
+  "faces": 10
+ },
+ {
+  "name": "Deck_screw_cross_5_1",
+  "type": "CURVE",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   28.979,
+   18.025,
+   84.058
+  ],
+  "bbox_max_mm": [
+   31.602,
+   20.646,
+   84.57
+  ],
+  "verts": 20,
+  "faces": 10
+ },
+ {
+  "name": "Deck_screw_head_0",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   116.468,
+   -23.452,
+   78.421
+  ],
+  "bbox_max_mm": [
+   121.288,
+   -18.575,
+   80.062
+  ],
+  "verts": 48,
+  "faces": 26
+ },
+ {
+  "name": "Deck_screw_head_1",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   121.831,
+   -3.251,
+   79.743
+  ],
+  "bbox_max_mm": [
+   126.651,
+   1.626,
+   81.384
+  ],
+  "verts": 48,
+  "faces": 26
+ },
+ {
+  "name": "Deck_screw_head_2",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   116.516,
+   16.949,
+   81.245
+  ],
+  "bbox_max_mm": [
+   121.335,
+   21.827,
+   82.886
+  ],
+  "verts": 48,
+  "faces": 26
+ },
+ {
+  "name": "Deck_screw_head_3",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   27.82,
+   -23.452,
+   79.92
+  ],
+  "bbox_max_mm": [
+   32.64,
+   -18.575,
+   81.561
+  ],
+  "verts": 48,
+  "faces": 26
+ },
+ {
+  "name": "Deck_screw_head_4",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   22.505,
+   -3.251,
+   81.423
+  ],
+  "bbox_max_mm": [
+   27.325,
+   1.626,
+   83.064
+  ],
+  "verts": 48,
+  "faces": 26
+ },
+ {
+  "name": "Deck_screw_head_5",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   27.868,
+   16.949,
+   82.745
+  ],
+  "bbox_max_mm": [
+   32.688,
+   21.827,
+   84.386
+  ],
+  "verts": 48,
+  "faces": 26
+ },
+ {
+  "name": "Differential_front",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   142.776,
+   -11.0,
+   18.955
+  ],
+  "bbox_max_mm": [
+   169.776,
+   11.0,
+   40.955
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Differential_front_cap",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   138.276,
+   -11.0,
+   37.955
+  ],
+  "bbox_max_mm": [
+   174.276,
+   11.0,
+   41.954
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "Differential_rear",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -13.5,
+   -11.0,
+   18.955
+  ],
+  "bbox_max_mm": [
+   13.5,
+   11.0,
+   40.955
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Differential_rear_cap",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -18.0,
+   -11.0,
+   37.955
+  ],
+  "bbox_max_mm": [
+   18.0,
+   11.0,
+   41.954
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "Dogbone_front_L",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   154.976,
+   10.0,
+   27.654
+  ],
+  "bbox_max_mm": [
+   157.576,
+   75.25,
+   30.255
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Dogbone_front_R",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   154.976,
+   -75.25,
+   27.654
+  ],
+  "bbox_max_mm": [
+   157.576,
+   -10.0,
+   30.255
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Dogbone_rear_L",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -1.3,
+   10.0,
+   27.654
+  ],
+  "bbox_max_mm": [
+   1.3,
+   75.028,
+   30.255
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Dogbone_rear_R",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -1.3,
+   -75.028,
+   27.654
+  ],
+  "bbox_max_mm": [
+   1.3,
+   -10.0,
+   30.255
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "ESC_case",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   98.0,
+   6.5,
+   25.256
+  ],
+  "bbox_max_mm": [
+   128.0,
+   33.5,
+   40.256
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "ESC_green_QC_sticker",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.0,
+   24.0,
+   40.456
+  ],
+  "bbox_max_mm": [
+   124.0,
+   30.0,
+   40.656
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "ESC_label",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   102.0,
+   10.0,
+   40.256
+  ],
+  "bbox_max_mm": [
+   124.0,
+   30.0,
+   40.456
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "ESC_label_print",
+  "type": "FONT",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link"
+ },
+ {
+  "name": "ESC_motor_lead_neg",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   107.829,
+   -8.087,
+   34.737
+  ],
+  "bbox_max_mm": [
+   123.15,
+   6.019,
+   40.857
+  ],
+  "verts": 610,
+  "faces": 600
+ },
+ {
+  "name": "ESC_motor_lead_pos",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   107.839,
+   -2.088,
+   34.962
+  ],
+  "bbox_max_mm": [
+   115.295,
+   6.233,
+   40.858
+  ],
+  "verts": 610,
+  "faces": 600
+ },
+ {
+  "name": "ESC_power_lead_neg",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   51.696,
+   20.925,
+   41.103
+  ],
+  "bbox_max_mm": [
+   101.983,
+   25.213,
+   53.774
+  ],
+  "verts": 850,
+  "faces": 840
+ },
+ {
+  "name": "ESC_power_lead_pos",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   51.696,
+   16.925,
+   41.103
+  ],
+  "bbox_max_mm": [
+   101.983,
+   21.213,
+   53.774
+  ],
+  "verts": 850,
+  "faces": 840
+ },
+ {
+  "name": "ESC_power_switch",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   101.0,
+   33.5,
+   31.756
+  ],
+  "bbox_max_mm": [
+   107.0,
+   36.5,
+   35.756
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Fill_softbox",
+  "type": "LIGHT",
+  "collections": [
+   "99_STUDIO"
+  ],
+  "parent": null
+ },
+ {
+  "name": "Front_blue_gear_cover",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   161.276,
+   -10.0,
+   21.954
+  ],
+  "bbox_max_mm": [
+   183.276,
+   10.0,
+   33.955
+  ],
+  "verts": 10,
+  "faces": 7
+ },
+ {
+  "name": "GPIO_pin_0_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.764,
+   35.323,
+   94.165
+  ],
+  "bbox_max_mm": [
+   121.53,
+   36.571,
+   103.188
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_0_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.224,
+   35.323,
+   94.208
+  ],
+  "bbox_max_mm": [
+   118.99,
+   36.571,
+   103.231
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_10_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.734,
+   9.985,
+   92.393
+  ],
+  "bbox_max_mm": [
+   121.5,
+   11.233,
+   101.416
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_10_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.194,
+   9.985,
+   92.436
+  ],
+  "bbox_max_mm": [
+   118.96,
+   11.233,
+   101.459
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_11_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.731,
+   7.451,
+   92.216
+  ],
+  "bbox_max_mm": [
+   121.497,
+   8.699,
+   101.239
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_11_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.191,
+   7.451,
+   92.259
+  ],
+  "bbox_max_mm": [
+   118.957,
+   8.699,
+   101.282
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_12_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.728,
+   4.917,
+   92.039
+  ],
+  "bbox_max_mm": [
+   121.494,
+   6.166,
+   101.062
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_12_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.188,
+   4.917,
+   92.082
+  ],
+  "bbox_max_mm": [
+   118.954,
+   6.166,
+   101.105
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_13_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.725,
+   2.384,
+   91.862
+  ],
+  "bbox_max_mm": [
+   121.491,
+   3.632,
+   100.885
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_13_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.185,
+   2.384,
+   91.905
+  ],
+  "bbox_max_mm": [
+   118.951,
+   3.632,
+   100.928
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_14_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.722,
+   -0.15,
+   91.685
+  ],
+  "bbox_max_mm": [
+   121.488,
+   1.098,
+   100.708
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_14_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.182,
+   -0.15,
+   91.728
+  ],
+  "bbox_max_mm": [
+   118.948,
+   1.098,
+   100.75
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_15_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.719,
+   -2.684,
+   91.508
+  ],
+  "bbox_max_mm": [
+   121.485,
+   -1.436,
+   100.53
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_15_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.179,
+   -2.684,
+   91.551
+  ],
+  "bbox_max_mm": [
+   118.945,
+   -1.436,
+   100.573
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_16_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.716,
+   -5.218,
+   91.33
+  ],
+  "bbox_max_mm": [
+   121.482,
+   -3.97,
+   100.353
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_16_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.176,
+   -5.218,
+   91.373
+  ],
+  "bbox_max_mm": [
+   118.942,
+   -3.97,
+   100.396
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_17_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.713,
+   -7.752,
+   91.153
+  ],
+  "bbox_max_mm": [
+   121.479,
+   -6.503,
+   100.176
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_17_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.173,
+   -7.752,
+   91.196
+  ],
+  "bbox_max_mm": [
+   118.939,
+   -6.503,
+   100.219
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_18_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.71,
+   -10.286,
+   90.976
+  ],
+  "bbox_max_mm": [
+   121.476,
+   -9.037,
+   99.999
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_18_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.17,
+   -10.286,
+   91.019
+  ],
+  "bbox_max_mm": [
+   118.936,
+   -9.037,
+   100.042
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_19_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.707,
+   -12.819,
+   90.799
+  ],
+  "bbox_max_mm": [
+   121.473,
+   -11.571,
+   99.822
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_19_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.167,
+   -12.819,
+   90.842
+  ],
+  "bbox_max_mm": [
+   118.933,
+   -11.571,
+   99.865
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_1_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.761,
+   32.789,
+   93.988
+  ],
+  "bbox_max_mm": [
+   121.527,
+   34.038,
+   103.011
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_1_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.221,
+   32.789,
+   94.031
+  ],
+  "bbox_max_mm": [
+   118.987,
+   34.038,
+   103.054
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_2_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.758,
+   30.255,
+   93.811
+  ],
+  "bbox_max_mm": [
+   121.524,
+   31.504,
+   102.833
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_2_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.218,
+   30.255,
+   93.854
+  ],
+  "bbox_max_mm": [
+   118.984,
+   31.504,
+   102.876
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_3_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.755,
+   27.722,
+   93.634
+  ],
+  "bbox_max_mm": [
+   121.521,
+   28.97,
+   102.656
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_3_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.215,
+   27.722,
+   93.676
+  ],
+  "bbox_max_mm": [
+   118.981,
+   28.97,
+   102.699
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_4_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.752,
+   25.188,
+   93.456
+  ],
+  "bbox_max_mm": [
+   121.518,
+   26.436,
+   102.479
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_4_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.212,
+   25.188,
+   93.499
+  ],
+  "bbox_max_mm": [
+   118.978,
+   26.436,
+   102.522
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_5_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.749,
+   22.654,
+   93.279
+  ],
+  "bbox_max_mm": [
+   121.515,
+   23.902,
+   102.302
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_5_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.209,
+   22.654,
+   93.322
+  ],
+  "bbox_max_mm": [
+   118.975,
+   23.902,
+   102.345
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_6_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.746,
+   20.12,
+   93.102
+  ],
+  "bbox_max_mm": [
+   121.512,
+   21.368,
+   102.125
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_6_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.206,
+   20.12,
+   93.145
+  ],
+  "bbox_max_mm": [
+   118.972,
+   21.368,
+   102.168
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_7_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.743,
+   17.586,
+   92.925
+  ],
+  "bbox_max_mm": [
+   121.509,
+   18.835,
+   101.948
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_7_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.203,
+   17.586,
+   92.968
+  ],
+  "bbox_max_mm": [
+   118.969,
+   18.835,
+   101.991
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_8_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.74,
+   15.053,
+   92.748
+  ],
+  "bbox_max_mm": [
+   121.506,
+   16.301,
+   101.77
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_8_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.2,
+   15.053,
+   92.791
+  ],
+  "bbox_max_mm": [
+   118.966,
+   16.301,
+   101.813
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_9_+1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.737,
+   12.519,
+   92.571
+  ],
+  "bbox_max_mm": [
+   121.503,
+   13.767,
+   101.593
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "GPIO_pin_9_-1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.197,
+   12.519,
+   92.614
+  ],
+  "bbox_max_mm": [
+   118.963,
+   13.767,
+   101.636
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_buck_inductor",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   99.544,
+   -11.333,
+   108.194
+  ],
+  "bbox_max_mm": [
+   107.639,
+   -2.99,
+   114.803
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "HAT_capacitor_0",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   106.785,
+   25.751,
+   110.715
+  ],
+  "bbox_max_mm": [
+   112.481,
+   31.751,
+   117.101
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "HAT_capacitor_1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   106.754,
+   -0.186,
+   108.901
+  ],
+  "bbox_max_mm": [
+   112.45,
+   5.814,
+   115.288
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "HAT_GPIO_stackable_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.253,
+   -14.308,
+   91.122
+  ],
+  "bbox_max_mm": [
+   122.558,
+   37.586,
+   109.69
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "HAT_M2p5_screw_head_-43_-4",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.928,
+   37.653,
+   112.176
+  ],
+  "bbox_max_mm": [
+   73.301,
+   42.102,
+   114.088
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "HAT_M2p5_screw_head_-43_45",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.921,
+   37.653,
+   111.347
+  ],
+  "bbox_max_mm": [
+   122.294,
+   42.102,
+   113.259
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "HAT_M2p5_screw_head_15_-4",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.859,
+   -20.205,
+   108.131
+  ],
+  "bbox_max_mm": [
+   73.232,
+   -15.757,
+   110.043
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "HAT_M2p5_screw_head_15_45",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.852,
+   -20.205,
+   107.302
+  ],
+  "bbox_max_mm": [
+   122.225,
+   -15.757,
+   109.214
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "HAT_M2p5_standoff_-43_-4",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.428,
+   37.718,
+   90.219
+  ],
+  "bbox_max_mm": [
+   73.375,
+   43.795,
+   110.91
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_M2p5_standoff_-43_45",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.421,
+   37.718,
+   89.39
+  ],
+  "bbox_max_mm": [
+   122.368,
+   43.795,
+   110.082
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_M2p5_standoff_15_-4",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.359,
+   -20.14,
+   86.173
+  ],
+  "bbox_max_mm": [
+   73.307,
+   -14.064,
+   106.865
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_M2p5_standoff_15_45",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.352,
+   -20.14,
+   85.344
+  ],
+  "bbox_max_mm": [
+   122.3,
+   -14.064,
+   106.036
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PCA9685",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   91.564,
+   6.909,
+   109.576
+  ],
+  "bbox_max_mm": [
+   99.592,
+   14.973,
+   112.013
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "HAT_PWM_0_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.838,
+   28.551,
+   111.49
+  ],
+  "bbox_max_mm": [
+   74.89,
+   31.255,
+   114.791
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_0_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.116,
+   29.159,
+   113.076
+  ],
+  "bbox_max_mm": [
+   73.801,
+   30.194,
+   119.602
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_0_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.037,
+   29.159,
+   113.162
+  ],
+  "bbox_max_mm": [
+   68.722,
+   30.194,
+   119.688
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_0_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.576,
+   29.159,
+   113.119
+  ],
+  "bbox_max_mm": [
+   71.262,
+   30.194,
+   119.645
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_10_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.808,
+   3.213,
+   109.718
+  ],
+  "bbox_max_mm": [
+   74.86,
+   5.916,
+   113.02
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_10_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.086,
+   3.821,
+   111.304
+  ],
+  "bbox_max_mm": [
+   73.771,
+   4.856,
+   117.831
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_10_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.007,
+   3.821,
+   111.39
+  ],
+  "bbox_max_mm": [
+   68.692,
+   4.856,
+   117.917
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_10_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.547,
+   3.821,
+   111.347
+  ],
+  "bbox_max_mm": [
+   71.232,
+   4.856,
+   117.874
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_11_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.805,
+   0.679,
+   109.541
+  ],
+  "bbox_max_mm": [
+   74.857,
+   3.383,
+   112.843
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_11_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.083,
+   1.287,
+   111.127
+  ],
+  "bbox_max_mm": [
+   73.768,
+   2.322,
+   117.654
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_11_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.004,
+   1.287,
+   111.213
+  ],
+  "bbox_max_mm": [
+   68.689,
+   2.322,
+   117.739
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_11_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.544,
+   1.287,
+   111.17
+  ],
+  "bbox_max_mm": [
+   71.229,
+   2.322,
+   117.697
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_12_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.802,
+   -1.854,
+   109.364
+  ],
+  "bbox_max_mm": [
+   74.854,
+   0.849,
+   112.666
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_12_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.08,
+   -1.247,
+   110.95
+  ],
+  "bbox_max_mm": [
+   73.765,
+   -0.212,
+   117.476
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_12_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.001,
+   -1.247,
+   111.036
+  ],
+  "bbox_max_mm": [
+   68.686,
+   -0.212,
+   117.562
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_12_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.541,
+   -1.247,
+   110.993
+  ],
+  "bbox_max_mm": [
+   71.226,
+   -0.212,
+   117.519
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_13_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.799,
+   -4.388,
+   109.186
+  ],
+  "bbox_max_mm": [
+   74.851,
+   -1.685,
+   112.488
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_13_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.077,
+   -3.781,
+   110.773
+  ],
+  "bbox_max_mm": [
+   73.762,
+   -2.746,
+   117.299
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_13_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   67.998,
+   -3.781,
+   110.859
+  ],
+  "bbox_max_mm": [
+   68.683,
+   -2.746,
+   117.385
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_13_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.538,
+   -3.781,
+   110.816
+  ],
+  "bbox_max_mm": [
+   71.223,
+   -2.746,
+   117.342
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_14_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.796,
+   -6.922,
+   109.009
+  ],
+  "bbox_max_mm": [
+   74.848,
+   -4.219,
+   112.311
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_14_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.074,
+   -6.315,
+   110.596
+  ],
+  "bbox_max_mm": [
+   73.759,
+   -5.28,
+   117.122
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_14_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   67.995,
+   -6.315,
+   110.682
+  ],
+  "bbox_max_mm": [
+   68.68,
+   -5.28,
+   117.208
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_14_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.535,
+   -6.315,
+   110.639
+  ],
+  "bbox_max_mm": [
+   71.22,
+   -5.28,
+   117.165
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_15_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.793,
+   -9.456,
+   108.832
+  ],
+  "bbox_max_mm": [
+   74.845,
+   -6.753,
+   112.134
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_15_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.071,
+   -8.848,
+   110.419
+  ],
+  "bbox_max_mm": [
+   73.756,
+   -7.813,
+   116.945
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_15_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   67.992,
+   -8.848,
+   110.505
+  ],
+  "bbox_max_mm": [
+   68.677,
+   -7.813,
+   117.031
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_15_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.532,
+   -8.848,
+   110.462
+  ],
+  "bbox_max_mm": [
+   71.217,
+   -7.813,
+   116.988
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_1_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.835,
+   26.018,
+   111.312
+  ],
+  "bbox_max_mm": [
+   74.887,
+   28.721,
+   114.614
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_1_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.113,
+   26.625,
+   112.899
+  ],
+  "bbox_max_mm": [
+   73.798,
+   27.66,
+   119.425
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_1_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.034,
+   26.625,
+   112.985
+  ],
+  "bbox_max_mm": [
+   68.719,
+   27.66,
+   119.511
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_1_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.573,
+   26.625,
+   112.942
+  ],
+  "bbox_max_mm": [
+   71.259,
+   27.66,
+   119.468
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_2_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.832,
+   23.484,
+   111.135
+  ],
+  "bbox_max_mm": [
+   74.884,
+   26.187,
+   114.437
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_2_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.11,
+   24.091,
+   112.722
+  ],
+  "bbox_max_mm": [
+   73.795,
+   25.126,
+   119.248
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_2_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.031,
+   24.091,
+   112.808
+  ],
+  "bbox_max_mm": [
+   68.716,
+   25.126,
+   119.334
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_2_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.57,
+   24.091,
+   112.765
+  ],
+  "bbox_max_mm": [
+   71.256,
+   25.126,
+   119.291
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_3_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.829,
+   20.95,
+   110.958
+  ],
+  "bbox_max_mm": [
+   74.881,
+   23.653,
+   114.26
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_3_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.107,
+   21.557,
+   112.545
+  ],
+  "bbox_max_mm": [
+   73.792,
+   22.592,
+   119.071
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_3_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.028,
+   21.557,
+   112.63
+  ],
+  "bbox_max_mm": [
+   68.713,
+   22.592,
+   119.157
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_3_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.567,
+   21.557,
+   112.587
+  ],
+  "bbox_max_mm": [
+   71.253,
+   22.592,
+   119.114
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_4_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.826,
+   18.416,
+   110.781
+  ],
+  "bbox_max_mm": [
+   74.878,
+   21.119,
+   114.083
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_4_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.104,
+   19.023,
+   112.367
+  ],
+  "bbox_max_mm": [
+   73.789,
+   20.059,
+   118.894
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_4_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.025,
+   19.023,
+   112.453
+  ],
+  "bbox_max_mm": [
+   68.71,
+   20.059,
+   118.98
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_4_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.564,
+   19.023,
+   112.41
+  ],
+  "bbox_max_mm": [
+   71.25,
+   20.059,
+   118.937
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_5_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.823,
+   15.882,
+   110.604
+  ],
+  "bbox_max_mm": [
+   74.875,
+   18.586,
+   113.906
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_5_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.101,
+   16.49,
+   112.19
+  ],
+  "bbox_max_mm": [
+   73.786,
+   17.525,
+   118.717
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_5_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.022,
+   16.49,
+   112.276
+  ],
+  "bbox_max_mm": [
+   68.707,
+   17.525,
+   118.802
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_5_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.561,
+   16.49,
+   112.233
+  ],
+  "bbox_max_mm": [
+   71.247,
+   17.525,
+   118.759
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_6_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.82,
+   13.349,
+   110.427
+  ],
+  "bbox_max_mm": [
+   74.872,
+   16.052,
+   113.729
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_6_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.098,
+   13.956,
+   112.013
+  ],
+  "bbox_max_mm": [
+   73.783,
+   14.991,
+   118.539
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_6_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.019,
+   13.956,
+   112.099
+  ],
+  "bbox_max_mm": [
+   68.704,
+   14.991,
+   118.625
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_6_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.558,
+   13.956,
+   112.056
+  ],
+  "bbox_max_mm": [
+   71.244,
+   14.991,
+   118.582
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_7_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.817,
+   10.815,
+   110.249
+  ],
+  "bbox_max_mm": [
+   74.869,
+   13.518,
+   113.551
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_7_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.095,
+   11.422,
+   111.836
+  ],
+  "bbox_max_mm": [
+   73.78,
+   12.457,
+   118.362
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_7_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.016,
+   11.422,
+   111.922
+  ],
+  "bbox_max_mm": [
+   68.701,
+   12.457,
+   118.448
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_7_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.556,
+   11.422,
+   111.879
+  ],
+  "bbox_max_mm": [
+   71.241,
+   12.457,
+   118.405
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_8_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.814,
+   8.281,
+   110.072
+  ],
+  "bbox_max_mm": [
+   74.866,
+   10.984,
+   113.374
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_8_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.092,
+   8.888,
+   111.659
+  ],
+  "bbox_max_mm": [
+   73.777,
+   9.923,
+   118.185
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_8_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.013,
+   8.888,
+   111.745
+  ],
+  "bbox_max_mm": [
+   68.698,
+   9.923,
+   118.271
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_8_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.553,
+   8.888,
+   111.702
+  ],
+  "bbox_max_mm": [
+   71.238,
+   9.923,
+   118.228
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_9_header",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.811,
+   5.747,
+   109.895
+  ],
+  "bbox_max_mm": [
+   74.863,
+   8.45,
+   113.197
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "HAT_PWM_9_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   73.089,
+   6.354,
+   111.482
+  ],
+  "bbox_max_mm": [
+   73.774,
+   7.39,
+   118.008
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_9_pin_PWM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.01,
+   6.354,
+   111.568
+  ],
+  "bbox_max_mm": [
+   68.695,
+   7.39,
+   118.094
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_PWM_9_pin_V+",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.55,
+   6.354,
+   111.525
+  ],
+  "bbox_max_mm": [
+   71.235,
+   7.39,
+   118.051
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "HAT_silkscreen",
+  "type": "FONT",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link"
+ },
+ {
+  "name": "HAT_VIN_screw_minus",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   79.201,
+   36.013,
+   119.92
+  ],
+  "bbox_max_mm": [
+   82.201,
+   39.077,
+   121.133
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "HAT_VIN_screw_plus",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   84.28,
+   36.013,
+   119.834
+  ],
+  "bbox_max_mm": [
+   87.28,
+   39.077,
+   121.047
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "HAT_VIN_screw_terminal",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   77.1,
+   33.119,
+   111.625
+  ],
+  "bbox_max_mm": [
+   89.229,
+   42.599,
+   120.366
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "HAT_VIN_wire_entry_minus",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   79.512,
+   41.343,
+   114.188
+  ],
+  "bbox_max_mm": [
+   81.713,
+   42.494,
+   116.452
+  ],
+  "verts": 24,
+  "faces": 14
+ },
+ {
+  "name": "HAT_VIN_wire_entry_plus",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   84.591,
+   41.343,
+   114.102
+  ],
+  "bbox_max_mm": [
+   86.792,
+   42.494,
+   116.366
+  ],
+  "verts": 24,
+  "faces": 14
+ },
+ {
+  "name": "Hub_carrier_front_L",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   152.276,
+   65.75,
+   21.955
+  ],
+  "bbox_max_mm": [
+   160.276,
+   70.75,
+   35.955
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Hub_carrier_front_R",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   152.276,
+   -70.75,
+   21.955
+  ],
+  "bbox_max_mm": [
+   160.276,
+   -65.75,
+   35.955
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Hub_carrier_rear_L",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -4.0,
+   65.528,
+   21.955
+  ],
+  "bbox_max_mm": [
+   4.0,
+   70.528,
+   35.955
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Hub_carrier_rear_R",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -4.0,
+   -70.528,
+   21.955
+  ],
+  "bbox_max_mm": [
+   4.0,
+   -65.528,
+   35.955
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Jumper_housing_ch2_R",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   67.075,
+   22.498,
+   114.228
+  ],
+  "bbox_max_mm": [
+   69.849,
+   25.987,
+   128.386
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Jumper_housing_ch3_G",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   67.072,
+   19.964,
+   114.051
+  ],
+  "bbox_max_mm": [
+   69.846,
+   23.453,
+   128.209
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Jumper_housing_ch4_B",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   67.069,
+   17.43,
+   113.874
+  ],
+  "bbox_max_mm": [
+   69.843,
+   20.92,
+   128.032
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Jumper_housing_ch5_GND",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   72.146,
+   14.896,
+   113.611
+  ],
+  "bbox_max_mm": [
+   74.919,
+   18.386,
+   127.769
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Key_softbox",
+  "type": "LIGHT",
+  "collections": [
+   "99_STUDIO"
+  ],
+  "parent": null
+ },
+ {
+  "name": "LiPo_blue_wrapped_pack",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   34.0,
+   7.5,
+   25.256
+  ],
+  "bbox_max_mm": [
+   98.0,
+   36.5,
+   45.256
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_540_size_can",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   30.0,
+   -40.0,
+   25.256
+  ],
+  "bbox_max_mm": [
+   80.0,
+   -4.0,
+   61.256
+  ],
+  "verts": 96,
+  "faces": 50
+ },
+ {
+  "name": "Motor_blue_heatsink_fin_0",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -43.444,
+   44.168
+  ],
+  "bbox_max_mm": [
+   61.0,
+   -38.411,
+   45.656
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_blue_heatsink_fin_1",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -42.54,
+   47.909
+  ],
+  "bbox_max_mm": [
+   61.0,
+   -37.6,
+   50.345
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_blue_heatsink_fin_10",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -10.618,
+   54.638
+  ],
+  "bbox_max_mm": [
+   61.0,
+   -6.512,
+   58.744
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_blue_heatsink_fin_11",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -8.198,
+   51.634
+  ],
+  "bbox_max_mm": [
+   61.0,
+   -3.576,
+   55.014
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_blue_heatsink_fin_12",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -6.497,
+   48.189
+  ],
+  "bbox_max_mm": [
+   61.0,
+   -1.574,
+   50.694
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_blue_heatsink_fin_2",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -40.612,
+   51.383
+  ],
+  "bbox_max_mm": [
+   61.0,
+   -35.96,
+   54.7
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_blue_heatsink_fin_3",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -37.744,
+   54.425
+  ],
+  "bbox_max_mm": [
+   61.0,
+   -33.591,
+   58.483
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_blue_heatsink_fin_4",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -34.07,
+   56.895
+  ],
+  "bbox_max_mm": [
+   61.0,
+   -30.627,
+   61.485
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_blue_heatsink_fin_5",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -29.785,
+   58.658
+  ],
+  "bbox_max_mm": [
+   61.0,
+   -27.212,
+   63.562
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_blue_heatsink_fin_6",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -25.136,
+   59.596
+  ],
+  "bbox_max_mm": [
+   61.0,
+   -23.495,
+   64.632
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_blue_heatsink_fin_7",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -20.796,
+   59.634
+  ],
+  "bbox_max_mm": [
+   61.0,
+   -19.232,
+   64.669
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_blue_heatsink_fin_8",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -17.067,
+   58.759
+  ],
+  "bbox_max_mm": [
+   61.0,
+   -14.562,
+   63.682
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_blue_heatsink_fin_9",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   39.0,
+   -13.622,
+   57.058
+  ],
+  "bbox_max_mm": [
+   61.0,
+   -10.241,
+   61.679
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_bullet_cable_tie",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   98.9,
+   -9.6,
+   36.512
+  ],
+  "bbox_max_mm": [
+   101.1,
+   1.6,
+   43.112
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_bullet_heatshrink_neg",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   92.0,
+   -9.6,
+   37.212
+  ],
+  "bbox_max_mm": [
+   108.0,
+   -4.4,
+   42.412
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Motor_bullet_heatshrink_pos",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   92.0,
+   -3.6,
+   37.212
+  ],
+  "bbox_max_mm": [
+   108.0,
+   1.6,
+   42.412
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Motor_bullet_neg",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   96.0,
+   -8.8,
+   38.012
+  ],
+  "bbox_max_mm": [
+   104.0,
+   -5.2,
+   41.612
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Motor_bullet_pos",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   96.0,
+   -2.8,
+   38.012
+  ],
+  "bbox_max_mm": [
+   104.0,
+   0.8,
+   41.612
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Motor_endbell_30.0",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   29.2,
+   -39.1,
+   26.156
+  ],
+  "bbox_max_mm": [
+   30.8,
+   -4.9,
+   60.356
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Motor_endbell_80.0",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   79.2,
+   -39.1,
+   26.156
+  ],
+  "bbox_max_mm": [
+   80.8,
+   -4.9,
+   60.356
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Motor_lead_neg",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   81.936,
+   -29.634,
+   27.809
+  ],
+  "bbox_max_mm": [
+   94.003,
+   -5.894,
+   40.894
+  ],
+  "verts": 1690,
+  "faces": 1680
+ },
+ {
+  "name": "Motor_lead_pos",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   81.632,
+   -36.803,
+   35.458
+  ],
+  "bbox_max_mm": [
+   92.003,
+   0.119,
+   40.891
+  ],
+  "verts": 1210,
+  "faces": 1200
+ },
+ {
+  "name": "Motor_tab_neg",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   80.25,
+   -30.262,
+   28.155
+  ],
+  "bbox_max_mm": [
+   82.75,
+   -27.262,
+   29.355
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "Motor_tab_pos",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   80.25,
+   -38.001,
+   35.894
+  ],
+  "bbox_max_mm": [
+   82.75,
+   -35.001,
+   37.094
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "Motor_vent_0",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.0,
+   -9.074,
+   30.673
+  ],
+  "bbox_max_mm": [
+   74.0,
+   -6.267,
+   34.052
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_vent_1",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.0,
+   -9.074,
+   52.459
+  ],
+  "bbox_max_mm": [
+   74.0,
+   -6.267,
+   55.839
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Motor_vent_2",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   66.0,
+   -37.813,
+   52.332
+  ],
+  "bbox_max_mm": [
+   74.0,
+   -35.028,
+   55.725
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_audio_jack",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   67.422,
+   -12.798,
+   86.494
+  ],
+  "bbox_max_mm": [
+   80.018,
+   -5.438,
+   93.126
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_BCM2711_package",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   83.691,
+   1.44,
+   87.179
+  ],
+  "bbox_max_mm": [
+   98.726,
+   16.487,
+   90.769
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_cooler_base",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   81.225,
+   -1.207,
+   89.339
+  ],
+  "bbox_max_mm": [
+   101.265,
+   18.828,
+   92.998
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_cooler_fin_0",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   81.777,
+   16.984,
+   92.622
+  ],
+  "bbox_max_mm": [
+   100.853,
+   18.103,
+   97.952
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_cooler_fin_1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   81.774,
+   14.491,
+   92.448
+  ],
+  "bbox_max_mm": [
+   100.85,
+   15.61,
+   97.778
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_cooler_fin_2",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   81.772,
+   11.997,
+   92.274
+  ],
+  "bbox_max_mm": [
+   100.847,
+   13.116,
+   97.603
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_cooler_fin_3",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   81.769,
+   9.503,
+   92.099
+  ],
+  "bbox_max_mm": [
+   100.844,
+   10.622,
+   97.429
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_cooler_fin_4",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   81.766,
+   7.009,
+   91.925
+  ],
+  "bbox_max_mm": [
+   100.841,
+   8.128,
+   97.255
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_cooler_fin_5",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   81.763,
+   4.515,
+   91.751
+  ],
+  "bbox_max_mm": [
+   100.838,
+   5.634,
+   97.08
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_cooler_fin_6",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   81.76,
+   2.021,
+   91.576
+  ],
+  "bbox_max_mm": [
+   100.835,
+   3.14,
+   96.906
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_cooler_fin_7",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   81.757,
+   -0.473,
+   91.402
+  ],
+  "bbox_max_mm": [
+   100.832,
+   0.646,
+   96.731
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_corner_spacer_unscrewed",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.159,
+   -18.606,
+   75.769
+  ],
+  "bbox_max_mm": [
+   121.96,
+   -13.394,
+   84.093
+  ],
+  "verts": 24,
+  "faces": 14
+ },
+ {
+  "name": "Pi_CSI_connector",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.684,
+   -1.83,
+   87.07
+  ],
+  "bbox_max_mm": [
+   90.216,
+   1.794,
+   90.12
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_Ethernet_RJ45",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   104.886,
+   -42.237,
+   83.795
+  ],
+  "bbox_max_mm": [
+   121.118,
+   -20.416,
+   98.909
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_GPIO_40pin",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.162,
+   -13.443,
+   85.736
+  ],
+  "bbox_max_mm": [
+   122.349,
+   37.963,
+   97.322
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_M2p5_screw_head_-43_-4",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.556,
+   39.188,
+   90.233
+  ],
+  "bbox_max_mm": [
+   72.929,
+   43.636,
+   92.145
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Pi_M2p5_screw_head_-43_45",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.549,
+   39.188,
+   89.404
+  ],
+  "bbox_max_mm": [
+   121.922,
+   43.636,
+   91.316
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Pi_M2p5_screw_head_15_-4",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.488,
+   -18.671,
+   86.188
+  ],
+  "bbox_max_mm": [
+   72.861,
+   -14.222,
+   88.099
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Pi_M2p5_standoff_-43_-4",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.266,
+   39.253,
+   80.643
+  ],
+  "bbox_max_mm": [
+   73.004,
+   44.464,
+   88.967
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "Pi_M2p5_standoff_-43_45",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   117.259,
+   39.253,
+   79.815
+  ],
+  "bbox_max_mm": [
+   121.997,
+   44.464,
+   88.138
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "Pi_M2p5_standoff_15_-4",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.197,
+   -18.606,
+   76.598
+  ],
+  "bbox_max_mm": [
+   72.936,
+   -13.394,
+   84.922
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "Pi_micro_HDMI_0",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   67.454,
+   15.094,
+   88.531
+  ],
+  "bbox_max_mm": [
+   74.002,
+   22.743,
+   92.104
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_micro_HDMI_1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   67.438,
+   1.627,
+   87.589
+  ],
+  "bbox_max_mm": [
+   73.986,
+   9.276,
+   91.163
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_port_dark_insert_0",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   106.903,
+   -42.325,
+   85.277
+  ],
+  "bbox_max_mm": [
+   119.067,
+   -41.441,
+   95.45
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_port_dark_insert_1",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   88.156,
+   -42.325,
+   85.594
+  ],
+  "bbox_max_mm": [
+   100.319,
+   -41.441,
+   95.768
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_port_dark_insert_2",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   70.158,
+   -42.325,
+   85.898
+  ],
+  "bbox_max_mm": [
+   82.322,
+   -41.441,
+   96.072
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_RAM",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   102.184,
+   2.493,
+   86.961
+  ],
+  "bbox_max_mm": [
+   114.209,
+   15.51,
+   89.315
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_silkscreen",
+  "type": "FONT",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link"
+ },
+ {
+  "name": "Pi_USB2_stack",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   68.641,
+   -42.376,
+   84.425
+  ],
+  "bbox_max_mm": [
+   83.902,
+   -24.406,
+   101.238
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_USB3_blue_tongue_14",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   89.687,
+   -41.993,
+   87.595
+  ],
+  "bbox_max_mm": [
+   98.703,
+   -41.624,
+   88.765
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "Pi_USB3_blue_tongue_20",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   89.797,
+   -42.446,
+   94.078
+  ],
+  "bbox_max_mm": [
+   98.813,
+   -42.077,
+   95.249
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "Pi_USB3_stack",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   86.638,
+   -42.376,
+   84.121
+  ],
+  "bbox_max_mm": [
+   101.9,
+   -24.406,
+   100.934
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Pi_USB_C",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   65.721,
+   29.095,
+   89.532
+  ],
+  "bbox_max_mm": [
+   72.774,
+   38.255,
+   93.418
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "PiMount_adapter_exact_STL",
+  "type": "MESH",
+  "collections": [
+   "PiMount_exact_CAD"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -22.04,
+   -30.206,
+   62.355
+  ],
+  "bbox_max_mm": [
+   174.87,
+   29.927,
+   77.496
+  ],
+  "verts": 1467,
+  "faces": 2978
+ },
+ {
+  "name": "PiMount_back_exact_STL",
+  "type": "MESH",
+  "collections": [
+   "PiMount_exact_CAD"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -6.734,
+   -28.678,
+   76.539
+  ],
+  "bbox_max_mm": [
+   35.571,
+   26.376,
+   102.201
+  ],
+  "verts": 724,
+  "faces": 1476
+ },
+ {
+  "name": "PiMount_front_exact_STL",
+  "type": "MESH",
+  "collections": [
+   "PiMount_exact_CAD"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   113.479,
+   -33.178,
+   74.949
+  ],
+  "bbox_max_mm": [
+   230.975,
+   26.376,
+   158.367
+  ],
+  "verts": 4800,
+  "faces": 9644
+ },
+ {
+  "name": "PiMount_plate_exact_STL",
+  "type": "MESH",
+  "collections": [
+   "PiMount_exact_CAD"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   19.405,
+   -54.177,
+   69.243
+  ],
+  "bbox_max_mm": [
+   129.56,
+   53.34,
+   82.293
+  ],
+  "verts": 3316,
+  "faces": 6680
+ },
+ {
+  "name": "Plug_JR_ch0_ESC",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   67.084,
+   27.972,
+   114.004
+  ],
+  "bbox_max_mm": [
+   74.83,
+   31.066,
+   123.249
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Plug_JR_ch1_servo",
+  "type": "MESH",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   67.081,
+   25.439,
+   113.827
+  ],
+  "bbox_max_mm": [
+   74.827,
+   28.532,
+   123.072
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Propeller_shaft",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -10.0,
+   -1.6,
+   23.354
+  ],
+  "bbox_max_mm": [
+   166.276,
+   1.6,
+   26.555
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "PWM0_ESC_lead_0",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   61.59,
+   28.129,
+   37.857
+  ],
+  "bbox_max_mm": [
+   106.203,
+   46.592,
+   138.591
+  ],
+  "verts": 3610,
+  "faces": 3600
+ },
+ {
+  "name": "PWM0_ESC_lead_1",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   59.279,
+   28.112,
+   34.921
+  ],
+  "bbox_max_mm": [
+   105.014,
+   51.142,
+   138.715
+  ],
+  "verts": 3610,
+  "faces": 3600
+ },
+ {
+  "name": "PWM1_steering_lead_0",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   42.798,
+   -36.742,
+   30.315
+  ],
+  "bbox_max_mm": [
+   103.138,
+   27.311,
+   145.166
+  ],
+  "verts": 4210,
+  "faces": 4200
+ },
+ {
+  "name": "PWM1_steering_lead_1",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   40.258,
+   -36.742,
+   28.908
+  ],
+  "bbox_max_mm": [
+   101.049,
+   27.312,
+   145.213
+  ],
+  "verts": 4210,
+  "faces": 4200
+ },
+ {
+  "name": "PWM1_steering_lead_2",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   37.718,
+   -36.742,
+   27.501
+  ],
+  "bbox_max_mm": [
+   98.96,
+   27.312,
+   145.259
+  ],
+  "verts": 4210,
+  "faces": 4200
+ },
+ {
+  "name": "Raspberry_Pi_4_PCB_85x56_transverse",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   67.118,
+   -39.792,
+   82.275
+  ],
+  "bbox_max_mm": [
+   123.215,
+   45.029,
+   90.642
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Rear_shell_support_-1",
+  "type": "CURVE",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -23.348,
+   -8.8,
+   60.437
+  ],
+  "bbox_max_mm": [
+   -11.136,
+   -5.2,
+   87.586
+  ],
+  "verts": 30,
+  "faces": 20
+ },
+ {
+  "name": "Rear_shell_support_1",
+  "type": "CURVE",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -23.348,
+   5.2,
+   60.437
+  ],
+  "bbox_max_mm": [
+   -11.136,
+   8.8,
+   87.586
+  ],
+  "verts": 30,
+  "faces": 20
+ },
+ {
+  "name": "Rear_shell_support_cap_-1",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -25.49,
+   -10.7,
+   85.878
+  ],
+  "bbox_max_mm": [
+   -18.09,
+   -3.3,
+   87.878
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Rear_shell_support_cap_1",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -25.49,
+   3.3,
+   85.878
+  ],
+  "bbox_max_mm": [
+   -18.09,
+   10.7,
+   87.878
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Rim_FL_hub",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   151.276,
+   74.775,
+   23.955
+  ],
+  "bbox_max_mm": [
+   161.276,
+   78.775,
+   33.955
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Rim_FL_inner_bead",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   135.284,
+   65.174,
+   7.962
+  ],
+  "bbox_max_mm": [
+   177.268,
+   66.774,
+   49.947
+  ],
+  "verts": 256,
+  "faces": 256
+ },
+ {
+  "name": "Rim_FL_outer_bead",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   135.284,
+   83.726,
+   7.962
+  ],
+  "bbox_max_mm": [
+   177.268,
+   85.326,
+   49.947
+  ],
+  "verts": 256,
+  "faces": 256
+ },
+ {
+  "name": "Rim_FL_swept_spoke_0",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   159.063,
+   75.975,
+   25.103
+  ],
+  "bbox_max_mm": [
+   176.345,
+   85.326,
+   40.85
+  ],
+  "verts": 40,
+  "faces": 38
+ },
+ {
+  "name": "Rim_FL_swept_spoke_1",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   137.326,
+   75.975,
+   29.933
+  ],
+  "bbox_max_mm": [
+   157.367,
+   85.326,
+   43.426
+  ],
+  "verts": 40,
+  "faces": 38
+ },
+ {
+  "name": "Rim_FL_swept_spoke_2",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   147.67,
+   75.975,
+   8.028
+  ],
+  "bbox_max_mm": [
+   158.254,
+   85.326,
+   27.976
+  ],
+  "verts": 40,
+  "faces": 38
+ },
+ {
+  "name": "Rim_FR_hub",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   151.276,
+   -78.775,
+   23.955
+  ],
+  "bbox_max_mm": [
+   161.276,
+   -74.775,
+   33.955
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Rim_FR_inner_bead",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   135.284,
+   -66.774,
+   7.962
+  ],
+  "bbox_max_mm": [
+   177.268,
+   -65.174,
+   49.947
+  ],
+  "verts": 256,
+  "faces": 256
+ },
+ {
+  "name": "Rim_FR_outer_bead",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   135.284,
+   -85.326,
+   7.962
+  ],
+  "bbox_max_mm": [
+   177.268,
+   -83.726,
+   49.947
+  ],
+  "verts": 256,
+  "faces": 256
+ },
+ {
+  "name": "Rim_FR_swept_spoke_0",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   159.063,
+   -85.326,
+   25.103
+  ],
+  "bbox_max_mm": [
+   176.345,
+   -75.975,
+   40.85
+  ],
+  "verts": 40,
+  "faces": 38
+ },
+ {
+  "name": "Rim_FR_swept_spoke_1",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   137.326,
+   -85.326,
+   29.933
+  ],
+  "bbox_max_mm": [
+   157.367,
+   -75.975,
+   43.426
+  ],
+  "verts": 40,
+  "faces": 38
+ },
+ {
+  "name": "Rim_FR_swept_spoke_2",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   147.67,
+   -85.326,
+   8.028
+  ],
+  "bbox_max_mm": [
+   158.254,
+   -75.975,
+   27.976
+  ],
+  "verts": 40,
+  "faces": 38
+ },
+ {
+  "name": "Rim_RL_hub",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -5.0,
+   74.553,
+   23.955
+  ],
+  "bbox_max_mm": [
+   5.0,
+   78.553,
+   33.955
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Rim_RL_inner_bead",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -20.992,
+   64.952,
+   7.962
+  ],
+  "bbox_max_mm": [
+   20.992,
+   66.552,
+   49.947
+  ],
+  "verts": 256,
+  "faces": 256
+ },
+ {
+  "name": "Rim_RL_outer_bead",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -20.992,
+   83.504,
+   7.962
+  ],
+  "bbox_max_mm": [
+   20.992,
+   85.104,
+   49.947
+  ],
+  "verts": 256,
+  "faces": 256
+ },
+ {
+  "name": "Rim_RL_swept_spoke_0",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   2.787,
+   75.753,
+   25.103
+  ],
+  "bbox_max_mm": [
+   20.07,
+   85.104,
+   40.85
+  ],
+  "verts": 40,
+  "faces": 38
+ },
+ {
+  "name": "Rim_RL_swept_spoke_1",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -18.95,
+   75.753,
+   29.933
+  ],
+  "bbox_max_mm": [
+   1.092,
+   85.104,
+   43.426
+  ],
+  "verts": 40,
+  "faces": 38
+ },
+ {
+  "name": "Rim_RL_swept_spoke_2",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -8.606,
+   75.753,
+   8.028
+  ],
+  "bbox_max_mm": [
+   1.978,
+   85.104,
+   27.976
+  ],
+  "verts": 40,
+  "faces": 38
+ },
+ {
+  "name": "Rim_RR_hub",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -5.0,
+   -78.553,
+   23.955
+  ],
+  "bbox_max_mm": [
+   5.0,
+   -74.553,
+   33.955
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Rim_RR_inner_bead",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -20.992,
+   -66.552,
+   7.962
+  ],
+  "bbox_max_mm": [
+   20.992,
+   -64.952,
+   49.947
+  ],
+  "verts": 256,
+  "faces": 256
+ },
+ {
+  "name": "Rim_RR_outer_bead",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -20.992,
+   -85.104,
+   7.962
+  ],
+  "bbox_max_mm": [
+   20.992,
+   -83.504,
+   49.947
+  ],
+  "verts": 256,
+  "faces": 256
+ },
+ {
+  "name": "Rim_RR_swept_spoke_0",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   2.787,
+   -85.104,
+   25.103
+  ],
+  "bbox_max_mm": [
+   20.07,
+   -75.753,
+   40.85
+  ],
+  "verts": 40,
+  "faces": 38
+ },
+ {
+  "name": "Rim_RR_swept_spoke_1",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -18.95,
+   -85.104,
+   29.933
+  ],
+  "bbox_max_mm": [
+   1.092,
+   -75.753,
+   43.426
+  ],
+  "verts": 40,
+  "faces": 38
+ },
+ {
+  "name": "Rim_RR_swept_spoke_2",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -8.606,
+   -85.104,
+   8.028
+  ],
+  "bbox_max_mm": [
+   1.978,
+   -75.753,
+   27.976
+  ],
+  "verts": 40,
+  "faces": 38
+ },
+ {
+  "name": "Rim_strip",
+  "type": "LIGHT",
+  "collections": [
+   "99_STUDIO"
+  ],
+  "parent": null
+ },
+ {
+  "name": "Shock_front_L_blue_body",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   162.02,
+   15.17,
+   44.148
+  ],
+  "bbox_max_mm": [
+   171.769,
+   33.524,
+   65.116
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_front_L_bottom_eye",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   162.723,
+   35.365,
+   31.828
+  ],
+  "bbox_max_mm": [
+   166.723,
+   41.965,
+   38.428
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_front_L_collar_0",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   162.714,
+   12.984,
+   59.53
+  ],
+  "bbox_max_mm": [
+   173.059,
+   22.638,
+   67.538
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_front_L_collar_1",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   160.887,
+   25.025,
+   43.129
+  ],
+  "bbox_max_mm": [
+   171.232,
+   34.679,
+   51.136
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_front_L_collar_2",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   159.73,
+   32.659,
+   32.729
+  ],
+  "bbox_max_mm": [
+   170.075,
+   42.313,
+   40.737
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_front_L_piston",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   163.234,
+   25.336,
+   34.233
+  ],
+  "bbox_max_mm": [
+   168.051,
+   39.877,
+   52.528
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_front_L_steel_spring",
+  "type": "CURVE",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   159.759,
+   14.952,
+   34.821
+  ],
+  "bbox_max_mm": [
+   172.942,
+   39.784,
+   63.149
+  ],
+  "verts": 1800,
+  "faces": 1790
+ },
+ {
+  "name": "Shock_front_L_top_eye",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   166.065,
+   13.333,
+   61.84
+  ],
+  "bbox_max_mm": [
+   170.065,
+   19.933,
+   68.44
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_front_R_blue_body",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   162.02,
+   -33.524,
+   44.148
+  ],
+  "bbox_max_mm": [
+   171.769,
+   -15.17,
+   65.116
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_front_R_bottom_eye",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   162.723,
+   -41.965,
+   31.828
+  ],
+  "bbox_max_mm": [
+   166.723,
+   -35.365,
+   38.428
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_front_R_collar_0",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   162.714,
+   -22.638,
+   59.53
+  ],
+  "bbox_max_mm": [
+   173.059,
+   -12.984,
+   67.538
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_front_R_collar_1",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   160.887,
+   -34.679,
+   43.129
+  ],
+  "bbox_max_mm": [
+   171.232,
+   -25.025,
+   51.136
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_front_R_collar_2",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   159.73,
+   -42.313,
+   32.729
+  ],
+  "bbox_max_mm": [
+   170.075,
+   -32.659,
+   40.737
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_front_R_piston",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   163.234,
+   -39.877,
+   34.233
+  ],
+  "bbox_max_mm": [
+   168.051,
+   -25.336,
+   52.528
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_front_R_steel_spring",
+  "type": "CURVE",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   159.759,
+   -40.934,
+   36.318
+  ],
+  "bbox_max_mm": [
+   172.942,
+   -16.11,
+   64.635
+  ],
+  "verts": 1800,
+  "faces": 1790
+ },
+ {
+  "name": "Shock_front_R_top_eye",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   166.065,
+   -19.933,
+   61.84
+  ],
+  "bbox_max_mm": [
+   170.065,
+   -13.333,
+   68.44
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_lower_clevis_front_L",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   161.723,
+   36.165,
+   18.955
+  ],
+  "bbox_max_mm": [
+   167.723,
+   41.165,
+   35.128
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Shock_lower_clevis_front_R",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   161.723,
+   -41.165,
+   18.955
+  ],
+  "bbox_max_mm": [
+   167.723,
+   -36.165,
+   35.128
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Shock_lower_clevis_rear_L",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -11.447,
+   36.165,
+   18.955
+  ],
+  "bbox_max_mm": [
+   -5.447,
+   41.165,
+   35.128
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Shock_lower_clevis_rear_R",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -11.447,
+   -41.165,
+   18.955
+  ],
+  "bbox_max_mm": [
+   -5.447,
+   -36.165,
+   35.128
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Shock_rear_L_blue_body",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -16.41,
+   15.183,
+   44.023
+  ],
+  "bbox_max_mm": [
+   -6.128,
+   33.516,
+   64.893
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_rear_L_bottom_eye",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -10.447,
+   35.365,
+   31.828
+  ],
+  "bbox_max_mm": [
+   -6.447,
+   41.965,
+   38.428
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_rear_L_collar_0",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -17.758,
+   12.996,
+   59.251
+  ],
+  "bbox_max_mm": [
+   -7.356,
+   22.633,
+   67.312
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_rear_L_collar_1",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -15.385,
+   25.033,
+   42.997
+  ],
+  "bbox_max_mm": [
+   -4.983,
+   34.671,
+   51.058
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_rear_L_collar_2",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -13.881,
+   32.664,
+   32.693
+  ],
+  "bbox_max_mm": [
+   -3.479,
+   42.302,
+   40.754
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_rear_L_piston",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -12.324,
+   25.339,
+   34.224
+  ],
+  "bbox_max_mm": [
+   -6.959,
+   39.874,
+   52.394
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_rear_L_steel_spring",
+  "type": "CURVE",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -17.637,
+   14.985,
+   34.794
+  ],
+  "bbox_max_mm": [
+   -3.474,
+   39.715,
+   62.823
+  ],
+  "verts": 1800,
+  "faces": 1790
+ },
+ {
+  "name": "Shock_rear_L_top_eye",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -14.79,
+   13.333,
+   61.578
+  ],
+  "bbox_max_mm": [
+   -10.79,
+   19.933,
+   68.178
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_rear_R_blue_body",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -16.41,
+   -33.516,
+   44.023
+  ],
+  "bbox_max_mm": [
+   -6.128,
+   -15.183,
+   64.893
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_rear_R_bottom_eye",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -10.447,
+   -41.965,
+   31.828
+  ],
+  "bbox_max_mm": [
+   -6.447,
+   -35.365,
+   38.428
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_rear_R_collar_0",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -17.758,
+   -22.633,
+   59.251
+  ],
+  "bbox_max_mm": [
+   -7.356,
+   -12.996,
+   67.312
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_rear_R_collar_1",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -15.385,
+   -34.671,
+   42.997
+  ],
+  "bbox_max_mm": [
+   -4.983,
+   -25.033,
+   51.058
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_rear_R_collar_2",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -13.881,
+   -42.302,
+   32.693
+  ],
+  "bbox_max_mm": [
+   -3.479,
+   -32.664,
+   40.754
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_rear_R_piston",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -12.324,
+   -39.874,
+   34.224
+  ],
+  "bbox_max_mm": [
+   -6.959,
+   -25.339,
+   52.394
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_rear_R_steel_spring",
+  "type": "CURVE",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -17.632,
+   -40.902,
+   36.389
+  ],
+  "bbox_max_mm": [
+   -3.479,
+   -16.184,
+   64.399
+  ],
+  "verts": 1800,
+  "faces": 1790
+ },
+ {
+  "name": "Shock_rear_R_top_eye",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -14.79,
+   -19.933,
+   61.578
+  ],
+  "bbox_max_mm": [
+   -10.79,
+   -13.333,
+   68.178
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Shock_tower_front_crossbar",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   164.565,
+   -20.133,
+   57.64
+  ],
+  "bbox_max_mm": [
+   171.565,
+   20.133,
+   64.64
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Shock_tower_rear_crossbar",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -16.29,
+   -20.133,
+   57.378
+  ],
+  "bbox_max_mm": [
+   -9.29,
+   20.133,
+   64.378
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Steering_drag_link",
+  "type": "CURVE",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   128.51,
+   -36.026,
+   32.95
+  ],
+  "bbox_max_mm": [
+   152.766,
+   -24.974,
+   42.26
+  ],
+  "verts": 20,
+  "faces": 10
+ },
+ {
+  "name": "Steering_servo",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   101.5,
+   -30.0,
+   25.256
+  ],
+  "bbox_max_mm": [
+   128.5,
+   -16.0,
+   47.256
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Steering_servo_output",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   120.0,
+   -35.0,
+   38.256
+  ],
+  "bbox_max_mm": [
+   126.0,
+   -29.0,
+   44.256
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Steering_servo_white_horn",
+  "type": "MESH",
+  "collections": [
+   "Motor_battery_ESC_servo"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   116.5,
+   -36.25,
+   39.256
+  ],
+  "bbox_max_mm": [
+   129.5,
+   -33.75,
+   43.256
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Studio_camera_50mm",
+  "type": "CAMERA",
+  "collections": [
+   "99_STUDIO"
+  ],
+  "parent": null,
+  "loc_mm": [
+   430.0,
+   370.0,
+   330.0
+  ],
+  "rot": [
+   1.0969,
+   -0.0,
+   2.4058
+  ]
+ },
+ {
+  "name": "Studio_table",
+  "type": "MESH",
+  "collections": [
+   "99_STUDIO"
+  ],
+  "parent": null,
+  "bbox_min_mm": [
+   -1410.0,
+   -1500.0,
+   -10.0
+  ],
+  "bbox_max_mm": [
+   1590.0,
+   1500.0,
+   0.0
+  ],
+  "verts": 8,
+  "faces": 6
+ },
+ {
+  "name": "Tail_LED_body_ESTIMATE",
+  "type": "MESH",
+  "collections": [
+   "Tail_LED_estimated"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -9.067,
+   -4.907,
+   102.98
+  ],
+  "bbox_max_mm": [
+   -0.983,
+   0.093,
+   108.115
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "tail_LED_ESTIMATE",
+  "type": "EMPTY",
+  "collections": [
+   "03_LINKS_ANCHORS_AND_ESTIMATES"
+  ],
+  "parent": "base_link",
+  "loc_mm": [
+   -9.025,
+   -2.407,
+   105.615
+  ]
+ },
+ {
+  "name": "Tail_LED_flange_ESTIMATE",
+  "type": "MESH",
+  "collections": [
+   "Tail_LED_estimated"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -2.076,
+   -5.407,
+   102.48
+  ],
+  "bbox_max_mm": [
+   -0.975,
+   0.593,
+   108.496
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Tail_LED_jumper_B",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   11.988,
+   -5.671,
+   116.198
+  ],
+  "bbox_max_mm": [
+   69.329,
+   19.225,
+   138.705
+  ],
+  "verts": 970,
+  "faces": 960
+ },
+ {
+  "name": "Tail_LED_jumper_G",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   11.991,
+   -3.187,
+   116.375
+  ],
+  "bbox_max_mm": [
+   69.322,
+   21.767,
+   138.878
+  ],
+  "verts": 970,
+  "faces": 960
+ },
+ {
+  "name": "Tail_LED_jumper_GND",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   11.985,
+   -8.159,
+   116.021
+  ],
+  "bbox_max_mm": [
+   74.409,
+   16.677,
+   138.405
+  ],
+  "verts": 970,
+  "faces": 960
+ },
+ {
+  "name": "Tail_LED_jumper_housing_B",
+  "type": "MESH",
+  "collections": [
+   "Tail_LED_estimated"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   11.153,
+   -5.704,
+   102.173
+  ],
+  "bbox_max_mm": [
+   13.927,
+   -2.215,
+   116.331
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tail_LED_jumper_housing_G",
+  "type": "MESH",
+  "collections": [
+   "Tail_LED_estimated"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   11.156,
+   -3.17,
+   102.351
+  ],
+  "bbox_max_mm": [
+   13.93,
+   0.319,
+   116.509
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tail_LED_jumper_housing_GND",
+  "type": "MESH",
+  "collections": [
+   "Tail_LED_estimated"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   11.15,
+   -8.238,
+   101.996
+  ],
+  "bbox_max_mm": [
+   13.924,
+   -4.749,
+   116.154
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tail_LED_jumper_housing_R",
+  "type": "MESH",
+  "collections": [
+   "Tail_LED_estimated"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   11.159,
+   -0.637,
+   102.528
+  ],
+  "bbox_max_mm": [
+   13.933,
+   2.853,
+   116.686
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tail_LED_jumper_R",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   11.994,
+   -0.699,
+   116.552
+  ],
+  "bbox_max_mm": [
+   69.314,
+   24.303,
+   139.047
+  ],
+  "verts": 970,
+  "faces": 960
+ },
+ {
+  "name": "Tail_LED_KY016_module_ESTIMATE",
+  "type": "MESH",
+  "collections": [
+   "Tail_LED_estimated"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -4.605,
+   -9.665,
+   100.232
+  ],
+  "bbox_max_mm": [
+   14.427,
+   5.368,
+   103.144
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tail_LED_pin_B",
+  "type": "MESH",
+  "collections": [
+   "Tail_LED_estimated"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   12.134,
+   -4.278,
+   102.249
+  ],
+  "bbox_max_mm": [
+   12.835,
+   -3.18,
+   109.673
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "Tail_LED_pin_G",
+  "type": "MESH",
+  "collections": [
+   "Tail_LED_estimated"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   12.137,
+   -1.744,
+   102.426
+  ],
+  "bbox_max_mm": [
+   12.838,
+   -0.647,
+   109.85
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "Tail_LED_pin_GND",
+  "type": "MESH",
+  "collections": [
+   "Tail_LED_estimated"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   12.131,
+   -6.812,
+   102.072
+  ],
+  "bbox_max_mm": [
+   12.832,
+   -5.714,
+   109.496
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "Tail_LED_pin_R",
+  "type": "MESH",
+  "collections": [
+   "Tail_LED_estimated"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   12.14,
+   0.789,
+   102.603
+  ],
+  "bbox_max_mm": [
+   12.841,
+   1.887,
+   110.027
+  ],
+  "verts": 12,
+  "faces": 8
+ },
+ {
+  "name": "Tower_front_L_post",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   164.865,
+   13.433,
+   35.954
+  ],
+  "bbox_max_mm": [
+   171.265,
+   19.833,
+   63.14
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Tower_front_R_post",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   164.865,
+   -19.833,
+   35.954
+  ],
+  "bbox_max_mm": [
+   171.265,
+   -13.433,
+   63.14
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Tower_rear_L_post",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -15.99,
+   13.433,
+   35.954
+  ],
+  "bbox_max_mm": [
+   -9.59,
+   19.833,
+   62.878
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Tower_rear_R_post",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -15.99,
+   -19.833,
+   35.954
+  ],
+  "bbox_max_mm": [
+   -9.59,
+   -13.433,
+   62.878
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Tub_fastener_123_-35",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   121.0,
+   -37.0,
+   31.812
+  ],
+  "bbox_max_mm": [
+   125.0,
+   -33.0,
+   33.312
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Tub_fastener_123_34",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   121.0,
+   32.0,
+   31.812
+  ],
+  "bbox_max_mm": [
+   125.0,
+   36.0,
+   33.312
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Tub_fastener_32_-35",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   30.0,
+   -37.0,
+   31.812
+  ],
+  "bbox_max_mm": [
+   34.0,
+   -33.0,
+   33.312
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Tub_fastener_32_34",
+  "type": "MESH",
+  "collections": [
+   "Fasteners"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   30.0,
+   32.0,
+   31.812
+  ],
+  "bbox_max_mm": [
+   34.0,
+   36.0,
+   33.312
+  ],
+  "verts": 32,
+  "faces": 18
+ },
+ {
+  "name": "Tub_wall_00",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   22.093,
+   -31.907,
+   23.256
+  ],
+  "bbox_max_mm": [
+   29.377,
+   0.293,
+   32.312
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tub_wall_01",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   27.238,
+   -39.936,
+   23.256
+  ],
+  "bbox_max_mm": [
+   42.958,
+   -30.043,
+   32.312
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tub_wall_02",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   42.0,
+   -40.174,
+   23.256
+  ],
+  "bbox_max_mm": [
+   113.0,
+   -37.674,
+   32.312
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tub_wall_03",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   112.148,
+   -39.94,
+   23.256
+  ],
+  "bbox_max_mm": [
+   131.765,
+   -28.983,
+   32.312
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tub_wall_04",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   130.0,
+   -30.764,
+   23.256
+  ],
+  "bbox_max_mm": [
+   139.764,
+   -14.117,
+   32.312
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tub_wall_05",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   137.545,
+   -14.96,
+   23.256
+  ],
+  "bbox_max_mm": [
+   140.96,
+   0.126,
+   32.312
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tub_wall_06",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   133.695,
+   -0.421,
+   23.256
+  ],
+  "bbox_max_mm": [
+   140.867,
+   21.867,
+   32.312
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tub_wall_07",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   118.372,
+   20.596,
+   23.256
+  ],
+  "bbox_max_mm": [
+   135.752,
+   39.926,
+   32.312
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tub_wall_08",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   42.0,
+   37.674,
+   23.256
+  ],
+  "bbox_max_mm": [
+   120.0,
+   40.174,
+   32.312
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tub_wall_09",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   28.133,
+   34.694,
+   23.256
+  ],
+  "bbox_max_mm": [
+   42.42,
+   40.042,
+   32.312
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tub_wall_10",
+  "type": "MESH",
+  "collections": [
+   "Chassis_and_tub"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   22.096,
+   -0.304,
+   23.256
+  ],
+  "bbox_max_mm": [
+   30.372,
+   36.903,
+   32.312
+  ],
+  "verts": 56,
+  "faces": 54
+ },
+ {
+  "name": "Tyre_FL_pin_spikes",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   127.323,
+   64.793,
+   0.002
+  ],
+  "bbox_max_mm": [
+   185.228,
+   85.707,
+   57.907
+  ],
+  "verts": 2240,
+  "faces": 1680
+ },
+ {
+  "name": "Tyre_FL_rubber",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   129.121,
+   64.974,
+   1.8
+  ],
+  "bbox_max_mm": [
+   183.43,
+   85.526,
+   56.109
+  ],
+  "verts": 640,
+  "faces": 640
+ },
+ {
+  "name": "Tyre_FR_pin_spikes",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   127.323,
+   -85.707,
+   0.002
+  ],
+  "bbox_max_mm": [
+   185.228,
+   -64.793,
+   57.907
+  ],
+  "verts": 2240,
+  "faces": 1680
+ },
+ {
+  "name": "Tyre_FR_rubber",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   129.121,
+   -85.526,
+   1.8
+  ],
+  "bbox_max_mm": [
+   183.43,
+   -64.974,
+   56.109
+  ],
+  "verts": 640,
+  "faces": 640
+ },
+ {
+  "name": "Tyre_RL_pin_spikes",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -28.953,
+   64.571,
+   0.002
+  ],
+  "bbox_max_mm": [
+   28.953,
+   85.485,
+   57.907
+  ],
+  "verts": 2240,
+  "faces": 1680
+ },
+ {
+  "name": "Tyre_RL_rubber",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -27.154,
+   64.752,
+   1.8
+  ],
+  "bbox_max_mm": [
+   27.154,
+   85.304,
+   56.109
+  ],
+  "verts": 640,
+  "faces": 640
+ },
+ {
+  "name": "Tyre_RR_pin_spikes",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -28.953,
+   -85.485,
+   0.002
+  ],
+  "bbox_max_mm": [
+   28.953,
+   -64.571,
+   57.907
+  ],
+  "verts": 2240,
+  "faces": 1680
+ },
+ {
+  "name": "Tyre_RR_rubber",
+  "type": "MESH",
+  "collections": [
+   "Wheels_metric"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -27.154,
+   -85.304,
+   1.8
+  ],
+  "bbox_max_mm": [
+   27.154,
+   -64.752,
+   56.109
+  ],
+  "verts": 640,
+  "faces": 640
+ },
+ {
+  "name": "Upper_link_front_L",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   150.776,
+   11.974,
+   31.455
+  ],
+  "bbox_max_mm": [
+   153.776,
+   69.276,
+   35.454
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Upper_link_front_R",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   150.776,
+   -69.276,
+   31.455
+  ],
+  "bbox_max_mm": [
+   153.776,
+   -11.974,
+   35.454
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Upper_link_rear_L",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -5.5,
+   11.974,
+   31.455
+  ],
+  "bbox_max_mm": [
+   -2.5,
+   69.055,
+   35.454
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "Upper_link_rear_R",
+  "type": "MESH",
+  "collections": [
+   "Suspension"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   -5.5,
+   -69.055,
+   31.455
+  ],
+  "bbox_max_mm": [
+   -2.5,
+   -11.974,
+   35.454
+  ],
+  "verts": 64,
+  "faces": 34
+ },
+ {
+  "name": "VIN_pigtail_black",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   56.137,
+   32.902,
+   84.169
+  ],
+  "bbox_max_mm": [
+   81.19,
+   49.375,
+   116.669
+  ],
+  "verts": 2410,
+  "faces": 2400
+ },
+ {
+  "name": "VIN_pigtail_red",
+  "type": "CURVE",
+  "collections": [
+   "Wiring_documented_nets"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   53.577,
+   27.913,
+   83.745
+  ],
+  "bbox_max_mm": [
+   86.26,
+   50.972,
+   116.81
+  ],
+  "verts": 2410,
+  "faces": 2400
+ },
+ {
+  "name": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+  "type": "MESH",
+  "collections": [
+   "Boards_nominal"
+  ],
+  "parent": "base_link",
+  "bbox_min_mm": [
+   67.262,
+   -21.375,
+   105.609
+  ],
+  "bbox_max_mm": [
+   123.836,
+   43.495,
+   112.59
+  ],
+  "verts": 56,
+  "faces": 54
+ }
+]

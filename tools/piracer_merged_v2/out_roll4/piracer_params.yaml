@@ -1,0 +1,1975 @@
+{
+ "schema_version": 2,
+ "units": "mm unless stated",
+ "frame": {
+  "origin": "base_link: rear axle centre projected onto ground",
+  "axes": "x forward; y left; z up",
+  "track_definition": "distance between tyre centre planes at neutral steering",
+  "pitch_sign": "positive camera pitch points optical axis downward",
+  "CAD_to_vehicle": "X=CAD_Y; Y=-CAD_X; Z=CAD_Z; + fitted deck pose"
+ },
+ "uncertainty_note": "sd is a conservative engineering 1-sigma, not guaranteed statistical coverage. Shared-fit covariance is archived separately; occlusion, non-rigid tyres and photo disagreements dominate. Unseen quantities are guesses.",
+ "dimensions": {
+  "wheelbase": {
+   "value": 156.2759,
+   "sd": 4.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "front_track": {
+   "value": 150.5003,
+   "sd": 5.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "rear_track": {
+   "value": 150.0565,
+   "sd": 4.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "wheel_radius": {
+   "value": 28.9545,
+   "sd": 1.3,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "wheel_width": {
+   "value": 20.5517,
+   "sd": 4.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "rear_pin_x": {
+   "value": 11.0932,
+   "sd": 4.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "deck_bottom_z": {
+   "value": 69.7834,
+   "sd": 12.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit",
+   "sd_status": "engineering allowance (10-23 review): tape/tyre disagreement between the deck+tape-only and tyre-supported branches (59 vs 78 mm plate top), unverified common roll, unobserved mounting; correlated with camera_z"
+  },
+  "pin_rear_top_z": {
+   "value": 66.8252,
+   "sd": 4.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "tower_front_z": {
+   "value": 65.1398,
+   "sd": 5.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "tower_rear_z": {
+   "value": 64.8777,
+   "sd": 5.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "rail_top_z": {
+   "value": 32.3119,
+   "sd": 4.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "tub_width": {
+   "value": 80.3484,
+   "sd": 4.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "tub_bottom_z": {
+   "value": 22.2556,
+   "sd": 5.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "deck_offset_x": {
+   "value": 0.3881,
+   "sd": 3.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "deck_pitch_deg": {
+   "value": -0.9692,
+   "sd": 2.0,
+   "unit": "deg",
+   "source": [
+    3,
+    5,
+    6
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "deck_roll_deg": {
+   "value": 4.0,
+   "sd": 4.0,
+   "unit": "deg",
+   "source": [
+    3,
+    5,
+    6
+   ],
+   "method": "Rotation about vehicle +x applied with the pitch (Ry(-pitch).Rx(roll)) about the deck datum; + raises the left edge. Zero is a retention decision: the 10-23 review's shared seven-photo refit gives 0.89 +/- 1.35 deg (formal), per-photo rolls disagree (+2.7, +2.1, -2.8), so a common mechanical roll is not identified. sd is an engineering allowance, not a calibrated probability.",
+   "status": "assumed_allowance"
+  },
+  "tower_span": {
+   "value": 33.2652,
+   "sd": 3.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "tower_front_offset": {
+   "value": 11.7889,
+   "sd": 3.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "tower_rear_offset": {
+   "value": -12.79,
+   "sd": 3.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "hub_axial_offset": {
+   "value": 1.5251,
+   "sd": 2.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "shock_lower_span": {
+   "value": 77.3303,
+   "sd": 5.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "shock_lower_z": {
+   "value": 35.1275,
+   "sd": 10.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "shock_lower_offset": {
+   "value": 8.4474,
+   "sd": 5.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Joint robust perspective bundle; supplied 125.8 mm pin pitch, CAD points, tape ticks and tyre silhouette supports. SD includes photo disagreement and model error.",
+   "status": "photo_fit"
+  },
+  "body_pin_pitch": {
+   "value": 125.8,
+   "sd": 0.2,
+   "unit": "mm",
+   "source": [
+    "PiMount-Adapter-R7buggy-v2.gen.py",
+    "PiMount-Adapter-R7buggy.md"
+   ],
+   "method": "Caliper: 129.8 mm outer edges minus 4.0 mm pin diameter",
+   "status": "caliper"
+  },
+  "body_pin_diameter": {
+   "value": 4.0,
+   "sd": 0.1,
+   "unit": "mm",
+   "source": [
+    "PiMount-Adapter-R7buggy-v2.gen.py"
+   ],
+   "method": "Caliper constant",
+   "status": "caliper"
+  },
+  "body_pin_rear_height": {
+   "value": 13.0,
+   "sd": 0.5,
+   "unit": "mm",
+   "source": [
+    "PiMount-Adapter-R7buggy.md"
+   ],
+   "method": "Caliper; sigma conservative because original repeatability not supplied",
+   "status": "caliper"
+  },
+  "body_pin_front_height": {
+   "value": 15.0,
+   "sd": 0.5,
+   "unit": "mm",
+   "source": [
+    "PiMount-Adapter-R7buggy.md"
+   ],
+   "method": "Caliper; sigma conservative because original repeatability not supplied",
+   "status": "caliper"
+  },
+  "wheel_diameter": {
+   "value": 57.909,
+   "sd": 2.6,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Twice fitted envelope radius, including pin tread",
+   "status": "photo_fit"
+  },
+  "overall_width": {
+   "value": 171.052,
+   "sd": 6.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Track is tyre centre-plane spacing; width = max track + tyre width at neutral steering",
+   "status": "photo_fit"
+  },
+  "bare_chassis_length": {
+   "value": 214.185,
+   "sd": 5.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Tyre envelope, excluding the elevated front camera upright",
+   "status": "photo_fit"
+  },
+  "overall_length": {
+   "value": 259.9012,
+   "sd": 6.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6,
+    8,
+    9
+   ],
+   "method": "Union of transformed exact CAD and fitted tyre envelope; neutral steering",
+   "status": "photo_fit"
+  },
+  "overall_height": {
+   "value": 156.7022,
+   "sd": 6.0,
+   "unit": "mm",
+   "source": [
+    3,
+    6
+   ],
+   "method": "Highest point of transformed upright STL; electronics sit below it",
+   "status": "photo_fit"
+  },
+  "ground_clearance": {
+   "value": 22.2556,
+   "sd": 5.0,
+   "unit": "mm",
+   "source": [
+    11,
+    12
+   ],
+   "method": "Lowest tub underside from two visible side-wall edges; excludes tyres, flat table assumption",
+   "status": "photo_fit"
+  },
+  "tub_wall_height": {
+   "value": 10.0563,
+   "sd": 6.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Rail top minus underside; moulded local details simplified",
+   "status": "photo_fit"
+  },
+  "tub_front_corner_x": {
+   "value": 130.5,
+   "sd": 3.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9
+   ],
+   "method": "Back-projection at fitted rail plane: front side corners span 128.2\u2013132.7 mm; unequal side shape retained",
+   "status": "photo_fit"
+  },
+  "tub_rear_corner_x": {
+   "value": 28.0,
+   "sd": 2.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9
+   ],
+   "method": "Back-projection at fitted rail plane: rear side corners 27.1\u201329.3 mm",
+   "status": "photo_fit"
+  },
+  "tub_overall_length": {
+   "value": 119.0,
+   "sd": 8.0,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Approximate tapered tub outline extends x=22 to 141; central end shape partly obscured",
+   "status": "photo_estimate"
+  },
+  "tub_floor_thickness": {
+   "value": 3.0,
+   "sd": 1.0,
+   "unit": "mm",
+   "source": [],
+   "method": "Unseen underside; modelling assumption",
+   "status": "guess"
+  },
+  "tub_sidewall_thickness": {
+   "value": 2.5,
+   "sd": 1.0,
+   "unit": "mm",
+   "source": [
+    11,
+    12
+   ],
+   "method": "Illustrative moulded wall, not measurable sharply",
+   "status": "guess"
+  },
+  "adapter_length": {
+   "value": 196.8,
+   "sd": 0.4,
+   "unit": "mm",
+   "source": [
+    "PiMount-Adapter-R7buggy-v2.stl",
+    3,
+    6
+   ],
+   "method": "Exact STL bounds; SD allows print dimensional error",
+   "status": "CAD"
+  },
+  "adapter_width": {
+   "value": 60.0,
+   "sd": 0.3,
+   "unit": "mm",
+   "source": [
+    "PiMount-Adapter-R7buggy-v2.stl",
+    3,
+    6
+   ],
+   "method": "Exact STL bounds; design width was an estimate but supplied mesh is metric",
+   "status": "CAD"
+  },
+  "adapter_thickness": {
+   "value": 4.0,
+   "sd": 0.2,
+   "unit": "mm",
+   "source": [
+    "PiMount-Adapter-R7buggy-v2.gen.py"
+   ],
+   "method": "Exact design thickness, print allowance",
+   "status": "CAD"
+  },
+  "adapter_bore_diameter_drawn": {
+   "value": 6.6,
+   "sd": 0.3,
+   "unit": "mm",
+   "source": [
+    "PiMount-Adapter-R7buggy-v2.gen.py"
+   ],
+   "method": "4.3 + 0.3 compensation + 2.0 slack; NOT the 4 mm pin",
+   "status": "CAD"
+  },
+  "adapter_socket_drop": {
+   "value": 6.0,
+   "sd": 1.0,
+   "unit": "mm",
+   "source": [
+    "PiMount-Adapter-R7buggy-v2.gen.py"
+   ],
+   "method": "CAD value tagged ESTIMATE by original author",
+   "status": "CAD_estimate"
+  },
+  "plate_length": {
+   "value": 110.0,
+   "sd": 0.3,
+   "unit": "mm",
+   "source": [
+    "PiMount v1.3-Plate-NoLegs.stl",
+    3,
+    6
+   ],
+   "method": "Exact longitudinal bounds",
+   "status": "CAD"
+  },
+  "plate_width": {
+   "value": 107.5,
+   "sd": 0.3,
+   "unit": "mm",
+   "source": [
+    "PiMount v1.3-Plate-NoLegs.stl",
+    3,
+    6
+   ],
+   "method": "Exact transverse bounds",
+   "status": "CAD"
+  },
+  "plate_thickness": {
+   "value": 4.0,
+   "sd": 0.2,
+   "unit": "mm",
+   "source": [
+    "PiMount v1.3-Plate-NoLegs.stl"
+   ],
+   "method": "Exact STL thickness",
+   "status": "CAD"
+  },
+  "plate_top_z": {
+   "value": 77.7628,
+   "sd": 12.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6
+   ],
+   "method": "Adapter datum + 8 mm stack, including fitted deck tilt",
+   "status": "photo_fit",
+   "sd_status": "engineering allowance (10-23 review): same as deck_bottom_z (plate top = bar underside + 8 mm)"
+  },
+  "plate_above_rail": {
+   "value": 45.4703,
+   "sd": 7.0,
+   "unit": "mm",
+   "source": [
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "method": "Vertical separation of plate top at its centre and tub rail top",
+   "status": "photo_fit"
+  },
+  "plate_above_tub_underside": {
+   "value": 55.5267,
+   "sd": 7.0,
+   "unit": "mm",
+   "source": [
+    3,
+    6,
+    11,
+    12
+   ],
+   "method": "Plate top at centre minus chassis underside",
+   "status": "photo_fit"
+  },
+  "upright_footprint_length": {
+   "value": 116.0985,
+   "sd": 0.3,
+   "unit": "mm",
+   "source": [
+    "PiMount v1.3-Front.stl",
+    3,
+    6
+   ],
+   "method": "Local XY bounding footprint; includes forward projection, not only attachment pads",
+   "status": "CAD"
+  },
+  "upright_footprint_width": {
+   "value": 54.0,
+   "sd": 0.3,
+   "unit": "mm",
+   "source": [
+    "PiMount v1.3-Front.stl",
+    3,
+    6
+   ],
+   "method": "Local transverse bounding footprint",
+   "status": "CAD"
+  },
+  "upright_height": {
+   "value": 81.5098,
+   "sd": 0.3,
+   "unit": "mm",
+   "source": [
+    "PiMount v1.3-Front.stl",
+    3,
+    6
+   ],
+   "method": "Local max Z minus min Z before fitted deck tilt",
+   "status": "CAD"
+  },
+  "upright_attachment_length": {
+   "value": 14.95,
+   "sd": 0.5,
+   "unit": "mm",
+   "source": [
+    "PiMount v1.3-Front.stl"
+   ],
+   "method": "Base planar attachment region y=39..53.95; footprint above includes overhang",
+   "status": "CAD"
+  },
+  "camera_x": {
+   "value": 228.8388,
+   "sd": 8.0,
+   "unit": "mm",
+   "source": [
+    "PiMount v1.3-Front.stl",
+    3,
+    6
+   ],
+   "method": "Independent CAD aperture pose + guessed 4 mm optical-centre protrusion. Camera is absent in photos.",
+   "status": "CAD_plus_guess"
+  },
+  "camera_y": {
+   "value": 0.0,
+   "sd": 6.0,
+   "unit": "mm",
+   "source": [
+    "PiMount v1.3-Front.stl",
+    3,
+    6
+   ],
+   "method": "Independent CAD aperture pose + guessed 4 mm optical-centre protrusion. Camera is absent in photos.",
+   "status": "CAD_plus_guess",
+   "sd_status": "engineering allowance (10-23 review): unobserved mounting; a deck roll of 4 deg moves the lens laterally by ~4 mm"
+  },
+  "camera_z": {
+   "value": 133.1446,
+   "sd": 15.0,
+   "unit": "mm",
+   "source": [
+    "PiMount v1.3-Front.stl",
+    3,
+    6
+   ],
+   "method": "Independent CAD aperture pose + guessed 4 mm optical-centre protrusion. Camera is absent in photos.",
+   "status": "CAD_plus_guess",
+   "sd_status": "engineering allowance (10-23 review): deck height allowance plus the assumed 4 mm optical-centre offset and the unobserved installed module"
+  },
+  "camera_pitch_deg": {
+   "value": 15.9692,
+   "sd": 8.0,
+   "unit": "deg",
+   "source": [
+    "PiMount v1.3-Front.stl",
+    3,
+    6
+   ],
+   "method": "CAD front-plane normal is 15 deg downward, corrected for fitted deck tilt. Installed module/lens not observed.",
+   "status": "CAD_plus_guess"
+  },
+  "camera_roll_deg": {
+   "value": 0.0,
+   "sd": 5.0,
+   "unit": "deg",
+   "source": [],
+   "method": "Unobserved mounted camera; centred mounting assumption",
+   "status": "guess",
+   "sd_status": "engineering allowance (10-23 review): unobserved mounting plus the deck roll allowance"
+  },
+  "camera_yaw_deg": {
+   "value": 0.0,
+   "sd": 3.0,
+   "unit": "deg",
+   "source": [],
+   "method": "Unobserved mounted camera; centred mounting assumption",
+   "status": "guess"
+  },
+  "pi_pcb_length": {
+   "value": 85.0,
+   "sd": 0.2,
+   "unit": "mm",
+   "source": [
+    "https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-mechanical-drawing.pdf"
+   ],
+   "method": "Nominal public dimensions from standard board knowledge, NOT fetched or verified online (offline brief). Actual camera variant unspecified.",
+   "status": "nominal_unverified"
+  },
+  "pi_pcb_width": {
+   "value": 56.0,
+   "sd": 0.2,
+   "unit": "mm",
+   "source": [
+    "https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-mechanical-drawing.pdf"
+   ],
+   "method": "Nominal public dimensions from standard board knowledge, NOT fetched or verified online (offline brief). Actual camera variant unspecified.",
+   "status": "nominal_unverified"
+  },
+  "pi_pcb_thickness": {
+   "value": 1.6,
+   "sd": 0.2,
+   "unit": "mm",
+   "source": [
+    "nominal FR4 assumption"
+   ],
+   "method": "Nominal public dimensions from standard board knowledge, NOT fetched or verified online (offline brief). Actual camera variant unspecified.",
+   "status": "nominal_unverified"
+  },
+  "pi_hole_pitch_x": {
+   "value": 58.0,
+   "sd": 0.2,
+   "unit": "mm",
+   "source": [
+    "Raspberry Pi 4 nominal mechanical layout"
+   ],
+   "method": "Nominal public dimensions from standard board knowledge, NOT fetched or verified online (offline brief). Actual camera variant unspecified.",
+   "status": "nominal_unverified"
+  },
+  "pi_hole_pitch_y": {
+   "value": 49.0,
+   "sd": 0.2,
+   "unit": "mm",
+   "source": [
+    "Raspberry Pi 4 nominal mechanical layout"
+   ],
+   "method": "Nominal public dimensions from standard board knowledge, NOT fetched or verified online (offline brief). Actual camera variant unspecified.",
+   "status": "nominal_unverified"
+  },
+  "hat_pcb_length": {
+   "value": 65.0,
+   "sd": 0.5,
+   "unit": "mm",
+   "source": [
+    "https://www.waveshare.com/wiki/Servo_Driver_HAT"
+   ],
+   "method": "Nominal public dimensions from standard board knowledge, NOT fetched or verified online (offline brief). Actual camera variant unspecified.",
+   "status": "nominal_unverified"
+  },
+  "hat_pcb_width": {
+   "value": 56.5,
+   "sd": 0.5,
+   "unit": "mm",
+   "source": [
+    "https://www.waveshare.com/wiki/Servo_Driver_HAT"
+   ],
+   "method": "Nominal public dimensions from standard board knowledge, NOT fetched or verified online (offline brief). Actual camera variant unspecified.",
+   "status": "nominal_unverified"
+  },
+  "hat_pcb_thickness": {
+   "value": 1.6,
+   "sd": 0.2,
+   "unit": "mm",
+   "source": [
+    "nominal FR4 assumption"
+   ],
+   "method": "Nominal public dimensions from standard board knowledge, NOT fetched or verified online (offline brief). Actual camera variant unspecified.",
+   "status": "nominal_unverified"
+  },
+  "camera_board_width": {
+   "value": 25.0,
+   "sd": 0.5,
+   "unit": "mm",
+   "source": [
+    "Raspberry Pi Camera Module 2 nominal PCB"
+   ],
+   "method": "Nominal public dimensions from standard board knowledge, NOT fetched or verified online (offline brief). Actual camera variant unspecified.",
+   "status": "nominal_unverified"
+  },
+  "camera_board_height": {
+   "value": 24.0,
+   "sd": 0.5,
+   "unit": "mm",
+   "source": [
+    "Raspberry Pi Camera Module 2 nominal PCB"
+   ],
+   "method": "Nominal public dimensions from standard board knowledge, NOT fetched or verified online (offline brief). Actual camera variant unspecified.",
+   "status": "nominal_unverified"
+  },
+  "camera_board_thickness": {
+   "value": 1.6,
+   "sd": 0.2,
+   "unit": "mm",
+   "source": [
+    "nominal FR4 assumption"
+   ],
+   "method": "Nominal public dimensions from standard board knowledge, NOT fetched or verified online (offline brief). Actual camera variant unspecified.",
+   "status": "nominal_unverified"
+  },
+  "pi_standoff_height": {
+   "value": 8.0,
+   "sd": 3.0,
+   "unit": "mm",
+   "source": [],
+   "method": "Assembly placement assumption; electronics absent",
+   "status": "guess"
+  },
+  "hat_stack_height": {
+   "value": 22.0,
+   "sd": 5.0,
+   "unit": "mm",
+   "source": [
+    "inputs/docs/raspberry_pi.md"
+   ],
+   "method": "Extended GPIO header to clear cooling hardware; illustrative placement",
+   "status": "guess"
+  },
+  "tail_led_x": {
+   "value": -13.0,
+   "sd": 15.0,
+   "unit": "mm",
+   "source": [],
+   "method": "Not photographed; estimated marker at rear bracket",
+   "status": "guess"
+  },
+  "tail_led_y": {
+   "value": 0.0,
+   "sd": 10.0,
+   "unit": "mm",
+   "source": [],
+   "method": "Not photographed; estimated marker at rear bracket",
+   "status": "guess"
+  },
+  "tail_led_z": {
+   "value": 101.7822,
+   "sd": 15.0,
+   "unit": "mm",
+   "source": [],
+   "method": "Not photographed; estimated marker at rear bracket",
+   "status": "guess"
+  },
+  "mass": {
+   "value": null,
+   "sd": null,
+   "unit": "kg",
+   "source": [],
+   "method": "Placeholder: weigh completed vehicle",
+   "status": "unmeasured"
+  },
+  "steering_lock": {
+   "value": null,
+   "sd": null,
+   "unit": "deg",
+   "source": [],
+   "method": "Placeholder: measure inner and outer wheel lock, not servo command range",
+   "status": "unmeasured"
+  }
+ },
+ "fit_parameters": {
+  "wheelbase": 156.27592108360935,
+  "front_track": 150.50028402805825,
+  "rear_track": 150.05649307605526,
+  "wheel_radius": 28.954534382158133,
+  "wheel_width": 20.551718385807916,
+  "rear_pin_x": 11.09319690473453,
+  "deck_bottom_z": 69.78338973165306,
+  "pin_rear_top_z": 66.82523744757225,
+  "tower_front_z": 65.13980876563495,
+  "tower_rear_z": 64.87773032060979,
+  "rail_top_z": 32.31191860122709,
+  "tub_width": 80.3483972091572,
+  "tub_bottom_z": 22.255584907394308,
+  "deck_offset_x": 0.3881227615563515,
+  "deck_pitch_deg": -0.9691777157257006,
+  "focal_px": 1303.7087043124145,
+  "k1": 9.999999999999999e-11,
+  "tower_span": 33.265214527413065,
+  "tower_front_offset": 11.788908300185682,
+  "tower_rear_offset": -12.7899958855488,
+  "hub_axial_offset": 1.5250963042009515,
+  "shock_lower_span": 77.33029041890781,
+  "shock_lower_z": 35.12747513144349,
+  "shock_lower_offset": 8.447355448869963
+ },
+ "assembly_illustrative": {
+  "motor_diameter": {
+   "value": 36,
+   "sd": 4,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "motor_length": {
+   "value": 50,
+   "sd": 7,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "motor_x": {
+   "value": 55,
+   "sd": 10,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "motor_y": {
+   "value": -22,
+   "sd": 6,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "battery_length": {
+   "value": 64,
+   "sd": 10,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "battery_width": {
+   "value": 29,
+   "sd": 6,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "battery_height": {
+   "value": 20,
+   "sd": 6,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "battery_x": {
+   "value": 66,
+   "sd": 10,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "battery_y": {
+   "value": 22,
+   "sd": 6,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "esc_length": {
+   "value": 30,
+   "sd": 8,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "esc_width": {
+   "value": 27,
+   "sd": 6,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "esc_height": {
+   "value": 15,
+   "sd": 6,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "esc_x": {
+   "value": 113,
+   "sd": 10,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "esc_y": {
+   "value": 20,
+   "sd": 8,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "servo_length": {
+   "value": 27,
+   "sd": 6,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "servo_width": {
+   "value": 14,
+   "sd": 5,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "servo_height": {
+   "value": 22,
+   "sd": 6,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "servo_x": {
+   "value": 115,
+   "sd": 10,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "servo_y": {
+   "value": -23,
+   "sd": 8,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "rim_outer_radius": {
+   "value": 21,
+   "sd": 2,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "tyre_pin_height": {
+   "value": 1.8,
+   "sd": 0.7,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "spring_wire_diameter": {
+   "value": 1,
+   "sd": 0.4,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "shock_body_diameter": {
+   "value": 8,
+   "sd": 2,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "shock_spring_diameter": {
+   "value": 12,
+   "sd": 2,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "arm_thickness": {
+   "value": 3,
+   "sd": 1,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "gearbox_length": {
+   "value": 30,
+   "sd": 5,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "gearbox_width": {
+   "value": 24,
+   "sd": 5,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "gearbox_height": {
+   "value": 25,
+   "sd": 5,
+   "unit": "mm",
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "method": "Illustrative photo interpretation / typical hardware size; does not enter the geometric fit",
+   "status": "illustrative_estimate"
+  },
+  "motor_z_above_floor": {
+   "value": 21.0,
+   "sd": 7,
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "note": "Astra's motor_z minus its tub_bottom_z; the build adds the active tub_bottom_z"
+  },
+  "battery_z_above_floor": {
+   "value": 13.0,
+   "sd": 7,
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "note": "Astra's battery_z minus its tub_bottom_z; the build adds the active tub_bottom_z"
+  },
+  "esc_z_above_floor": {
+   "value": 10.5,
+   "sd": 7,
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "note": "Astra's esc_z minus its tub_bottom_z; the build adds the active tub_bottom_z"
+  },
+  "servo_z_above_floor": {
+   "value": 14.0,
+   "sd": 7,
+   "source": [
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "note": "Astra's servo_z minus its tub_bottom_z; the build adds the active tub_bottom_z"
+  }
+ },
+ "cad": {
+  "adapter": "inputs/pimount_cad/PiMount-Adapter-R7buggy-v2.stl",
+  "plate": "inputs/pimount_cad/PiMount v1.3-Plate-NoLegs.stl",
+  "front": "inputs/pimount_cad/PiMount v1.3-Front.stl",
+  "back": "inputs/pimount_cad/PiMount v1.3-Back.stl",
+  "scale_mm_to_m": 0.001
+ },
+ "phone_camera": {
+  "focal_analysis_px": 1303.7087043124145,
+  "sd_px": 85,
+  "analysis_long_edge_px": 1600,
+  "focal_native_px": 7535.4363109257565,
+  "native_long_edge_px": 9248,
+  "principal_point": "image centre fixed",
+  "radial_k1": 0,
+  "method": "Fitted shared focal length. Free k1=0.0316 +/- 0.053 was not identifiable; retained zero-distortion model."
+ },
+ "simulator": {
+  "wheelbase_m": 0.1562759,
+  "front_track_m": 0.1505003,
+  "rear_track_m": 0.1500565,
+  "wheel_radius_m": 0.0289545,
+  "wheel_width_m": 0.0205517,
+  "camera_position_m": [
+   0.228836,
+   -0.004601,
+   0.132984
+  ],
+  "camera_pitch_deg": 15.9316,
+  "camera_pitch_rad": 0.2780588751107286,
+  "mass_kg": null,
+  "steering_lock_deg": null,
+  "collision_stl_units": "metres; STL itself is unitless; do not auto-rescale as mm",
+  "visual_glb_units": "metres; glTF uses Y-up, importer converts Blender Z-up",
+  "camera_roll_deg": 4.1595,
+  "camera_yaw_deg": 1.0758,
+  "camera_pose_note": "YAML lens pose (fitted with roll 0) carried rigidly through dimensions.deck_roll_deg about the deck datum; camera_link = x optical, pitch down positive",
+  "deck_roll_deg": 4.0,
+  "plate_top_centre_z_m": 0.077763,
+  "plate_top_left_edge_z_m": 0.081512,
+  "plate_top_right_edge_z_m": 0.074014,
+  "dispute_set": "astra",
+  "mass_placeholder_kg": 1.1,
+  "steering_lock_placeholder_deg": 25,
+  "placeholder_note": "mass, centre of mass and steering lock are NOT measured; see piracer_params.yaml:placeholders",
+  "com_placeholder_m": [
+   0.0847,
+   0.0003,
+   0.0557
+  ],
+  "com_placeholder_note": "NOT MEASURED. Volume centroid with every piece at the same density; the battery/motor sit low-left/low-right so the real CoM is lower than the deck-heavy centroid."
+ },
+ "wiring": {
+  "_sources": "inputs/docs/raspberry_pi.md (deepracer-custom-car) for the nets; photos #9 #14 #15 #16 for the tub wiring (motor leads, bullets, battery 2-pin and balance leads, ESC switch); everything on the deck is unphotographed and follows the shortest path through the nearest plate opening",
+  "wire_radius_mm": {
+   "servo_lead": 0.65,
+   "esc_signal": 0.65,
+   "jumper": 0.55,
+   "balance": 0.55,
+   "battery_main": 1.0,
+   "motor": 1.1
+  },
+  "min_bend_radius_factor": {
+   "value": 1.5,
+   "source": "rule of thumb for flexible stranded silicone/PVC hook-up wire: bend radius >= 1.5 x outer diameter (solid-core needs more); reported per cable in out/analysis/checks.json, not enforced"
+  },
+  "clearance_mm": {
+   "value": 0.5,
+   "source": "cable surface to any solid part, checked"
+  },
+  "nets": {
+   "PWM0_ESC": {
+    "from": "ESC signal lead (front-left tub)",
+    "to": "HAT PWM ch0",
+    "conductors": [
+     "brown GND",
+     "orange signal"
+    ],
+    "red_removed": true,
+    "opening": "front_left slot",
+    "source": "doc ch0; red wire removed per the doc warning; colours: JR convention (assumed, the final ESC is unknown)",
+    "conductor_contacts": "GND and PWM rows, V+ cavity empty (v2)"
+   },
+   "PWM1_steering": {
+    "from": "steering servo (front-right tub)",
+    "to": "HAT PWM ch1",
+    "conductors": [
+     "brown GND",
+     "red V+",
+     "orange signal"
+    ],
+    "opening": "rear_right slot",
+    "source": "doc ch1. Route: rearward under the plate, up through the rear-right slot, along the rear of the stack (assumed, unphotographed). The central window is over the solid adapter bar and is not a passage. Lead colours brown/red/orange are an assumption for a JR-style replacement lead: the doc lists a \"4-pin servo\" and photo #14 shows the stock receiver harness, which does not establish the final pinout.",
+    "conductor_contacts": "GND / V+ / PWM rows at 2.54 mm, each conductor on its own contact (v2)"
+   },
+   "PWM2_4_LED": {
+    "from": "tail RGB LED (KY-016) R,G,B,- pins",
+    "to": "HAT PWM ch2, ch3, ch4 PWM pins + a GND pin",
+    "conductors": [
+     "red",
+     "green",
+     "blue",
+     "black"
+    ],
+    "opening": "over the plate rear (the LED is behind the back bracket)",
+    "source": "doc ch2/3/4 + 4 F-F jumpers; LED position estimated"
+   },
+   "VIN_balance": {
+    "from": "battery 3-pin balance lead (JST-XH, red/black/white), exits the pack's rear end",
+    "to": "HAT VIN screw terminal via a 3-pin JST pigtail; white middle wire unconnected",
+    "opening": "rear_left slot",
+    "source": "doc; lead exit and connector per photos #9 #15",
+    "contacts": "JST-XH 2.5 mm pitch on the plate (red/white/black); pigtail into the VIN terminal's wire entries (terminal position and +/- order assumed)"
+   },
+   "battery_main": {
+    "from": "battery 2-pin main lead (red/black), exits the pack's rear end",
+    "to": "ESC power input, through the black 2-pin connector pair lying on top of the pack",
+    "source": "photos #9 #14 #16"
+   },
+   "motor": {
+    "from": "motor brush tabs on the front end-bell",
+    "to": "ESC, through two heat-shrunk bullet connectors tied together over the tub spine",
+    "conductors": [
+     "orange",
+     "black"
+    ],
+    "source": "photos #14 #15 #16"
+   },
+   "CSI": {
+    "from": "Pi CSI connector (rear edge of the transverse Pi)",
+    "to": "camera module FFC connector (back of the board, bottom edge)",
+    "ribbon_width_mm": 16,
+    "route": "v2: up out of the connector (leaning 0.6 mm off the cooler's last fin), flatwise toward the car's left under the HAT, down to the plate's left strip, FOLD, forward along the plate's left edge, FOLD, diagonal climb over the upright's shelf and block, FOLD on the centreline, forward over the sloping beam and up behind the camera face into the FFC connector",
+    "length_spec_mm": [
+     200,
+     250
+    ],
+    "source": "doc: 20-25 cm ribbon; route assumed",
+    "note": "a 16 mm FFC cannot bend in its own plane: direction changes on the plate are modelled as creases (folds), as a real cable is folded; folds, twist and edgewise turns are reported in checks.json"
+   }
+  },
+  "connectors": {
+   "servo_lead": "JR 3-pin female plug, black, 7.6 x 2.5 x 9",
+   "jumper": "DuPont 1-pin female housing, black, 2.54 x 2.54 x 14",
+   "balance": "JST-XH 3-pin housing, white, 7.9 x 5.8 x 7",
+   "battery_main": "2-pin black housing pair on the pack, ~12 x 8 x 7 (photo)",
+   "motor": "3.5 mm bullets in clear heat-shrink, 2, cable-tied (photo)",
+   "vin": "2-pin 5.08 mm screw terminal, green (nominal)"
+  },
+  "connector_contact_anchors": {
+   "value": "individual_per_conductor",
+   "source": "10-23 review: the 10-22 check allowed offsets from a shared plug-centre anchor; v2 tests each conductor end against its own contact axis (lateral <= 0.3 mm, within the housing)"
+  },
+  "ribbon_clearance_method": {
+   "value": "full_width_and_thickness",
+   "source": "10-23 review: 9 samples across the 16 mm width per section, thickness 0.15 mm, clearance 0.5 mm; plus flatwise bend radius, edgewise turn and twist per leg, and the fold list"
+  },
+  "cable_vs_cable_clearance_mm": {
+   "value": 0.5,
+   "source": "v2: every cable sample against every other lead's surface; conductors of one flat lead may touch"
+  },
+  "bend_radius_repair": {
+   "value": "v2 re-waypointed the battery, ESC-power, motor and VIN leads; the remaining failures are listed in checks.json",
+   "source": "10-23 review"
+  }
+ },
+ "render": {
+  "engine": "CYCLES",
+  "device": "CPU",
+  "threads": 8,
+  "samples": 40,
+  "stage_lens_mm": 50,
+  "stage_resolution": [
+   1440,
+   1200
+  ],
+  "note": "v2 stage set: one auto-framed matched 50 mm camera (front-left 3/4) on a seamless cyclorama; CPU at nice 10 while the GPU is busy (--device GPU uses OptiX/CUDA when free)",
+  "stage_samples": 160,
+  "hero_samples": 192,
+  "stage_resolution_v2": [
+   1500,
+   1700
+  ]
+ },
+ "merged": {
+  "what": "Merged PiRacer model: GPT-6-Astra geometry, materials, lighting and fitted dimensions; Fable-style anchor-relative cabling, plate-slot routing, connector/colour conventions, checks and physics placeholders. Built 2026-10-22. v2 (2026-10-23): GPT-6-Astra review applied, see README \"Review items\" and reports/2026-10-23-merged-model-v2.",
+  "geometry_source": "reference/astra_piracer_params.yaml (dimensions block copied verbatim; sd and source photos kept)",
+  "cabling_source": "tools/piracer_model/build_piracer.py routing logic (anchors relative to parts and plate slots), re-targeted to this model's parts",
+  "frame": "base_link: rear axle centre on the ground; x forward, y left, z up; mm in this file, metres in the exports",
+  "geometry_changes_versus_astra": "not \"wholesale\": the 10-23 object audit lists small differences in the merged scene versus Astra's saved scene (two rear support curves -0.165 x / -0.059 z mm, two battery retainer curves -0.014 / -0.146 mm, steering drag link +0.012 / -0.103 mm, four spring envelopes <= 0.029 mm, twelve deck screw crosses -0.016 mm z; the transverse Pi/HAT and all electronics/cables are different by design). None moves a fitted landmark."
+ },
+ "dispute_set": "astra",
+ "disputed": {
+  "_note": "Two independent photo fits disagree on these. dispute_set picks whose values build the model; nothing here is resolved until the user takes ruler readings (tyre width, ground->plate top at its side edge, ground->rail top, ground->lens centre). Values are copied from each model's own piracer_params.yaml; sd is each model's own 1-sigma. Keys below the first four are carried along only so the model stays self-consistent under either set (the deck, lens, pins, towers and tracks move together). v2 (10-23): the astra sds of deck_bottom_z and camera_z are widened to 12 / 15 mm engineering allowances per the review; Fable's sds are untouched.",
+  "wheel_width": {
+   "astra": 20.5517,
+   "fable": 27.0,
+   "astra_sd": 4,
+   "fable_sd": 3,
+   "why": "tyre width: Astra bundle fit vs Fable #13 head-on read"
+  },
+  "deck_bottom_z": {
+   "astra": 69.7834,
+   "fable": 52.0,
+   "astra_sd": 12,
+   "fable_sd": 4,
+   "why": "adapter-bar underside (plate top = this + 8): Astra 77.8 vs Fable 60"
+  },
+  "rail_top_z": {
+   "astra": 32.3119,
+   "fable": 50.0,
+   "astra_sd": 4,
+   "fable_sd": 5,
+   "why": "chassis rail top"
+  },
+  "camera_z": {
+   "astra": 133.1446,
+   "fable": 119.0,
+   "astra_sd": 15,
+   "fable_sd": 6,
+   "why": "lens centre height"
+  },
+  "camera_x": {
+   "astra": 228.8388,
+   "fable": 218.5,
+   "astra_sd": 8,
+   "fable_sd": 2,
+   "why": "carried: lens x follows the deck pose of the same model"
+  },
+  "camera_pitch_deg": {
+   "astra": 15.9692,
+   "fable": 15.9,
+   "astra_sd": 8,
+   "fable_sd": 2.3,
+   "why": "carried: same CAD face angle in both"
+  },
+  "tub_bottom_z": {
+   "astra": 22.2556,
+   "fable": 28.0,
+   "astra_sd": 5,
+   "fable_sd": 6,
+   "why": "carried: tub floor goes with the rail (Fable tub 28..50, Astra 22..32)"
+  },
+  "tower_front_z": {
+   "astra": 65.1398,
+   "fable": 52.0,
+   "astra_sd": 5,
+   "fable_sd": 8,
+   "why": "carried: shock-tower tops must stay below the adapter bar"
+  },
+  "tower_rear_z": {
+   "astra": 64.8777,
+   "fable": 52.0,
+   "astra_sd": 5,
+   "fable_sd": 8,
+   "why": "carried: as above"
+  },
+  "pin_rear_top_z": {
+   "astra": 66.8252,
+   "fable": 49.5,
+   "astra_sd": 4,
+   "fable_sd": 3,
+   "why": "carried: body-pin tops sit inside the adapter sockets"
+  },
+  "rear_pin_x": {
+   "astra": 11.0932,
+   "fable": 6.0,
+   "astra_sd": 4,
+   "fable_sd": 1.5,
+   "why": "carried: deck x pose of the same model (keeps the lens in the CAD hole)"
+  },
+  "deck_offset_x": {
+   "astra": 0.3881,
+   "fable": 0.0,
+   "astra_sd": 3,
+   "fable_sd": 0,
+   "why": "carried: Fable has no extra deck slide"
+  },
+  "deck_pitch_deg": {
+   "astra": -0.9692,
+   "fable": 0.0,
+   "astra_sd": 2,
+   "fable_sd": 1.1,
+   "why": "carried: deck pitch of the same fit"
+  },
+  "front_track": {
+   "astra": 150.5003,
+   "fable": 144.0,
+   "astra_sd": 5,
+   "fable_sd": 4,
+   "why": "carried: both read 171 over the front tyres, so track and tyre width are one disagreement"
+  },
+  "rear_track": {
+   "astra": 150.0565,
+   "fable": 139.0,
+   "astra_sd": 4,
+   "fable_sd": 4,
+   "why": "carried: both read 166/171 over the rear tyres"
+  }
+ },
+ "stack": {
+  "_frame": "plate CAD frame: x across the car (+x = car right), y along the car (+y = front), z up; plate top face at z 16. Mapped by dt(part=\"plate\").",
+  "plate_pi_holes_xy": {
+   "value": [
+    [
+     -42.8,
+     -4.0
+    ],
+    [
+     15.2,
+     -4.0
+    ],
+    [
+     -42.8,
+     45.0
+    ]
+   ],
+   "sd": 0.2,
+   "source": "PiMount v1.3-Plate-NoLegs.stl top-face loops (2.4 mm); the fourth corner (15.2, 45) has no hole",
+   "note": "58 mm pitch across the car, 49 along it: the Pi 4 is mounted transverse (long axis across the car)"
+  },
+  "plate_slots": {
+   "value": {
+    "front_left": [
+     -42.5,
+     22.5,
+     7.5,
+     22.5
+    ],
+    "rear_left": [
+     -35.0,
+     -28.87,
+     7.0,
+     27.0
+    ],
+    "rear_right": [
+     35.0,
+     -28.87,
+     7.0,
+     27.0
+    ],
+    "window": [
+     7.6,
+     22.83,
+     45.0,
+     21.45
+    ]
+   },
+   "sd": 0.2,
+   "source": "same STL: [centre_x, centre_y, width_x, length_y]"
+  },
+  "plate_bracket_holes_y": {
+   "value": [
+    44.33,
+    49.67,
+    -44.33,
+    -49.67
+   ],
+   "source": "same STL (2.6 mm, six)"
+  },
+  "pi_board_centre_plate_xy": {
+   "value": [
+    -3.8,
+    20.5
+   ],
+   "sd": 0.3,
+   "source": "Pi 4 drawing: holes 3.5/61.5 mm from the non-USB end, 3.5/52.5 across; placed on the plate holes"
+  },
+  "pi_usb_end_direction": {
+   "value": "+x_plate",
+   "source": "10-17 placement (reports/2026-10-17-piracer-assembly/full.py): USB/Ethernet end toward the car's right",
+   "status": "assumed, not photographed (consistent with the hole pattern; a top photo of the installed stack settles it)"
+  },
+  "pi_gpio_edge_direction": {
+   "value": "+y_plate",
+   "source": "10-17 placement: GPIO header on the front long edge, so the HAT's PWM block faces the rear and the Pi's CSI/HDMI edge is the rear edge",
+   "status": "assumed, not photographed"
+  },
+  "pi_standoff_height": {
+   "value": 8.0,
+   "sd": 3.0,
+   "source": "Astra (unsourced); Fable used 11",
+   "status": "assumed (unphotographed installed stack); sd 3 mm engineering allowance"
+  },
+  "pi_standoffs": {
+   "value": 3,
+   "source": "three plate holes; the fourth corner rests on an optional unscrewed spacer (10-17 report: the bar is solid under that corner)"
+  },
+  "hat_stack_height": {
+   "value": 22.0,
+   "sd": 5.0,
+   "source": "Astra: 40-pin stacking header clears the cooler (inputs/docs/raspberry_pi.md); 10-17 placement used 20",
+   "status": "assumed (unphotographed cooler/header); sd 5 mm engineering allowance; the recommended active cooler is not modelled"
+  },
+  "hat_pwm_edge": {
+   "value": "-y_plate",
+   "source": "Waveshare Servo Driver HAT: 16 x 3-pin block on the long edge opposite the 40-pin header (nominal, offline unverified)"
+  },
+  "hat_pwm_channel0_end": {
+   "value": "-x_plate",
+   "source": "assumed: ch0 at the car-left end of the row so the ESC lead (ESC is on the left) is shortest",
+   "status": "unverified hardware-layout placeholder: routing convenience is not evidence of the channel order (10-23 review)"
+  },
+  "hat_vin_terminal_plate_xy": {
+   "value": [
+    -41.0,
+    8.0
+   ],
+   "sd": [
+    5.0,
+    5.0
+   ],
+   "source": "assumed: 2-pin screw terminal at the HAT's left end (nominal layout); position and +/- order unverified; sd engineering allowance (10-23 review)"
+  },
+  "pi_csi_connector": {
+   "value": {
+    "from_non_usb_end": 45.0,
+    "from_hdmi_edge": 12.25,
+    "length_along_short_axis": 21.5
+   },
+   "sd": 3.0,
+   "source": "Pi 4 nominal layout: CSI between micro-HDMI1 and the audio jack, ribbon width along the short axis; values nominal (no manufacturer drawing archived for the connector), sd 3 mm engineering allowance per the 10-23 review"
+  },
+  "pi_port_order_from_gpio_edge": {
+   "value": [
+    "Ethernet",
+    "USB3",
+    "USB2"
+   ],
+   "offsets_from_hdmi_edge_mm": {
+    "Ethernet": 45.75,
+    "USB3": 27.0,
+    "USB2": 9.0
+   },
+   "source": "Raspberry Pi Ltd whitepaper RP-003475-WP-1 (inputs/docs), p.5 Pi 4B mechanical drawing: RJ45 (Z 13.5) at 45.75 mm from the USB-C/HDMI edge, USB 3.0 at 27, USB 2.0 at 9; the 3B drawing has the RJ45 at 10.25 (the swap). The 10-23 review proposed USB2 nearest the GPIO edge; the drawing says the opposite, so the 10-22 order is kept and the USB offsets corrected (29/11 -> 27/9).",
+   "status": "public drawing, board revision unverified"
+  },
+  "pi_header_note": "the 2x20 header is a mechanical pin array only: no per-pin netlist and no pin-1 marking, so this model does not demonstrate I2C/power pin numbering or header orientation (10-23 review)"
+ },
+ "collision": {
+  "_note": "Compound of closed convex pieces, exported in metres (out/piracer_collision.stl). Pieces overlap; it is not a boolean union. Every piece is listed in out/analysis/collision_pieces.json with the dimensions it was built from.",
+  "include_tub_internals": {
+   "value": true,
+   "note": "motor (with heatsink envelope), battery, ESC, servo as convex pieces; they stand 30 mm proud of the 10 mm tub rail in Astra's fit"
+  },
+  "include_electronics_stack": {
+   "value": true,
+   "note": "Pi + HAT + pins as one box over the HAT footprint; camera board box"
+  },
+  "include_cables": {
+   "value": false,
+   "note": "cables never collide"
+  }
+ },
+ "placeholders": {
+  "mass_kg": {
+   "value": null,
+   "placeholder": 1.1,
+   "sd": 0.4,
+   "source": "NOT MEASURED. Placeholder from Fable's 10-18 genesis draft (guess). Weigh the car with battery."
+  },
+  "centre_of_mass_m": {
+   "value": null,
+   "placeholder": "geometric centroid of the collision compound, written by the build to out/simulator_params.yaml",
+   "sd_m": 0.02,
+   "source": "NOT MEASURED. Volume centroid with every piece at the same density; the battery/motor sit low-left/low-right so the real CoM is lower than the deck-heavy centroid."
+  },
+  "steering_lock_deg": {
+   "value": null,
+   "placeholder": 25,
+   "sd": 8,
+   "source": "NOT MEASURED. Fable's by-eye read of #9. Full-lock top photos left/right fix it."
+  }
+ },
+ "evidence_not_applied": {
+  "_note": "10-23 review (GPT-6-Astra) measurements recorded as evidence; the seven-photo geometry stays. Neither settles the dispute.",
+  "photo13_tyre_width": {
+   "value": 23,
+   "sd": 4,
+   "unit": "mm",
+   "status": "engineering estimate from photo #13 only",
+   "method": "rounded synthesis of 18.7-22.7 mm silhouette fits and 23.2-25.9 mm direct tread chords; not a pooled posterior, not a maximum sidewall width",
+   "compared_with": "astra 20.55 +/- 4 (0.42 combined sd), fable 27 +/- 3 (0.80 combined sd)"
+  },
+  "photo13_rear_outer_width": {
+   "value": 164,
+   "sd": 10,
+   "unit": "mm",
+   "status": "engineering estimate from photo #13 only",
+   "method": "tape/pose/rolling-surface sensitivity spans about 157-171 mm"
+  },
+  "shared_roll_fit": {
+   "value": 0.888,
+   "sd_formal": 1.354,
+   "unit": "deg",
+   "status": "conditional seven-photo optimum, not significant",
+   "method": "fit_roll.py in tools/piracer_merged_review/out_review; plate top +0.04 mm, lens -0.49 mm versus the zero-roll fit; per-photo rolls +2.73 / +2.06 / -2.80 (#3 / #5 / #6)"
+  },
+  "low_deck_branch": {
+   "plate_top_z": 59.4,
+   "camera_z": 117.2,
+   "unit": "mm",
+   "status": "competing branch (photo #5 deck + tape only, no tyre support); kept in the record, not averaged with the high branch"
+  }
+ },
+ "dispute_set_built": "astra"
+}

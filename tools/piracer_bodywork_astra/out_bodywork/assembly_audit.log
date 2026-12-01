@@ -1,0 +1,8 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+00:00.342  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/model/out/piracer_merged.blend"
+astra {'tag': 'CAD', 'tested_source_objects': 384, 'source_bodywork_surface_intersections': [], 'pass': True, 'note': 'All source meshes, including existing plate/bracket, fasteners and motor. Nominal clamp slip modeled; hardware preload, friction and screw heads unverified.'}
+00:00.649  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/model/out_fable/piracer_merged.blend"
+fable {'tag': 'CAD', 'tested_source_objects': 388, 'source_bodywork_surface_intersections': [], 'pass': True, 'note': 'All source meshes, including existing plate/bracket, fasteners and motor. Nominal clamp slip modeled; hardware preload, friction and screw heads unverified.'}
+00:00.933  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/model/out_roll4/piracer_merged.blend"
+roll4 {'tag': 'CAD', 'tested_source_objects': 384, 'source_bodywork_surface_intersections': [], 'pass': True, 'note': 'All source meshes, including existing plate/bracket, fasteners and motor. Nominal clamp slip modeled; hardware preload, friction and screw heads unverified.'}

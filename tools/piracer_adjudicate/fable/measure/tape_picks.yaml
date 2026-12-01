@@ -1,0 +1,6 @@
+# Rough picks on the tape's centimetre edge (full-res px). p0 -> p1 must point in the direction of increasing cm.
+# anchor_px: a pixel near the tick labelled anchor_cm (the small-number row is the cm scale; 10s are red).
+"20261018_170235": {p0: [5380, 7290], p1: [2200, 7300], anchor_px: [4580, 7300], anchor_cm: 5, px_per_cm: 170}
+"20261018_170248": {p0: [5710, 2800], p1: [6100, 5500], anchor_px: [5970, 4260], anchor_cm: 10, px_per_cm: 170}
+"20261018_170244": {p0: [5800, 5955], p1: [1300, 6010], anchor_px: [3318, 6030], anchor_cm: 10, px_per_cm: 230}
+"20261018_170653": {p0: [1300, 2000], p1: [5200, 1990], anchor_px: [3560, 1900], anchor_cm: 10, px_per_cm: 189}

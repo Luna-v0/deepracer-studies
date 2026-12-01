@@ -1,0 +1,166 @@
+{
+ "print_orient": {
+  "REAR": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  "FRONT": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  "BUMPER_F": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  "BUMPER_R": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ]
+ },
+ "explode": {
+  "REAR": [
+   -35,
+   0,
+   75
+  ],
+  "FRONT": [
+   45,
+   0,
+   75
+  ],
+  "BUMPER_F": [
+   90,
+   0,
+   0
+  ],
+  "BUMPER_R": [
+   -65,
+   0,
+   0
+  ]
+ },
+ "split": "x 125",
+ "roof_z": 145.80978624820708,
+ "front_face_x": 237.50000321865082,
+ "rear_face_x": -46.0,
+ "camera_as": "behind the open windshield aperture (dashcam); black bezel inside",
+ "clean": {
+  "REAR": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": -0.003
+  },
+  "FRONT": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 68.75
+  },
+  "BUMPER_F": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 0.0
+  },
+  "BUMPER_R": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 0.0
+  }
+ },
+ "vents": {
+  "grille": [
+   1400.0,
+   "intake",
+   "front grille, 5 slots 80 x 3.5"
+  ],
+  "cargo_louvres": [
+   960.0,
+   "exhaust",
+   "louvred cargo panels high at the rear, both sides"
+  ],
+  "roof_slots": [
+   1920.0,
+   "exhaust",
+   "transverse roof slots over the Pi stack"
+  ],
+  "tail_led_slot": [
+   160.0,
+   "exhaust",
+   "slot at the rear LED (centre tail light)"
+  ]
+ },
+ "notes": {
+  "arches": {
+   "F": {
+    "cx": 156.3,
+    "ax": 43.3,
+    "top": 78.7,
+    "yin": 35.5,
+    "n": 3.4
+   },
+   "R": {
+    "cx": 0.0,
+    "ax": 35.0,
+    "top": 78.4,
+    "yin": 47.9,
+    "n": 3.4
+   }
+  },
+  "mouth_cutter_deg": {
+   "h": 65.3,
+   "v_up": 45.3,
+   "v_down": 45.3,
+   "apex_back": 0.5
+  }
+ },
+ "family": "C",
+ "name": "van",
+ "csg_failures": []
+}

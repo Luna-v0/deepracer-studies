@@ -1,0 +1,24 @@
+Transitioning A Product From Raspberry Pi 3 To Raspberry Pi 4
+
+
+
+
+               Form factor changes
+               In the transition from Raspberry Pi 3B to Raspberry Pi 4B, some major components have moved. The most obvious
+               change is in the location of the USB and Ethernet ports, which have swapped places. The different power connector and
+               the move to two micro HDMI ports is the other major change.
+
+               The mount holes have not changed location.
+
+               Raspberry Pi 3B mechanical drawing
+
+
+
+
+               Raspberry Pi 4B mechanical drawing
+
+
+
+
+Form factor changes                                                                                                               5
+

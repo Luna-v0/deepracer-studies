@@ -1,0 +1,529 @@
+{
+  "REAR_X": {
+    "value": -50.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "FRONT_X": {
+    "value": 242.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "MODULE_SPLIT_X": {
+    "value": 104.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "SIDE_CENTRE_Y": {
+    "value": 82.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "SKIRT_BOTTOM_Z": {
+    "value": 30.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "ROOF_CENTRE_Z": {
+    "value": 168.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "LOADED_WALL": {
+    "value": 2.4,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "BORDER_WIDTH": {
+    "value": 3.2,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "GRILLE_RIB_WIDTH": {
+    "value": 2.4,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "GRILLE_PITCH": {
+    "value": 16.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "CROSS_RIB_PITCH": {
+    "value": 84.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "FIRST_LAYER_CHAMFER": {
+    "value": 0.2,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "WHEEL_ARCH_TOP_Z": {
+    "value": 80.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "REAR_ARCH_START_X": {
+    "value": -37.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "REAR_ARCH_END_X": {
+    "value": 36.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "FRONT_ARCH_START_X": {
+    "value": 108.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "FRONT_ARCH_END_X": {
+    "value": 202.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "LOW_BUMPER_TOP_Z": {
+    "value": 49.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "EYEBROW_BOTTOM_Z": {
+    "value": 154.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "SLIP_ALLOWANCE": {
+    "value": 0.2,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "M3_CLEARANCE_DIAMETER": {
+    "value": 3.4,
+    "tag": "CAD",
+    "unit": "mm",
+    "note": ""
+  },
+  "M3_NYLON_NUT_AF": {
+    "value": 5.5,
+    "tag": "CAD",
+    "unit": "mm",
+    "note": "Confirm purchased polymer hardware"
+  },
+  "M3_NYLON_NUT_THICKNESS": {
+    "value": 2.4,
+    "tag": "CAD",
+    "unit": "mm",
+    "note": ""
+  },
+  "CLEAT_SIZE": {
+    "value": 12.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "CLEAT_LEG": {
+    "value": 2.4,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "POCKET_EXIT_OVERTRAVEL": {
+    "value": 0.04,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": "Boolean exit outside nut mouth; never subtract from bearing wall"
+  },
+  "NUT_BOSS_SIZE": {
+    "value": 11.4,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "NUT_BOSS_HEIGHT": {
+    "value": 2.6,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "SPLICE_LENGTH": {
+    "value": 36.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "SPLICE_WIDTH": {
+    "value": 12.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "CLAMP_GLOBAL_X": {
+    "value": [
+      44.0,
+      44.0,
+      76.0,
+      114.0
+    ],
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "CLAMP_GRIP_INNER_Y": {
+    "value": 47.75,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "CLAMP_BOLT_Y": {
+    "value": 60.75,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "CLAMP_WIDTH_X": {
+    "value": 11.4,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "CLAMP_JAW_T": {
+    "value": 3.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "REMOVAL_BOLT_Z": {
+    "value": 94.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "MOUNT_PAD_SIZE": {
+    "value": 12.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "BED_EDGE": {
+    "value": 180.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "NOZZLE": {
+    "value": 0.4,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "LAYER": {
+    "value": 0.2,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "PERIMETERS": {
+    "value": 4,
+    "tag": "estimate",
+    "unit": "count",
+    "note": ""
+  },
+  "INFILL": {
+    "value": 1.0,
+    "tag": "estimate",
+    "unit": "fraction",
+    "note": "Thin grilles solid; conservative solid mass for every part, no infill discount"
+  },
+  "PETG_DENSITY": {
+    "value": 1.27,
+    "tag": "estimate",
+    "unit": "g/cm3",
+    "note": ""
+  },
+  "PLA_DENSITY": {
+    "value": 1.24,
+    "tag": "estimate",
+    "unit": "g/cm3",
+    "note": ""
+  },
+  "MASS_TARGET": {
+    "value": 120.0,
+    "tag": "estimate",
+    "unit": "g",
+    "note": ""
+  },
+  "NYLON_SCREW_NUT_PAIR_MASS": {
+    "value": 0.22,
+    "tag": "guess",
+    "unit": "g",
+    "note": ""
+  },
+  "CONTACT_DEFLECTION_ALLOWANCE": {
+    "value": 3.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": "Kinematic allowance, not an FEA/crash prediction"
+  },
+  "IMPACTOR_FRONT_SIDE_MARGIN": {
+    "value": 5.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "IMPACTOR_ROOF_MARGIN": {
+    "value": 10.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "SPHERE_DIAMETER": {
+    "value": 40.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "EDGE_CAPSULE_DIAMETER": {
+    "value": 15.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "EDGE_CAPSULE_LENGTH": {
+    "value": 60.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "STEERING_LOCK": {
+    "value": 35.0,
+    "tag": "guess",
+    "unit": "deg",
+    "note": ""
+  },
+  "SUSPENSION_BUMP": {
+    "value": 12.0,
+    "tag": "guess",
+    "unit": "mm",
+    "note": ""
+  },
+  "SUSPENSION_DROOP": {
+    "value": 8.0,
+    "tag": "guess",
+    "unit": "mm",
+    "note": ""
+  },
+  "MOTION_XY_ALLOWANCE": {
+    "value": 3.0,
+    "tag": "guess",
+    "unit": "mm",
+    "note": ""
+  },
+  "MIN_GROUND_CLEARANCE": {
+    "value": 22.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "FOV_HORIZONTAL": {
+    "value": 120.0,
+    "tag": "estimate",
+    "unit": "deg",
+    "note": ""
+  },
+  "FOV_VERTICAL": {
+    "value": 80.0,
+    "tag": "estimate",
+    "unit": "deg",
+    "note": ""
+  },
+  "FOV_HALF_ANGLE_MARGIN": {
+    "value": 5.0,
+    "tag": "estimate",
+    "unit": "deg",
+    "note": ""
+  },
+  "PLATE_TOP_RANGE": {
+    "value": [
+      55.0,
+      80.0
+    ],
+    "tag": "photo_fit",
+    "unit": "mm",
+    "note": ""
+  },
+  "LENS_HEIGHT_RANGE": {
+    "value": [
+      111.0,
+      136.0
+    ],
+    "tag": "photo_fit",
+    "unit": "mm",
+    "note": ""
+  },
+  "TYRE_WIDTH_RANGE": {
+    "value": [
+      17.0,
+      27.0
+    ],
+    "tag": "photo_fit",
+    "unit": "mm",
+    "note": ""
+  },
+  "RENDER_RESOLUTION": {
+    "value": [
+      1250,
+      1000
+    ],
+    "tag": "estimate",
+    "unit": "pixels",
+    "note": ""
+  },
+  "RENDER_SAMPLES": {
+    "value": 24,
+    "tag": "estimate",
+    "unit": "count",
+    "note": ""
+  },
+  "ROOF_JOINT_X": {
+    "value": [
+      -20.0,
+      70.0,
+      140.0,
+      232.0
+    ],
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "SIDE_JOINT_Z": {
+    "value": [
+      114.0,
+      146.0
+    ],
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "TAIL_JOINT_Z": {
+    "value": [
+      48.0,
+      144.0
+    ],
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "NOSE_JOINT_Z": {
+    "value": [
+      40.0,
+      160.0
+    ],
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "ROOF_SPLICE_Y": {
+    "value": 58.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "REAR_BRIDGE_BELOW_REMOVAL_BOLT": {
+    "value": 5.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "FORWARD_BRIDGE_Z": {
+    "value": 150.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "FORWARD_BRACE_DROP": {
+    "value": 12.0,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "FIT_PLATE_TOP_Z": {
+    "value": null,
+    "tag": "guess",
+    "unit": "mm",
+    "note": "Optional clamp-jaw height override only; does not settle/reroute source electronics. Recheck physical fit."
+  },
+  "FIT_DECK_ROLL_DEG": {
+    "value": null,
+    "tag": "guess",
+    "unit": "deg",
+    "note": "Optional clamp-jaw roll override; retained shell uses conservative envelope."
+  },
+  "RENDER_CONTACT_WIRE_WIDTH": {
+    "value": 0.6,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "RENDER_PATH_RADIUS": {
+    "value": 0.45,
+    "tag": "estimate",
+    "unit": "mm",
+    "note": ""
+  },
+  "STUDIO_LIGHTS": {
+    "value": [
+      [
+        [
+          160,
+          -250,
+          550
+        ],
+        15,
+        400
+      ],
+      [
+        [
+          100,
+          360,
+          400
+        ],
+        10,
+        300
+      ],
+      [
+        [
+          -270,
+          -50,
+          300
+        ],
+        8,
+        250
+      ]
+    ],
+    "tag": "estimate",
+    "unit": "mm,W,mm",
+    "note": ""
+  }
+}

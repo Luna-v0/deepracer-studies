@@ -1,0 +1,20 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+00:00.232  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/model/out/piracer_merged.blend"
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/out_bodywork/build_bodywork.py:64: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.diffuse_color=(*col,1);m.use_nodes=True
+PANEL_MESH side_R_rear 1210 1268
+PANEL_HOLE side_R_rear -20.0 160.8
+PANEL_HOLE side_R_rear 70.0 160.8
+PANEL_HOLE side_R_rear 4.0 94.0
+PANEL_HOLE side_R_rear 92.0 86.0
+PANEL_HOLE side_R_rear 92.0 146.0
+PANEL_HOLE side_R_rear -34.0 48.0
+PANEL_HOLE side_R_rear -34.0 144.0
+PART side_R_rear
+PANEL_MESH side_R_front 1146 1242
+Timeout (0:01:00)!
+Thread 0x00007fcb9c5fd000 [blender] (most recent call first):
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/out_bodywork/build_bodywork.py", line 175 in panel
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/out_bodywork/build_bodywork.py", line 279 in build
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/out_bodywork/build_bodywork.py", line 427 in <module>

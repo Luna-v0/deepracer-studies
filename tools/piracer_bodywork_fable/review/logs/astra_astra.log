@@ -1,0 +1,75 @@
+00:00.258  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/model/out/piracer_merged.blend"
+[bw] body frame: deck pose {'deck_pitch_deg': -0.9692, 'deck_roll_deg': 0.0, 'rear_pin_x': 11.0932, 'deck_offset_x': 0.3881, 'deck_bottom_z': 69.7834} origin (vehicle mm): [74.52, 0.0, 77.78] check plate top in B: {'plate_top_mean_B': [0.147, 8.634, 0.0], 'plate_bb_B': [[-55.0, -53.75, -4.0], [55.0, 53.75, 0.0]]}
+[bw] model: 407 objects; classes: fragile=174, cable=22, tub=12, tyre=36, hard=163
+[rev] group CAGE: 18 parts, 21292 verts, bbox B [-128.4, -83.2, -49.9] .. [47.0, 83.2, 91.9]
+[rev] group NOSE: 11 parts, 14678 verts, bbox B [27.9, -83.2, -47.3] .. [168.3, 83.2, 94.2]
+[rev] group BUMPER_LOWER: 1 parts, 1108 verts, bbox B [167.9, -80.8, -44.9] .. [170.7, 80.8, -25.9]
+[rev] group BUMPER_UPPER: 1 parts, 720 verts, bbox B [166.0, -80.8, 79.0] .. [168.6, 80.8, 91.9]
+[rev] group KEEPER_L: 2 parts, 669 verts, bbox B [-36.6, 47.7, -7.3] .. [-24.7, 80.6, 21.8]
+[rev] group KEEPER_R: 6 parts, 1991 verts, bbox B [-36.6, -80.6, -7.3] .. [45.3, -47.7, 23.0]
+[rev] G (astra hull): {'W': 80.8, 'W_out': 58.35, 'X_rear_in': -123.74, 'X_rear_out': -32.4, 'Z_roof_in': 87.23, 'Z_roof_out': 71.01, 'Wn': 80.8, 'Wn_out': 30.6, 'X_front_out': 165.96, 'X_front_in': 164.02, 'front_wall_ahead_of_lens_actual': 11.0, 'Z_nose_in': 87.23, 'Z_nose_out': 88.51, 'X_ramp0': 0.0, 'X_ramp1': 1.0, 'Z_foot': 0.3, 'arch_z': -2.55, 'arch_x': [55.61996255454423, 109.5270364624062], 'need_arch': True, 'mouth_d': 11.0, 'astra_hull_note': "W/Z_roof_in/X_rear_in = Astra's panel inner faces in B (dressed-cable rule); X_front_out = strips' rear face (crush rule)"}
+[chk] body cloud: 149709 points
+[chk] clearance by class: {'fragile': 10.06, 'cable': 9.79, 'tub': 28.0, 'tyre': 7.21, 'hard': 0.1} interference: [('PiMount_plate_exact_STL', 0.1)]
+[chk] steering/suspension: {'tyre_envelope_min_mm': 8.79, 'at': ('NOSE', (75.79, 81.72, -5.29)), 'lock_deg': 25.0, 'bump_mm': 15.0, 'droop_mm': 10.0, 'shocks_towers_min_mm': 32.24, 'pass_': True}
+[chk] sweep clouds: car 337932, fragile 25921, cables 113260
+[chk] dressed set: {'rule': 'cable/ribbon points dropped if < 11.0 mm inside a wall/roof or behind the rear wall', 'ribbon_points_dropped': 0, 'ribbon_points': 5361, 'cable_points_dropped': 0, 'cable_points': 113260, 'fraction_dropped_per_cable': {}}
+[chk] sphere front: raw -0.00 eff -0.00 contact Camera_lens_glass fragile Camera_lens_glass at [248.4, 5.7, 125.2]
+[chk] sphere rear: raw 88.05 eff 88.05 contact Arm_rear_L_0 fragile Balance_JST_XH_3pin_pair at [-12.9, 42.3, -2.8]
+[chk] sphere left: raw 15.68 eff 14.68 contact BODY:NOSE fragile CSI_white_16mm_ribbon at [123.6, 96.4, 65.2]
+[chk] sphere right: raw 40.10 eff 39.10 contact BODY:NOSE fragile Pi_Ethernet_RJ45 at [124.4, -94.3, 61.2]
+[chk] sphere roof: raw 21.05 eff 20.05 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [224.4, -9.7, 188.2]
+[chk] sphere front_yaw45_left: raw -0.00 eff -0.00 contact Camera_lens_barrel fragile Camera_lens_barrel at [241.1, 0.7, 113.2]
+[chk] sphere front_yaw45_right: raw -0.00 eff -0.00 contact Camera_lens_glass fragile Camera_lens_glass at [246.9, 4.6, 121.2]
+[chk] sphere front_down20: raw -0.00 eff -0.00 contact Camera_lens_barrel fragile Camera_lens_barrel at [243.2, 9.7, 117.6]
+[chk] sphere front_up20: raw 0.00 eff 0.00 contact Camera_lens_barrel fragile Camera_lens_barrel at [241.2, 1.7, 113.4]
+[chk] sphere roof_pitch30_nose: raw 18.17 eff 13.17 contact BODY:BUMPER_UPPER fragile Camera_lens_barrel at [264.4, 1.7, 155.3]
+[chk] sphere roof_pitch30_tail: raw 20.90 eff 19.90 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [227.5, -9.7, 187.9]
+[chk] sphere roof_roll30_left: raw 18.31 eff 17.31 contact BODY:NOSE fragile CSI_white_16mm_ribbon at [119.6, 102.1, 73.9]
+[chk] sphere roof_roll30_right: raw 21.07 eff 20.07 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [228.4, 12.2, 188.0]
+[chk] sphere rear_yaw45_left: raw 15.88 eff 14.88 contact BODY:NOSE fragile CSI_white_16mm_ribbon at [126.9, 96.4, 65.2]
+[chk] sphere rear_yaw45_right: raw 40.69 eff 39.69 contact BODY:NOSE fragile Pi_Ethernet_RJ45 at [126.7, -96.4, 65.2]
+[chk] impactor summary [as_modelled]: {'cases': 64, 'failed': 5, 'min_eff_mm': -0.0, 'worst': {'kind': 'sphere40', 'dir': 'front', 'raw_mm': -0.0, 'contact': 'Camera_lens_glass', 'deflection': 0.0, 'eff_mm': -0.0, 'req': 5.0, 'fragile': 'Camera_lens_glass', 'centre_vehicle': [248.4, 5.7, 125.2], 'pass_': False, 'cable_raw_mm': 132.71}, 'failed_dirs': [('sphere40', 'front', -0.0), ('sphere40', 'front_yaw45_left', -0.0), ('sphere40', 'front_yaw45_right', -0.0), ('sphere40', 'front_down20', -0.0), ('sphere40', 'front_up20', 0.0)]}
+[chk] sphere front: raw -0.00 eff -0.00 contact Camera_lens_glass fragile Camera_lens_glass at [248.4, 5.7, 125.2]
+[chk] sphere rear: raw 88.05 eff 88.05 contact Arm_rear_L_0 fragile Balance_JST_XH_3pin_pair at [-12.9, 42.3, -2.8]
+[chk] sphere left: raw 15.68 eff 14.68 contact BODY:NOSE fragile CSI_white_16mm_ribbon at [123.6, 96.4, 65.2]
+[chk] sphere right: raw 40.10 eff 39.10 contact BODY:NOSE fragile Pi_Ethernet_RJ45 at [124.4, -94.3, 61.2]
+[chk] sphere roof: raw 21.05 eff 20.05 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [224.4, -9.7, 188.2]
+[chk] sphere front_yaw45_left: raw -0.00 eff -0.00 contact Camera_lens_barrel fragile Camera_lens_barrel at [241.1, 0.7, 113.2]
+[chk] sphere front_yaw45_right: raw -0.00 eff -0.00 contact Camera_lens_glass fragile Camera_lens_glass at [246.9, 4.6, 121.2]
+[chk] sphere front_down20: raw -0.00 eff -0.00 contact Camera_lens_barrel fragile Camera_lens_barrel at [243.2, 9.7, 117.6]
+[chk] sphere front_up20: raw 0.00 eff 0.00 contact Camera_lens_barrel fragile Camera_lens_barrel at [241.2, 1.7, 113.4]
+[chk] sphere roof_pitch30_nose: raw 18.17 eff 13.17 contact BODY:BUMPER_UPPER fragile Camera_lens_barrel at [264.4, 1.7, 155.3]
+[chk] sphere roof_pitch30_tail: raw 20.90 eff 19.90 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [227.5, -9.7, 187.9]
+[chk] sphere roof_roll30_left: raw 18.31 eff 17.31 contact BODY:NOSE fragile CSI_white_16mm_ribbon at [119.6, 102.1, 73.9]
+[chk] sphere roof_roll30_right: raw 21.07 eff 20.07 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [228.4, 12.2, 188.0]
+[chk] sphere rear_yaw45_left: raw 15.88 eff 14.88 contact BODY:NOSE fragile CSI_white_16mm_ribbon at [126.9, 96.4, 65.2]
+[chk] sphere rear_yaw45_right: raw 40.69 eff 39.69 contact BODY:NOSE fragile Pi_Ethernet_RJ45 at [126.7, -96.4, 65.2]
+[chk] impactor summary [ribbon_dressed]: {'cases': 64, 'failed': 5, 'min_eff_mm': -0.0, 'worst': {'kind': 'sphere40', 'dir': 'front', 'raw_mm': -0.0, 'contact': 'Camera_lens_glass', 'deflection': 0.0, 'eff_mm': -0.0, 'req': 5.0, 'fragile': 'Camera_lens_glass', 'centre_vehicle': [248.4, 5.7, 125.2], 'pass_': False, 'cable_raw_mm': 132.71}, 'failed_dirs': [('sphere40', 'front', -0.0), ('sphere40', 'front_yaw45_left', -0.0), ('sphere40', 'front_yaw45_right', -0.0), ('sphere40', 'front_down20', -0.0), ('sphere40', 'front_up20', 0.0)]}
+[chk] sphere front: raw -0.00 eff -0.00 contact Camera_lens_glass fragile Camera_lens_glass at [248.4, 5.7, 125.2]
+[chk] sphere rear: raw 88.05 eff 88.05 contact Arm_rear_L_0 fragile Balance_JST_XH_3pin_pair at [-12.9, 42.3, -2.8]
+[chk] sphere left: raw 15.68 eff 14.68 contact BODY:NOSE fragile CSI_white_16mm_ribbon at [123.6, 96.4, 65.2]
+[chk] sphere right: raw 40.43 eff 39.43 contact BODY:NOSE fragile Pi_Ethernet_RJ45 at [123.4, -96.4, 65.2]
+[chk] sphere roof: raw 20.85 eff 19.85 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [227.4, -9.7, 187.8]
+[chk] sphere front_yaw45_left: raw -0.00 eff -0.00 contact Camera_lens_barrel fragile Camera_lens_barrel at [241.1, 0.7, 113.2]
+[chk] sphere front_yaw45_right: raw -0.00 eff -0.00 contact Camera_lens_glass fragile Camera_lens_glass at [246.9, 4.6, 121.2]
+[chk] sphere front_down20: raw -0.00 eff -0.00 contact Camera_lens_barrel fragile Camera_lens_barrel at [243.2, 9.7, 117.6]
+[chk] sphere front_up20: raw 0.00 eff 0.00 contact Camera_lens_barrel fragile Camera_lens_barrel at [241.2, 1.7, 113.4]
+[chk] sphere roof_pitch30_nose: raw 16.33 eff 16.33 contact BODY:BUMPER_UPPER fragile Camera_lens_barrel at [263.3, 1.7, 153.4]
+[chk] sphere roof_pitch30_tail: raw 20.55 eff 19.55 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [226.7, -9.7, 187.6]
+[chk] sphere roof_roll30_left: raw 18.31 eff 17.31 contact BODY:NOSE fragile CSI_white_16mm_ribbon at [119.6, 102.1, 73.9]
+[chk] sphere roof_roll30_right: raw 20.76 eff 19.76 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [227.4, 12.3, 187.8]
+[chk] sphere rear_yaw45_left: raw 15.88 eff 14.88 contact BODY:NOSE fragile CSI_white_16mm_ribbon at [126.9, 96.4, 65.2]
+[chk] sphere rear_yaw45_right: raw 40.69 eff 39.69 contact BODY:NOSE fragile Pi_Ethernet_RJ45 at [126.7, -96.4, 65.2]
+[chk] impactor summary [dressed_bumpers_crushed]: {'cases': 64, 'failed': 5, 'min_eff_mm': -0.0, 'worst': {'kind': 'sphere40', 'dir': 'front', 'raw_mm': -0.0, 'contact': 'Camera_lens_glass', 'deflection': 0.0, 'eff_mm': -0.0, 'req': 5.0, 'fragile': 'Camera_lens_glass', 'centre_vehicle': [248.4, 5.7, 125.2], 'pass_': False, 'cable_raw_mm': 132.71}, 'failed_dirs': [('sphere40', 'front', -0.0), ('sphere40', 'front_yaw45_left', -0.0), ('sphere40', 'front_yaw45_right', -0.0), ('sphere40', 'front_down20', -0.0), ('sphere40', 'front_up20', 0.0)]}
+[chk] fov: {'fov_h': 120.0, 'fov_v': 80.0, 'margin_required_deg': 5.0, 'min_margin_deg': 15.3, 'points_inside_fov_plus_margin': 0, 'closest_point_B': [167.1, 82.2, 22.2], 'closest_part': 'NOSE', 'pitch_deg_used': 15.000049074781069, 'pass_': True}
+[chk] port access: {'usb_ethernet_right': 0.667, 'usb_c_rear': 1.0, 'micro_hdmi_rear': 0.75, 'audio_rear': 1.0, 'sd_card_left': 0.333, 'power_switch_left': 0.0, 'battery_connector': 1.0, 'gpio_top': 0.5}
+[chk] print: {'CAGE': (0.28, 9442.3), 'NOSE': (0.07, 7799.9), 'BUMPER_LOWER': (2.38, 243.1), 'BUMPER_UPPER': (2.38, 7.1), 'KEEPER_L': (0.15, 393.4), 'KEEPER_R': (0.05, 1180.3)}
+[chk] mass: {'parts_g': {'CAGE': np.float64(90.0), 'NOSE': np.float64(54.7), 'BUMPER_LOWER': np.float64(2.1), 'BUMPER_UPPER': np.float64(2.7), 'KEEPER_L': np.float64(3.2), 'KEEPER_R': np.float64(9.8)}, 'total_g': np.float64(162.6), 'target_g': 120.0, 'pass_': np.False_, 'densities': {'PETG': 1.27, 'PLA': 1.24, 'TPU': 1.21}, 'assumption': 'walls <= 2.4 mm = 4-6 perimeters, i.e. solid; bumper bars at BUMPER_INFILL', 'cog_vehicle_mm': [86.3, -2.9, 123.8], 'cog_note': 'x from the rear axle (wheelbase 156): mid-wheelbase would be 78; z is high because the protected parts are high'}
+[rev] checks written /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/review/astra_astra/checks.json in 115 s
+02:20.870  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/review/astra_astra/renders/hero_front34.png'
+[chk] rendered hero_front34.png in 26 s
+02:38.943  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/review/astra_astra/renders/sweep_worst_front.png'
+[chk] rendered sweep_worst_front.png in 18 s
+02:57.437  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/review/astra_astra/renders/sweep_front_front.png'
+[chk] rendered sweep_front_front.png in 18 s
+[rev] done in 177 s

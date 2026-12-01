@@ -1,0 +1,23 @@
+{
+  "astra": {
+    "tag": "CAD",
+    "tested_source_objects": 384,
+    "source_bodywork_surface_intersections": [],
+    "pass": true,
+    "note": "All source meshes, including existing plate/bracket, fasteners and motor. Nominal clamp slip modeled; hardware preload, friction and screw heads unverified."
+  },
+  "fable": {
+    "tag": "CAD",
+    "tested_source_objects": 388,
+    "source_bodywork_surface_intersections": [],
+    "pass": true,
+    "note": "All source meshes, including existing plate/bracket, fasteners and motor. Nominal clamp slip modeled; hardware preload, friction and screw heads unverified."
+  },
+  "roll4": {
+    "tag": "CAD",
+    "tested_source_objects": 384,
+    "source_bodywork_surface_intersections": [],
+    "pass": true,
+    "note": "All source meshes, including existing plate/bracket, fasteners and motor. Nominal clamp slip modeled; hardware preload, friction and screw heads unverified."
+  }
+}

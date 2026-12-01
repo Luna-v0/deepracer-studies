@@ -1,0 +1,146 @@
+{
+ "BUMPER_F.stl": {
+  "triangles": 92,
+  "size": [
+   144.55,
+   16.0,
+   9.0
+  ],
+  "fits_180": true,
+  "volume_cm3": 5.993,
+  "watertight": true,
+  "edges_not_shared_twice": 0,
+  "degenerate": 0,
+  "solid_g": 7.6,
+  "material_fraction": 0.817,
+  "common_g": 6.2,
+  "bodywork": true
+ },
+ "BUMPER_R.stl": {
+  "triangles": 92,
+  "size": [
+   149.8,
+   16.0,
+   11.0
+  ],
+  "fits_180": true,
+  "volume_cm3": 10.608,
+  "watertight": true,
+  "edges_not_shared_twice": 0,
+  "degenerate": 0,
+  "solid_g": 13.5,
+  "material_fraction": 0.625,
+  "common_g": 8.4,
+  "bodywork": true
+ },
+ "CAM_BRACKET.stl": {
+  "triangles": 48,
+  "size": [
+   66.83,
+   28.0,
+   22.39
+  ],
+  "fits_180": true,
+  "volume_cm3": 9.03,
+  "watertight": true,
+  "edges_not_shared_twice": 0,
+  "degenerate": 0,
+  "solid_g": 11.5,
+  "material_fraction": 0.656,
+  "common_g": 7.5,
+  "bodywork": false
+ },
+ "FRONT.stl": {
+  "triangles": 1078,
+  "size": [
+   174.0,
+   116.85,
+   154.94
+  ],
+  "fits_180": true,
+  "volume_cm3": 130.687,
+  "watertight": true,
+  "edges_not_shared_twice": 0,
+  "degenerate": 0,
+  "solid_g": 166.0,
+  "material_fraction": 0.915,
+  "common_g": 151.9,
+  "bodywork": true
+ },
+ "KEEPER_L.stl": {
+  "triangles": 12,
+  "size": [
+   86.0,
+   16.0,
+   3.1
+  ],
+  "fits_180": true,
+  "volume_cm3": 4.266,
+  "watertight": true,
+  "edges_not_shared_twice": 0,
+  "degenerate": 0,
+  "solid_g": 5.4,
+  "material_fraction": 0.692,
+  "common_g": 3.7,
+  "bodywork": true
+ },
+ "KEEPER_R.stl": {
+  "triangles": 12,
+  "size": [
+   86.0,
+   16.0,
+   3.1
+  ],
+  "fits_180": true,
+  "volume_cm3": 4.266,
+  "watertight": true,
+  "edges_not_shared_twice": 0,
+  "degenerate": 0,
+  "solid_g": 5.4,
+  "material_fraction": 0.692,
+  "common_g": 3.7,
+  "bodywork": true
+ },
+ "MID.stl": {
+  "triangles": 574,
+  "size": [
+   174.0,
+   116.85,
+   63.09
+  ],
+  "fits_180": true,
+  "volume_cm3": 44.952,
+  "watertight": true,
+  "edges_not_shared_twice": 0,
+  "degenerate": 0,
+  "solid_g": 57.1,
+  "material_fraction": 1.0,
+  "common_g": 57.1,
+  "bodywork": true
+ },
+ "REAR.stl": {
+  "triangles": 722,
+  "size": [
+   174.0,
+   99.37,
+   77.12
+  ],
+  "fits_180": true,
+  "volume_cm3": 69.591,
+  "watertight": true,
+  "edges_not_shared_twice": 0,
+  "degenerate": 0,
+  "solid_g": 88.4,
+  "material_fraction": 0.955,
+  "common_g": 84.4,
+  "bodywork": true
+ },
+ "_total": {
+  "body_solid_g": 343.4,
+  "body_common_g": 315.5,
+  "hardware_g": 11.44,
+  "common_basis_total_g": 327.0,
+  "solid_total_g": 354.8,
+  "cam_bracket_common_g": 7.5
+ }
+}

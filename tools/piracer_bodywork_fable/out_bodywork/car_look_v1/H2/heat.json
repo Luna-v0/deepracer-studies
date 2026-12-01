@@ -1,0 +1,59 @@
+{
+ "tag": "ESTIMATE",
+ "concept": "H2",
+ "assumptions": {
+  "Q_pi_W": 6.5,
+  "Q_soc_W": 4.0,
+  "R_soc_air_open_KpW": 9.0,
+  "T_amb_C": 25.0,
+  "Cd_louvre": 0.45,
+  "Cd_slot": 0.6,
+  "U_shell_Wm2K": 7.0,
+  "shell_area_m2": 0.1658,
+  "v_car_mps": 2.0,
+  "ram_eff": 0.25,
+  "floor_open_uncounted": true
+ },
+ "vents": {
+  "intake_face_cm2": 19.5,
+  "exhaust_face_cm2": 129.3,
+  "intake_throat_cm2": 18.0,
+  "exhaust_throat_cm2": 101.0,
+  "A_eff_cm2": 10.5,
+  "stack_height_mm": 104.0,
+  "by_opening": {
+   "window_rear_quarter_exhaust": 2400,
+   "window_door_exhaust": 4291,
+   "fender_gills_intake": 512,
+   "rear_window_exhaust": 2976,
+   "tail_lamp_slots_exhaust": 1056,
+   "centre_led_slot": 288,
+   "roof_slots_exhaust": 1920,
+   "grille_intake": 1440
+  },
+  "kinds": {
+   "window_rear_quarter_exhaust": "exhaust",
+   "window_door_exhaust": "exhaust",
+   "fender_gills_intake": "intake",
+   "rear_window_exhaust": "exhaust",
+   "tail_lamp_slots_exhaust": "exhaust",
+   "centre_led_slot": "exhaust",
+   "roof_slots_exhaust": "exhaust",
+   "grille_intake": "intake"
+  }
+ },
+ "results": {
+  "inside_air_rise_still_K": 4.7,
+  "vent_flow_still_lps": 0.19,
+  "inside_air_rise_moving_K": 2.7,
+  "vent_flow_moving_lps": 1.06,
+  "inside_air_rise_sealed_K": 5.6,
+  "soc_open_air_C": 61.0,
+  "soc_in_shell_still_C": 71.1,
+  "soc_in_shell_moving_C": 63.7,
+  "soc_penalty_still_K": 10.1,
+  "soc_penalty_moving_K": 2.7,
+  "throttle_C": 80.0
+ },
+ "uncertainty": "+-10 K on every absolute SoC temperature; the shell PENALTY is the robust number. The floor is open under the whole body (uncounted intake), so the still-air case is pessimistic. Measure before trusting (protocol below)."
+}

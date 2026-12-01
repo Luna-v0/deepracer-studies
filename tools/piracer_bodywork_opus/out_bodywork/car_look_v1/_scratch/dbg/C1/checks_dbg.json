@@ -1,0 +1,120 @@
+{
+ "concept": "C1",
+ "name": "van",
+ "family": "C",
+ "variant": "dbg",
+ "parts": {
+  "REAR": {
+   "manifold": true,
+   "bad_edges": 0,
+   "volume_cm3": 128.42,
+   "mass_g": 163.1,
+   "print_dims_mm": [
+    121.0,
+    168.0,
+    171.1
+   ],
+   "fits_180": true,
+   "overhang_gt55_cm2": 186.4,
+   "bed_contact_cm2": 5.6
+  },
+  "FRONT": {
+   "manifold": true,
+   "bad_edges": 0,
+   "volume_cm3": 103.68,
+   "mass_g": 131.7,
+   "print_dims_mm": [
+    121.0,
+    168.0,
+    123.4
+   ],
+   "fits_180": true,
+   "overhang_gt55_cm2": 161.5,
+   "bed_contact_cm2": 5.6
+  },
+  "BUMPER_F": {
+   "manifold": true,
+   "bad_edges": 0,
+   "volume_cm3": 11.13,
+   "mass_g": 14.1,
+   "print_dims_mm": [
+    22.0,
+    160.0,
+    8.7
+   ],
+   "fits_180": true,
+   "overhang_gt55_cm2": 29.7,
+   "bed_contact_cm2": 4.7
+  },
+  "BUMPER_R": {
+   "manifold": true,
+   "bad_edges": 0,
+   "volume_cm3": 11.14,
+   "mass_g": 14.1,
+   "print_dims_mm": [
+    22.0,
+    160.0,
+    8.7
+   ],
+   "fits_180": true,
+   "overhang_gt55_cm2": 29.9,
+   "bed_contact_cm2": 4.8
+  }
+ },
+ "plastic_g": 323.0,
+ "mass_common_basis_g": 334.5,
+ "mass_note": "PETG 1.27 g/cm3; every wall <= 3.2 mm prints solid with 4 perimeters / 4+4 skins, so mass = volume x 1.27 + 11.44 g hardware; mounts (4 plate keepers) not modelled, ESTIMATE +6 g",
+ "lens": [
+  228.83881628513336,
+  0.0,
+  133.14461708068848
+ ],
+ "vents": {
+  "grille": [
+   1400.0,
+   "intake",
+   "front grille, 5 slots 80 x 3.5"
+  ],
+  "cargo_louvres": [
+   960.0,
+   "exhaust",
+   "louvred cargo panels high at the rear, both sides"
+  ],
+  "roof_slots": [
+   1920.0,
+   "exhaust",
+   "transverse roof slots over the Pi stack"
+  ],
+  "tail_led_slot": [
+   160.0,
+   "exhaust",
+   "slot at the rear LED (centre tail light)"
+  ]
+ },
+ "notes": {
+  "arches": {
+   "F": {
+    "cx": 156.3,
+    "ax": 41.6,
+    "top": 78.6,
+    "yin": 41.2,
+    "n": 3.4
+   },
+   "R": {
+    "cx": 0.0,
+    "ax": 35.0,
+    "top": 78.4,
+    "yin": 56.4,
+    "n": 3.4
+   }
+  },
+  "mouth_cutter_deg": {
+   "h": 65.3,
+   "v_up": 45.3,
+   "v_down": 45.3,
+   "apex_back": 0.5
+  }
+ },
+ "elapsed_s": 2.4,
+ "csg_failures": []
+}

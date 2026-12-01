@@ -1,0 +1,21 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+00:00.233  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/out/piracer.blend"
+00:00.334  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/v2/out/piracer_merged.blend"
+GEOMETRY_DIFF 391 511 118
+DEVICE [] CPU
+COLLECTIONS [('01_DIMENSIONAL', 0), ('02_COMPLETED_ASSEMBLY_ILLUSTRATIVE', 0), ('03_LINKS_ANCHORS_AND_ESTIMATES', 48), ('90_COLLISION', 50), ('99_STUDIO', 6), ('Boards_nominal', 166), ('Chassis_and_tub', 23), ('Exploded_guides', 1), ('Fasteners', 28), ('Motor_battery_ESC_servo', 35), ('PiMount_exact_CAD', 4), ('Suspension', 70), ('Tail_LED_estimated', 11), ('Wheels_metric', 36), ('Wiring_documented_nets', 37)]
+RENDER_PHOTO 3
+00:07.532  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/out_review2/overlays/model_03.png'
+RENDER_PHOTO 5
+00:14.620  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/out_review2/overlays/model_05.png'
+RENDER_PHOTO 6
+00:21.060  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/out_review2/overlays/model_06.png'
+RENDER_PHOTO 8
+00:28.746  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/out_review2/overlays/model_08.png'
+RENDER_PHOTO 9
+00:36.472  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/out_review2/overlays/model_09.png'
+RENDER_PHOTO 11
+00:43.230  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/out_review2/overlays/model_11.png'
+RENDER_PHOTO 12
+00:50.912  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/out_review2/overlays/model_12.png'

@@ -1,0 +1,49 @@
+00:00.383  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/model/out/piracer_merged.blend"
+[carlook] variant fable: lens [228.8   0.  133.1] upright top 156.7 cable top 143.9 plate 78.7
+[carlook] C1 shell (True, 0, 275340.18498559576)
+[carlook] DBG DIFFERENCE sillcut: max x in windshield band = None
+[carlook] DBG DIFFERENCE arch_F1: max x in windshield band = None
+[carlook] DBG DIFFERENCE arch_F-1: max x in windshield band = None
+[carlook] DBG DIFFERENCE arch_R1: max x in windshield band = None
+[carlook] DBG DIFFERENCE arch_R-1: max x in windshield band = None
+[carlook] glass windshield: 106 faces, bbox [247.5, -64.1, 95.0] .. [248.1, 64.1, 149.3]
+[carlook] DBG UNION windshield: max x in windshield band = None
+[carlook] glass door_win: 324 faces, bbox [198.0, -82.3, 117.0] .. [239.8, 82.3, 151.0]
+[carlook] DBG UNION door_win: max x in windshield band = None
+[carlook] glass rear_win1: 26 faces, bbox [-46.3, 6.0, 124.0] .. [-45.7, 68.0, 151.0]
+[carlook] DBG UNION rear_win1: max x in windshield band = -46.0
+[carlook] glass rear_win-1: 26 faces, bbox [-46.3, -68.0, 124.0] .. [-45.7, -6.0, 151.0]
+[carlook] DBG UNION rear_win-1: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE grille_0: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE grille_1: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE grille_2: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE grille_3: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE grille_4: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE cargo_louvres_0: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE cargo_louvres_1: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE cargo_louvres_2: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE cargo_louvres_3: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE roof_slots_0: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE roof_slots_1: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE roof_slots_2: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE roof_slots_3: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE roof_slots_4: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE roof_slots_5: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE roof_slots_6: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE roof_slots_7: max x in windshield band = -46.0
+[carlook] DBG DIFFERENCE tail_led_slot_0: max x in windshield band = -46.0
+[carlook] DBG UNION head1: max x in windshield band = -46.0
+[carlook] DBG UNION ind1: max x in windshield band = -46.0
+[carlook] DBG UNION head-1: max x in windshield band = -46.0
+[carlook] DBG UNION ind-1: max x in windshield band = -46.0
+[carlook] glass tail1: 35 faces, bbox [-46.3, 64.0, 92.0] .. [-43.7, 78.0, 128.0]
+[carlook] DBG UNION tail1: max x in windshield band = -46.0
+[carlook] glass tail-1: 40 faces, bbox [-46.3, -78.0, 92.0] .. [-43.7, -64.0, 128.0]
+[carlook] DBG UNION tail-1: max x in windshield band = -46.0
+[carlook] DBG UNION bezel_o: max x in windshield band = 247.8388214111328
+[carlook] DBG DIFFERENCE mouth: max x in windshield band = 247.8388214111328
+[carlook] C1 fable done in 6 s
+[carlook] all done in 6 s
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+
+Blender quit

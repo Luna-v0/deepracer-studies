@@ -1,0 +1,26 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+00:00.213  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/v2/out/piracer_merged.blend"
+Balance_black CURVE [{'type': 'POLY', 'points': 61, 'bezier': 0}] None  JST_bat_black
+Balance_red CURVE [{'type': 'POLY', 'points': 61, 'bezier': 0}] None  JST_bat_red
+Balance_white_UNCONNECTED CURVE [{'type': 'POLY', 'points': 61, 'bezier': 0}] None  JST_bat_white
+Battery_main_neg CURVE [{'type': 'POLY', 'points': 85, 'bezier': 0}] None  
+Battery_main_pos CURVE [{'type': 'POLY', 'points': 85, 'bezier': 0}] None  
+CSI_white_16mm_ribbon MESH None 634 CSI_pi CSI_camera
+ESC_motor_lead_neg CURVE [{'type': 'POLY', 'points': 61, 'bezier': 0}] None bullet_neg_esc_side 
+ESC_motor_lead_pos CURVE [{'type': 'POLY', 'points': 61, 'bezier': 0}] None bullet_pos_esc_side 
+ESC_power_lead_neg CURVE [{'type': 'POLY', 'points': 85, 'bezier': 0}] None  
+ESC_power_lead_pos CURVE [{'type': 'POLY', 'points': 85, 'bezier': 0}] None  
+Motor_lead_neg CURVE [{'type': 'POLY', 'points': 109, 'bezier': 0}] None  bullet_neg_motor_side
+Motor_lead_pos CURVE [{'type': 'POLY', 'points': 121, 'bezier': 0}] None  bullet_pos_motor_side
+PWM0_ESC_lead_0 CURVE [{'type': 'POLY', 'points': 229, 'bezier': 0}] None  Plug_JR_ch0_ESC_GND
+PWM0_ESC_lead_1 CURVE [{'type': 'POLY', 'points': 229, 'bezier': 0}] None  Plug_JR_ch0_ESC_PWM
+PWM1_steering_lead_0 CURVE [{'type': 'POLY', 'points': 205, 'bezier': 0}] None  Plug_JR_ch1_servo_GND
+PWM1_steering_lead_1 CURVE [{'type': 'POLY', 'points': 205, 'bezier': 0}] None  Plug_JR_ch1_servo_V+
+PWM1_steering_lead_2 CURVE [{'type': 'POLY', 'points': 205, 'bezier': 0}] None  Plug_JR_ch1_servo_PWM
+Tail_LED_jumper_B CURVE [{'type': 'POLY', 'points': 97, 'bezier': 0}] None LED_B Jumper_housing_ch4_B
+Tail_LED_jumper_G CURVE [{'type': 'POLY', 'points': 97, 'bezier': 0}] None LED_G Jumper_housing_ch3_G
+Tail_LED_jumper_GND CURVE [{'type': 'POLY', 'points': 97, 'bezier': 0}] None LED_GND Jumper_housing_ch5_GND
+Tail_LED_jumper_R CURVE [{'type': 'POLY', 'points': 97, 'bezier': 0}] None LED_R Jumper_housing_ch2_R
+VIN_pigtail_black CURVE [{'type': 'POLY', 'points': 193, 'bezier': 0}] None JST_hat_black VIN_minus
+VIN_pigtail_red CURVE [{'type': 'POLY', 'points': 193, 'bezier': 0}] None JST_hat_red VIN_plus

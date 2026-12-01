@@ -1,0 +1,9 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+00:00.202  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/out_bodywork/car_look_v1/C3/concept.blend"
+SETTINGS 0.0 1.0 CYCLES 1.0 1.0 1.0
+LIGHTS [('STUDIO_key', 65.0), ('STUDIO_fill', 35.0), ('STUDIO_rim', 50.0)]
+OVERRIDE [('ViewLayer', 'None')]
+RENDER True
+CAMS []
+pa_write() failed while trying to wake up the mainloop: Operation not permitted

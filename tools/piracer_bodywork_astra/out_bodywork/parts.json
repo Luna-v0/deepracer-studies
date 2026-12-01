@@ -1,0 +1,1640 @@
+[
+  {
+    "name": "side_R_rear",
+    "tag": "CAD",
+    "size_print_mm": [
+      154.00000289082527,
+      136.8000078946352,
+      2.4000033736228943
+    ],
+    "orientation": "xz",
+    "kind": "panel",
+    "mass_petg_solid_g": 17.20276240786815,
+    "mass_pla_solid_g": 16.796397941540555,
+    "centroid_mm": [
+      33.9167799522567,
+      -81.99999853969037,
+      106.28385466242815
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 13545.482210919803,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399986577987671,
+      "samples": 5125,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.705493865152073,
+      1.410987730304146
+    ]
+  },
+  {
+    "name": "side_R_front",
+    "tag": "CAD",
+    "size_print_mm": [
+      137.9999965429306,
+      136.8000078946352,
+      2.4000033736228943
+    ],
+    "orientation": "xz",
+    "kind": "panel",
+    "mass_petg_solid_g": 14.281244083157064,
+    "mass_pla_solid_g": 13.943891860720283,
+    "centroid_mm": [
+      175.56413011905633,
+      -81.99999853967314,
+      109.86733658086222
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 11245.074081226034,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399986577987671,
+      "samples": 3717,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.5856809417305227,
+      1.1713618834610453
+    ]
+  },
+  {
+    "name": "side_splice_-1_114",
+    "tag": "CAD",
+    "size_print_mm": [
+      35.999998450279236,
+      11.99999451637268,
+      4.999995231628418
+    ],
+    "orientation": "xz",
+    "kind": "splice",
+    "mass_petg_solid_g": 1.9310551239066498,
+    "mass_pla_solid_g": 1.885439648538776,
+    "centroid_mm": [
+      104.0000012489206,
+      -78.73174953211966,
+      114.0000000603932
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 1.3813616916991123e-05,
+    "volume_mm3": 1520.5158455957871,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 158,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.07919353362478058,
+      0.15838706724956117
+    ]
+  },
+  {
+    "name": "side_splice_-1_146",
+    "tag": "CAD",
+    "size_print_mm": [
+      35.999998450279236,
+      11.99999451637268,
+      4.999995231628418
+    ],
+    "orientation": "xz",
+    "kind": "splice",
+    "mass_petg_solid_g": 1.9310553686294258,
+    "mass_pla_solid_g": 1.8854398874806992,
+    "centroid_mm": [
+      104.00000131464978,
+      -78.7317493084286,
+      146.00000110561524
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 1520.5160382908864,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 159,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.07919354366098366,
+      0.15838708732196732
+    ]
+  },
+  {
+    "name": "side_L_rear",
+    "tag": "CAD",
+    "size_print_mm": [
+      154.00000289082527,
+      136.8000078946352,
+      2.4000033736228943
+    ],
+    "orientation": "xz",
+    "kind": "panel",
+    "mass_petg_solid_g": 16.810681702009244,
+    "mass_pla_solid_g": 16.413578984638946,
+    "centroid_mm": [
+      32.95442225390411,
+      81.99999853968684,
+      106.57035477546627
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 13236.757245676572,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399986577987671,
+      "samples": 4687,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.6894144398789881,
+      1.3788288797579762
+    ]
+  },
+  {
+    "name": "side_L_front",
+    "tag": "CAD",
+    "size_print_mm": [
+      137.9999965429306,
+      136.8000078946352,
+      2.4000033736228943
+    ],
+    "orientation": "xz",
+    "kind": "panel",
+    "mass_petg_solid_g": 13.851815228816939,
+    "mass_pla_solid_g": 13.524606995065357,
+    "centroid_mm": [
+      177.46807530022144,
+      81.99999853967732,
+      110.35924986725203
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 10906.941125052708,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399986577987671,
+      "samples": 3192,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.5680698502631619,
+      1.1361397005263238
+    ]
+  },
+  {
+    "name": "side_splice_1_114",
+    "tag": "CAD",
+    "size_print_mm": [
+      35.999998450279236,
+      11.99999451637268,
+      4.999995231628418
+    ],
+    "orientation": "xz",
+    "kind": "splice",
+    "mass_petg_solid_g": 1.931055134258455,
+    "mass_pla_solid_g": 1.8854396586460505,
+    "centroid_mm": [
+      104.00000118446943,
+      78.73174951782383,
+      114.00000006099181
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 1520.5158537468149,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 158,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.07919353404931327,
+      0.15838706809862654
+    ]
+  },
+  {
+    "name": "side_splice_1_146",
+    "tag": "CAD",
+    "size_print_mm": [
+      35.999998450279236,
+      11.99999451637268,
+      4.999995231628418
+    ],
+    "orientation": "xz",
+    "kind": "splice",
+    "mass_petg_solid_g": 1.9310553685480791,
+    "mass_pla_solid_g": 1.885439887401274,
+    "centroid_mm": [
+      104.00000131260053,
+      78.73174930840705,
+      146.00000110536092
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 1520.5160382268339,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 159,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.0791935436576476,
+      0.1583870873152952
+    ]
+  },
+  {
+    "name": "roof_rear",
+    "tag": "CAD",
+    "size_print_mm": [
+      154.00000289082527,
+      166.4000004529953,
+      2.3999959230422974
+    ],
+    "orientation": "xy",
+    "kind": "panel",
+    "mass_petg_solid_g": 19.58717543395146,
+    "mass_pla_solid_g": 19.12448625047229,
+    "centroid_mm": [
+      32.547062938246256,
+      0.18649893723930697,
+      168.00000518560037
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 15422.972782638946,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.3999863395690917,
+      "samples": 3146,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.8032798324291118,
+      1.6065596648582237
+    ]
+  },
+  {
+    "name": "roof_front",
+    "tag": "CAD",
+    "size_print_mm": [
+      137.9999965429306,
+      166.4000004529953,
+      2.3999959230422974
+    ],
+    "orientation": "xy",
+    "kind": "panel",
+    "mass_petg_solid_g": 18.095844298986467,
+    "mass_pla_solid_g": 17.668383410034032,
+    "centroid_mm": [
+      174.1468368736212,
+      0.1800874653968997,
+      168.0000051856027
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 14248.696298414541,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.3999863395690917,
+      "samples": 2684,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.7421195988757574,
+      1.4842391977515148
+    ]
+  },
+  {
+    "name": "roof_splice_-1",
+    "tag": "CAD",
+    "size_print_mm": [
+      35.999998450279236,
+      12.000001966953278,
+      5.000010132789612
+    ],
+    "orientation": "xy",
+    "kind": "splice",
+    "mass_petg_solid_g": 1.9310637628572622,
+    "mass_pla_solid_g": 1.885448083419689,
+    "centroid_mm": [
+      104.00000040358867,
+      -58.000000787927576,
+      164.73175365504147
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 1520.522647919104,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.4000018367767333,
+      "samples": 156,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.07919388791245333,
+      0.15838777582490665
+    ]
+  },
+  {
+    "name": "roof_splice_1",
+    "tag": "CAD",
+    "size_print_mm": [
+      35.999998450279236,
+      12.000001966953278,
+      5.000010132789612
+    ],
+    "orientation": "xy",
+    "kind": "splice",
+    "mass_petg_solid_g": 1.9310637647159021,
+    "mass_pla_solid_g": 1.885448085234424,
+    "centroid_mm": [
+      104.00000038776913,
+      58.00000079985367,
+      164.73175365813
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 1520.5226493826,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.400001598358154,
+      "samples": 156,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.07919388798867709,
+      0.15838777597735418
+    ]
+  },
+  {
+    "name": "tail_grille",
+    "tag": "CAD",
+    "size_print_mm": [
+      161.5999937057495,
+      136.8000078946352,
+      2.399999648332596
+    ],
+    "orientation": "yz",
+    "kind": "panel",
+    "mass_petg_solid_g": 16.34003537654675,
+    "mass_pla_solid_g": 15.95405028891179,
+    "centroid_mm": [
+      -51.200000569223725,
+      1.0845385258879248,
+      99.32796980671118
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 12866.169587832088,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.39998681640625,
+      "samples": 1726,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.6701129993662546,
+      1.3402259987325091
+    ]
+  },
+  {
+    "name": "bumper_lower",
+    "tag": "CAD",
+    "size_print_mm": [
+      161.5999937057495,
+      18.99999938905239,
+      2.3999959230422974
+    ],
+    "orientation": "yz",
+    "kind": "panel",
+    "mass_petg_solid_g": 4.808437531213824,
+    "mass_pla_solid_g": 4.694852392681214,
+    "centroid_mm": [
+      243.1999966502205,
+      0.1771567521765331,
+      39.55388661403639
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 3786.1712844203334,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 886,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.197196421063559,
+      0.394392842127118
+    ]
+  },
+  {
+    "name": "eyebrow",
+    "tag": "CAD",
+    "size_print_mm": [
+      161.5999937057495,
+      12.800008058547974,
+      2.3999959230422974
+    ],
+    "orientation": "yz",
+    "kind": "panel",
+    "mass_petg_solid_g": 6.23096918284611,
+    "mass_pla_solid_g": 6.083780934432422,
+    "centroid_mm": [
+      243.1999966502607,
+      -2.093714143617374e-09,
+      160.4035879758594
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.0,
+    "volume_mm3": 4906.274947122921,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.400001598358154,
+      "samples": 831,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0,
+      "max_short_span_mm": 0.0,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.25553515349598543,
+      0.5110703069919709
+    ]
+  },
+  {
+    "name": "roof_cleat_-1_-20",
+    "tag": "CAD",
+    "size_print_mm": [
+      11.99999451637268,
+      12.000009417533875,
+      12.000001035630703
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.064853085474634,
+    "mass_pla_solid_g": 1.0396990755815325,
+    "centroid_mm": [
+      -20.545322768748097,
+      -76.22038482104087,
+      162.21970257131238
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.019871173437358003,
+    "volume_mm3": 838.4669964367197,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 241,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.019870886743583293,
+      "max_short_span_mm": 0.004157543182373047,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.043670156064412484,
+      0.08734031212882497
+    ]
+  },
+  {
+    "name": "roof_cleat_-1_70",
+    "tag": "CAD",
+    "size_print_mm": [
+      11.99999451637268,
+      12.000009417533875,
+      11.99999451637268
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.0648524298216244,
+    "mass_pla_solid_g": 1.0396984354163892,
+    "centroid_mm": [
+      69.45467826702038,
+      -76.22038466855902,
+      162.21970246392317
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.01983568065355712,
+    "volume_mm3": 838.4664801745074,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 241,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.019835680413763157,
+      "max_short_span_mm": 0.00414276123046875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.04367012917575559,
+      0.08734025835151119
+    ]
+  },
+  {
+    "name": "roof_cleat_-1_140",
+    "tag": "CAD",
+    "size_print_mm": [
+      11.99999451637268,
+      12.000009417533875,
+      11.99999451637268
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.064852467181242,
+    "mass_pla_solid_g": 1.039698471893496,
+    "centroid_mm": [
+      139.4546775077489,
+      -76.22038490331975,
+      162.21970277772695
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.020084722773816566,
+    "volume_mm3": 838.4665095915292,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 241,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.02008500866600116,
+      "max_short_span_mm": 0.004202365875244141,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.04367013070789215,
+      0.0873402614157843
+    ]
+  },
+  {
+    "name": "roof_cleat_-1_232",
+    "tag": "CAD",
+    "size_print_mm": [
+      11.99999451637268,
+      12.000009417533875,
+      12.000009417533875
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.0648538164296675,
+    "mass_pla_solid_g": 1.0396997892699116,
+    "centroid_mm": [
+      231.45467736511557,
+      -76.22038507760507,
+      162.21970267727184
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.019817904428620636,
+    "volume_mm3": 838.4675719918641,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 241,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.01981747582749449,
+      "max_short_span_mm": 0.00414276123046875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.043670186041242925,
+      0.08734037208248585
+    ]
+  },
+  {
+    "name": "rear_cleat_-1_48",
+    "tag": "CAD",
+    "size_print_mm": [
+      12.000001966953278,
+      11.99999451637268,
+      12.000001966953278
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.0648516587644303,
+    "mass_pla_solid_g": 1.0396976825731445,
+    "centroid_mm": [
+      -45.42039003631132,
+      -76.21969489427713,
+      47.45467682337682
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.01983554176465674,
+    "volume_mm3": 838.4658730428586,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 243,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.01983668288471563,
+      "max_short_span_mm": 0.00414276123046875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.04367009755431555,
+      0.0873401951086311
+    ]
+  },
+  {
+    "name": "rear_cleat_-1_144",
+    "tag": "CAD",
+    "size_print_mm": [
+      12.000001966953278,
+      11.99999451637268,
+      12.000009417533875
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.064852290609649,
+    "mass_pla_solid_g": 1.0396982994928856,
+    "centroid_mm": [
+      -45.4203902875547,
+      -76.21969506898459,
+      143.45467714720806
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.01979110145211571,
+    "volume_mm3": 838.4663705587787,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399993968963623,
+      "samples": 243,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0197911721879791,
+      "max_short_span_mm": 0.00414276123046875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.04367012346660306,
+      0.08734024693320612
+    ]
+  },
+  {
+    "name": "front_cleat_-1_40",
+    "tag": "CAD",
+    "size_print_mm": [
+      11.99999451637268,
+      11.99999451637268,
+      11.99999824166298
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.0648509489324929,
+    "mass_pla_solid_g": 1.0396969895088906,
+    "centroid_mm": [
+      237.42038769488656,
+      -76.21969577381373,
+      39.45467779250187
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.01983543775022399,
+    "volume_mm3": 838.4653141200732,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399986577987671,
+      "samples": 241,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.019836577712869827,
+      "max_short_span_mm": 0.00414276123046875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.04367006844375381,
+      0.08734013688750762
+    ]
+  },
+  {
+    "name": "front_cleat_-1_160",
+    "tag": "CAD",
+    "size_print_mm": [
+      11.99999451637268,
+      11.99999451637268,
+      11.99999451637268
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.0648507918270897,
+    "mass_pla_solid_g": 1.0396968361146388,
+    "centroid_mm": [
+      237.4203872219647,
+      -76.21969516826528,
+      159.4546739871808
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.019835495468356612,
+    "volume_mm3": 838.4651904150313,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.39998681640625,
+      "samples": 241,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.019836636832678778,
+      "max_short_span_mm": 0.00414276123046875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.04367006200078288,
+      0.08734012400156577
+    ]
+  },
+  {
+    "name": "roof_cleat_1_-20",
+    "tag": "CAD",
+    "size_print_mm": [
+      11.99999451637268,
+      12.000009417533875,
+      12.000001035630703
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.0648530932894111,
+    "mass_pla_solid_g": 1.0396990832117086,
+    "centroid_mm": [
+      -20.545322771272815,
+      76.22038482646096,
+      162.2197025454208
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.019871173437358003,
+    "volume_mm3": 838.4670025900874,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399993968963623,
+      "samples": 243,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.019870886743583293,
+      "max_short_span_mm": 0.004157543182373047,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.043670156384900384,
+      0.08734031276980077
+    ]
+  },
+  {
+    "name": "roof_cleat_1_70",
+    "tag": "CAD",
+    "size_print_mm": [
+      11.99999451637268,
+      12.000009417533875,
+      11.99999451637268
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.0648524308909806,
+    "mass_pla_solid_g": 1.0396984364604849,
+    "centroid_mm": [
+      69.4546782674495,
+      76.22038466905501,
+      162.21970246291687
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.01983568065355712,
+    "volume_mm3": 838.4664810165201,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 243,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.019835680413763157,
+      "max_short_span_mm": 0.00414276123046875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.04367012921961042,
+      0.08734025843922084
+    ]
+  },
+  {
+    "name": "roof_cleat_1_140",
+    "tag": "CAD",
+    "size_print_mm": [
+      11.99999451637268,
+      12.000009417533875,
+      11.99999451637268
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.0648524940986106,
+    "mass_pla_solid_g": 1.0396984981750212,
+    "centroid_mm": [
+      139.45467749130978,
+      76.22038491244386,
+      162.21970267766625
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.020084722773816566,
+    "volume_mm3": 838.4665307863075,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 243,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.02008500866600116,
+      "max_short_span_mm": 0.004202365875244141,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.043670131811786854,
+      0.08734026362357371
+    ]
+  },
+  {
+    "name": "roof_cleat_1_232",
+    "tag": "CAD",
+    "size_print_mm": [
+      11.99999451637268,
+      12.000009417533875,
+      12.000009417533875
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.064853818559249,
+    "mass_pla_solid_g": 1.039699791349188,
+    "centroid_mm": [
+      231.45467736484537,
+      76.22038508063285,
+      162.21970267325148
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.019817904428620636,
+    "volume_mm3": 838.4675736687001,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994445800781,
+      "samples": 243,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.01981747582749449,
+      "max_short_span_mm": 0.00414276123046875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.043670186128578134,
+      0.08734037225715627
+    ]
+  },
+  {
+    "name": "rear_cleat_1_48",
+    "tag": "CAD",
+    "size_print_mm": [
+      12.000001966953278,
+      11.99999451637268,
+      12.000001966953278
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.0648516595090434,
+    "mass_pla_solid_g": 1.0396976833001683,
+    "centroid_mm": [
+      -45.42039003644283,
+      76.21969489121477,
+      47.454676822463206
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.01983554176465674,
+    "volume_mm3": 838.4658736291681,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 241,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.01983668288471563,
+      "max_short_span_mm": 0.00414276123046875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.043670097584852505,
+      0.08734019516970501
+    ]
+  },
+  {
+    "name": "rear_cleat_1_144",
+    "tag": "CAD",
+    "size_print_mm": [
+      12.000001966953278,
+      11.99999451637268,
+      12.000009417533875
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.0648522986546767,
+    "mass_pla_solid_g": 1.0396983073478732,
+    "centroid_mm": [
+      -45.42039030243776,
+      76.21969504381897,
+      143.45467715359618
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.01979110145211571,
+    "volume_mm3": 838.4663768934463,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399994207382202,
+      "samples": 241,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0197911721879791,
+      "max_short_span_mm": 0.00414276123046875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.043670123796533664,
+      0.08734024759306733
+    ]
+  },
+  {
+    "name": "front_cleat_1_40",
+    "tag": "CAD",
+    "size_print_mm": [
+      11.99999451637268,
+      11.99999451637268,
+      11.99999824166298
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.0648509553066023,
+    "mass_pla_solid_g": 1.0396969957324307,
+    "centroid_mm": [
+      237.42038769171924,
+      76.2196957462453,
+      39.45467778253779
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.01983543775022399,
+    "volume_mm3": 838.4653191390569,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.399986577987671,
+      "samples": 243,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.019836577712869827,
+      "max_short_span_mm": 0.00414276123046875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.04367006870515921,
+      0.08734013741031842
+    ]
+  },
+  {
+    "name": "front_cleat_1_160",
+    "tag": "CAD",
+    "size_print_mm": [
+      11.99999451637268,
+      11.99999451637268,
+      11.99999451637268
+    ],
+    "orientation": "custom_cleat",
+    "kind": "cleat",
+    "mass_petg_solid_g": 1.0648507882667528,
+    "mass_pla_solid_g": 1.0396968326384044,
+    "centroid_mm": [
+      237.42038722301072,
+      76.21969518431911,
+      159.45467399357486
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.019835495468356612,
+    "volume_mm3": 838.4651876116163,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.39998681640625,
+      "samples": 243,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.019836636832678778,
+      "max_short_span_mm": 0.00414276123046875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.04367006185477168,
+      0.08734012370954336
+    ]
+  },
+  {
+    "name": "clamp_upper_0_L",
+    "tag": "CAD",
+    "size_print_mm": [
+      32.8500010073185,
+      21.50377631187439,
+      11.399999260902405
+    ],
+    "orientation": "yz",
+    "kind": "mount",
+    "mass_petg_solid_g": 2.4575954008407153,
+    "mass_pla_solid_g": 2.3995419661751867,
+    "centroid_mm": [
+      43.75507375592919,
+      66.6281658764784,
+      87.03714791564201
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.07653608136314795,
+    "volume_mm3": 1935.1144888509568,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.4091039428710936,
+      "samples": 263,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0765358781833133,
+      "max_short_span_mm": 0.014141082763671875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.10078721296098733,
+      0.20157442592197466
+    ]
+  },
+  {
+    "name": "clamp_lower_0_L",
+    "tag": "CAD",
+    "size_print_mm": [
+      18.999997526407242,
+      2.99999862909317,
+      11.399999260902405
+    ],
+    "orientation": "yz",
+    "kind": "mount",
+    "mass_petg_solid_g": 0.7846305511271182,
+    "mass_pla_solid_g": 0.7660959711792336,
+    "centroid_mm": [
+      43.994540135795226,
+      57.08346340437701,
+      72.59680017318358
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.7353789427400059,
+    "volume_mm3": 617.8193315961561,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 3.000000072479248,
+      "samples": 66,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.7353786159383162,
+      "max_short_span_mm": 0.2828388214111328,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.03217809018729979,
+      0.06435618037459959
+    ]
+  },
+  {
+    "name": "clamp_upper_1_R",
+    "tag": "CAD",
+    "size_print_mm": [
+      32.8500010073185,
+      21.50377631187439,
+      11.399999260902405
+    ],
+    "orientation": "yz",
+    "kind": "mount",
+    "mass_petg_solid_g": 2.4575950910735798,
+    "mass_pla_solid_g": 2.399541663725385,
+    "centroid_mm": [
+      43.75507380754495,
+      -66.62816449116502,
+      87.03714705462036
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.07653608208938117,
+    "volume_mm3": 1935.1142449398267,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.4091039428710936,
+      "samples": 255,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.07653723692153525,
+      "max_short_span_mm": 0.014141082763671875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.10078720025728263,
+      0.20157440051456527
+    ]
+  },
+  {
+    "name": "clamp_lower_1_R",
+    "tag": "CAD",
+    "size_print_mm": [
+      18.999997526407242,
+      2.99999862909317,
+      11.399999260902405
+    ],
+    "orientation": "yz",
+    "kind": "mount",
+    "mass_petg_solid_g": 0.7846305511271245,
+    "mass_pla_solid_g": 0.7660959711792398,
+    "centroid_mm": [
+      43.994540135793756,
+      -57.08346340437589,
+      72.59679899130214
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.7353789427400059,
+    "volume_mm3": 617.8193315961611,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 3.000000072479248,
+      "samples": 66,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.7353786159383162,
+      "max_short_span_mm": 0.2828388214111328,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.03217809018730006,
+      0.06435618037460011
+    ]
+  },
+  {
+    "name": "clamp_upper_2_R",
+    "tag": "CAD",
+    "size_print_mm": [
+      32.8500010073185,
+      22.045128047466278,
+      11.399999260902405
+    ],
+    "orientation": "yz",
+    "kind": "mount",
+    "mass_petg_solid_g": 2.4811081286708885,
+    "mass_pla_solid_g": 2.4224992752377177,
+    "centroid_mm": [
+      75.75739251559865,
+      -66.6151038162348,
+      86.77598464398625
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.07651346986428155,
+    "volume_mm3": 1953.6284477723532,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.4091037044525145,
+      "samples": 252,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.0765140797724854,
+      "max_short_span_mm": 0.014141082763671875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.10175148165481007,
+      0.20350296330962014
+    ]
+  },
+  {
+    "name": "clamp_lower_2_R",
+    "tag": "CAD",
+    "size_print_mm": [
+      18.999997526407242,
+      3.000006079673767,
+      11.399999260902405
+    ],
+    "orientation": "yz",
+    "kind": "mount",
+    "mass_petg_solid_g": 0.784632500479869,
+    "mass_pla_solid_g": 0.7660978744842816,
+    "centroid_mm": [
+      75.9945378184037,
+      -57.08346331390309,
+      72.05544353558732
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.735381050054329,
+    "volume_mm3": 617.820866519582,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 3.000000310897827,
+      "samples": 66,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.7353807063932436,
+      "max_short_span_mm": 0.2828388214111328,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.03217817013122823,
+      0.06435634026245646
+    ]
+  },
+  {
+    "name": "clamp_upper_3_R",
+    "tag": "CAD",
+    "size_print_mm": [
+      32.8500010073185,
+      22.687986493110657,
+      11.399999260902405
+    ],
+    "orientation": "yz",
+    "kind": "mount",
+    "mass_petg_solid_g": 2.50902935417392,
+    "mass_pla_solid_g": 2.449760944232804,
+    "centroid_mm": [
+      113.76009485986516,
+      -66.59991269542499,
+      86.4656216958754
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.08371592097322633,
+    "volume_mm3": 1975.613664703874,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 2.4091034660339354,
+      "samples": 254,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.08371521441131335,
+      "max_short_span_mm": 0.014141082763671875,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.10289654503666011,
+      0.20579309007332022
+    ]
+  },
+  {
+    "name": "clamp_lower_3_R",
+    "tag": "CAD",
+    "size_print_mm": [
+      18.999997526407242,
+      2.99999862909317,
+      11.399999260902405
+    ],
+    "orientation": "yz",
+    "kind": "mount",
+    "mass_petg_solid_g": 0.784630528316515,
+    "mass_pla_solid_g": 0.7660959489074635,
+    "centroid_mm": [
+      113.9945404795616,
+      -57.083463235228685,
+      71.41258136423089
+    ],
+    "bed_pass": true,
+    "unsupported_downface_area_mm2": 0.7353983141888953,
+    "volume_mm3": 617.8193136350511,
+    "non_manifold_edges": 0,
+    "components": 1,
+    "wall_screen": {
+      "tag": "CAD",
+      "axis_face_min_ray_thickness_mm": 3.000000310897827,
+      "samples": 66,
+      "wall_1p6_pass": true,
+      "loaded_2p4_nominal_mm": 2.4,
+      "loaded_stock_ray_pass": true,
+      "limitation": "Flat-face normal rays on finished meshes. Does not certify corner ligament strength or anisotropy; bevel/curved-face slivers excluded."
+    },
+    "overhang_detail": {
+      "area_over_55_deg_mm2": 0.7353984523015242,
+      "max_short_span_mm": 0.28284645080566406,
+      "unresolved_support_faces": 0,
+      "note": "Short span <= nozzle is a single-extrusion chamfer/apex bridge. No slicer-generated supports in holes; inspect sliced paths."
+    },
+    "time_h_estimate": [
+      0.03217808925182558,
+      0.06435617850365116
+    ]
+  }
+]

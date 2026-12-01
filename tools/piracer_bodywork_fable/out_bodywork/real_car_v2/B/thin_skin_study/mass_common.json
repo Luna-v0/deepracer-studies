@@ -1,0 +1,112 @@
+{
+ "BUMPER_F.stl": {
+  "triangles": 92,
+  "size": [
+   166.03,
+   14.0,
+   14.0
+  ],
+  "fits_180": true,
+  "volume_cm3": 15.627,
+  "watertight": true,
+  "edges_not_shared_twice": 0,
+  "degenerate": 0,
+  "solid_g": 19.8,
+  "material_fraction": 0.537,
+  "common_g": 10.7,
+  "bodywork": true
+ },
+ "BUMPER_R.stl": {
+  "triangles": 92,
+  "size": [
+   170.86,
+   14.0,
+   12.0
+  ],
+  "fits_180": true,
+  "volume_cm3": 12.179,
+  "watertight": true,
+  "edges_not_shared_twice": 0,
+  "degenerate": 0,
+  "solid_g": 15.5,
+  "material_fraction": 0.586,
+  "common_g": 9.1,
+  "bodywork": true
+ },
+ "FRONT.stl": {
+  "triangles": 12884,
+  "size": [
+   138.33,
+   169.0,
+   125.78
+  ],
+  "fits_180": true,
+  "volume_cm3": 108.707,
+  "watertight": true,
+  "edges_not_shared_twice": 0,
+  "degenerate": 6,
+  "solid_g": 138.1,
+  "material_fraction": 0.971,
+  "common_g": 134.0,
+  "bodywork": true
+ },
+ "KEEPER_L.stl": {
+  "triangles": 12,
+  "size": [
+   86.0,
+   16.0,
+   3.1
+  ],
+  "fits_180": true,
+  "volume_cm3": 4.266,
+  "watertight": true,
+  "edges_not_shared_twice": 0,
+  "degenerate": 0,
+  "solid_g": 5.4,
+  "material_fraction": 0.692,
+  "common_g": 3.7,
+  "bodywork": true
+ },
+ "KEEPER_R.stl": {
+  "triangles": 12,
+  "size": [
+   86.0,
+   16.0,
+   3.1
+  ],
+  "fits_180": true,
+  "volume_cm3": 4.266,
+  "watertight": true,
+  "edges_not_shared_twice": 0,
+  "degenerate": 0,
+  "solid_g": 5.4,
+  "material_fraction": 0.692,
+  "common_g": 3.7,
+  "bodywork": true
+ },
+ "REAR.stl": {
+  "triangles": 14256,
+  "size": [
+   148.83,
+   169.0,
+   125.78
+  ],
+  "fits_180": true,
+  "volume_cm3": 105.511,
+  "watertight": false,
+  "edges_not_shared_twice": 55,
+  "degenerate": 68,
+  "solid_g": 134.0,
+  "material_fraction": 0.984,
+  "common_g": 131.8,
+  "bodywork": true
+ },
+ "_total": {
+  "body_solid_g": 318.2,
+  "body_common_g": 293.0,
+  "hardware_g": 11.44,
+  "common_basis_total_g": 304.5,
+  "solid_total_g": 329.6,
+  "cam_bracket_common_g": null
+ }
+}

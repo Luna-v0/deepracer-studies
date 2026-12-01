@@ -1,0 +1,2165 @@
+{
+  "common": 270,
+  "unchanged_count": 151,
+  "changed": [
+    {
+      "name": "Battery_centre_strap",
+      "group": "battery",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Battery_retainer_rail_16",
+      "group": "battery",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.014148712158203125,
+        0.0,
+        -0.14648962020874023
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Battery_retainer_rail_28",
+      "group": "battery",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.014148712158203125,
+        0.0,
+        -0.14648962020874023
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "COLLISION_back_0",
+      "group": "collision",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "COLLISION_back_1",
+      "group": "collision",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "COLLISION_back_2",
+      "group": "collision",
+      "centre_delta_mm": [
+        6.020285606384277,
+        0.0,
+        1.1483306884765625
+      ],
+      "size_delta_mm": [
+        -11.566967010498047,
+        0.0,
+        0.5
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "COLLISION_front_0",
+      "group": "collision",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "COLLISION_front_1",
+      "group": "collision",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "COLLISION_front_2",
+      "group": "collision",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "COLLISION_front_3",
+      "group": "collision",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "COLLISION_front_4",
+      "group": "collision",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "CSI_blue_stiffener_0",
+      "group": "wiring",
+      "centre_delta_mm": [
+        -97.38130950927734,
+        8.0,
+        -89.58226013183594
+      ],
+      "size_delta_mm": [
+        11.081250667572021,
+        -13.110980153083801,
+        4.808179467916489
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "CSI_blue_stiffener_1",
+      "group": "wiring",
+      "centre_delta_mm": [
+        -220.8388214111328,
+        8.0,
+        -133.14462280273438
+      ],
+      "size_delta_mm": [
+        -4.231517791748047,
+        0.9999990463256836,
+        4.619664758443832
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_M2p5_screw_0",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        -0.0845794677734375,
+        0.0,
+        0.0007171630859375
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        3.814697265625e-06
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_M2p5_screw_1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        -0.08457183837890625,
+        0.0,
+        0.0007171630859375
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        2.86102294921875e-06
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_M2p5_screw_2",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        -0.0845794677734375,
+        0.0,
+        0.0007171630859375
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        3.814697265625e-06
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_M2p5_screw_3",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        -0.08457374572753906,
+        0.0,
+        0.00072479248046875
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        -3.814697265625e-06
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_M2p5_screw_4",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        -0.08457565307617188,
+        0.0,
+        0.0007171630859375
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        -3.814697265625e-06
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_M2p5_screw_5",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        -0.08457374572753906,
+        0.0,
+        0.00072479248046875
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        -3.814697265625e-06
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_cross_0_-1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.00032782554626464844,
+        -1.5020370483398438e-05,
+        0.024907290935516357
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_cross_0_1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.00032782554626464844,
+        -1.5020370483398438e-05,
+        0.024907290935516357
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_cross_1_-1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.00032782554626464844,
+        -1.5735626220703125e-05,
+        0.024907290935516357
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_cross_1_1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.00032782554626464844,
+        -1.5735626220703125e-05,
+        0.024907290935516357
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_cross_2_-1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.00032782554626464844,
+        -1.5020370483398438e-05,
+        0.024907290935516357
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_cross_2_1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.00032782554626464844,
+        -1.5020370483398438e-05,
+        0.024907290935516357
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_cross_3_-1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.0003314018249511719,
+        -1.5020370483398438e-05,
+        0.024907290935516357
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_cross_3_1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.0003314018249511719,
+        -1.5020370483398438e-05,
+        0.024907290935516357
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_cross_4_-1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.00032782554626464844,
+        -1.621246337890625e-05,
+        0.024899840354919434
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_cross_4_1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.00032782554626464844,
+        -1.621246337890625e-05,
+        0.024899840354919434
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_cross_5_-1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.0003314018249511719,
+        -1.5020370483398438e-05,
+        0.024907290935516357
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_cross_5_1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.0003314018249511719,
+        -1.5020370483398438e-05,
+        0.024907290935516357
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_head_0",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0110015869140625,
+        0.0,
+        -9.1552734375e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        -3.5762786865234375e-07
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_head_1",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.01100921630859375,
+        0.0,
+        -9.1552734375e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        -1.1920928955078125e-07
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_head_2",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.0110015869140625,
+        0.0,
+        -9.1552734375e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        -3.5762786865234375e-07
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_head_3",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.010995864868164062,
+        0.0,
+        -9.1552734375e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        7.033348083496094e-06
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_head_4",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.010995864868164062,
+        0.0,
+        -9.1552734375e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        -2.384185791015625e-07
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Deck_screw_head_5",
+      "group": "fasteners",
+      "centre_delta_mm": [
+        0.010995864868164062,
+        0.0,
+        -9.1552734375e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        7.033348083496094e-06
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "ESC_case",
+      "group": "esc",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "ESC_green_QC_sticker",
+      "group": "esc",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "ESC_label",
+      "group": "esc",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "ESC_label_print",
+      "group": "esc",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "ESC_power_switch",
+      "group": "esc",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_GPIO_stackable_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        38.50946807861328,
+        -10.19999885559082,
+        -1.0643844604492188
+      ],
+      "size_delta_mm": [
+        -46.00000333786011,
+        46.00000333786011,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PCA9685",
+      "group": "hat",
+      "centre_delta_mm": [
+        14.182113647460938,
+        13.80000114440918,
+        -0.35141754150390625
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_0_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        9.445804595947266,
+        54.85000419616699,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_10_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        -15.954200744628906,
+        29.450002193450928,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_11_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        -18.494186401367188,
+        26.9100022315979,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_12_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        -21.03418731689453,
+        24.370001792907715,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_13_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        -23.574188232421875,
+        21.830001890659332,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_14_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        -26.11419677734375,
+        19.29000186920166,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_15_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        -28.654197692871094,
+        16.750001430511475,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_1_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        6.9058074951171875,
+        52.31000328063965,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_2_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        4.3657989501953125,
+        49.77000427246094,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_3_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        1.8258056640625,
+        47.230003356933594,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_4_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        -0.7141952514648438,
+        44.69000434875488,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_5_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        -3.2541885375976562,
+        42.150001525878906,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_6_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        -5.794189453125,
+        39.61000442504883,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_7_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        -8.334190368652344,
+        37.07000255584717,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_8_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        -10.874198913574219,
+        34.530001640319824,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_PWM_9_header",
+      "group": "hat",
+      "centre_delta_mm": [
+        -13.414199829101562,
+        31.990001678466797,
+        0.06714630126953125
+      ],
+      "size_delta_mm": [
+        5.499999761581421,
+        -5.499999761581421,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_VIN_screw_terminal",
+      "group": "hat",
+      "centre_delta_mm": [
+        27.736339569091797,
+        50.000000953674316,
+        -0.3404083251953125
+      ],
+      "size_delta_mm": [
+        2.9999990463256836,
+        -2.9999990463256836,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_buck_inductor",
+      "group": "hat",
+      "centre_delta_mm": [
+        41.216495513916016,
+        -9.200000286102295,
+        -0.6870193481445312
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_capacitor_0",
+      "group": "hat",
+      "centre_delta_mm": [
+        9.215629577636719,
+        22.800000190734863,
+        -0.7885208129882812
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        1.9073486328125e-06
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_capacitor_1",
+      "group": "hat",
+      "centre_delta_mm": [
+        36.21563720703125,
+        -3.200000762939453,
+        -0.7885208129882812
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        1.9073486328125e-06
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "HAT_silkscreen",
+      "group": "hat",
+      "centre_delta_mm": [
+        34.164878845214844,
+        23.800002098083496,
+        -0.9395751953125
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "LiPo_blue_wrapped_pack",
+      "group": "battery",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.9073486328125e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_540_size_can",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_blue_heatsink_fin_0",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_blue_heatsink_fin_1",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_blue_heatsink_fin_10",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_blue_heatsink_fin_11",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_blue_heatsink_fin_12",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_blue_heatsink_fin_2",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_blue_heatsink_fin_3",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.1444091796875e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_blue_heatsink_fin_4",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_blue_heatsink_fin_5",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_blue_heatsink_fin_6",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_blue_heatsink_fin_7",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.1444091796875e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_blue_heatsink_fin_8",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.9073486328125e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_blue_heatsink_fin_9",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_endbell_30.0",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_endbell_80.0",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_vent_0",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_vent_1",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Motor_vent_2",
+      "group": "motor",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_BCM2711_package",
+      "group": "pi",
+      "centre_delta_mm": [
+        12.815628051757812,
+        14.30000114440918,
+        -0.6806488037109375
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        -0.10000014305114746
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_CSI_connector",
+      "group": "pi",
+      "centre_delta_mm": [
+        -17.93183135986328,
+        10.3000009059906,
+        -0.13190460205078125
+      ],
+      "size_delta_mm": [
+        18.0,
+        -18.500001907348633,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_Ethernet_RJ45",
+      "group": "pi",
+      "centre_delta_mm": [
+        72.65640640258789,
+        -47.700002670288086,
+        -0.39934539794921875
+      ],
+      "size_delta_mm": [
+        -5.000001907348633,
+        5.000001907348633,
+        0.5
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_GPIO_40pin",
+      "group": "pi",
+      "centre_delta_mm": [
+        38.358924865722656,
+        -10.19999885559082,
+        -0.963104248046875
+      ],
+      "size_delta_mm": [
+        -46.00000333786011,
+        46.00000333786011,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_RAM",
+      "group": "pi",
+      "centre_delta_mm": [
+        11.803901672363281,
+        14.30000114440918,
+        -0.7181167602539062
+      ],
+      "size_delta_mm": [
+        -1.0,
+        1.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_USB_C",
+      "group": "pi",
+      "centre_delta_mm": [
+        -34.17445373535156,
+        62.10000228881836,
+        0.2914276123046875
+      ],
+      "size_delta_mm": [
+        -2.0000009536743164,
+        2.0000009536743164,
+        0.20000004768371582
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_cooler_base",
+      "group": "pi",
+      "centre_delta_mm": [
+        12.85284423828125,
+        14.30000114440918,
+        -1.0809478759765625
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_cooler_fin_0",
+      "group": "pi",
+      "centre_delta_mm": [
+        21.912063598632812,
+        23.30000114440918,
+        -0.581451416015625
+      ],
+      "size_delta_mm": [
+        18.200001895427704,
+        -18.200001895427704,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_cooler_fin_1",
+      "group": "pi",
+      "centre_delta_mm": [
+        19.412063598632812,
+        20.799999237060547,
+        -0.581451416015625
+      ],
+      "size_delta_mm": [
+        18.200001895427704,
+        -18.200001895427704,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_cooler_fin_2",
+      "group": "pi",
+      "centre_delta_mm": [
+        16.91205596923828,
+        18.30000114440918,
+        -0.581451416015625
+      ],
+      "size_delta_mm": [
+        18.200001895427704,
+        -18.200001895427704,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_cooler_fin_3",
+      "group": "pi",
+      "centre_delta_mm": [
+        14.412063598632812,
+        15.800000190734863,
+        -0.581451416015625
+      ],
+      "size_delta_mm": [
+        18.200001895427704,
+        -18.200001895427704,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_cooler_fin_4",
+      "group": "pi",
+      "centre_delta_mm": [
+        11.912063598632812,
+        13.30000114440918,
+        -0.581451416015625
+      ],
+      "size_delta_mm": [
+        18.200001895427704,
+        -18.200001895427704,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_cooler_fin_5",
+      "group": "pi",
+      "centre_delta_mm": [
+        9.412055969238281,
+        10.800000667572021,
+        -0.581451416015625
+      ],
+      "size_delta_mm": [
+        18.200001895427704,
+        -18.200001895427704,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_cooler_fin_6",
+      "group": "pi",
+      "centre_delta_mm": [
+        6.9120635986328125,
+        8.300000667572021,
+        -0.581451416015625
+      ],
+      "size_delta_mm": [
+        18.200001895427704,
+        -18.200001895427704,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_cooler_fin_7",
+      "group": "pi",
+      "centre_delta_mm": [
+        4.4120635986328125,
+        5.800000071525574,
+        -0.581451416015625
+      ],
+      "size_delta_mm": [
+        18.200001895427704,
+        -18.200001895427704,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_micro_HDMI_0",
+      "group": "pi",
+      "centre_delta_mm": [
+        -17.676353454589844,
+        47.30000114440918,
+        0.16607666015625
+      ],
+      "size_delta_mm": [
+        -0.5,
+        2.5,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_micro_HDMI_1",
+      "group": "pi",
+      "centre_delta_mm": [
+        -6.676353454589844,
+        33.80000066757202,
+        0.16607666015625
+      ],
+      "size_delta_mm": [
+        -0.5,
+        2.5,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_port_dark_insert_0",
+      "group": "pi",
+      "centre_delta_mm": [
+        82.75217628479004,
+        -23.299999237060547,
+        0.250701904296875
+      ],
+      "size_delta_mm": [
+        11.799999997019768,
+        -10.800000950694084,
+        1.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_port_dark_insert_1",
+      "group": "pi",
+      "centre_delta_mm": [
+        64.00486183166504,
+        -41.29999923706055,
+        0.5678634643554688
+      ],
+      "size_delta_mm": [
+        11.799999997019768,
+        -10.800000950694084,
+        1.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_port_dark_insert_2",
+      "group": "pi",
+      "centre_delta_mm": [
+        46.00743293762207,
+        -58.30000114440918,
+        0.8723297119140625
+      ],
+      "size_delta_mm": [
+        11.799999997019768,
+        -10.800000950694084,
+        1.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Pi_silkscreen",
+      "group": "pi",
+      "centre_delta_mm": [
+        28.792755126953125,
+        46.30000114440918,
+        -0.8364410400390625
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Rear_shell_support_-1",
+      "group": "towers",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.16532421112060547,
+        0.0,
+        -0.059154510498046875
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Rear_shell_support_1",
+      "group": "towers",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        -0.16532421112060547,
+        -4.76837158203125e-07,
+        -0.059154510498046875
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Shock_front_L_steel_spring",
+      "group": "shocks",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        0.028715133666992188,
+        -0.00858306884765625,
+        -0.011791229248046875
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Shock_front_R_steel_spring",
+      "group": "shocks",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        0.012993812561035156,
+        -0.01244354248046875,
+        -0.016767501831054688
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Shock_rear_L_steel_spring",
+      "group": "shocks",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        0.004809379577636719,
+        -0.0024471282958984375,
+        -0.0064525604248046875
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Shock_rear_R_steel_spring",
+      "group": "shocks",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        0.004799842834472656,
+        -0.010297775268554688,
+        -0.023103713989257812
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Steering_drag_link",
+      "group": "servo",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_delta_mm": [
+        0.0121002197265625,
+        1.9073486328125e-06,
+        -0.10332489013671875
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Steering_servo",
+      "group": "servo",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.1444091796875e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Steering_servo_output",
+      "group": "servo",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Steering_servo_white_horn",
+      "group": "servo",
+      "centre_delta_mm": [
+        0.0,
+        0.0,
+        1.52587890625e-05
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "Studio_camera_50mm",
+      "group": "",
+      "centre_delta_mm": [
+        93.77587890625,
+        -95.44717407226562,
+        -68.17034912109375
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": false
+    },
+    {
+      "name": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+      "group": "hat",
+      "centre_delta_mm": [
+        14.153366088867188,
+        13.80000114440918,
+        -0.351165771484375
+      ],
+      "size_delta_mm": [
+        -8.500003814697266,
+        8.500003814697266,
+        0.0
+      ],
+      "vertex_geometry_changed": true
+    },
+    {
+      "name": "tail_LED_ESTIMATE",
+      "group": "",
+      "centre_delta_mm": [
+        3.976881980895996,
+        0.0,
+        3.9171142578125
+      ],
+      "size_delta_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_geometry_changed": false
+    }
+  ],
+  "removed": [
+    "Balance_3pin_JST",
+    "Balance_black_to_VIN_minus",
+    "Balance_middle_cell_wire_UNCONNECTED",
+    "Balance_red_to_VIN_plus",
+    "Battery_main_2pin_connector",
+    "Battery_main_2pin_negative",
+    "Battery_main_2pin_positive",
+    "COLLISION_tub",
+    "CSI_white_15mm_ribbon",
+    "ESC_to_motor_black",
+    "ESC_to_motor_orange",
+    "GPIO_pin_0_22.73",
+    "GPIO_pin_0_25.27",
+    "GPIO_pin_10_22.73",
+    "GPIO_pin_10_25.27",
+    "GPIO_pin_11_22.73",
+    "GPIO_pin_11_25.27",
+    "GPIO_pin_12_22.73",
+    "GPIO_pin_12_25.27",
+    "GPIO_pin_13_22.73",
+    "GPIO_pin_13_25.27",
+    "GPIO_pin_14_22.73",
+    "GPIO_pin_14_25.27",
+    "GPIO_pin_15_22.73",
+    "GPIO_pin_15_25.27",
+    "GPIO_pin_16_22.73",
+    "GPIO_pin_16_25.27",
+    "GPIO_pin_17_22.73",
+    "GPIO_pin_17_25.27",
+    "GPIO_pin_18_22.73",
+    "GPIO_pin_18_25.27",
+    "GPIO_pin_19_22.73",
+    "GPIO_pin_19_25.27",
+    "GPIO_pin_1_22.73",
+    "GPIO_pin_1_25.27",
+    "GPIO_pin_2_22.73",
+    "GPIO_pin_2_25.27",
+    "GPIO_pin_3_22.73",
+    "GPIO_pin_3_25.27",
+    "GPIO_pin_4_22.73",
+    "GPIO_pin_4_25.27",
+    "GPIO_pin_5_22.73",
+    "GPIO_pin_5_25.27",
+    "GPIO_pin_6_22.73",
+    "GPIO_pin_6_25.27",
+    "GPIO_pin_7_22.73",
+    "GPIO_pin_7_25.27",
+    "GPIO_pin_8_22.73",
+    "GPIO_pin_8_25.27",
+    "GPIO_pin_9_22.73",
+    "GPIO_pin_9_25.27",
+    "HAT_PWM_0_pin_-19.5",
+    "HAT_PWM_0_pin_-22",
+    "HAT_PWM_0_pin_-24.5",
+    "HAT_PWM_10_pin_-19.5",
+    "HAT_PWM_10_pin_-22",
+    "HAT_PWM_10_pin_-24.5",
+    "HAT_PWM_11_pin_-19.5",
+    "HAT_PWM_11_pin_-22",
+    "HAT_PWM_11_pin_-24.5",
+    "HAT_PWM_12_pin_-19.5",
+    "HAT_PWM_12_pin_-22",
+    "HAT_PWM_12_pin_-24.5",
+    "HAT_PWM_13_pin_-19.5",
+    "HAT_PWM_13_pin_-22",
+    "HAT_PWM_13_pin_-24.5",
+    "HAT_PWM_14_pin_-19.5",
+    "HAT_PWM_14_pin_-22",
+    "HAT_PWM_14_pin_-24.5",
+    "HAT_PWM_15_pin_-19.5",
+    "HAT_PWM_15_pin_-22",
+    "HAT_PWM_15_pin_-24.5",
+    "HAT_PWM_1_pin_-19.5",
+    "HAT_PWM_1_pin_-22",
+    "HAT_PWM_1_pin_-24.5",
+    "HAT_PWM_2_pin_-19.5",
+    "HAT_PWM_2_pin_-22",
+    "HAT_PWM_2_pin_-24.5",
+    "HAT_PWM_3_pin_-19.5",
+    "HAT_PWM_3_pin_-22",
+    "HAT_PWM_3_pin_-24.5",
+    "HAT_PWM_4_pin_-19.5",
+    "HAT_PWM_4_pin_-22",
+    "HAT_PWM_4_pin_-24.5",
+    "HAT_PWM_5_pin_-19.5",
+    "HAT_PWM_5_pin_-22",
+    "HAT_PWM_5_pin_-24.5",
+    "HAT_PWM_6_pin_-19.5",
+    "HAT_PWM_6_pin_-22",
+    "HAT_PWM_6_pin_-24.5",
+    "HAT_PWM_7_pin_-19.5",
+    "HAT_PWM_7_pin_-22",
+    "HAT_PWM_7_pin_-24.5",
+    "HAT_PWM_8_pin_-19.5",
+    "HAT_PWM_8_pin_-22",
+    "HAT_PWM_8_pin_-24.5",
+    "HAT_PWM_9_pin_-19.5",
+    "HAT_PWM_9_pin_-22",
+    "HAT_PWM_9_pin_-24.5",
+    "HAT_VIN_screw_-12",
+    "HAT_VIN_screw_-6",
+    "Motor_bullet_connector_0",
+    "Motor_bullet_connector_1",
+    "PWM0_ESC_ground_NO_red_power",
+    "PWM0_ESC_signal",
+    "PWM1_steering_0",
+    "PWM1_steering_1",
+    "PWM1_steering_2",
+    "Pi_M2p5_standoff_113.4_-24.5",
+    "Pi_M2p5_standoff_113.4_24.5",
+    "Pi_M2p5_standoff_55.4_-24.5",
+    "Pi_M2p5_standoff_55.4_24.5",
+    "Pi_USB_blue_tongue_0_90.58225545945616",
+    "Pi_USB_blue_tongue_0_96.58225545945616",
+    "Pi_USB_blue_tongue_1_90.58225545945616",
+    "Pi_USB_blue_tongue_1_96.58225545945616",
+    "Pi_USB_stack_0",
+    "Pi_USB_stack_1",
+    "Raspberry_Pi_4_PCB_85x56",
+    "Tail_LED_PWM_ch2_R",
+    "Tail_LED_PWM_ch3_G",
+    "Tail_LED_PWM_ch4_B",
+    "Tail_LED_PWM_common_ground",
+    "Tail_LED_blue_ESTIMATE",
+    "Tail_LED_estimated_module"
+  ],
+  "added": [
+    "Balance_JST_XH_3pin_pair",
+    "Balance_black",
+    "Balance_red",
+    "Balance_white_UNCONNECTED",
+    "Battery_main_2pin_connector_pair",
+    "Battery_main_neg",
+    "Battery_main_pos",
+    "COLLISION_arm_front_L",
+    "COLLISION_arm_front_R",
+    "COLLISION_arm_rear_L",
+    "COLLISION_arm_rear_R",
+    "COLLISION_back_3",
+    "COLLISION_battery",
+    "COLLISION_body_pin_front_base",
+    "COLLISION_body_pin_front_shaft",
+    "COLLISION_body_pin_rear_base",
+    "COLLISION_body_pin_rear_shaft",
+    "COLLISION_camera_module",
+    "COLLISION_central_rail",
+    "COLLISION_differential_cap_front",
+    "COLLISION_differential_cap_rear",
+    "COLLISION_differential_front",
+    "COLLISION_differential_rear",
+    "COLLISION_esc",
+    "COLLISION_front_gear_cover",
+    "COLLISION_motor_can",
+    "COLLISION_motor_heatsink",
+    "COLLISION_pi_hat_stack",
+    "COLLISION_propeller_shaft",
+    "COLLISION_rear_shell_support_-1",
+    "COLLISION_rear_shell_support_1",
+    "COLLISION_servo",
+    "COLLISION_shock_front_L",
+    "COLLISION_shock_front_R",
+    "COLLISION_shock_rear_L",
+    "COLLISION_shock_rear_R",
+    "COLLISION_tower_front_L_post",
+    "COLLISION_tower_front_R_post",
+    "COLLISION_tower_front_crossbar",
+    "COLLISION_tower_rear_L_post",
+    "COLLISION_tower_rear_R_post",
+    "COLLISION_tower_rear_crossbar",
+    "COLLISION_tub_hull",
+    "CSI_white_16mm_ribbon",
+    "Camera_FFC_connector",
+    "Dashed_assembly_guides_mounting_points",
+    "ESC_motor_lead_neg",
+    "ESC_motor_lead_pos",
+    "ESC_power_lead_neg",
+    "ESC_power_lead_pos",
+    "GPIO_pin_0_+1",
+    "GPIO_pin_0_-1",
+    "GPIO_pin_10_+1",
+    "GPIO_pin_10_-1",
+    "GPIO_pin_11_+1",
+    "GPIO_pin_11_-1",
+    "GPIO_pin_12_+1",
+    "GPIO_pin_12_-1",
+    "GPIO_pin_13_+1",
+    "GPIO_pin_13_-1",
+    "GPIO_pin_14_+1",
+    "GPIO_pin_14_-1",
+    "GPIO_pin_15_+1",
+    "GPIO_pin_15_-1",
+    "GPIO_pin_16_+1",
+    "GPIO_pin_16_-1",
+    "GPIO_pin_17_+1",
+    "GPIO_pin_17_-1",
+    "GPIO_pin_18_+1",
+    "GPIO_pin_18_-1",
+    "GPIO_pin_19_+1",
+    "GPIO_pin_19_-1",
+    "GPIO_pin_1_+1",
+    "GPIO_pin_1_-1",
+    "GPIO_pin_2_+1",
+    "GPIO_pin_2_-1",
+    "GPIO_pin_3_+1",
+    "GPIO_pin_3_-1",
+    "GPIO_pin_4_+1",
+    "GPIO_pin_4_-1",
+    "GPIO_pin_5_+1",
+    "GPIO_pin_5_-1",
+    "GPIO_pin_6_+1",
+    "GPIO_pin_6_-1",
+    "GPIO_pin_7_+1",
+    "GPIO_pin_7_-1",
+    "GPIO_pin_8_+1",
+    "GPIO_pin_8_-1",
+    "GPIO_pin_9_+1",
+    "GPIO_pin_9_-1",
+    "HAT_M2p5_screw_head_-43_-4",
+    "HAT_M2p5_screw_head_-43_45",
+    "HAT_M2p5_screw_head_15_-4",
+    "HAT_M2p5_screw_head_15_45",
+    "HAT_M2p5_standoff_-43_-4",
+    "HAT_M2p5_standoff_-43_45",
+    "HAT_M2p5_standoff_15_-4",
+    "HAT_M2p5_standoff_15_45",
+    "HAT_PWM_0_pin_GND",
+    "HAT_PWM_0_pin_PWM",
+    "HAT_PWM_0_pin_V+",
+    "HAT_PWM_10_pin_GND",
+    "HAT_PWM_10_pin_PWM",
+    "HAT_PWM_10_pin_V+",
+    "HAT_PWM_11_pin_GND",
+    "HAT_PWM_11_pin_PWM",
+    "HAT_PWM_11_pin_V+",
+    "HAT_PWM_12_pin_GND",
+    "HAT_PWM_12_pin_PWM",
+    "HAT_PWM_12_pin_V+",
+    "HAT_PWM_13_pin_GND",
+    "HAT_PWM_13_pin_PWM",
+    "HAT_PWM_13_pin_V+",
+    "HAT_PWM_14_pin_GND",
+    "HAT_PWM_14_pin_PWM",
+    "HAT_PWM_14_pin_V+",
+    "HAT_PWM_15_pin_GND",
+    "HAT_PWM_15_pin_PWM",
+    "HAT_PWM_15_pin_V+",
+    "HAT_PWM_1_pin_GND",
+    "HAT_PWM_1_pin_PWM",
+    "HAT_PWM_1_pin_V+",
+    "HAT_PWM_2_pin_GND",
+    "HAT_PWM_2_pin_PWM",
+    "HAT_PWM_2_pin_V+",
+    "HAT_PWM_3_pin_GND",
+    "HAT_PWM_3_pin_PWM",
+    "HAT_PWM_3_pin_V+",
+    "HAT_PWM_4_pin_GND",
+    "HAT_PWM_4_pin_PWM",
+    "HAT_PWM_4_pin_V+",
+    "HAT_PWM_5_pin_GND",
+    "HAT_PWM_5_pin_PWM",
+    "HAT_PWM_5_pin_V+",
+    "HAT_PWM_6_pin_GND",
+    "HAT_PWM_6_pin_PWM",
+    "HAT_PWM_6_pin_V+",
+    "HAT_PWM_7_pin_GND",
+    "HAT_PWM_7_pin_PWM",
+    "HAT_PWM_7_pin_V+",
+    "HAT_PWM_8_pin_GND",
+    "HAT_PWM_8_pin_PWM",
+    "HAT_PWM_8_pin_V+",
+    "HAT_PWM_9_pin_GND",
+    "HAT_PWM_9_pin_PWM",
+    "HAT_PWM_9_pin_V+",
+    "HAT_VIN_screw_minus",
+    "HAT_VIN_screw_plus",
+    "HAT_VIN_wire_entry_minus",
+    "HAT_VIN_wire_entry_plus",
+    "Jumper_housing_ch2_R",
+    "Jumper_housing_ch3_G",
+    "Jumper_housing_ch4_B",
+    "Jumper_housing_ch5_GND",
+    "Motor_bullet_cable_tie",
+    "Motor_bullet_heatshrink_neg",
+    "Motor_bullet_heatshrink_pos",
+    "Motor_bullet_neg",
+    "Motor_bullet_pos",
+    "Motor_lead_neg",
+    "Motor_lead_pos",
+    "Motor_tab_neg",
+    "Motor_tab_pos",
+    "PWM0_ESC_lead_0",
+    "PWM0_ESC_lead_1",
+    "PWM1_steering_lead_0",
+    "PWM1_steering_lead_1",
+    "PWM1_steering_lead_2",
+    "Pi_M2p5_screw_head_-43_-4",
+    "Pi_M2p5_screw_head_-43_45",
+    "Pi_M2p5_screw_head_15_-4",
+    "Pi_M2p5_standoff_-43_-4",
+    "Pi_M2p5_standoff_-43_45",
+    "Pi_M2p5_standoff_15_-4",
+    "Pi_USB2_stack",
+    "Pi_USB3_blue_tongue_14",
+    "Pi_USB3_blue_tongue_20",
+    "Pi_USB3_stack",
+    "Pi_audio_jack",
+    "Pi_corner_spacer_unscrewed",
+    "Plug_JR_ch0_ESC",
+    "Plug_JR_ch1_servo",
+    "Raspberry_Pi_4_PCB_85x56_transverse",
+    "Studio_cyclorama",
+    "Tail_LED_KY016_module_ESTIMATE",
+    "Tail_LED_body_ESTIMATE",
+    "Tail_LED_flange_ESTIMATE",
+    "Tail_LED_jumper_B",
+    "Tail_LED_jumper_G",
+    "Tail_LED_jumper_GND",
+    "Tail_LED_jumper_R",
+    "Tail_LED_jumper_housing_B",
+    "Tail_LED_jumper_housing_G",
+    "Tail_LED_jumper_housing_GND",
+    "Tail_LED_jumper_housing_R",
+    "Tail_LED_pin_B",
+    "Tail_LED_pin_G",
+    "Tail_LED_pin_GND",
+    "Tail_LED_pin_R",
+    "VIN_pigtail_black",
+    "VIN_pigtail_red",
+    "anchor_CSI_camera",
+    "anchor_CSI_pi",
+    "anchor_JST_bat_black",
+    "anchor_JST_bat_red",
+    "anchor_JST_bat_white",
+    "anchor_JST_hat_black",
+    "anchor_JST_hat_red",
+    "anchor_Jumper_housing_ch2_R",
+    "anchor_Jumper_housing_ch3_G",
+    "anchor_Jumper_housing_ch4_B",
+    "anchor_Jumper_housing_ch5_GND",
+    "anchor_LED_B",
+    "anchor_LED_G",
+    "anchor_LED_GND",
+    "anchor_LED_R",
+    "anchor_Plug_JR_ch0_ESC",
+    "anchor_Plug_JR_ch0_ESC_GND",
+    "anchor_Plug_JR_ch0_ESC_PWM",
+    "anchor_Plug_JR_ch0_ESC_V+",
+    "anchor_Plug_JR_ch1_servo",
+    "anchor_Plug_JR_ch1_servo_GND",
+    "anchor_Plug_JR_ch1_servo_PWM",
+    "anchor_Plug_JR_ch1_servo_V+",
+    "anchor_VIN_minus",
+    "anchor_VIN_plus",
+    "anchor_battery_balance",
+    "anchor_battery_main_neg",
+    "anchor_battery_main_pos",
+    "anchor_bullet_neg_esc_side",
+    "anchor_bullet_neg_motor_side",
+    "anchor_bullet_pos_esc_side",
+    "anchor_bullet_pos_motor_side",
+    "anchor_con2_bat_neg",
+    "anchor_con2_bat_pos",
+    "anchor_con2_esc_neg",
+    "anchor_con2_esc_pos",
+    "anchor_esc_motor_neg",
+    "anchor_esc_motor_pos",
+    "anchor_esc_power_neg",
+    "anchor_esc_power_pos",
+    "anchor_esc_signal",
+    "anchor_motor_neg",
+    "anchor_motor_pos",
+    "anchor_servo_lead"
+  ]
+}

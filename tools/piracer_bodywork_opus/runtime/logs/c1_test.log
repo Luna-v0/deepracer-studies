@@ -1,0 +1,30 @@
+00:00.212  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/model/out/piracer_merged.blend"
+[carlook] variant astra: lens [228.8   0.  133.1] upright top 156.7 cable top 143.9 plate 78.7
+[carlook] C1 shell (True, 0, 310439.6807137657)
+[carlook] C1 astra camera {'min_margin_deg_all': 5.83, 'pass': True} arches {'strict_tyre_min_mm': 5.41, 'wheel': 'FR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 30.23, 'pass': True} sweep 0 / 14 sphere front: eff 5.51 vs 5.0 (Camera_lens_glass)
+INFO Draco is available, use library at /usr/lib/blender/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.so
+ERROR MeshOptimizer is not available because library could not be found at /usr/lib/blender/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_meshopt_bridge.so
+16:39:56 | INFO: Starting glTF 2.0 export
+16:39:56 | INFO: Extracting primitive: BUMPER_F_o.001
+16:39:56 | INFO: Primitives created: 1
+16:39:56 | INFO: Extracting primitive: BUMPER_R_o.001
+16:39:56 | INFO: Primitives created: 1
+16:39:56 | INFO: Extracting primitive: lower_o.004
+16:39:56 | INFO: Primitives created: 7
+16:39:56 | INFO: Extracting primitive: lower_o.003
+16:39:56 | INFO: Primitives created: 5
+16:39:56 | INFO: Finished glTF 2.0 export in 0.025907039642333984 s
+
+[carlook] glb /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/C1/C1_on_car.glb
+01:44.755  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C1_front34.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C1_front34.png
+01:46.276  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C1_side.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C1_side.png
+01:47.442  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_C1.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_C1.png
+[carlook] pov /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C1_pov.png
+[carlook] C1 astra done in 107 s
+[carlook] all done in 107 s
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+
+Blender quit

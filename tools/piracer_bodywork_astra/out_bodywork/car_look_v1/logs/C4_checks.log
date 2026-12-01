@@ -1,0 +1,27 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+CHECKING C4 astra
+SWEEP front sphere40 0 fail 0 of 222
+SWEEP left sphere40 0 fail 1 of 89
+SWEEP right sphere40 0 fail 1 of 89
+SWEEP rear sphere40 0 fail 0 of 222
+SWEEP roof sphere40 0 fail 11 of 221
+SWEEP front edge15 0 fail 0 of 222
+SWEEP roof edge15 0 fail 2 of 221
+CHECKING C4 fable
+SWEEP front sphere40 0 fail 0 of 157
+SWEEP left sphere40 0 fail 1 of 88
+SWEEP right sphere40 0 fail 1 of 88
+SWEEP rear sphere40 0 fail 0 of 157
+SWEEP roof sphere40 0 fail 0 of 180
+SWEEP front edge15 0 fail 0 of 157
+SWEEP roof edge15 0 fail 0 of 180
+CHECKING C4 roll4
+SWEEP front sphere40 0 fail 0 of 222
+SWEEP left sphere40 0 fail 1 of 216
+SWEEP right sphere40 0 fail 1 of 216
+SWEEP rear sphere40 0 fail 0 of 222
+SWEEP roof sphere40 0 fail 11 of 221
+SWEEP front edge15 0 fail 0 of 222
+SWEEP roof edge15 0 fail 2 of 221
+DONE CHECKS C4

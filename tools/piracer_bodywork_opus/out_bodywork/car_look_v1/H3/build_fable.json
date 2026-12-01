@@ -1,0 +1,172 @@
+{
+ "print_orient": {
+  "REAR": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  "FRONT": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  "BUMPER_F": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  "BUMPER_R": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ]
+ },
+ "explode": {
+  "REAR": [
+   -35,
+   0,
+   75
+  ],
+  "FRONT": [
+   45,
+   0,
+   75
+  ],
+  "BUMPER_F": [
+   90,
+   0,
+   0
+  ],
+  "BUMPER_R": [
+   -65,
+   0,
+   0
+  ]
+ },
+ "split": "x 112",
+ "roof_z": 145.6097862482071,
+ "front_x": 268.5000032186508,
+ "rear_face_x": -44.0,
+ "spare_wheel": true,
+ "camera_as": "at the top of the sloping bonnet under the raked windshield (black cowl bezel); the bonnet is the band",
+ "clean": {
+  "REAR": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 1.129
+  },
+  "FRONT": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": -4.173
+  },
+  "BUMPER_F": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 0.0
+  },
+  "BUMPER_R": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 0.0
+  }
+ },
+ "vents": {
+  "grille": [
+   840.0,
+   "intake",
+   "grille, 3 slots 80 x 3.5"
+  ],
+  "side_gills": [
+   315.0,
+   "intake",
+   "gills behind the front arches, both sides"
+  ],
+  "roof_slots": [
+   2560.0,
+   "exhaust",
+   "roof slots between the rails"
+  ],
+  "tail_louvres": [
+   396.0,
+   "exhaust",
+   "tailgate louvres beside the spare wheel"
+  ],
+  "tail_led_slot": [
+   160.0,
+   "exhaust",
+   "slot at the rear LED (centre tail light)"
+  ]
+ },
+ "notes": {
+  "arches": {
+   "F": {
+    "cx": 156.3,
+    "ax": 43.3,
+    "top": 80.9,
+    "yin": 35.5,
+    "n": 3.2
+   },
+   "R": {
+    "cx": 0.0,
+    "ax": 35.0,
+    "top": 80.9,
+    "yin": 47.9,
+    "n": 3.2
+   }
+  },
+  "mouth_cutter_deg": {
+   "h": 65.3,
+   "v_up": 45.3,
+   "v_down": 30.3,
+   "apex_back": 0.5
+  }
+ },
+ "family": "H",
+ "name": "coupe-SUV",
+ "csg_failures": []
+}

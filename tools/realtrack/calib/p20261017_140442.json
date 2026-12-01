@@ -37,10 +37,10 @@
     "dash_width": 0.05,
     "car_half_width": 0.1,
     "provenance": {
-      "R": "design: R_MID in /home/lunav0/.SecretProjects/physical_track/render_quarter.py",
-      "road": "design: ROAD in /home/lunav0/.SecretProjects/physical_track/render_quarter.py",
-      "line_width": "design: LINE in /home/lunav0/.SecretProjects/physical_track/render_quarter.py",
-      "straight": "design: STRAIGHT in /home/lunav0/.SecretProjects/physical_track/render_quarter.py",
+      "R": "design: R_MID in ../physical_track/render_quarter.py",
+      "road": "design: ROAD in ../physical_track/render_quarter.py",
+      "line_width": "design: LINE in ../physical_track/render_quarter.py",
+      "straight": "design: STRAIGHT in ../physical_track/render_quarter.py",
       "car_half_width": "assumed: DeepRacer ~0.20 m wide"
     },
     "e": 0.35000000000000003,

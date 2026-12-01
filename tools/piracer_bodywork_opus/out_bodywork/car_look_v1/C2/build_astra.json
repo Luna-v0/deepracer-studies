@@ -1,0 +1,166 @@
+{
+ "print_orient": {
+  "REAR": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  "FRONT": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  "BUMPER_F": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  "BUMPER_R": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ]
+ },
+ "explode": {
+  "REAR": [
+   -35,
+   0,
+   75
+  ],
+  "FRONT": [
+   45,
+   0,
+   75
+  ],
+  "BUMPER_F": [
+   90,
+   0,
+   0
+  ],
+  "BUMPER_R": [
+   -65,
+   0,
+   0
+  ]
+ },
+ "split": "x 118",
+ "roof_z": 160.80211613178253,
+ "front_x": 261.83881628513336,
+ "rear_face_x": -44.0,
+ "camera_as": "behind the big black intake under the windshield (the bezel)",
+ "clean": {
+  "REAR": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": -0.349
+  },
+  "FRONT": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": -2.622
+  },
+  "BUMPER_F": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 0.0
+  },
+  "BUMPER_R": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 0.0
+  }
+ },
+ "vents": {
+  "scoop_mouth": [
+   150.0,
+   "intake",
+   "roof scoop mouth 30 x 5 (ram air)"
+  ],
+  "deck_louvres": [
+   2576.0,
+   "exhaust",
+   "transverse louvres in the rear deck, both sides of the fin"
+  ],
+  "canopy_rear": [
+   420.0,
+   "exhaust",
+   "slots in the canopy back wall"
+  ],
+  "tail_led_slot": [
+   160.0,
+   "exhaust",
+   "slot at the rear LED (centre tail light)"
+  ]
+ },
+ "notes": {
+  "arches": {
+   "F": {
+    "cx": 156.3,
+    "ax": 43.1,
+    "top": 79.9,
+    "yin": 41.2,
+    "n": 2.6
+   },
+   "R": {
+    "cx": 0.0,
+    "ax": 35.5,
+    "top": 79.9,
+    "yin": 56.4,
+    "n": 2.6
+   }
+  },
+  "mouth_cutter_deg": {
+   "h": 65.3,
+   "v_up": 45.3,
+   "v_down": 45.3,
+   "apex_back": 0.5
+  }
+ },
+ "family": "C",
+ "name": "rally-raid buggy",
+ "csg_failures": []
+}

@@ -1,0 +1,7960 @@
+{
+ "concept": "C1",
+ "family": "C",
+ "concept_name": "Kei microbus",
+ "variant": "fable",
+ "profile": "carlook",
+ "blend": "model/out_fable/piracer_merged.blend",
+ "derived": {
+  "plate_bb_B": [
+   [
+    -55.0,
+    -53.75,
+    -4.0
+   ],
+   [
+    55.0,
+    53.75,
+    -0.0
+   ]
+  ],
+  "plate_half_w": 53.75000089406967,
+  "plate_x": [
+   -55.00000032931567,
+   54.99999628067016
+  ],
+  "stack_bb": [
+   [
+    -17.62,
+    -40.55,
+    0.0
+   ],
+   [
+    48.75,
+    46.3,
+    48.6
+   ]
+  ],
+  "stack_rigid_top": 48.60000550746919,
+  "stack_y": [
+   -40.550000965595245,
+   46.300001442432404
+  ],
+  "stack_x": [
+   -17.620000684261328,
+   48.750009691715235
+  ],
+  "side_ports_bb": [
+   [
+    -6.0,
+    -40.2,
+    9.6
+   ],
+   [
+    46.25,
+    -19.2,
+    25.1
+   ]
+  ],
+  "rear_ports_bb": [
+   [
+    -9.0,
+    -11.2,
+    9.6
+   ],
+   [
+    5.25,
+    39.6,
+    15.6
+   ]
+  ],
+  "rear_port_face_x": -8.99999185800553,
+  "usb_c_y": [
+   30.60000203549862,
+   39.60000351071358
+  ],
+  "hdmi_y": [
+   3.0500004068017006,
+   24.050001055002213
+  ],
+  "audio_y": [
+   -11.19999960064888,
+   -4.19999985024333
+  ],
+  "pi_pcb_bb": [
+   [
+    -7.5,
+    -38.7,
+    8.0
+   ],
+   [
+    48.5,
+    46.3,
+    9.6
+   ]
+  ],
+  "cable_top_in_cage": 66.00044906139374,
+  "cable_y_max_in_cage": 54.07359078526497,
+  "camera_axis_B": [
+   0.96174,
+   0.0,
+   -0.27396
+  ],
+  "camera_pitch_deg": 15.89997743936524,
+  "camera_yaw_deg": 0.0,
+  "lens_apex_B": [
+   150.562,
+   0.0,
+   58.726
+  ],
+  "lens_front_x": 151.71237692832946,
+  "camera_bb": [
+   [
+    134.26,
+    -12.5,
+    49.82
+   ],
+   [
+    151.71,
+    12.5,
+    73.12
+   ]
+  ],
+  "upright_bb": [
+   [
+    131.32,
+    -27.0,
+    27.41
+   ],
+   [
+    155.1,
+    27.0,
+    81.51
+   ]
+  ],
+  "upright_top": 81.50978624820709,
+  "upright_half_w": 27.00000070035458,
+  "upright_x": [
+   131.3159103775394,
+   155.0985167980194
+  ],
+  "front_bracket_bb": [
+   [
+    39.0,
+    -27.0,
+    -0.0
+   ],
+   [
+    155.1,
+    27.0,
+    81.51
+   ]
+  ],
+  "rear_bracket_bb": [
+   [
+    -81.5,
+    -27.0,
+    -0.0
+   ],
+   [
+    -39.0,
+    27.0,
+    22.0
+   ]
+  ],
+  "adapter_bb": [
+   [
+    -96.4,
+    -30.0,
+    -14.0
+   ],
+   [
+    100.4,
+    30.0,
+    -4.0
+   ]
+  ],
+  "front_tyre_envelope_bb": [
+   [
+    -96.05,
+    -98.77,
+    -68.2
+   ],
+   [
+    122.07,
+    98.77,
+    11.11
+   ]
+  ],
+  "tyre_envelope_top_inboard_of_|y|<66": 11.108999997377396,
+  "tyre_envelope_x_inboard": [
+   54.63578274852912,
+   120.11601368778068
+  ],
+  "shock_tower_top": -4.4031789898872375,
+  "plate_top_vehicle_z": 60.0,
+  "ground_z_B_at_origin": -60.0,
+  "strict_motion": {
+   "strict_lock_deg": 35.0,
+   "strict_bump": 15.0,
+   "strict_droop": 10.0,
+   "tyre_widen_mm": 3.2,
+   "shock_tower_top_mid": -4.416888058185577,
+   "MID_BOTTOM_Z": 11.583111941814423,
+   "env_bb": [
+    [
+     -96.05,
+     -98.77,
+     -68.2
+    ],
+    [
+     122.07,
+     98.77,
+     11.11
+    ]
+   ]
+  },
+  "mouth_origin_B": [
+   150.081,
+   0.0,
+   58.863
+  ]
+ },
+ "design": {
+  "W": 56.75,
+  "W_out": 58.35,
+  "X_rear_in": -30.0,
+  "X_rear_out": -32.4,
+  "Z_roof_in": 69.0,
+  "Z_roof_out": 71.4,
+  "Wn": 30.8,
+  "Wn_out": 33.2,
+  "X_front_out": 162.712,
+  "X_front_in": 160.312,
+  "front_wall_ahead_of_lens_actual": 11.0,
+  "profile": "carlook",
+  "Z_nose_in": 88.31,
+  "Z_nose_out": 90.71,
+  "X_ramp0": 100.0,
+  "X_ramp1": 135.0,
+  "Z_foot": 0.3,
+  "arch_z": 16.109,
+  "arch_x": [
+   54.63578274852912,
+   120.11601368778068
+  ],
+  "need_arch": true,
+  "mouth_d": 11.0
+ },
+ "notes": {
+  "arch_polys_XZ": {
+   "front": [
+    [
+     47.7,
+     -41.1
+    ],
+    [
+     47.8,
+     -43.4
+    ],
+    [
+     48.0,
+     -45.8
+    ],
+    [
+     48.4,
+     -48.2
+    ],
+    [
+     48.9,
+     -50.5
+    ],
+    [
+     49.6,
+     -52.8
+    ],
+    [
+     50.4,
+     -55.0
+    ],
+    [
+     51.4,
+     -57.1
+    ],
+    [
+     51.7,
+     -57.6
+    ],
+    [
+     52.8,
+     -59.6
+    ],
+    [
+     54.0,
+     -61.5
+    ],
+    [
+     55.4,
+     -63.4
+    ],
+    [
+     57.0,
+     -65.2
+    ],
+    [
+     58.7,
+     -66.8
+    ],
+    [
+     60.4,
+     -68.2
+    ],
+    [
+     62.3,
+     -69.5
+    ],
+    [
+     64.3,
+     -70.6
+    ],
+    [
+     66.3,
+     -71.5
+    ],
+    [
+     68.4,
+     -72.3
+    ],
+    [
+     70.6,
+     -72.8
+    ],
+    [
+     72.8,
+     -73.1
+    ],
+    [
+     74.9,
+     -73.2
+    ],
+    [
+     99.8,
+     -73.2
+    ],
+    [
+     101.9,
+     -73.1
+    ],
+    [
+     104.1,
+     -72.8
+    ],
+    [
+     106.3,
+     -72.3
+    ],
+    [
+     108.4,
+     -71.5
+    ],
+    [
+     110.5,
+     -70.6
+    ],
+    [
+     112.4,
+     -69.5
+    ],
+    [
+     114.3,
+     -68.2
+    ],
+    [
+     116.1,
+     -66.8
+    ],
+    [
+     117.8,
+     -65.2
+    ],
+    [
+     119.3,
+     -63.4
+    ],
+    [
+     120.7,
+     -61.6
+    ],
+    [
+     122.0,
+     -59.6
+    ],
+    [
+     123.1,
+     -57.6
+    ],
+    [
+     123.3,
+     -57.1
+    ],
+    [
+     124.3,
+     -55.0
+    ],
+    [
+     125.2,
+     -52.8
+    ],
+    [
+     125.8,
+     -50.5
+    ],
+    [
+     126.4,
+     -48.2
+    ],
+    [
+     126.8,
+     -45.8
+    ],
+    [
+     127.0,
+     -43.4
+    ],
+    [
+     127.1,
+     -41.1
+    ],
+    [
+     127.1,
+     -16.0
+    ],
+    [
+     127.0,
+     -13.6
+    ],
+    [
+     126.8,
+     -11.3
+    ],
+    [
+     126.4,
+     -8.9
+    ],
+    [
+     125.8,
+     -6.6
+    ],
+    [
+     125.2,
+     -4.3
+    ],
+    [
+     124.3,
+     -2.1
+    ],
+    [
+     123.3,
+     0.0
+    ],
+    [
+     123.1,
+     0.5
+    ],
+    [
+     122.0,
+     2.5
+    ],
+    [
+     120.7,
+     4.5
+    ],
+    [
+     119.3,
+     6.3
+    ],
+    [
+     117.8,
+     8.1
+    ],
+    [
+     116.1,
+     9.7
+    ],
+    [
+     114.3,
+     11.1
+    ],
+    [
+     112.4,
+     12.4
+    ],
+    [
+     110.5,
+     13.5
+    ],
+    [
+     108.4,
+     14.4
+    ],
+    [
+     106.3,
+     15.2
+    ],
+    [
+     104.1,
+     15.7
+    ],
+    [
+     101.9,
+     16.0
+    ],
+    [
+     99.8,
+     16.1
+    ],
+    [
+     74.9,
+     16.1
+    ],
+    [
+     72.8,
+     16.0
+    ],
+    [
+     70.6,
+     15.7
+    ],
+    [
+     68.4,
+     15.2
+    ],
+    [
+     66.3,
+     14.4
+    ],
+    [
+     64.3,
+     13.5
+    ],
+    [
+     62.3,
+     12.4
+    ],
+    [
+     60.4,
+     11.1
+    ],
+    [
+     58.7,
+     9.7
+    ],
+    [
+     57.0,
+     8.1
+    ],
+    [
+     55.4,
+     6.3
+    ],
+    [
+     54.0,
+     4.5
+    ],
+    [
+     52.8,
+     2.5
+    ],
+    [
+     51.7,
+     0.5
+    ],
+    [
+     51.4,
+     0.0
+    ],
+    [
+     50.4,
+     -2.1
+    ],
+    [
+     49.6,
+     -4.3
+    ],
+    [
+     48.9,
+     -6.6
+    ],
+    [
+     48.4,
+     -8.9
+    ],
+    [
+     48.0,
+     -11.3
+    ],
+    [
+     47.8,
+     -13.6
+    ],
+    [
+     47.7,
+     -16.0
+    ]
+   ],
+   "rear": [
+    [
+     -101.1,
+     -41.1
+    ],
+    [
+     -101.0,
+     -43.6
+    ],
+    [
+     -100.7,
+     -46.1
+    ],
+    [
+     -100.2,
+     -48.6
+    ],
+    [
+     -99.5,
+     -51.0
+    ],
+    [
+     -98.6,
+     -53.4
+    ],
+    [
+     -97.6,
+     -55.6
+    ],
+    [
+     -96.3,
+     -57.8
+    ],
+    [
+     -94.9,
+     -59.9
+    ],
+    [
+     -93.4,
+     -61.9
+    ],
+    [
+     -91.6,
+     -63.8
+    ],
+    [
+     -89.8,
+     -65.5
+    ],
+    [
+     -87.8,
+     -67.1
+    ],
+    [
+     -85.7,
+     -68.5
+    ],
+    [
+     -83.5,
+     -69.7
+    ],
+    [
+     -81.2,
+     -70.8
+    ],
+    [
+     -78.8,
+     -71.6
+    ],
+    [
+     -76.4,
+     -72.3
+    ],
+    [
+     -73.9,
+     -72.8
+    ],
+    [
+     -71.4,
+     -73.1
+    ],
+    [
+     -68.9,
+     -73.2
+    ],
+    [
+     -66.4,
+     -73.1
+    ],
+    [
+     -63.9,
+     -72.8
+    ],
+    [
+     -61.4,
+     -72.3
+    ],
+    [
+     -59.0,
+     -71.6
+    ],
+    [
+     -56.6,
+     -70.8
+    ],
+    [
+     -54.3,
+     -69.7
+    ],
+    [
+     -52.1,
+     -68.5
+    ],
+    [
+     -50.0,
+     -67.1
+    ],
+    [
+     -48.0,
+     -65.5
+    ],
+    [
+     -46.2,
+     -63.8
+    ],
+    [
+     -44.4,
+     -61.9
+    ],
+    [
+     -42.9,
+     -59.9
+    ],
+    [
+     -41.5,
+     -57.8
+    ],
+    [
+     -40.2,
+     -55.6
+    ],
+    [
+     -39.2,
+     -53.4
+    ],
+    [
+     -38.3,
+     -51.0
+    ],
+    [
+     -37.6,
+     -48.6
+    ],
+    [
+     -37.1,
+     -46.1
+    ],
+    [
+     -36.8,
+     -43.6
+    ],
+    [
+     -36.7,
+     -41.1
+    ],
+    [
+     -36.7,
+     -15.9
+    ],
+    [
+     -36.8,
+     -13.5
+    ],
+    [
+     -37.1,
+     -11.0
+    ],
+    [
+     -37.6,
+     -8.5
+    ],
+    [
+     -38.3,
+     -6.1
+    ],
+    [
+     -39.2,
+     -3.7
+    ],
+    [
+     -40.2,
+     -1.4
+    ],
+    [
+     -41.5,
+     0.8
+    ],
+    [
+     -42.9,
+     2.9
+    ],
+    [
+     -44.4,
+     4.8
+    ],
+    [
+     -46.2,
+     6.7
+    ],
+    [
+     -48.0,
+     8.4
+    ],
+    [
+     -50.0,
+     10.0
+    ],
+    [
+     -52.1,
+     11.4
+    ],
+    [
+     -54.3,
+     12.6
+    ],
+    [
+     -56.6,
+     13.7
+    ],
+    [
+     -59.0,
+     14.5
+    ],
+    [
+     -61.4,
+     15.2
+    ],
+    [
+     -63.9,
+     15.7
+    ],
+    [
+     -66.4,
+     16.0
+    ],
+    [
+     -68.9,
+     16.1
+    ],
+    [
+     -71.4,
+     16.0
+    ],
+    [
+     -73.9,
+     15.7
+    ],
+    [
+     -76.4,
+     15.2
+    ],
+    [
+     -78.8,
+     14.5
+    ],
+    [
+     -81.2,
+     13.7
+    ],
+    [
+     -83.5,
+     12.6
+    ],
+    [
+     -85.7,
+     11.4
+    ],
+    [
+     -87.8,
+     10.0
+    ],
+    [
+     -89.8,
+     8.4
+    ],
+    [
+     -91.6,
+     6.7
+    ],
+    [
+     -93.4,
+     4.8
+    ],
+    [
+     -94.9,
+     2.9
+    ],
+    [
+     -96.3,
+     0.8
+    ],
+    [
+     -97.6,
+     -1.4
+    ],
+    [
+     -98.6,
+     -3.7
+    ],
+    [
+     -99.5,
+     -6.1
+    ],
+    [
+     -100.2,
+     -8.5
+    ],
+    [
+     -100.7,
+     -11.0
+    ],
+    [
+     -101.0,
+     -13.5
+    ],
+    [
+     -101.1,
+     -15.9
+    ]
+   ]
+  },
+  "mouth_cone_deg": {
+   "top_above_axis": 45.0,
+   "bottom_below_axis": 45.0,
+   "side": 65.0
+  },
+  "mouth_outer_face_YZ": [
+   [
+    -21.9,
+    65.9
+   ],
+   [
+    21.9,
+    65.9
+   ],
+   [
+    39.3,
+    36.2
+   ],
+   [
+    -39.3,
+    36.2
+   ]
+  ],
+  "mouth_height_mm": 29.7,
+  "mouth_width_mm": 78.7,
+  "windshield_frame_YZ": {
+   "y": 53.3,
+   "z": [
+    32.2,
+    78.0
+   ],
+   "proud": 8.0,
+   "rail_w": 5.0,
+   "visor_band_z": [
+    67.9,
+    78.0
+   ]
+  },
+  "joint_screws_B": [
+   [
+    -35.0,
+    26.0
+   ],
+   [
+    -35.0,
+    -26.0
+   ],
+   [
+    95.0,
+    26.0
+   ],
+   [
+    95.0,
+    -26.0
+   ]
+  ],
+  "face_split_x": 150.3,
+  "face_sleeve_from_x": 140.3,
+  "face_screws_B": [
+   [
+    145.3,
+    84.0,
+    19.0
+   ]
+  ],
+  "keeper_screws_B": [
+   [
+    -30.0,
+    61.9
+   ],
+   [
+    -2.0,
+    61.9
+   ],
+   [
+    16.0,
+    -61.9
+   ],
+   [
+    44.0,
+    -61.9
+   ]
+  ],
+  "port_window_right_inner_wall": {
+   "x": [
+    -7.5,
+    47.8
+   ],
+   "z": [
+    8.1,
+    26.6
+   ]
+  },
+  "bumper_lower_z": [
+   -32.0,
+   -16.0
+  ],
+  "bumper_screws_B": [
+   [
+    162.7,
+    -12.0,
+    -24.0
+   ],
+   [
+    162.7,
+    12.0,
+    -24.0
+   ]
+  ],
+  "vent_area_mm2": {
+   "window_rear_quarter_exhaust": 2688,
+   "window_middle_exhaust": 2112,
+   "window_door_exhaust": 3744,
+   "fender_gills_intake": 640,
+   "rear_window_exhaust": 2400,
+   "tail_lamp_slots_exhaust": 704,
+   "centre_led_slot": 288,
+   "roof_slots_exhaust": 2112,
+   "grille_intake": 2400
+  },
+  "vent_kind": {
+   "window_rear_quarter_exhaust": "exhaust",
+   "window_middle_exhaust": "exhaust",
+   "window_door_exhaust": "exhaust",
+   "fender_gills_intake": "intake",
+   "rear_window_exhaust": "exhaust",
+   "tail_lamp_slots_exhaust": "exhaust",
+   "centre_led_slot": "exhaust",
+   "roof_slots_exhaust": "exhaust",
+   "grille_intake": "intake"
+  },
+  "vent_area_total_cm2": 170.9,
+  "vent_throat_total_cm2": 137.0,
+  "vent_intake_cm2": 30.4,
+  "vent_exhaust_cm2": 140.5,
+  "vent_intake_throat_cm2": 28.5,
+  "vent_exhaust_throat_cm2": 108.4,
+  "body_extents_B": {
+   "x": [
+    -114.0,
+    177.7
+   ],
+   "roof_max": 90.0,
+   "W_max": 86.0,
+   "zb_min": -34.0
+  }
+ },
+ "parts": {
+  "TAIL": {
+   "size_mm": [
+    172.0,
+    124.0,
+    84.0
+   ],
+   "fits_180": true,
+   "volume_cm3": 75.23,
+   "mass_g_solid": 95.5,
+   "infill_factor": 1.0,
+   "mass_g": 95.5,
+   "material": "PETG",
+   "orientation": "tail face down (tail-light slots on the bed; roof slope and spoiler print as walls)",
+   "manifold": true,
+   "nonmanifold_edges": 0,
+   "stl_triangles": 8282,
+   "stl_bytes": 414184
+  },
+  "CABIN": {
+   "size_mm": [
+    140.0,
+    172.0,
+    124.0
+   ],
+   "fits_180": true,
+   "volume_cm3": 112.76,
+   "mass_g_solid": 143.2,
+   "infill_factor": 1.0,
+   "mass_g": 143.2,
+   "material": "PETG",
+   "orientation": "roof down (flat roof or rails on the bed; pillars lean <= 15 deg; louvre lips 45 deg; web bridges 24 mm)",
+   "manifold": false,
+   "nonmanifold_edges": 3,
+   "stl_triangles": 16236,
+   "stl_bytes": 811884
+  },
+  "NOSE": {
+   "size_mm": [
+    172.0,
+    124.0,
+    60.3
+   ],
+   "fits_180": true,
+   "volume_cm3": 38.35,
+   "mass_g_solid": 48.7,
+   "infill_factor": 1.0,
+   "mass_g": 48.7,
+   "material": "PETG",
+   "orientation": "front (tongue end) down",
+   "manifold": false,
+   "nonmanifold_edges": 1,
+   "stl_triangles": 5096,
+   "stl_bytes": 254884
+  },
+  "FACE": {
+   "size_mm": [
+    168.0,
+    124.0,
+    30.4
+   ],
+   "fits_180": true,
+   "volume_cm3": 57.65,
+   "mass_g_solid": 73.2,
+   "infill_factor": 1.0,
+   "mass_g": 73.2,
+   "material": "PETG",
+   "orientation": "standing on the sleeve end (X 143.2 plane; brim): the proud windshield frame and lamp bezels print as walls, the H hood at 45 deg",
+   "manifold": true,
+   "nonmanifold_edges": 0,
+   "stl_triangles": 2454,
+   "stl_bytes": 122784
+  },
+  "BUMPER_LOWER": {
+   "size_mm": [
+    104.0,
+    16.0,
+    15.5
+   ],
+   "fits_180": true,
+   "volume_cm3": 23.91,
+   "mass_g_solid": 30.4,
+   "infill_factor": 0.45,
+   "mass_g": 13.7,
+   "material": "PETG accent (crush slots) or TPU 95A",
+   "orientation": "mounting face (rear, -X) down",
+   "manifold": true,
+   "nonmanifold_edges": 0,
+   "stl_triangles": 610,
+   "stl_bytes": 30584
+  },
+  "KEEPER_L": {
+   "size_mm": [
+    86.0,
+    18.0,
+    7.4
+   ],
+   "fits_180": true,
+   "volume_cm3": 4.93,
+   "mass_g_solid": 6.3,
+   "infill_factor": 1.0,
+   "mass_g": 6.3,
+   "material": "PETG",
+   "orientation": "web on the bed, lip up",
+   "manifold": true,
+   "nonmanifold_edges": 0,
+   "stl_triangles": 448,
+   "stl_bytes": 22484
+  },
+  "KEEPER_R": {
+   "size_mm": [
+    40.0,
+    18.0,
+    2.4
+   ],
+   "fits_180": true,
+   "volume_cm3": 1.68,
+   "mass_g_solid": 2.1,
+   "infill_factor": 1.0,
+   "mass_g": 2.1,
+   "material": "PETG",
+   "orientation": "flat",
+   "manifold": true,
+   "nonmanifold_edges": 0,
+   "stl_triangles": 404,
+   "stl_bytes": 20284
+  }
+ },
+ "params": {
+  "BED": 180.0,
+  "BOSS_H": 12.0,
+  "BOSS_OUT": 6.5,
+  "BOSS_W": 10.0,
+  "BUMPER_CHAMFER": 2.0,
+  "BUMPER_END_CHAMFER": 4.0,
+  "BUMPER_H_LOWER": 11.0,
+  "BUMPER_H_UPPER": 19.0,
+  "BUMPER_INFILL": 0.45,
+  "BUMPER_PROUD": 15.0,
+  "BUMPER_SCREW_Y": 12.0,
+  "CABLE_DRESS_IN": 11.0,
+  "CABLE_LOOP_CLEAR": 3.0,
+  "CAMERA_PITCH_DEG": null,
+  "CLEAR_FRONT_SIDE": 5.0,
+  "CLEAR_ROOF": 10.0,
+  "DEFLECTION_BUMPER": 5.0,
+  "DEFLECTION_HULL": 1.0,
+  "DENSITY": {
+   "PETG": 1.27,
+   "PLA": 1.24,
+   "TPU": 1.21
+  },
+  "EDGE_D": 15.0,
+  "FACE_SCREW_Z": 19.0,
+  "FACE_SLEEVE_L": 10.0,
+  "FACE_SPLIT_BACK": 10.0,
+  "FACE_WALL": 2.4,
+  "FLANGE_IN": 6.0,
+  "FOOT_GAP": 3.0,
+  "FOV_H_DEG": 120.0,
+  "FOV_MARGIN_DEG": 5.0,
+  "FOV_V_DEG": 80.0,
+  "FRONT_WALL_AHEAD_OF_LENS": 11.0,
+  "GROUND_CLEARANCE_MIN": 22.0,
+  "JUMPER_SLOT": [
+   0.0,
+   30.0,
+   38.0,
+   62.0
+  ],
+  "KEEPER_EXTEND": {
+   "L": [
+    -36.0,
+    50.0
+   ],
+   "R": [
+    10.0,
+    50.0
+   ]
+  },
+  "KEEPER_L": 40.0,
+  "KEEPER_LIP": 5.0,
+  "KEEPER_LIP_SIDES": [
+   "L"
+  ],
+  "KEEPER_SCREW": "M3 x 14 nylon thumb screw (tool-free); M3 x 10 nylon thumb screw for the face; steel M3 x 8 for the bars and the tongues",
+  "KEEPER_SCREW_PITCH": 28.0,
+  "KEEPER_T": 2.4,
+  "KEEPER_W": 18.0,
+  "KEEPER_X": {
+   "L": [
+    -36.0,
+    4.0
+   ],
+   "R": [
+    10.0,
+    50.0
+   ]
+  },
+  "LAYER": 0.2,
+  "LOUVRE_H": 8.0,
+  "LOUVRE_LIP_T": 2.0,
+  "LOUVRE_PITCH": 10.5,
+  "LOUVRE_PROUD": 2.0,
+  "LOUVRE_RAKE": 1.0,
+  "M3_CLEAR": 3.4,
+  "M3_HEAD_D": 6.0,
+  "M3_INSERT_DEPTH": 6.5,
+  "M3_INSERT_HOLE": 4.0,
+  "MASS_TARGET_G": 180.0,
+  "MAX_OVERHANG_DEG": 55.0,
+  "MID_BOTTOM_Z": 11.583111941814423,
+  "MIN_FEATURE": 1.2,
+  "NOSE_BOTTOM_Z": 11.583111941814423,
+  "NOSE_ROOF_CLEAR": 6.8,
+  "NOSE_ROOF_VENT": true,
+  "NOSE_WALL_GAP": 3.8,
+  "NOZZLE": 0.4,
+  "PLATE_L": 110.0,
+  "PLATE_T": 4.0,
+  "PLATE_W": 107.5,
+  "PORT_WINDOW_MARGIN": 1.5,
+  "PRINT_HOLE_COMP": 0.3,
+  "PROFILE": "carlook",
+  "PUPIL_BACK": 0.5,
+  "RENDER_RES": [
+   1400,
+   1000
+  ],
+  "RENDER_SAMPLES": 64,
+  "ROOF_RAMP_X": 35.0,
+  "ROOF_RIB_H": 2.0,
+  "ROOF_RIB_W": 4.0,
+  "ROOF_RIB_Y": 40.0,
+  "ROOF_TILTS_DEG": [
+   0,
+   15,
+   30,
+   45
+  ],
+  "ROOF_VENT_HALF_W": 46.0,
+  "SD_WINDOW": [
+   15.0,
+   45.0,
+   8.0
+  ],
+  "SHOCK_CLEAR": 16.0,
+  "SLEEVE_T": 2.0,
+  "SLIP": 0.2,
+  "SPHERE_D": 40.0,
+  "SPLIT_X": 100.0,
+  "STANDOFF_REAR": 21.0,
+  "STANDOFF_ROOF": 14.0,
+  "STANDOFF_SIDE": 8.0,
+  "STEERING_LOCK_DEG": 35.0,
+  "SURFACE_SAMPLE_MM": 2.0,
+  "SWEEP_GRID": 4.0,
+  "TAPER_END_X": 135.0,
+  "TAPER_START_X": 60.0,
+  "TAPER_VENT": true,
+  "TONGUE_L": 10.0,
+  "TONGUE_T": 1.6,
+  "TYRE_WIDEN": 3.2,
+  "USB_C_SLOT_H": 13.0,
+  "VENT_BAR": 2.5,
+  "VENT_SLOT_L": 28.0,
+  "VENT_SLOT_W": 9.0,
+  "WALL": 1.6,
+  "WALL_LOADED": 2.4,
+  "WALL_NOSE": 2.4,
+  "WALL_ROOF": 2.4,
+  "WALL_YAWS_DEG": [
+   0,
+   15,
+   30,
+   45,
+   60,
+   75,
+   90
+  ],
+  "WHEEL_ARCH_MARGIN": 5.0,
+  "WHEEL_BUMP": 15.0,
+  "WHEEL_DROOP": 10.0
+ },
+ "camera_view": {
+  "points_ahead": 29934,
+  "points_inside_view": 0,
+  "hood_band_deg_of_80": 0.0,
+  "top_edge_margin_deg": -40.0,
+  "side_edge_margin_deg": 5.44,
+  "bottom_edge_margin_deg": 5.67,
+  "note": "Family H: the hood band is by design; the brief allows ~10 deg of the 80. Family C: every margin should be >= 5 deg. Angles from the barrel-front apex along the modelled axis (pitch 15.9 deg)."
+ },
+ "checks": {
+  "clearance_by_class": {
+   "fragile": {
+    "min_mm": 0.0,
+    "closest": [
+     [
+      "CSI_white_16mm_ribbon",
+      0.0
+     ],
+     [
+      "Pi_M2p5_standoff_-43_-4",
+      4.91
+     ],
+     [
+      "Pi_M2p5_standoff_-43_45",
+      4.91
+     ],
+     [
+      "Raspberry_Pi_4_PCB_85x56_transverse",
+      7.16
+     ],
+     [
+      "HAT_M2p5_standoff_-43_-4",
+      8.84
+     ],
+     [
+      "HAT_M2p5_standoff_-43_45",
+      8.84
+     ],
+     [
+      "Pi_M2p5_screw_head_-43_-4",
+      8.97
+     ],
+     [
+      "Pi_M2p5_screw_head_-43_45",
+      8.97
+     ]
+    ]
+   },
+   "cable": {
+    "min_mm": 0.0,
+    "closest": [
+     [
+      "PWM0_ESC_lead_1",
+      0.0
+     ],
+     [
+      "VIN_pigtail_red",
+      3.38
+     ],
+     [
+      "PWM0_ESC_lead_0",
+      3.81
+     ],
+     [
+      "VIN_pigtail_black",
+      4.74
+     ],
+     [
+      "Balance_black",
+      9.93
+     ],
+     [
+      "Balance_white_UNCONNECTED",
+      12.11
+     ],
+     [
+      "PWM1_steering_lead_2",
+      13.49
+     ],
+     [
+      "Balance_red",
+      14.29
+     ]
+    ]
+   },
+   "tub": {
+    "min_mm": 10.75,
+    "closest": [
+     [
+      "Battery_centre_strap",
+      10.75
+     ],
+     [
+      "Steering_servo_white_horn",
+      12.69
+     ],
+     [
+      "LiPo_blue_wrapped_pack",
+      12.84
+     ],
+     [
+      "Steering_servo_output",
+      13.55
+     ],
+     [
+      "ESC_case",
+      16.57
+     ],
+     [
+      "ESC_power_switch",
+      16.58
+     ],
+     [
+      "Steering_servo",
+      17.81
+     ],
+     [
+      "Battery_retainer_rail_28",
+      18.25
+     ]
+    ]
+   },
+   "tyre": {
+    "min_mm": 3.37,
+    "closest": [
+     [
+      "Tyre_RL_pin_spikes",
+      3.37
+     ],
+     [
+      "Tyre_RR_pin_spikes",
+      3.37
+     ],
+     [
+      "Tyre_RL_rubber",
+      5.0
+     ],
+     [
+      "Tyre_RR_rubber",
+      5.0
+     ],
+     [
+      "Tyre_FL_pin_spikes",
+      10.87
+     ],
+     [
+      "Tyre_FR_pin_spikes",
+      10.87
+     ],
+     [
+      "Rim_RL_outer_bead",
+      11.16
+     ],
+     [
+      "Rim_RR_outer_bead",
+      11.16
+     ]
+    ]
+   },
+   "hard": {
+    "min_mm": 0.2,
+    "closest": [
+     [
+      "PiMount_plate_exact_STL",
+      0.2
+     ],
+     [
+      "PiMount_front_exact_STL",
+      5.15
+     ],
+     [
+      "Motor_540_size_can",
+      8.17
+     ],
+     [
+      "Tub_wall_02",
+      8.54
+     ],
+     [
+      "Tub_wall_08",
+      8.54
+     ],
+     [
+      "Tub_wall_09",
+      8.65
+     ],
+     [
+      "Tub_wall_03",
+      8.72
+     ],
+     [
+      "Tub_wall_07",
+      8.8
+     ]
+    ]
+   }
+  },
+  "clearance_objects": {
+   "Arm_front_L_0": {
+    "cls": "hard",
+    "min_mm": 40.18,
+    "part": "CABIN",
+    "at_B": [
+     85.37,
+     64.48,
+     -40.64
+    ]
+   },
+   "Arm_front_L_1": {
+    "cls": "hard",
+    "min_mm": 40.18,
+    "part": "NOSE",
+    "at_B": [
+     89.38,
+     64.48,
+     -40.64
+    ]
+   },
+   "Arm_front_R_0": {
+    "cls": "hard",
+    "min_mm": 40.18,
+    "part": "CABIN",
+    "at_B": [
+     85.37,
+     -64.48,
+     -40.64
+    ]
+   },
+   "Arm_front_R_1": {
+    "cls": "hard",
+    "min_mm": 40.18,
+    "part": "NOSE",
+    "at_B": [
+     89.38,
+     -64.48,
+     -40.64
+    ]
+   },
+   "Arm_rear_L_0": {
+    "cls": "hard",
+    "min_mm": 29.39,
+    "part": "TAIL",
+    "at_B": [
+     -83.79,
+     11.45,
+     -42.24
+    ]
+   },
+   "Arm_rear_L_1": {
+    "cls": "hard",
+    "min_mm": 33.95,
+    "part": "TAIL",
+    "at_B": [
+     -70.89,
+     60.97,
+     -40.64
+    ]
+   },
+   "Arm_rear_R_0": {
+    "cls": "hard",
+    "min_mm": 29.39,
+    "part": "TAIL",
+    "at_B": [
+     -83.79,
+     -11.45,
+     -42.24
+    ]
+   },
+   "Arm_rear_R_1": {
+    "cls": "hard",
+    "min_mm": 33.95,
+    "part": "TAIL",
+    "at_B": [
+     -70.89,
+     -60.97,
+     -40.64
+    ]
+   },
+   "Arm_web_front_L": {
+    "cls": "hard",
+    "min_mm": 40.94,
+    "part": "NOSE",
+    "at_B": [
+     90.38,
+     60.0,
+     -41.05
+    ]
+   },
+   "Arm_web_front_R": {
+    "cls": "hard",
+    "min_mm": 40.94,
+    "part": "NOSE",
+    "at_B": [
+     90.38,
+     -60.0,
+     -41.05
+    ]
+   },
+   "Arm_web_rear_L": {
+    "cls": "hard",
+    "min_mm": 33.84,
+    "part": "TAIL",
+    "at_B": [
+     -78.9,
+     12.0,
+     -41.05
+    ]
+   },
+   "Arm_web_rear_R": {
+    "cls": "hard",
+    "min_mm": 33.84,
+    "part": "TAIL",
+    "at_B": [
+     -78.9,
+     -12.0,
+     -41.05
+    ]
+   },
+   "Axle_FL_hex_nut": {
+    "cls": "tyre",
+    "min_mm": 37.45,
+    "part": "NOSE",
+    "at_B": [
+     89.63,
+     77.03,
+     -32.35
+    ]
+   },
+   "Axle_FR_hex_nut": {
+    "cls": "tyre",
+    "min_mm": 37.45,
+    "part": "NOSE",
+    "at_B": [
+     89.63,
+     -77.03,
+     -32.35
+    ]
+   },
+   "Axle_RL_hex_nut": {
+    "cls": "tyre",
+    "min_mm": 29.94,
+    "part": "TAIL",
+    "at_B": [
+     -71.15,
+     74.53,
+     -32.35
+    ]
+   },
+   "Axle_RR_hex_nut": {
+    "cls": "tyre",
+    "min_mm": 29.94,
+    "part": "TAIL",
+    "at_B": [
+     -71.15,
+     -74.53,
+     -32.35
+    ]
+   },
+   "Balance_black": {
+    "cls": "cable",
+    "min_mm": 9.93,
+    "part": "KEEPER_L",
+    "at_B": [
+     -28.78,
+     37.84,
+     -3.65
+    ]
+   },
+   "Balance_JST_XH_3pin_pair": {
+    "cls": "fragile",
+    "min_mm": 13.09,
+    "part": "KEEPER_L",
+    "at_B": [
+     -17.12,
+     35.8,
+     1.15
+    ]
+   },
+   "Balance_red": {
+    "cls": "cable",
+    "min_mm": 14.29,
+    "part": "KEEPER_L",
+    "at_B": [
+     -28.77,
+     33.47,
+     -3.66
+    ]
+   },
+   "Balance_white_UNCONNECTED": {
+    "cls": "cable",
+    "min_mm": 12.11,
+    "part": "KEEPER_L",
+    "at_B": [
+     -28.78,
+     35.65,
+     -3.66
+    ]
+   },
+   "Battery_centre_strap": {
+    "cls": "tub",
+    "min_mm": 10.75,
+    "part": "KEEPER_L",
+    "at_B": [
+     -6.1,
+     37.0,
+     -6.2
+    ]
+   },
+   "Battery_main_2pin_connector_pair": {
+    "cls": "tub",
+    "min_mm": 21.75,
+    "part": "KEEPER_L",
+    "at_B": [
+     -27.8,
+     26.0,
+     -5.34
+    ]
+   },
+   "Battery_main_neg": {
+    "cls": "cable",
+    "min_mm": 22.23,
+    "part": "KEEPER_L",
+    "at_B": [
+     -39.84,
+     25.87,
+     -3.4
+    ]
+   },
+   "Battery_main_pos": {
+    "cls": "cable",
+    "min_mm": 26.74,
+    "part": "KEEPER_L",
+    "at_B": [
+     -32.53,
+     21.03,
+     -2.96
+    ]
+   },
+   "Battery_retainer_rail_16": {
+    "cls": "tub",
+    "min_mm": 30.25,
+    "part": "KEEPER_L",
+    "at_B": [
+     -2.9,
+     17.5,
+     -5.0
+    ]
+   },
+   "Battery_retainer_rail_28": {
+    "cls": "tub",
+    "min_mm": 18.25,
+    "part": "KEEPER_L",
+    "at_B": [
+     -2.9,
+     29.5,
+     -5.0
+    ]
+   },
+   "Body_pin_front_base": {
+    "cls": "hard",
+    "min_mm": 43.98,
+    "part": "KEEPER_R",
+    "at_B": [
+     61.48,
+     -7.16,
+     -19.05
+    ]
+   },
+   "Body_pin_front_shaft": {
+    "cls": "hard",
+    "min_mm": 47.5,
+    "part": "KEEPER_L",
+    "at_B": [
+     62.51,
+     1.96,
+     -8.5
+    ]
+   },
+   "Body_pin_rear_base": {
+    "cls": "hard",
+    "min_mm": 41.8,
+    "part": "TAIL",
+    "at_B": [
+     -70.2,
+     0.0,
+     -19.05
+    ]
+   },
+   "Body_pin_rear_shaft": {
+    "cls": "hard",
+    "min_mm": 47.1,
+    "part": "TAIL",
+    "at_B": [
+     -64.9,
+     -0.0,
+     -23.5
+    ]
+   },
+   "Camera_FFC_connector": {
+    "cls": "fragile",
+    "min_mm": 25.2,
+    "part": "FACE",
+    "at_B": [
+     137.98,
+     -8.8,
+     54.19
+    ]
+   },
+   "Camera_lens_barrel": {
+    "cls": "fragile",
+    "min_mm": 9.14,
+    "part": "FACE",
+    "at_B": [
+     151.71,
+     0.0,
+     62.77
+    ]
+   },
+   "Camera_lens_glass": {
+    "cls": "fragile",
+    "min_mm": 9.54,
+    "part": "FACE",
+    "at_B": [
+     151.66,
+     0.0,
+     61.84
+    ]
+   },
+   "Camera_Module_2_nominal_PCB": {
+    "cls": "fragile",
+    "min_mm": 13.08,
+    "part": "NOSE",
+    "at_B": [
+     143.85,
+     -12.1,
+     73.12
+    ]
+   },
+   "Camera_mount_M2_-10.5_-8.5": {
+    "cls": "fragile",
+    "min_mm": 22.61,
+    "part": "FACE",
+    "at_B": [
+     140.95,
+     -10.5,
+     54.19
+    ]
+   },
+   "Camera_mount_M2_-10.5_4.5": {
+    "cls": "fragile",
+    "min_mm": 15.79,
+    "part": "FACE",
+    "at_B": [
+     144.51,
+     -10.5,
+     66.69
+    ]
+   },
+   "Camera_mount_M2_10.5_-8.5": {
+    "cls": "fragile",
+    "min_mm": 22.61,
+    "part": "FACE",
+    "at_B": [
+     140.95,
+     10.5,
+     54.19
+    ]
+   },
+   "Camera_mount_M2_10.5_4.5": {
+    "cls": "fragile",
+    "min_mm": 15.79,
+    "part": "FACE",
+    "at_B": [
+     144.51,
+     10.5,
+     66.69
+    ]
+   },
+   "Chassis_central_upper_rail": {
+    "cls": "hard",
+    "min_mm": 45.26,
+    "part": "KEEPER_L",
+    "at_B": [
+     -34.15,
+     2.5,
+     -7.52
+    ]
+   },
+   "Chassis_tub_floor": {
+    "cls": "hard",
+    "min_mm": 23.91,
+    "part": "KEEPER_L",
+    "at_B": [
+     -26.81,
+     39.37,
+     -29.0
+    ]
+   },
+   "CSI_blue_stiffener_0": {
+    "cls": "fragile",
+    "min_mm": 49.02,
+    "part": "KEEPER_L",
+    "at_B": [
+     -0.75,
+     1.54,
+     12.17
+    ]
+   },
+   "CSI_blue_stiffener_1": {
+    "cls": "fragile",
+    "min_mm": 25.0,
+    "part": "FACE",
+    "at_B": [
+     137.6,
+     -8.0,
+     46.66
+    ]
+   },
+   "CSI_white_16mm_ribbon": {
+    "cls": "fragile",
+    "min_mm": 0.0,
+    "part": "CABIN",
+    "at_B": [
+     10.56,
+     53.82,
+     5.49
+    ]
+   },
+   "Deck_M2p5_screw_0": {
+    "cls": "hard",
+    "min_mm": 26.28,
+    "part": "KEEPER_R",
+    "at_B": [
+     44.43,
+     -21.48,
+     -3.45
+    ]
+   },
+   "Deck_M2p5_screw_1": {
+    "cls": "hard",
+    "min_mm": 46.52,
+    "part": "KEEPER_L",
+    "at_B": [
+     49.67,
+     1.25,
+     -8.0
+    ]
+   },
+   "Deck_M2p5_screw_2": {
+    "cls": "hard",
+    "min_mm": 26.27,
+    "part": "KEEPER_L",
+    "at_B": [
+     44.42,
+     21.48,
+     -5.65
+    ]
+   },
+   "Deck_M2p5_screw_3": {
+    "cls": "hard",
+    "min_mm": 30.26,
+    "part": "CABIN",
+    "at_B": [
+     -43.99,
+     -21.43,
+     1.64
+    ]
+   },
+   "Deck_M2p5_screw_4": {
+    "cls": "hard",
+    "min_mm": 48.45,
+    "part": "KEEPER_L",
+    "at_B": [
+     -49.19,
+     1.15,
+     -8.0
+    ]
+   },
+   "Deck_M2p5_screw_5": {
+    "cls": "hard",
+    "min_mm": 27.53,
+    "part": "KEEPER_L",
+    "at_B": [
+     -43.85,
+     21.4,
+     -8.0
+    ]
+   },
+   "Deck_screw_cross_0_-1": {
+    "cls": "hard",
+    "min_mm": 27.55,
+    "part": "KEEPER_R",
+    "at_B": [
+     43.22,
+     -21.54,
+     4.31
+    ]
+   },
+   "Deck_screw_cross_0_1": {
+    "cls": "hard",
+    "min_mm": 27.55,
+    "part": "KEEPER_R",
+    "at_B": [
+     45.44,
+     -21.54,
+     4.31
+    ]
+   },
+   "Deck_screw_cross_1_-1": {
+    "cls": "hard",
+    "min_mm": 47.23,
+    "part": "KEEPER_R",
+    "at_B": [
+     48.58,
+     -1.31,
+     4.4
+    ]
+   },
+   "Deck_screw_cross_1_1": {
+    "cls": "hard",
+    "min_mm": 47.23,
+    "part": "KEEPER_L",
+    "at_B": [
+     48.58,
+     1.31,
+     4.4
+    ]
+   },
+   "Deck_screw_cross_2_-1": {
+    "cls": "hard",
+    "min_mm": 27.55,
+    "part": "KEEPER_L",
+    "at_B": [
+     45.44,
+     21.54,
+     4.31
+    ]
+   },
+   "Deck_screw_cross_2_1": {
+    "cls": "hard",
+    "min_mm": 27.55,
+    "part": "KEEPER_L",
+    "at_B": [
+     43.22,
+     21.54,
+     4.31
+    ]
+   },
+   "Deck_screw_cross_3_-1": {
+    "cls": "hard",
+    "min_mm": 30.57,
+    "part": "CABIN",
+    "at_B": [
+     -45.42,
+     -21.56,
+     4.4
+    ]
+   },
+   "Deck_screw_cross_3_1": {
+    "cls": "hard",
+    "min_mm": 30.0,
+    "part": "CABIN",
+    "at_B": [
+     -43.24,
+     -21.56,
+     4.4
+    ]
+   },
+   "Deck_screw_cross_4_-1": {
+    "cls": "hard",
+    "min_mm": 48.87,
+    "part": "KEEPER_L",
+    "at_B": [
+     -48.56,
+     1.29,
+     4.31
+    ]
+   },
+   "Deck_screw_cross_4_1": {
+    "cls": "hard",
+    "min_mm": 49.48,
+    "part": "KEEPER_L",
+    "at_B": [
+     -50.76,
+     1.31,
+     4.4
+    ]
+   },
+   "Deck_screw_cross_5_-1": {
+    "cls": "hard",
+    "min_mm": 28.48,
+    "part": "KEEPER_L",
+    "at_B": [
+     -43.22,
+     21.54,
+     4.31
+    ]
+   },
+   "Deck_screw_cross_5_1": {
+    "cls": "hard",
+    "min_mm": 29.13,
+    "part": "KEEPER_L",
+    "at_B": [
+     -45.44,
+     21.54,
+     4.31
+    ]
+   },
+   "Deck_screw_head_0": {
+    "cls": "hard",
+    "min_mm": 26.11,
+    "part": "KEEPER_R",
+    "at_B": [
+     44.33,
+     -22.65,
+     3.0
+    ]
+   },
+   "Deck_screw_head_1": {
+    "cls": "hard",
+    "min_mm": 45.92,
+    "part": "KEEPER_L",
+    "at_B": [
+     49.67,
+     2.4,
+     3.0
+    ]
+   },
+   "Deck_screw_head_2": {
+    "cls": "hard",
+    "min_mm": 26.11,
+    "part": "KEEPER_L",
+    "at_B": [
+     44.33,
+     22.65,
+     3.0
+    ]
+   },
+   "Deck_screw_head_3": {
+    "cls": "hard",
+    "min_mm": 29.09,
+    "part": "CABIN",
+    "at_B": [
+     -43.71,
+     -22.57,
+     3.0
+    ]
+   },
+   "Deck_screw_head_4": {
+    "cls": "hard",
+    "min_mm": 47.81,
+    "part": "KEEPER_L",
+    "at_B": [
+     -49.05,
+     2.32,
+     3.0
+    ]
+   },
+   "Deck_screw_head_5": {
+    "cls": "hard",
+    "min_mm": 27.3,
+    "part": "KEEPER_L",
+    "at_B": [
+     -43.71,
+     22.57,
+     3.0
+    ]
+   },
+   "Differential_front": {
+    "cls": "hard",
+    "min_mm": 48.28,
+    "part": "KEEPER_L",
+    "at_B": [
+     75.57,
+     9.31,
+     -20.74
+    ]
+   },
+   "Differential_front_cap": {
+    "cls": "hard",
+    "min_mm": 44.03,
+    "part": "KEEPER_R",
+    "at_B": [
+     71.38,
+     -11.0,
+     -18.05
+    ]
+   },
+   "Differential_rear": {
+    "cls": "hard",
+    "min_mm": 29.6,
+    "part": "TAIL",
+    "at_B": [
+     -82.4,
+     -7.0,
+     -23.05
+    ]
+   },
+   "Differential_rear_cap": {
+    "cls": "hard",
+    "min_mm": 25.1,
+    "part": "TAIL",
+    "at_B": [
+     -86.9,
+     0.0,
+     -22.05
+    ]
+   },
+   "Dogbone_front_L": {
+    "cls": "hard",
+    "min_mm": 38.79,
+    "part": "NOSE",
+    "at_B": [
+     88.68,
+     72.0,
+     -31.05
+    ]
+   },
+   "Dogbone_front_R": {
+    "cls": "hard",
+    "min_mm": 38.79,
+    "part": "NOSE",
+    "at_B": [
+     88.68,
+     -72.0,
+     -31.05
+    ]
+   },
+   "Dogbone_rear_L": {
+    "cls": "hard",
+    "min_mm": 31.49,
+    "part": "TAIL",
+    "at_B": [
+     -70.2,
+     69.5,
+     -31.05
+    ]
+   },
+   "Dogbone_rear_R": {
+    "cls": "hard",
+    "min_mm": 31.49,
+    "part": "TAIL",
+    "at_B": [
+     -70.2,
+     -69.5,
+     -31.05
+    ]
+   },
+   "ESC_case": {
+    "cls": "tub",
+    "min_mm": 16.57,
+    "part": "KEEPER_L",
+    "at_B": [
+     30.4,
+     33.12,
+     -14.38
+    ]
+   },
+   "ESC_green_QC_sticker": {
+    "cls": "tub",
+    "min_mm": 19.19,
+    "part": "KEEPER_L",
+    "at_B": [
+     51.51,
+     29.94,
+     -13.6
+    ]
+   },
+   "ESC_label": {
+    "cls": "tub",
+    "min_mm": 19.15,
+    "part": "KEEPER_L",
+    "at_B": [
+     33.1,
+     30.0,
+     -13.8
+    ]
+   },
+   "ESC_motor_lead_neg": {
+    "cls": "cable",
+    "min_mm": 39.7,
+    "part": "KEEPER_R",
+    "at_B": [
+     39.28,
+     -8.09,
+     -2.5
+    ]
+   },
+   "ESC_motor_lead_pos": {
+    "cls": "cable",
+    "min_mm": 42.94,
+    "part": "KEEPER_L",
+    "at_B": [
+     44.98,
+     6.56,
+     -18.75
+    ]
+   },
+   "ESC_power_lead_neg": {
+    "cls": "cable",
+    "min_mm": 22.54,
+    "part": "KEEPER_L",
+    "at_B": [
+     24.88,
+     25.21,
+     -4.66
+    ]
+   },
+   "ESC_power_lead_pos": {
+    "cls": "cable",
+    "min_mm": 26.54,
+    "part": "KEEPER_L",
+    "at_B": [
+     24.88,
+     21.21,
+     -4.66
+    ]
+   },
+   "ESC_power_switch": {
+    "cls": "tub",
+    "min_mm": 16.58,
+    "part": "KEEPER_L",
+    "at_B": [
+     32.6,
+     36.35,
+     -18.65
+    ]
+   },
+   "Front_blue_gear_cover": {
+    "cls": "hard",
+    "min_mm": 45.97,
+    "part": "FACE",
+    "at_B": [
+     114.37,
+     -0.01,
+     -28.19
+    ]
+   },
+   "GPIO_pin_0_+1": {
+    "cls": "fragile",
+    "min_mm": 17.26,
+    "part": "CABIN",
+    "at_B": [
+     46.27,
+     38.25,
+     14.6
+    ]
+   },
+   "GPIO_pin_0_-1": {
+    "cls": "fragile",
+    "min_mm": 17.31,
+    "part": "CABIN",
+    "at_B": [
+     43.73,
+     38.25,
+     14.6
+    ]
+   },
+   "GPIO_pin_10_+1": {
+    "cls": "fragile",
+    "min_mm": 39.64,
+    "part": "KEEPER_L",
+    "at_B": [
+     46.27,
+     12.85,
+     14.6
+    ]
+   },
+   "GPIO_pin_10_-1": {
+    "cls": "fragile",
+    "min_mm": 39.64,
+    "part": "KEEPER_L",
+    "at_B": [
+     43.73,
+     12.85,
+     14.6
+    ]
+   },
+   "GPIO_pin_11_+1": {
+    "cls": "fragile",
+    "min_mm": 41.9,
+    "part": "KEEPER_L",
+    "at_B": [
+     46.27,
+     10.31,
+     14.6
+    ]
+   },
+   "GPIO_pin_11_-1": {
+    "cls": "fragile",
+    "min_mm": 41.9,
+    "part": "KEEPER_L",
+    "at_B": [
+     43.73,
+     10.31,
+     14.6
+    ]
+   },
+   "GPIO_pin_12_+1": {
+    "cls": "fragile",
+    "min_mm": 44.18,
+    "part": "KEEPER_L",
+    "at_B": [
+     46.27,
+     7.77,
+     14.6
+    ]
+   },
+   "GPIO_pin_12_-1": {
+    "cls": "fragile",
+    "min_mm": 44.18,
+    "part": "KEEPER_L",
+    "at_B": [
+     43.73,
+     7.77,
+     14.6
+    ]
+   },
+   "GPIO_pin_13_+1": {
+    "cls": "fragile",
+    "min_mm": 46.49,
+    "part": "KEEPER_L",
+    "at_B": [
+     46.27,
+     5.23,
+     14.6
+    ]
+   },
+   "GPIO_pin_13_-1": {
+    "cls": "fragile",
+    "min_mm": 46.49,
+    "part": "KEEPER_L",
+    "at_B": [
+     43.73,
+     5.23,
+     14.6
+    ]
+   },
+   "GPIO_pin_14_+1": {
+    "cls": "fragile",
+    "min_mm": 48.82,
+    "part": "KEEPER_L",
+    "at_B": [
+     46.27,
+     2.69,
+     14.6
+    ]
+   },
+   "GPIO_pin_14_-1": {
+    "cls": "fragile",
+    "min_mm": 48.82,
+    "part": "KEEPER_L",
+    "at_B": [
+     43.73,
+     2.69,
+     14.6
+    ]
+   },
+   "GPIO_pin_15_+1": {
+    "cls": "fragile",
+    "min_mm": 50.86,
+    "part": "KEEPER_R",
+    "at_B": [
+     46.27,
+     -0.49,
+     14.6
+    ]
+   },
+   "GPIO_pin_15_-1": {
+    "cls": "fragile",
+    "min_mm": 50.86,
+    "part": "KEEPER_R",
+    "at_B": [
+     43.73,
+     -0.49,
+     14.6
+    ]
+   },
+   "GPIO_pin_16_+1": {
+    "cls": "fragile",
+    "min_mm": 48.51,
+    "part": "KEEPER_R",
+    "at_B": [
+     46.27,
+     -3.03,
+     14.6
+    ]
+   },
+   "GPIO_pin_16_-1": {
+    "cls": "fragile",
+    "min_mm": 48.51,
+    "part": "KEEPER_R",
+    "at_B": [
+     43.73,
+     -3.03,
+     14.6
+    ]
+   },
+   "GPIO_pin_17_+1": {
+    "cls": "fragile",
+    "min_mm": 46.18,
+    "part": "KEEPER_R",
+    "at_B": [
+     46.27,
+     -5.57,
+     14.6
+    ]
+   },
+   "GPIO_pin_17_-1": {
+    "cls": "fragile",
+    "min_mm": 46.18,
+    "part": "KEEPER_R",
+    "at_B": [
+     43.73,
+     -5.57,
+     14.6
+    ]
+   },
+   "GPIO_pin_18_+1": {
+    "cls": "fragile",
+    "min_mm": 43.87,
+    "part": "KEEPER_R",
+    "at_B": [
+     46.27,
+     -8.11,
+     14.6
+    ]
+   },
+   "GPIO_pin_18_-1": {
+    "cls": "fragile",
+    "min_mm": 43.87,
+    "part": "KEEPER_R",
+    "at_B": [
+     43.73,
+     -8.11,
+     14.6
+    ]
+   },
+   "GPIO_pin_19_+1": {
+    "cls": "fragile",
+    "min_mm": 41.59,
+    "part": "KEEPER_R",
+    "at_B": [
+     46.27,
+     -10.65,
+     14.6
+    ]
+   },
+   "GPIO_pin_19_-1": {
+    "cls": "fragile",
+    "min_mm": 41.59,
+    "part": "KEEPER_R",
+    "at_B": [
+     43.73,
+     -10.65,
+     14.6
+    ]
+   },
+   "GPIO_pin_1_+1": {
+    "cls": "fragile",
+    "min_mm": 19.18,
+    "part": "CABIN",
+    "at_B": [
+     46.27,
+     35.71,
+     14.6
+    ]
+   },
+   "GPIO_pin_1_-1": {
+    "cls": "fragile",
+    "min_mm": 19.22,
+    "part": "CABIN",
+    "at_B": [
+     43.73,
+     35.71,
+     14.6
+    ]
+   },
+   "GPIO_pin_2_+1": {
+    "cls": "fragile",
+    "min_mm": 21.23,
+    "part": "CABIN",
+    "at_B": [
+     46.27,
+     33.17,
+     14.6
+    ]
+   },
+   "GPIO_pin_2_-1": {
+    "cls": "fragile",
+    "min_mm": 21.27,
+    "part": "CABIN",
+    "at_B": [
+     43.73,
+     33.17,
+     14.6
+    ]
+   },
+   "GPIO_pin_3_+1": {
+    "cls": "fragile",
+    "min_mm": 23.38,
+    "part": "CABIN",
+    "at_B": [
+     46.27,
+     30.63,
+     14.6
+    ]
+   },
+   "GPIO_pin_3_-1": {
+    "cls": "fragile",
+    "min_mm": 23.41,
+    "part": "CABIN",
+    "at_B": [
+     43.73,
+     30.63,
+     14.6
+    ]
+   },
+   "GPIO_pin_4_+1": {
+    "cls": "fragile",
+    "min_mm": 25.59,
+    "part": "CABIN",
+    "at_B": [
+     46.27,
+     28.09,
+     14.6
+    ]
+   },
+   "GPIO_pin_4_-1": {
+    "cls": "fragile",
+    "min_mm": 25.63,
+    "part": "CABIN",
+    "at_B": [
+     43.73,
+     28.09,
+     14.6
+    ]
+   },
+   "GPIO_pin_5_+1": {
+    "cls": "fragile",
+    "min_mm": 27.87,
+    "part": "CABIN",
+    "at_B": [
+     46.27,
+     25.55,
+     14.6
+    ]
+   },
+   "GPIO_pin_5_-1": {
+    "cls": "fragile",
+    "min_mm": 27.9,
+    "part": "CABIN",
+    "at_B": [
+     43.73,
+     25.55,
+     14.6
+    ]
+   },
+   "GPIO_pin_6_+1": {
+    "cls": "fragile",
+    "min_mm": 30.18,
+    "part": "CABIN",
+    "at_B": [
+     46.27,
+     23.01,
+     14.6
+    ]
+   },
+   "GPIO_pin_6_-1": {
+    "cls": "fragile",
+    "min_mm": 30.21,
+    "part": "CABIN",
+    "at_B": [
+     43.73,
+     23.01,
+     14.6
+    ]
+   },
+   "GPIO_pin_7_+1": {
+    "cls": "fragile",
+    "min_mm": 32.53,
+    "part": "CABIN",
+    "at_B": [
+     46.27,
+     20.47,
+     14.6
+    ]
+   },
+   "GPIO_pin_7_-1": {
+    "cls": "fragile",
+    "min_mm": 32.56,
+    "part": "CABIN",
+    "at_B": [
+     43.73,
+     20.47,
+     14.6
+    ]
+   },
+   "GPIO_pin_8_+1": {
+    "cls": "fragile",
+    "min_mm": 34.91,
+    "part": "CABIN",
+    "at_B": [
+     46.27,
+     17.93,
+     14.6
+    ]
+   },
+   "GPIO_pin_8_-1": {
+    "cls": "fragile",
+    "min_mm": 34.93,
+    "part": "CABIN",
+    "at_B": [
+     43.73,
+     17.93,
+     14.6
+    ]
+   },
+   "GPIO_pin_9_+1": {
+    "cls": "fragile",
+    "min_mm": 37.31,
+    "part": "CABIN",
+    "at_B": [
+     46.27,
+     15.39,
+     14.6
+    ]
+   },
+   "GPIO_pin_9_-1": {
+    "cls": "fragile",
+    "min_mm": 37.33,
+    "part": "CABIN",
+    "at_B": [
+     43.73,
+     15.39,
+     14.6
+    ]
+   },
+   "HAT_buck_inductor": {
+    "cls": "fragile",
+    "min_mm": 48.55,
+    "part": "CABIN",
+    "at_B": [
+     24.9,
+     -8.2,
+     32.0
+    ]
+   },
+   "HAT_capacitor_0": {
+    "cls": "fragile",
+    "min_mm": 22.15,
+    "part": "CABIN",
+    "at_B": [
+     34.5,
+     34.6,
+     31.6
+    ]
+   },
+   "HAT_capacitor_1": {
+    "cls": "fragile",
+    "min_mm": 48.15,
+    "part": "CABIN",
+    "at_B": [
+     34.5,
+     8.6,
+     31.6
+    ]
+   },
+   "HAT_GPIO_stackable_header": {
+    "cls": "fragile",
+    "min_mm": 16.89,
+    "part": "CABIN",
+    "at_B": [
+     47.3,
+     39.24,
+     15.06
+    ]
+   },
+   "HAT_M2p5_screw_head_-43_-4": {
+    "cls": "fragile",
+    "min_mm": 11.75,
+    "part": "CABIN",
+    "at_B": [
+     -4.0,
+     45.0,
+     31.6
+    ]
+   },
+   "HAT_M2p5_screw_head_-43_45": {
+    "cls": "fragile",
+    "min_mm": 11.75,
+    "part": "CABIN",
+    "at_B": [
+     45.0,
+     45.0,
+     31.6
+    ]
+   },
+   "HAT_M2p5_screw_head_15_-4": {
+    "cls": "fragile",
+    "min_mm": 39.35,
+    "part": "CABIN",
+    "at_B": [
+     -4.0,
+     -17.4,
+     31.6
+    ]
+   },
+   "HAT_M2p5_screw_head_15_45": {
+    "cls": "fragile",
+    "min_mm": 39.35,
+    "part": "CABIN",
+    "at_B": [
+     45.0,
+     -17.4,
+     31.6
+    ]
+   },
+   "HAT_M2p5_standoff_-43_-4": {
+    "cls": "fragile",
+    "min_mm": 8.84,
+    "part": "CABIN",
+    "at_B": [
+     -4.0,
+     45.2,
+     9.6
+    ]
+   },
+   "HAT_M2p5_standoff_-43_45": {
+    "cls": "fragile",
+    "min_mm": 8.84,
+    "part": "CABIN",
+    "at_B": [
+     45.0,
+     45.2,
+     9.6
+    ]
+   },
+   "HAT_M2p5_standoff_15_-4": {
+    "cls": "fragile",
+    "min_mm": 33.86,
+    "part": "CABIN",
+    "at_B": [
+     -4.0,
+     -17.6,
+     9.6
+    ]
+   },
+   "HAT_M2p5_standoff_15_45": {
+    "cls": "fragile",
+    "min_mm": 33.16,
+    "part": "KEEPER_R",
+    "at_B": [
+     45.0,
+     -17.6,
+     9.6
+    ]
+   },
+   "HAT_PCA9685": {
+    "cls": "fragile",
+    "min_mm": 38.95,
+    "part": "CABIN",
+    "at_B": [
+     16.8,
+     17.8,
+     31.9
+    ]
+   },
+   "HAT_PWM_0_header": {
+    "cls": "fragile",
+    "min_mm": 22.65,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     34.1,
+     31.6
+    ]
+   },
+   "HAT_PWM_0_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 23.61,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     33.15,
+     33.1
+    ]
+   },
+   "HAT_PWM_0_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 23.61,
+    "part": "CABIN",
+    "at_B": [
+     -6.79,
+     33.15,
+     33.1
+    ]
+   },
+   "HAT_PWM_0_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 23.61,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     33.15,
+     33.1
+    ]
+   },
+   "HAT_PWM_10_header": {
+    "cls": "fragile",
+    "min_mm": 48.05,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     8.7,
+     31.6
+    ]
+   },
+   "HAT_PWM_10_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 48.0,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     7.15,
+     39.6
+    ]
+   },
+   "HAT_PWM_10_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 48.02,
+    "part": "CABIN",
+    "at_B": [
+     -6.53,
+     7.6,
+     39.6
+    ]
+   },
+   "HAT_PWM_10_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 48.0,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     7.15,
+     39.6
+    ]
+   },
+   "HAT_PWM_11_header": {
+    "cls": "fragile",
+    "min_mm": 50.59,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     6.16,
+     31.6
+    ]
+   },
+   "HAT_PWM_11_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 48.0,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     4.61,
+     39.6
+    ]
+   },
+   "HAT_PWM_11_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 48.02,
+    "part": "CABIN",
+    "at_B": [
+     -6.53,
+     5.06,
+     39.6
+    ]
+   },
+   "HAT_PWM_11_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 48.0,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     4.61,
+     39.6
+    ]
+   },
+   "HAT_PWM_12_header": {
+    "cls": "fragile",
+    "min_mm": 53.0,
+    "part": "CABIN",
+    "at_B": [
+     -0.25,
+     1.12,
+     34.6
+    ]
+   },
+   "HAT_PWM_12_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 48.0,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     2.07,
+     39.6
+    ]
+   },
+   "HAT_PWM_12_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 48.02,
+    "part": "CABIN",
+    "at_B": [
+     -6.53,
+     2.52,
+     39.6
+    ]
+   },
+   "HAT_PWM_12_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 48.0,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     2.07,
+     39.6
+    ]
+   },
+   "HAT_PWM_13_header": {
+    "cls": "fragile",
+    "min_mm": 53.0,
+    "part": "CABIN",
+    "at_B": [
+     -0.25,
+     -1.42,
+     34.6
+    ]
+   },
+   "HAT_PWM_13_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 48.0,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     -0.47,
+     39.6
+    ]
+   },
+   "HAT_PWM_13_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 48.02,
+    "part": "CABIN",
+    "at_B": [
+     -6.53,
+     -0.02,
+     39.6
+    ]
+   },
+   "HAT_PWM_13_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 48.0,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     -0.47,
+     39.6
+    ]
+   },
+   "HAT_PWM_14_header": {
+    "cls": "fragile",
+    "min_mm": 52.79,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     -3.96,
+     31.6
+    ]
+   },
+   "HAT_PWM_14_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 48.0,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     -3.01,
+     39.6
+    ]
+   },
+   "HAT_PWM_14_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 48.02,
+    "part": "CABIN",
+    "at_B": [
+     -6.53,
+     -2.56,
+     39.6
+    ]
+   },
+   "HAT_PWM_14_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 48.0,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     -3.01,
+     39.6
+    ]
+   },
+   "HAT_PWM_15_header": {
+    "cls": "fragile",
+    "min_mm": 50.25,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     -6.5,
+     31.6
+    ]
+   },
+   "HAT_PWM_15_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 48.0,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     -5.55,
+     39.6
+    ]
+   },
+   "HAT_PWM_15_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 48.02,
+    "part": "CABIN",
+    "at_B": [
+     -6.53,
+     -5.1,
+     39.6
+    ]
+   },
+   "HAT_PWM_15_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 48.0,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     -5.55,
+     39.6
+    ]
+   },
+   "HAT_PWM_1_header": {
+    "cls": "fragile",
+    "min_mm": 25.19,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     31.56,
+     31.6
+    ]
+   },
+   "HAT_PWM_1_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 26.15,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     30.61,
+     33.1
+    ]
+   },
+   "HAT_PWM_1_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 26.15,
+    "part": "CABIN",
+    "at_B": [
+     -6.79,
+     30.61,
+     33.1
+    ]
+   },
+   "HAT_PWM_1_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 26.15,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     30.61,
+     33.1
+    ]
+   },
+   "HAT_PWM_2_header": {
+    "cls": "fragile",
+    "min_mm": 27.73,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     29.02,
+     31.6
+    ]
+   },
+   "HAT_PWM_2_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 28.69,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     28.07,
+     33.1
+    ]
+   },
+   "HAT_PWM_2_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 28.69,
+    "part": "CABIN",
+    "at_B": [
+     -6.79,
+     28.07,
+     33.1
+    ]
+   },
+   "HAT_PWM_2_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 28.69,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     28.07,
+     33.1
+    ]
+   },
+   "HAT_PWM_3_header": {
+    "cls": "fragile",
+    "min_mm": 30.27,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     26.48,
+     31.6
+    ]
+   },
+   "HAT_PWM_3_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 31.23,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     25.53,
+     33.1
+    ]
+   },
+   "HAT_PWM_3_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 31.23,
+    "part": "CABIN",
+    "at_B": [
+     -6.79,
+     25.53,
+     33.1
+    ]
+   },
+   "HAT_PWM_3_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 31.23,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     25.53,
+     33.1
+    ]
+   },
+   "HAT_PWM_4_header": {
+    "cls": "fragile",
+    "min_mm": 32.81,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     23.94,
+     31.6
+    ]
+   },
+   "HAT_PWM_4_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 33.77,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     22.99,
+     33.1
+    ]
+   },
+   "HAT_PWM_4_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 33.77,
+    "part": "CABIN",
+    "at_B": [
+     -6.79,
+     22.99,
+     33.1
+    ]
+   },
+   "HAT_PWM_4_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 33.77,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     22.99,
+     33.1
+    ]
+   },
+   "HAT_PWM_5_header": {
+    "cls": "fragile",
+    "min_mm": 35.35,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     21.4,
+     31.6
+    ]
+   },
+   "HAT_PWM_5_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 36.31,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     20.45,
+     33.1
+    ]
+   },
+   "HAT_PWM_5_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 36.31,
+    "part": "CABIN",
+    "at_B": [
+     -6.79,
+     20.45,
+     33.1
+    ]
+   },
+   "HAT_PWM_5_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 36.31,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     20.45,
+     33.1
+    ]
+   },
+   "HAT_PWM_6_header": {
+    "cls": "fragile",
+    "min_mm": 37.89,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     18.86,
+     31.6
+    ]
+   },
+   "HAT_PWM_6_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 38.85,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     17.91,
+     33.1
+    ]
+   },
+   "HAT_PWM_6_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 38.85,
+    "part": "CABIN",
+    "at_B": [
+     -6.79,
+     17.91,
+     33.1
+    ]
+   },
+   "HAT_PWM_6_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 38.85,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     17.91,
+     33.1
+    ]
+   },
+   "HAT_PWM_7_header": {
+    "cls": "fragile",
+    "min_mm": 40.43,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     16.32,
+     31.6
+    ]
+   },
+   "HAT_PWM_7_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 41.39,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     15.37,
+     33.1
+    ]
+   },
+   "HAT_PWM_7_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 41.39,
+    "part": "CABIN",
+    "at_B": [
+     -6.79,
+     15.37,
+     33.1
+    ]
+   },
+   "HAT_PWM_7_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 41.39,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     15.37,
+     33.1
+    ]
+   },
+   "HAT_PWM_8_header": {
+    "cls": "fragile",
+    "min_mm": 42.97,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     13.78,
+     31.6
+    ]
+   },
+   "HAT_PWM_8_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 43.93,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     12.83,
+     33.1
+    ]
+   },
+   "HAT_PWM_8_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 43.93,
+    "part": "CABIN",
+    "at_B": [
+     -6.79,
+     12.83,
+     33.1
+    ]
+   },
+   "HAT_PWM_8_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 43.93,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     12.83,
+     33.1
+    ]
+   },
+   "HAT_PWM_9_header": {
+    "cls": "fragile",
+    "min_mm": 45.51,
+    "part": "CABIN",
+    "at_B": [
+     -8.25,
+     11.24,
+     31.6
+    ]
+   },
+   "HAT_PWM_9_pin_GND": {
+    "cls": "fragile",
+    "min_mm": 46.47,
+    "part": "CABIN",
+    "at_B": [
+     -1.71,
+     10.29,
+     33.1
+    ]
+   },
+   "HAT_PWM_9_pin_PWM": {
+    "cls": "fragile",
+    "min_mm": 46.47,
+    "part": "CABIN",
+    "at_B": [
+     -6.79,
+     10.29,
+     33.1
+    ]
+   },
+   "HAT_PWM_9_pin_V+": {
+    "cls": "fragile",
+    "min_mm": 46.47,
+    "part": "CABIN",
+    "at_B": [
+     -4.25,
+     10.29,
+     33.1
+    ]
+   },
+   "HAT_VIN_screw_minus": {
+    "cls": "fragile",
+    "min_mm": 15.97,
+    "part": "CABIN",
+    "at_B": [
+     5.46,
+     42.5,
+     39.6
+    ]
+   },
+   "HAT_VIN_screw_plus": {
+    "cls": "fragile",
+    "min_mm": 15.97,
+    "part": "CABIN",
+    "at_B": [
+     10.54,
+     42.5,
+     39.6
+    ]
+   },
+   "HAT_VIN_screw_terminal": {
+    "cls": "fragile",
+    "min_mm": 11.25,
+    "part": "CABIN",
+    "at_B": [
+     2.4,
+     45.5,
+     32.0
+    ]
+   },
+   "HAT_VIN_wire_entry_minus": {
+    "cls": "fragile",
+    "min_mm": 11.3,
+    "part": "CABIN",
+    "at_B": [
+     5.46,
+     45.5,
+     33.5
+    ]
+   },
+   "HAT_VIN_wire_entry_plus": {
+    "cls": "fragile",
+    "min_mm": 11.3,
+    "part": "CABIN",
+    "at_B": [
+     10.54,
+     45.5,
+     33.5
+    ]
+   },
+   "Hub_carrier_front_L": {
+    "cls": "hard",
+    "min_mm": 35.98,
+    "part": "KEEPER_L",
+    "at_B": [
+     83.38,
+     63.5,
+     -25.05
+    ]
+   },
+   "Hub_carrier_front_R": {
+    "cls": "hard",
+    "min_mm": 37.16,
+    "part": "CABIN",
+    "at_B": [
+     83.43,
+     -66.62,
+     -35.0
+    ]
+   },
+   "Hub_carrier_rear_L": {
+    "cls": "hard",
+    "min_mm": 30.26,
+    "part": "TAIL",
+    "at_B": [
+     -72.81,
+     64.22,
+     -33.44
+    ]
+   },
+   "Hub_carrier_rear_R": {
+    "cls": "hard",
+    "min_mm": 30.27,
+    "part": "TAIL",
+    "at_B": [
+     -72.61,
+     -64.7,
+     -33.76
+    ]
+   },
+   "Jumper_housing_ch2_R": {
+    "cls": "fragile",
+    "min_mm": 27.81,
+    "part": "CABIN",
+    "at_B": [
+     -7.91,
+     29.04,
+     34.75
+    ]
+   },
+   "Jumper_housing_ch3_G": {
+    "cls": "fragile",
+    "min_mm": 30.34,
+    "part": "CABIN",
+    "at_B": [
+     -7.91,
+     26.5,
+     34.75
+    ]
+   },
+   "Jumper_housing_ch4_B": {
+    "cls": "fragile",
+    "min_mm": 32.87,
+    "part": "CABIN",
+    "at_B": [
+     -7.91,
+     23.96,
+     34.75
+    ]
+   },
+   "Jumper_housing_ch5_GND": {
+    "cls": "fragile",
+    "min_mm": 35.41,
+    "part": "CABIN",
+    "at_B": [
+     -2.83,
+     21.42,
+     34.75
+    ]
+   },
+   "LiPo_blue_wrapped_pack": {
+    "cls": "tub",
+    "min_mm": 12.84,
+    "part": "KEEPER_L",
+    "at_B": [
+     -29.45,
+     35.86,
+     -11.45
+    ]
+   },
+   "Motor_540_size_can": {
+    "cls": "hard",
+    "min_mm": 8.17,
+    "part": "KEEPER_R",
+    "at_B": [
+     11.1,
+     -39.85,
+     -8.65
+    ]
+   },
+   "Motor_blue_heatsink_fin_0": {
+    "cls": "hard",
+    "min_mm": 11.93,
+    "part": "CABIN",
+    "at_B": [
+     -29.65,
+     -43.39,
+     -9.08
+    ]
+   },
+   "Motor_blue_heatsink_fin_1": {
+    "cls": "hard",
+    "min_mm": 10.02,
+    "part": "CABIN",
+    "at_B": [
+     -29.65,
+     -42.53,
+     -5.43
+    ]
+   },
+   "Motor_blue_heatsink_fin_10": {
+    "cls": "hard",
+    "min_mm": 40.15,
+    "part": "CABIN",
+    "at_B": [
+     -29.65,
+     -10.62,
+     3.81
+    ]
+   },
+   "Motor_blue_heatsink_fin_11": {
+    "cls": "hard",
+    "min_mm": 42.55,
+    "part": "CABIN",
+    "at_B": [
+     -29.65,
+     -8.2,
+     -0.05
+    ]
+   },
+   "Motor_blue_heatsink_fin_12": {
+    "cls": "hard",
+    "min_mm": 44.49,
+    "part": "CABIN",
+    "at_B": [
+     -29.65,
+     -6.5,
+     -4.28
+    ]
+   },
+   "Motor_blue_heatsink_fin_2": {
+    "cls": "hard",
+    "min_mm": 10.41,
+    "part": "CABIN",
+    "at_B": [
+     -29.65,
+     -40.61,
+     -2.06
+    ]
+   },
+   "Motor_blue_heatsink_fin_3": {
+    "cls": "hard",
+    "min_mm": 13.01,
+    "part": "CABIN",
+    "at_B": [
+     -29.65,
+     -37.74,
+     0.86
+    ]
+   },
+   "Motor_blue_heatsink_fin_4": {
+    "cls": "hard",
+    "min_mm": 16.69,
+    "part": "CABIN",
+    "at_B": [
+     -29.65,
+     -34.07,
+     3.16
+    ]
+   },
+   "Motor_blue_heatsink_fin_5": {
+    "cls": "hard",
+    "min_mm": 21.07,
+    "part": "CABIN",
+    "at_B": [
+     -29.65,
+     -29.78,
+     4.74
+    ]
+   },
+   "Motor_blue_heatsink_fin_6": {
+    "cls": "hard",
+    "min_mm": 25.79,
+    "part": "CABIN",
+    "at_B": [
+     -29.65,
+     -25.14,
+     5.69
+    ]
+   },
+   "Motor_blue_heatsink_fin_7": {
+    "cls": "hard",
+    "min_mm": 30.56,
+    "part": "CABIN",
+    "at_B": [
+     -24.09,
+     -20.36,
+     5.89
+    ]
+   },
+   "Motor_blue_heatsink_fin_8": {
+    "cls": "hard",
+    "min_mm": 34.25,
+    "part": "CABIN",
+    "at_B": [
+     -29.65,
+     -17.07,
+     8.91
+    ]
+   },
+   "Motor_blue_heatsink_fin_9": {
+    "cls": "hard",
+    "min_mm": 37.37,
+    "part": "CABIN",
+    "at_B": [
+     -29.65,
+     -13.62,
+     6.92
+    ]
+   },
+   "Motor_bullet_cable_tie": {
+    "cls": "hard",
+    "min_mm": 38.15,
+    "part": "KEEPER_R",
+    "at_B": [
+     30.3,
+     -9.6,
+     -5.5
+    ]
+   },
+   "Motor_bullet_heatshrink_neg": {
+    "cls": "hard",
+    "min_mm": 38.19,
+    "part": "KEEPER_R",
+    "at_B": [
+     23.1,
+     -9.6,
+     -2.5
+    ]
+   },
+   "Motor_bullet_heatshrink_pos": {
+    "cls": "hard",
+    "min_mm": 44.18,
+    "part": "KEEPER_R",
+    "at_B": [
+     23.1,
+     -3.6,
+     -2.5
+    ]
+   },
+   "Motor_bullet_neg": {
+    "cls": "hard",
+    "min_mm": 38.99,
+    "part": "KEEPER_R",
+    "at_B": [
+     27.1,
+     -8.8,
+     -2.5
+    ]
+   },
+   "Motor_bullet_pos": {
+    "cls": "hard",
+    "min_mm": 44.98,
+    "part": "KEEPER_R",
+    "at_B": [
+     27.1,
+     -2.8,
+     -2.5
+    ]
+   },
+   "Motor_endbell_30.0": {
+    "cls": "hard",
+    "min_mm": 13.89,
+    "part": "CABIN",
+    "at_B": [
+     -38.1,
+     -37.8,
+     -4.46
+    ]
+   },
+   "Motor_endbell_80.0": {
+    "cls": "hard",
+    "min_mm": 9.04,
+    "part": "KEEPER_R",
+    "at_B": [
+     10.3,
+     -38.77,
+     -7.66
+    ]
+   },
+   "Motor_lead_neg": {
+    "cls": "cable",
+    "min_mm": 26.18,
+    "part": "KEEPER_R",
+    "at_B": [
+     14.47,
+     -29.63,
+     -25.5
+    ]
+   },
+   "Motor_lead_pos": {
+    "cls": "cable",
+    "min_mm": 15.66,
+    "part": "KEEPER_R",
+    "at_B": [
+     14.87,
+     -36.77,
+     -17.76
+    ]
+   },
+   "Motor_tab_neg": {
+    "cls": "hard",
+    "min_mm": 25.31,
+    "part": "KEEPER_R",
+    "at_B": [
+     11.35,
+     -30.26,
+     -24.9
+    ]
+   },
+   "Motor_tab_pos": {
+    "cls": "hard",
+    "min_mm": 14.37,
+    "part": "KEEPER_R",
+    "at_B": [
+     11.35,
+     -38.0,
+     -17.16
+    ]
+   },
+   "Motor_vent_0": {
+    "cls": "hard",
+    "min_mm": 42.36,
+    "part": "KEEPER_R",
+    "at_B": [
+     4.6,
+     -8.98,
+     -22.78
+    ]
+   },
+   "Motor_vent_1": {
+    "cls": "hard",
+    "min_mm": 39.42,
+    "part": "KEEPER_R",
+    "at_B": [
+     4.6,
+     -9.07,
+     1.15
+    ]
+   },
+   "Motor_vent_2": {
+    "cls": "hard",
+    "min_mm": 11.58,
+    "part": "KEEPER_R",
+    "at_B": [
+     4.89,
+     -37.72,
+     -1.49
+    ]
+   },
+   "Pi_audio_jack": {
+    "cls": "fragile",
+    "min_mm": 39.5,
+    "part": "KEEPER_R",
+    "at_B": [
+     4.95,
+     -11.2,
+     9.9
+    ]
+   },
+   "Pi_BCM2711_package": {
+    "cls": "fragile",
+    "min_mm": 33.21,
+    "part": "KEEPER_L",
+    "at_B": [
+     9.6,
+     17.62,
+     9.78
+    ]
+   },
+   "Pi_cooler_base": {
+    "cls": "fragile",
+    "min_mm": 31.96,
+    "part": "CABIN",
+    "at_B": [
+     6.9,
+     20.3,
+     12.4
+    ]
+   },
+   "Pi_cooler_fin_0": {
+    "cls": "fragile",
+    "min_mm": 33.11,
+    "part": "CABIN",
+    "at_B": [
+     7.2,
+     19.7,
+     14.2
+    ]
+   },
+   "Pi_cooler_fin_1": {
+    "cls": "fragile",
+    "min_mm": 35.47,
+    "part": "CABIN",
+    "at_B": [
+     7.2,
+     17.2,
+     14.2
+    ]
+   },
+   "Pi_cooler_fin_2": {
+    "cls": "fragile",
+    "min_mm": 37.81,
+    "part": "KEEPER_L",
+    "at_B": [
+     7.2,
+     14.64,
+     14.06
+    ]
+   },
+   "Pi_cooler_fin_3": {
+    "cls": "fragile",
+    "min_mm": 40.02,
+    "part": "KEEPER_L",
+    "at_B": [
+     7.2,
+     12.14,
+     14.06
+    ]
+   },
+   "Pi_cooler_fin_4": {
+    "cls": "fragile",
+    "min_mm": 42.26,
+    "part": "KEEPER_L",
+    "at_B": [
+     7.2,
+     9.64,
+     14.06
+    ]
+   },
+   "Pi_cooler_fin_5": {
+    "cls": "fragile",
+    "min_mm": 44.52,
+    "part": "KEEPER_L",
+    "at_B": [
+     7.2,
+     7.14,
+     14.06
+    ]
+   },
+   "Pi_cooler_fin_6": {
+    "cls": "fragile",
+    "min_mm": 46.82,
+    "part": "KEEPER_L",
+    "at_B": [
+     7.2,
+     4.64,
+     14.06
+    ]
+   },
+   "Pi_cooler_fin_7": {
+    "cls": "fragile",
+    "min_mm": 49.13,
+    "part": "KEEPER_L",
+    "at_B": [
+     7.2,
+     2.2,
+     14.2
+    ]
+   },
+   "Pi_corner_spacer_unscrewed": {
+    "cls": "fragile",
+    "min_mm": 30.44,
+    "part": "KEEPER_R",
+    "at_B": [
+     45.0,
+     -17.6,
+     0.0
+    ]
+   },
+   "Pi_CSI_connector": {
+    "cls": "fragile",
+    "min_mm": 46.87,
+    "part": "KEEPER_L",
+    "at_B": [
+     -5.7,
+     3.05,
+     9.9
+    ]
+   },
+   "Pi_Ethernet_RJ45": {
+    "cls": "fragile",
+    "min_mm": 12.81,
+    "part": "CABIN",
+    "at_B": [
+     30.75,
+     -40.05,
+     9.75
+    ]
+   },
+   "Pi_GPIO_40pin": {
+    "cls": "fragile",
+    "min_mm": 13.45,
+    "part": "CABIN",
+    "at_B": [
+     47.3,
+     39.24,
+     9.66
+    ]
+   },
+   "Pi_M2p5_screw_head_-43_-4": {
+    "cls": "fragile",
+    "min_mm": 8.97,
+    "part": "CABIN",
+    "at_B": [
+     -4.0,
+     45.0,
+     9.6
+    ]
+   },
+   "Pi_M2p5_screw_head_-43_45": {
+    "cls": "fragile",
+    "min_mm": 8.97,
+    "part": "CABIN",
+    "at_B": [
+     45.0,
+     45.0,
+     9.6
+    ]
+   },
+   "Pi_M2p5_screw_head_15_-4": {
+    "cls": "fragile",
+    "min_mm": 34.06,
+    "part": "CABIN",
+    "at_B": [
+     -4.0,
+     -17.4,
+     9.6
+    ]
+   },
+   "Pi_M2p5_standoff_-43_-4": {
+    "cls": "fragile",
+    "min_mm": 4.91,
+    "part": "KEEPER_L",
+    "at_B": [
+     -4.0,
+     45.2,
+     0.0
+    ]
+   },
+   "Pi_M2p5_standoff_-43_45": {
+    "cls": "fragile",
+    "min_mm": 4.91,
+    "part": "KEEPER_L",
+    "at_B": [
+     45.0,
+     45.2,
+     0.0
+    ]
+   },
+   "Pi_M2p5_standoff_15_-4": {
+    "cls": "fragile",
+    "min_mm": 33.15,
+    "part": "CABIN",
+    "at_B": [
+     -4.0,
+     -17.6,
+     0.0
+    ]
+   },
+   "Pi_micro_HDMI_0": {
+    "cls": "fragile",
+    "min_mm": 27.55,
+    "part": "KEEPER_L",
+    "at_B": [
+     -6.95,
+     23.96,
+     9.69
+    ]
+   },
+   "Pi_micro_HDMI_1": {
+    "cls": "fragile",
+    "min_mm": 39.78,
+    "part": "KEEPER_L",
+    "at_B": [
+     -6.95,
+     10.55,
+     9.9
+    ]
+   },
+   "Pi_port_dark_insert_0": {
+    "cls": "fragile",
+    "min_mm": 13.37,
+    "part": "CABIN",
+    "at_B": [
+     32.35,
+     -40.37,
+     11.13
+    ]
+   },
+   "Pi_port_dark_insert_1": {
+    "cls": "fragile",
+    "min_mm": 13.37,
+    "part": "CABIN",
+    "at_B": [
+     13.6,
+     -40.37,
+     11.13
+    ]
+   },
+   "Pi_port_dark_insert_2": {
+    "cls": "fragile",
+    "min_mm": 13.37,
+    "part": "CABIN",
+    "at_B": [
+     -4.4,
+     -40.37,
+     11.13
+    ]
+   },
+   "Pi_RAM": {
+    "cls": "fragile",
+    "min_mm": 34.0,
+    "part": "KEEPER_L",
+    "at_B": [
+     27.8,
+     16.71,
+     9.69
+    ]
+   },
+   "Pi_USB2_stack": {
+    "cls": "fragile",
+    "min_mm": 12.81,
+    "part": "CABIN",
+    "at_B": [
+     -5.5,
+     -40.05,
+     9.75
+    ]
+   },
+   "Pi_USB3_blue_tongue_14": {
+    "cls": "fragile",
+    "min_mm": 14.57,
+    "part": "CABIN",
+    "at_B": [
+     15.0,
+     -40.55,
+     13.1
+    ]
+   },
+   "Pi_USB3_blue_tongue_20": {
+    "cls": "fragile",
+    "min_mm": 16.5,
+    "part": "CABIN",
+    "at_B": [
+     24.0,
+     -40.55,
+     19.6
+    ]
+   },
+   "Pi_USB3_stack": {
+    "cls": "fragile",
+    "min_mm": 12.81,
+    "part": "CABIN",
+    "at_B": [
+     12.5,
+     -40.05,
+     9.75
+    ]
+   },
+   "Pi_USB_C": {
+    "cls": "fragile",
+    "min_mm": 13.23,
+    "part": "CABIN",
+    "at_B": [
+     -8.7,
+     39.51,
+     9.69
+    ]
+   },
+   "PiMount_adapter_exact_STL": {
+    "cls": "hard",
+    "min_mm": 15.6,
+    "part": "TAIL",
+    "at_B": [
+     -96.4,
+     -7.92,
+     -5.67
+    ]
+   },
+   "PiMount_back_exact_STL": {
+    "cls": "hard",
+    "min_mm": 21.38,
+    "part": "KEEPER_L",
+    "at_B": [
+     -39.0,
+     27.0,
+     -0.0
+    ]
+   },
+   "PiMount_front_exact_STL": {
+    "cls": "hard",
+    "min_mm": 5.15,
+    "part": "NOSE",
+    "at_B": [
+     152.43,
+     -27.0,
+     81.51
+    ]
+   },
+   "PiMount_plate_exact_STL": {
+    "cls": "hard",
+    "min_mm": 0.2,
+    "part": "KEEPER_L",
+    "at_B": [
+     11.73,
+     50.23,
+     -4.0
+    ]
+   },
+   "Plug_JR_ch0_ESC": {
+    "cls": "fragile",
+    "min_mm": 22.73,
+    "part": "CABIN",
+    "at_B": [
+     -7.85,
+     34.1,
+     34.3
+    ]
+   },
+   "Plug_JR_ch1_servo": {
+    "cls": "fragile",
+    "min_mm": 25.26,
+    "part": "CABIN",
+    "at_B": [
+     -7.85,
+     31.56,
+     34.3
+    ]
+   },
+   "Propeller_shaft": {
+    "cls": "hard",
+    "min_mm": 33.1,
+    "part": "TAIL",
+    "at_B": [
+     -78.9,
+     -0.0,
+     -33.45
+    ]
+   },
+   "PWM0_ESC_lead_0": {
+    "cls": "cable",
+    "min_mm": 3.81,
+    "part": "CABIN",
+    "at_B": [
+     -5.49,
+     46.94,
+     2.34
+    ]
+   },
+   "PWM0_ESC_lead_1": {
+    "cls": "cable",
+    "min_mm": 0.0,
+    "part": "CABIN",
+    "at_B": [
+     -6.16,
+     50.75,
+     2.32
+    ]
+   },
+   "PWM1_steering_lead_0": {
+    "cls": "cable",
+    "min_mm": 15.11,
+    "part": "CABIN",
+    "at_B": [
+     -31.06,
+     -35.64,
+     2.49
+    ]
+   },
+   "PWM1_steering_lead_1": {
+    "cls": "cable",
+    "min_mm": 14.45,
+    "part": "KEEPER_R",
+    "at_B": [
+     3.86,
+     -35.13,
+     -0.77
+    ]
+   },
+   "PWM1_steering_lead_2": {
+    "cls": "cable",
+    "min_mm": 13.49,
+    "part": "KEEPER_R",
+    "at_B": [
+     6.13,
+     -34.99,
+     -2.21
+    ]
+   },
+   "Raspberry_Pi_4_PCB_85x56_transverse": {
+    "cls": "fragile",
+    "min_mm": 7.16,
+    "part": "CABIN",
+    "at_B": [
+     -6.9,
+     46.12,
+     8.18
+    ]
+   },
+   "Rear_shell_support_-1": {
+    "cls": "hard",
+    "min_mm": 19.75,
+    "part": "TAIL",
+    "at_B": [
+     -92.25,
+     -6.44,
+     13.29
+    ]
+   },
+   "Rear_shell_support_1": {
+    "cls": "hard",
+    "min_mm": 19.75,
+    "part": "TAIL",
+    "at_B": [
+     -92.25,
+     7.56,
+     13.29
+    ]
+   },
+   "Rear_shell_support_cap_-1": {
+    "cls": "hard",
+    "min_mm": 17.61,
+    "part": "TAIL",
+    "at_B": [
+     -94.39,
+     -7.0,
+     13.0
+    ]
+   },
+   "Rear_shell_support_cap_1": {
+    "cls": "hard",
+    "min_mm": 17.61,
+    "part": "TAIL",
+    "at_B": [
+     -94.39,
+     7.0,
+     13.0
+    ]
+   },
+   "Rim_FL_hub": {
+    "cls": "tyre",
+    "min_mm": 34.81,
+    "part": "NOSE",
+    "at_B": [
+     92.38,
+     75.53,
+     -31.05
+    ]
+   },
+   "Rim_FL_inner_bead": {
+    "cls": "tyre",
+    "min_mm": 21.28,
+    "part": "KEEPER_L",
+    "at_B": [
+     68.86,
+     60.3,
+     -21.15
+    ]
+   },
+   "Rim_FL_outer_bead": {
+    "cls": "tyre",
+    "min_mm": 18.7,
+    "part": "NOSE",
+    "at_B": [
+     108.37,
+     83.7,
+     -31.05
+    ]
+   },
+   "Rim_FL_swept_spoke_0": {
+    "cls": "tyre",
+    "min_mm": 19.62,
+    "part": "NOSE",
+    "at_B": [
+     107.45,
+     83.7,
+     -24.89
+    ]
+   },
+   "Rim_FL_swept_spoke_1": {
+    "cls": "tyre",
+    "min_mm": 20.74,
+    "part": "CABIN",
+    "at_B": [
+     68.43,
+     83.7,
+     -22.01
+    ]
+   },
+   "Rim_FL_swept_spoke_2": {
+    "cls": "tyre",
+    "min_mm": 31.69,
+    "part": "CABIN",
+    "at_B": [
+     78.98,
+     77.6,
+     -38.98
+    ]
+   },
+   "Rim_FR_hub": {
+    "cls": "tyre",
+    "min_mm": 34.81,
+    "part": "NOSE",
+    "at_B": [
+     92.38,
+     -75.53,
+     -31.05
+    ]
+   },
+   "Rim_FR_inner_bead": {
+    "cls": "tyre",
+    "min_mm": 23.05,
+    "part": "CABIN",
+    "at_B": [
+     71.15,
+     -58.7,
+     -17.73
+    ]
+   },
+   "Rim_FR_outer_bead": {
+    "cls": "tyre",
+    "min_mm": 18.7,
+    "part": "NOSE",
+    "at_B": [
+     108.37,
+     -83.7,
+     -31.05
+    ]
+   },
+   "Rim_FR_swept_spoke_0": {
+    "cls": "tyre",
+    "min_mm": 19.62,
+    "part": "NOSE",
+    "at_B": [
+     107.45,
+     -83.7,
+     -24.89
+    ]
+   },
+   "Rim_FR_swept_spoke_1": {
+    "cls": "tyre",
+    "min_mm": 20.74,
+    "part": "CABIN",
+    "at_B": [
+     68.43,
+     -83.7,
+     -22.01
+    ]
+   },
+   "Rim_FR_swept_spoke_2": {
+    "cls": "tyre",
+    "min_mm": 31.69,
+    "part": "CABIN",
+    "at_B": [
+     78.98,
+     -77.6,
+     -38.98
+    ]
+   },
+   "Rim_RL_hub": {
+    "cls": "tyre",
+    "min_mm": 27.38,
+    "part": "TAIL",
+    "at_B": [
+     -73.9,
+     73.03,
+     -31.05
+    ]
+   },
+   "Rim_RL_inner_bead": {
+    "cls": "tyre",
+    "min_mm": 17.96,
+    "part": "KEEPER_L",
+    "at_B": [
+     -50.39,
+     57.8,
+     -21.15
+    ]
+   },
+   "Rim_RL_outer_bead": {
+    "cls": "tyre",
+    "min_mm": 11.16,
+    "part": "TAIL",
+    "at_B": [
+     -89.89,
+     81.2,
+     -31.05
+    ]
+   },
+   "Rim_RL_swept_spoke_0": {
+    "cls": "tyre",
+    "min_mm": 12.08,
+    "part": "TAIL",
+    "at_B": [
+     -48.83,
+     81.2,
+     -24.89
+    ]
+   },
+   "Rim_RL_swept_spoke_1": {
+    "cls": "tyre",
+    "min_mm": 13.2,
+    "part": "TAIL",
+    "at_B": [
+     -87.85,
+     81.2,
+     -22.01
+    ]
+   },
+   "Rim_RL_swept_spoke_2": {
+    "cls": "tyre",
+    "min_mm": 24.27,
+    "part": "TAIL",
+    "at_B": [
+     -77.3,
+     75.1,
+     -38.98
+    ]
+   },
+   "Rim_RR_hub": {
+    "cls": "tyre",
+    "min_mm": 27.38,
+    "part": "TAIL",
+    "at_B": [
+     -73.9,
+     -73.03,
+     -31.05
+    ]
+   },
+   "Rim_RR_inner_bead": {
+    "cls": "tyre",
+    "min_mm": 20.63,
+    "part": "TAIL",
+    "at_B": [
+     -89.79,
+     -57.8,
+     -33.1
+    ]
+   },
+   "Rim_RR_outer_bead": {
+    "cls": "tyre",
+    "min_mm": 11.16,
+    "part": "TAIL",
+    "at_B": [
+     -89.89,
+     -81.2,
+     -31.05
+    ]
+   },
+   "Rim_RR_swept_spoke_0": {
+    "cls": "tyre",
+    "min_mm": 12.08,
+    "part": "TAIL",
+    "at_B": [
+     -48.83,
+     -81.2,
+     -24.89
+    ]
+   },
+   "Rim_RR_swept_spoke_1": {
+    "cls": "tyre",
+    "min_mm": 13.2,
+    "part": "TAIL",
+    "at_B": [
+     -87.85,
+     -81.2,
+     -22.01
+    ]
+   },
+   "Rim_RR_swept_spoke_2": {
+    "cls": "tyre",
+    "min_mm": 24.27,
+    "part": "TAIL",
+    "at_B": [
+     -77.3,
+     -75.1,
+     -38.98
+    ]
+   },
+   "Shock_front_L_blue_body": {
+    "cls": "hard",
+    "min_mm": 47.75,
+    "part": "KEEPER_L",
+    "at_B": [
+     93.6,
+     31.12,
+     -16.69
+    ]
+   },
+   "Shock_front_L_bottom_eye": {
+    "cls": "hard",
+    "min_mm": 46.27,
+    "part": "NOSE",
+    "at_B": [
+     97.82,
+     41.9,
+     -25.52
+    ]
+   },
+   "Shock_front_L_collar_0": {
+    "cls": "hard",
+    "min_mm": 52.2,
+    "part": "KEEPER_L",
+    "at_B": [
+     94.33,
+     20.21,
+     -7.67
+    ]
+   },
+   "Shock_front_L_collar_1": {
+    "cls": "hard",
+    "min_mm": 46.52,
+    "part": "KEEPER_L",
+    "at_B": [
+     92.57,
+     31.85,
+     -16.59
+    ]
+   },
+   "Shock_front_L_collar_2": {
+    "cls": "hard",
+    "min_mm": 45.12,
+    "part": "KEEPER_L",
+    "at_B": [
+     91.47,
+     39.09,
+     -22.13
+    ]
+   },
+   "Shock_front_L_piston": {
+    "cls": "hard",
+    "min_mm": 48.67,
+    "part": "KEEPER_L",
+    "at_B": [
+     94.51,
+     38.98,
+     -24.21
+    ]
+   },
+   "Shock_front_L_steel_spring": {
+    "cls": "hard",
+    "min_mm": 45.18,
+    "part": "KEEPER_L",
+    "at_B": [
+     91.72,
+     35.37,
+     -18.74
+    ]
+   },
+   "Shock_front_L_top_eye": {
+    "cls": "hard",
+    "min_mm": 54.77,
+    "part": "KEEPER_L",
+    "at_B": [
+     97.16,
+     19.93,
+     -8.0
+    ]
+   },
+   "Shock_front_R_blue_body": {
+    "cls": "hard",
+    "min_mm": 47.75,
+    "part": "KEEPER_R",
+    "at_B": [
+     93.6,
+     -31.12,
+     -16.69
+    ]
+   },
+   "Shock_front_R_bottom_eye": {
+    "cls": "hard",
+    "min_mm": 46.27,
+    "part": "NOSE",
+    "at_B": [
+     97.82,
+     -41.9,
+     -25.52
+    ]
+   },
+   "Shock_front_R_collar_0": {
+    "cls": "hard",
+    "min_mm": 52.2,
+    "part": "KEEPER_R",
+    "at_B": [
+     94.33,
+     -20.21,
+     -7.67
+    ]
+   },
+   "Shock_front_R_collar_1": {
+    "cls": "hard",
+    "min_mm": 46.52,
+    "part": "KEEPER_R",
+    "at_B": [
+     92.57,
+     -31.85,
+     -16.59
+    ]
+   },
+   "Shock_front_R_collar_2": {
+    "cls": "hard",
+    "min_mm": 45.12,
+    "part": "KEEPER_R",
+    "at_B": [
+     91.47,
+     -39.09,
+     -22.13
+    ]
+   },
+   "Shock_front_R_piston": {
+    "cls": "hard",
+    "min_mm": 48.67,
+    "part": "KEEPER_R",
+    "at_B": [
+     94.51,
+     -38.98,
+     -24.21
+    ]
+   },
+   "Shock_front_R_steel_spring": {
+    "cls": "hard",
+    "min_mm": 45.22,
+    "part": "KEEPER_R",
+    "at_B": [
+     91.57,
+     -34.94,
+     -18.97
+    ]
+   },
+   "Shock_front_R_top_eye": {
+    "cls": "hard",
+    "min_mm": 54.77,
+    "part": "KEEPER_R",
+    "at_B": [
+     97.16,
+     -19.93,
+     -8.0
+    ]
+   },
+   "Shock_lower_clevis_front_L": {
+    "cls": "hard",
+    "min_mm": 45.88,
+    "part": "NOSE",
+    "at_B": [
+     98.38,
+     40.93,
+     -34.56
+    ]
+   },
+   "Shock_lower_clevis_front_R": {
+    "cls": "hard",
+    "min_mm": 45.91,
+    "part": "NOSE",
+    "at_B": [
+     98.56,
+     -40.8,
+     -32.16
+    ]
+   },
+   "Shock_lower_clevis_rear_L": {
+    "cls": "hard",
+    "min_mm": 31.65,
+    "part": "TAIL",
+    "at_B": [
+     -80.35,
+     37.17,
+     -25.87
+    ]
+   },
+   "Shock_lower_clevis_rear_R": {
+    "cls": "hard",
+    "min_mm": 31.65,
+    "part": "TAIL",
+    "at_B": [
+     -80.35,
+     -40.17,
+     -25.87
+    ]
+   },
+   "Shock_rear_L_blue_body": {
+    "cls": "hard",
+    "min_mm": 26.83,
+    "part": "TAIL",
+    "at_B": [
+     -85.17,
+     19.28,
+     -10.43
+    ]
+   },
+   "Shock_rear_L_bottom_eye": {
+    "cls": "hard",
+    "min_mm": 32.65,
+    "part": "TAIL",
+    "at_B": [
+     -79.35,
+     38.67,
+     -21.57
+    ]
+   },
+   "Shock_rear_L_collar_0": {
+    "cls": "hard",
+    "min_mm": 25.41,
+    "part": "TAIL",
+    "at_B": [
+     -86.59,
+     17.64,
+     -9.28
+    ]
+   },
+   "Shock_rear_L_collar_1": {
+    "cls": "hard",
+    "min_mm": 27.71,
+    "part": "TAIL",
+    "at_B": [
+     -84.29,
+     29.29,
+     -18.2
+    ]
+   },
+   "Shock_rear_L_collar_2": {
+    "cls": "hard",
+    "min_mm": 29.13,
+    "part": "TAIL",
+    "at_B": [
+     -82.87,
+     36.54,
+     -23.75
+    ]
+   },
+   "Shock_rear_L_piston": {
+    "cls": "hard",
+    "min_mm": 30.79,
+    "part": "TAIL",
+    "at_B": [
+     -81.21,
+     26.66,
+     -15.83
+    ]
+   },
+   "Shock_rear_L_steel_spring": {
+    "cls": "hard",
+    "min_mm": 25.65,
+    "part": "TAIL",
+    "at_B": [
+     -86.35,
+     21.34,
+     -12.28
+    ]
+   },
+   "Shock_rear_L_top_eye": {
+    "cls": "hard",
+    "min_mm": 28.31,
+    "part": "TAIL",
+    "at_B": [
+     -83.69,
+     16.63,
+     -4.7
+    ]
+   },
+   "Shock_rear_R_blue_body": {
+    "cls": "hard",
+    "min_mm": 26.83,
+    "part": "TAIL",
+    "at_B": [
+     -85.17,
+     -19.28,
+     -10.43
+    ]
+   },
+   "Shock_rear_R_bottom_eye": {
+    "cls": "hard",
+    "min_mm": 32.65,
+    "part": "TAIL",
+    "at_B": [
+     -79.35,
+     -38.67,
+     -21.57
+    ]
+   },
+   "Shock_rear_R_collar_0": {
+    "cls": "hard",
+    "min_mm": 25.41,
+    "part": "TAIL",
+    "at_B": [
+     -86.59,
+     -17.64,
+     -9.28
+    ]
+   },
+   "Shock_rear_R_collar_1": {
+    "cls": "hard",
+    "min_mm": 27.71,
+    "part": "TAIL",
+    "at_B": [
+     -84.29,
+     -29.29,
+     -18.2
+    ]
+   },
+   "Shock_rear_R_collar_2": {
+    "cls": "hard",
+    "min_mm": 29.13,
+    "part": "TAIL",
+    "at_B": [
+     -82.87,
+     -36.54,
+     -23.75
+    ]
+   },
+   "Shock_rear_R_piston": {
+    "cls": "hard",
+    "min_mm": 30.79,
+    "part": "TAIL",
+    "at_B": [
+     -81.21,
+     -26.66,
+     -15.83
+    ]
+   },
+   "Shock_rear_R_steel_spring": {
+    "cls": "hard",
+    "min_mm": 25.65,
+    "part": "TAIL",
+    "at_B": [
+     -86.35,
+     -21.98,
+     -11.43
+    ]
+   },
+   "Shock_rear_R_top_eye": {
+    "cls": "hard",
+    "min_mm": 28.31,
+    "part": "TAIL",
+    "at_B": [
+     -83.69,
+     -16.63,
+     -4.7
+    ]
+   },
+   "Shock_tower_front_crossbar": {
+    "cls": "hard",
+    "min_mm": 54.31,
+    "part": "KEEPER_L",
+    "at_B": [
+     96.25,
+     19.55,
+     -10.5
+    ]
+   },
+   "Shock_tower_rear_crossbar": {
+    "cls": "hard",
+    "min_mm": 26.81,
+    "part": "TAIL",
+    "at_B": [
+     -85.19,
+     -18.13,
+     -13.5
+    ]
+   },
+   "Steering_drag_link": {
+    "cls": "hard",
+    "min_mm": 16.99,
+    "part": "KEEPER_R",
+    "at_B": [
+     60.5,
+     -36.03,
+     -13.0
+    ]
+   },
+   "Steering_servo": {
+    "cls": "tub",
+    "min_mm": 17.81,
+    "part": "KEEPER_R",
+    "at_B": [
+     33.6,
+     -30.0,
+     -8.0
+    ]
+   },
+   "Steering_servo_output": {
+    "cls": "tub",
+    "min_mm": 13.55,
+    "part": "KEEPER_R",
+    "at_B": [
+     52.43,
+     -35.0,
+     -10.51
+    ]
+   },
+   "Steering_servo_white_horn": {
+    "cls": "tub",
+    "min_mm": 12.69,
+    "part": "KEEPER_R",
+    "at_B": [
+     48.6,
+     -35.96,
+     -11.29
+    ]
+   },
+   "Tail_LED_body_ESTIMATE": {
+    "cls": "hard",
+    "min_mm": 28.04,
+    "part": "TAIL",
+    "at_B": [
+     -84.0,
+     0.0,
+     29.0
+    ]
+   },
+   "Tail_LED_flange_ESTIMATE": {
+    "cls": "hard",
+    "min_mm": 35.01,
+    "part": "TAIL",
+    "at_B": [
+     -77.0,
+     0.0,
+     29.5
+    ]
+   },
+   "Tail_LED_jumper_B": {
+    "cls": "cable",
+    "min_mm": 27.45,
+    "part": "TAIL",
+    "at_B": [
+     -17.86,
+     21.47,
+     57.94
+    ]
+   },
+   "Tail_LED_jumper_G": {
+    "cls": "cable",
+    "min_mm": 27.47,
+    "part": "TAIL",
+    "at_B": [
+     -17.55,
+     24.38,
+     58.18
+    ]
+   },
+   "Tail_LED_jumper_GND": {
+    "cls": "cable",
+    "min_mm": 28.56,
+    "part": "CABIN",
+    "at_B": [
+     -10.17,
+     20.46,
+     59.18
+    ]
+   },
+   "Tail_LED_jumper_housing_B": {
+    "cls": "hard",
+    "min_mm": 48.23,
+    "part": "TAIL",
+    "at_B": [
+     -63.77,
+     -2.39,
+     37.45
+    ]
+   },
+   "Tail_LED_jumper_housing_G": {
+    "cls": "hard",
+    "min_mm": 48.23,
+    "part": "TAIL",
+    "at_B": [
+     -63.77,
+     0.15,
+     37.45
+    ]
+   },
+   "Tail_LED_jumper_housing_GND": {
+    "cls": "hard",
+    "min_mm": 48.23,
+    "part": "TAIL",
+    "at_B": [
+     -63.77,
+     -4.93,
+     37.45
+    ]
+   },
+   "Tail_LED_jumper_housing_R": {
+    "cls": "hard",
+    "min_mm": 48.23,
+    "part": "TAIL",
+    "at_B": [
+     -63.77,
+     2.69,
+     37.45
+    ]
+   },
+   "Tail_LED_jumper_R": {
+    "cls": "cable",
+    "min_mm": 27.5,
+    "part": "TAIL",
+    "at_B": [
+     -17.01,
+     27.47,
+     58.6
+    ]
+   },
+   "Tail_LED_KY016_module_ESTIMATE": {
+    "cls": "hard",
+    "min_mm": 32.5,
+    "part": "TAIL",
+    "at_B": [
+     -79.5,
+     -7.2,
+     22.3
+    ]
+   },
+   "Tail_LED_pin_B": {
+    "cls": "hard",
+    "min_mm": 49.24,
+    "part": "TAIL",
+    "at_B": [
+     -62.76,
+     -1.42,
+     31.0
+    ]
+   },
+   "Tail_LED_pin_G": {
+    "cls": "hard",
+    "min_mm": 49.24,
+    "part": "TAIL",
+    "at_B": [
+     -62.76,
+     1.12,
+     31.0
+    ]
+   },
+   "Tail_LED_pin_GND": {
+    "cls": "hard",
+    "min_mm": 49.24,
+    "part": "TAIL",
+    "at_B": [
+     -62.76,
+     -3.96,
+     31.0
+    ]
+   },
+   "Tail_LED_pin_R": {
+    "cls": "hard",
+    "min_mm": 49.24,
+    "part": "TAIL",
+    "at_B": [
+     -62.76,
+     3.66,
+     31.0
+    ]
+   },
+   "Tower_front_L_post": {
+    "cls": "hard",
+    "min_mm": 55.09,
+    "part": "KEEPER_L",
+    "at_B": [
+     96.5,
+     18.41,
+     -10.0
+    ]
+   },
+   "Tower_front_R_post": {
+    "cls": "hard",
+    "min_mm": 55.09,
+    "part": "KEEPER_R",
+    "at_B": [
+     96.5,
+     -18.41,
+     -10.0
+    ]
+   },
+   "Tower_rear_L_post": {
+    "cls": "hard",
+    "min_mm": 27.11,
+    "part": "TAIL",
+    "at_B": [
+     -84.89,
+     16.63,
+     -24.05
+    ]
+   },
+   "Tower_rear_R_post": {
+    "cls": "hard",
+    "min_mm": 27.11,
+    "part": "TAIL",
+    "at_B": [
+     -84.89,
+     -16.63,
+     -24.05
+    ]
+   },
+   "Tub_fastener_123_-35": {
+    "cls": "hard",
+    "min_mm": 11.65,
+    "part": "KEEPER_R",
+    "at_B": [
+     53.33,
+     -36.85,
+     -9.0
+    ]
+   },
+   "Tub_fastener_123_34": {
+    "cls": "hard",
+    "min_mm": 12.59,
+    "part": "KEEPER_L",
+    "at_B": [
+     53.33,
+     35.85,
+     -9.0
+    ]
+   },
+   "Tub_fastener_32_-35": {
+    "cls": "hard",
+    "min_mm": 16.6,
+    "part": "CABIN",
+    "at_B": [
+     -36.9,
+     -37.0,
+     -9.0
+    ]
+   },
+   "Tub_fastener_32_34": {
+    "cls": "hard",
+    "min_mm": 12.03,
+    "part": "KEEPER_L",
+    "at_B": [
+     -36.9,
+     36.0,
+     -9.0
+    ]
+   },
+   "Tub_wall_00": {
+    "cls": "hard",
+    "min_mm": 22.17,
+    "part": "CABIN",
+    "at_B": [
+     -40.05,
+     -31.53,
+     -10.18
+    ]
+   },
+   "Tub_wall_01": {
+    "cls": "hard",
+    "min_mm": 15.19,
+    "part": "CABIN",
+    "at_B": [
+     -27.0,
+     -39.83,
+     -10.25
+    ]
+   },
+   "Tub_wall_02": {
+    "cls": "hard",
+    "min_mm": 8.54,
+    "part": "KEEPER_R",
+    "at_B": [
+     43.5,
+     -40.0,
+     -10.18
+    ]
+   },
+   "Tub_wall_03": {
+    "cls": "hard",
+    "min_mm": 8.72,
+    "part": "KEEPER_R",
+    "at_B": [
+     44.22,
+     -39.84,
+     -10.25
+    ]
+   },
+   "Tub_wall_04": {
+    "cls": "hard",
+    "min_mm": 21.35,
+    "part": "KEEPER_R",
+    "at_B": [
+     61.4,
+     -30.15,
+     -10.6
+    ]
+   },
+   "Tub_wall_05": {
+    "cls": "hard",
+    "min_mm": 38.26,
+    "part": "KEEPER_R",
+    "at_B": [
+     68.79,
+     -14.67,
+     -10.6
+    ]
+   },
+   "Tub_wall_06": {
+    "cls": "hard",
+    "min_mm": 30.55,
+    "part": "KEEPER_L",
+    "at_B": [
+     65.25,
+     21.58,
+     -10.6
+    ]
+   },
+   "Tub_wall_07": {
+    "cls": "hard",
+    "min_mm": 8.8,
+    "part": "KEEPER_L",
+    "at_B": [
+     51.08,
+     39.82,
+     -10.25
+    ]
+   },
+   "Tub_wall_08": {
+    "cls": "hard",
+    "min_mm": 8.54,
+    "part": "KEEPER_L",
+    "at_B": [
+     -26.3,
+     40.0,
+     -10.18
+    ]
+   },
+   "Tub_wall_09": {
+    "cls": "hard",
+    "min_mm": 8.65,
+    "part": "KEEPER_L",
+    "at_B": [
+     -27.45,
+     39.87,
+     -10.18
+    ]
+   },
+   "Tub_wall_10": {
+    "cls": "hard",
+    "min_mm": 12.14,
+    "part": "KEEPER_L",
+    "at_B": [
+     -39.02,
+     36.7,
+     -10.6
+    ]
+   },
+   "Tyre_FL_pin_spikes": {
+    "cls": "tyre",
+    "min_mm": 10.87,
+    "part": "NOSE",
+    "at_B": [
+     116.33,
+     76.69,
+     -31.7
+    ]
+   },
+   "Tyre_FL_rubber": {
+    "cls": "tyre",
+    "min_mm": 12.54,
+    "part": "NOSE",
+    "at_B": [
+     114.53,
+     83.3,
+     -31.05
+    ]
+   },
+   "Tyre_FR_pin_spikes": {
+    "cls": "tyre",
+    "min_mm": 10.87,
+    "part": "NOSE",
+    "at_B": [
+     116.33,
+     -76.69,
+     -31.7
+    ]
+   },
+   "Tyre_FR_rubber": {
+    "cls": "tyre",
+    "min_mm": 12.54,
+    "part": "NOSE",
+    "at_B": [
+     114.53,
+     -83.3,
+     -31.05
+    ]
+   },
+   "Tyre_RL_pin_spikes": {
+    "cls": "tyre",
+    "min_mm": 3.37,
+    "part": "TAIL",
+    "at_B": [
+     -97.69,
+     77.23,
+     -32.66
+    ]
+   },
+   "Tyre_RL_rubber": {
+    "cls": "tyre",
+    "min_mm": 5.0,
+    "part": "CABIN",
+    "at_B": [
+     -41.75,
+     80.8,
+     -31.05
+    ]
+   },
+   "Tyre_RR_pin_spikes": {
+    "cls": "tyre",
+    "min_mm": 3.37,
+    "part": "TAIL",
+    "at_B": [
+     -97.69,
+     -78.33,
+     -32.66
+    ]
+   },
+   "Tyre_RR_rubber": {
+    "cls": "tyre",
+    "min_mm": 5.0,
+    "part": "CABIN",
+    "at_B": [
+     -41.75,
+     -80.8,
+     -31.05
+    ]
+   },
+   "Upper_link_front_L": {
+    "cls": "hard",
+    "min_mm": 34.87,
+    "part": "KEEPER_L",
+    "at_B": [
+     81.99,
+     65.99,
+     -25.47
+    ]
+   },
+   "Upper_link_front_R": {
+    "cls": "hard",
+    "min_mm": 36.45,
+    "part": "CABIN",
+    "at_B": [
+     82.03,
+     -59.46,
+     -25.52
+    ]
+   },
+   "Upper_link_rear_L": {
+    "cls": "hard",
+    "min_mm": 30.07,
+    "part": "TAIL",
+    "at_B": [
+     -74.37,
+     63.51,
+     -26.34
+    ]
+   },
+   "Upper_link_rear_R": {
+    "cls": "hard",
+    "min_mm": 30.07,
+    "part": "TAIL",
+    "at_B": [
+     -74.37,
+     -63.51,
+     -26.34
+    ]
+   },
+   "VIN_pigtail_black": {
+    "cls": "cable",
+    "min_mm": 4.74,
+    "part": "CABIN",
+    "at_B": [
+     -12.51,
+     52.46,
+     34.4
+    ]
+   },
+   "VIN_pigtail_red": {
+    "cls": "cable",
+    "min_mm": 3.38,
+    "part": "CABIN",
+    "at_B": [
+     -13.68,
+     53.94,
+     34.28
+    ]
+   },
+   "Waveshare_Servo_Driver_HAT_PCB_65x56p5": {
+    "cls": "fragile",
+    "min_mm": 10.45,
+    "part": "CABIN",
+    "at_B": [
+     -7.15,
+     46.3,
+     30.6
+    ]
+   }
+  },
+  "interference": [],
+  "steering_suspension": {
+   "tyre_envelope_min_mm": 5.0,
+   "at": [
+    "TAIL",
+    [
+     -43.81,
+     -80.8,
+     -5.65
+    ]
+   ],
+   "lock_deg": 35.0,
+   "bump_mm": 15.0,
+   "droop_mm": 10.0,
+   "shocks_towers_min_mm": 25.41,
+   "pass_": true
+  },
+  "dressed_set": {
+   "rule": "cable/ribbon points dropped if < 11.0 mm inside a wall/roof or behind the rear wall",
+   "ribbon_points_dropped": 1746,
+   "ribbon_points": 5351,
+   "cable_points_dropped": 60654,
+   "cable_points": 113260,
+   "fraction_dropped_per_cable": {
+    "Balance_black": 0.93,
+    "Balance_red": 0.93,
+    "Balance_white_UNCONNECTED": 0.93,
+    "Battery_main_neg": 1.0,
+    "Battery_main_pos": 1.0,
+    "PWM0_ESC_lead_0": 0.31,
+    "PWM0_ESC_lead_1": 0.44,
+    "PWM1_steering_lead_0": 0.72,
+    "PWM1_steering_lead_1": 0.73,
+    "PWM1_steering_lead_2": 0.74,
+    "Tail_LED_jumper_B": 0.67,
+    "Tail_LED_jumper_G": 0.67,
+    "Tail_LED_jumper_GND": 0.63,
+    "Tail_LED_jumper_R": 0.67,
+    "VIN_pigtail_black": 0.4,
+    "VIN_pigtail_red": 0.61
+   }
+  },
+  "impactor_sets": {
+   "as_modelled": {
+    "sweeps": [
+     {
+      "kind": "wall",
+      "dir": "yaw0_front_left",
+      "raw_mm": 25.99,
+      "contact": "BODY:BUMPER_LOWER",
+      "deflection": 5.0,
+      "eff_mm": 20.99,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "cable_raw_mm": 123.44,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw0_rear_left",
+      "raw_mm": 96.38,
+      "contact": "BODY:TAIL",
+      "deflection": 1.0,
+      "eff_mm": 95.38,
+      "req": 5.0,
+      "fragile": "Balance_JST_XH_3pin_pair",
+      "cable_raw_mm": 50.81,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw30_front_left",
+      "raw_mm": 45.18,
+      "contact": "BODY:BUMPER_LOWER",
+      "deflection": 5.0,
+      "eff_mm": 40.18,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "cable_raw_mm": 126.56,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw30_front_right",
+      "raw_mm": 45.18,
+      "contact": "BODY:BUMPER_LOWER",
+      "deflection": 5.0,
+      "eff_mm": 40.18,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "cable_raw_mm": 130.6,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw30_rear_left",
+      "raw_mm": 100.57,
+      "contact": "BODY:TAIL",
+      "deflection": 1.0,
+      "eff_mm": 99.57,
+      "req": 5.0,
+      "fragile": "Balance_JST_XH_3pin_pair",
+      "cable_raw_mm": 75.94,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw30_rear_right",
+      "raw_mm": 108.0,
+      "contact": "BODY:TAIL",
+      "deflection": 1.0,
+      "eff_mm": 107.0,
+      "req": 5.0,
+      "fragile": "Raspberry_Pi_4_PCB_85x56_transverse",
+      "cable_raw_mm": 76.89,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw90_front_left",
+      "raw_mm": 21.46,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 20.46,
+      "req": 5.0,
+      "fragile": "CSI_white_16mm_ribbon",
+      "cable_raw_mm": 31.93,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw90_front_right",
+      "raw_mm": 45.45,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 44.45,
+      "req": 5.0,
+      "fragile": "Pi_USB3_blue_tongue_14",
+      "cable_raw_mm": 48.73,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "roof_tilt0_phi0",
+      "raw_mm": 16.88,
+      "contact": "BODY:TAIL",
+      "deflection": 1.0,
+      "eff_mm": 15.88,
+      "req": 10.0,
+      "fragile": "Camera_Module_2_nominal_PCB",
+      "cable_raw_mm": 24.0,
+      "pass_": true
+     },
+     {
+      "kind": "sphere40",
+      "dir": "front",
+      "raw_mm": 7.12,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.12,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.4,
+       -2.0,
+       110.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.04
+     },
+     {
+      "kind": "sphere40",
+      "dir": "rear",
+      "raw_mm": 63.15,
+      "contact": "Tyre_FL_pin_spikes",
+      "deflection": 0.0,
+      "eff_mm": 63.15,
+      "req": 5.0,
+      "fragile": "CSI_white_16mm_ribbon",
+      "centre_vehicle": [
+       141.7,
+       102.0,
+       -6.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 67.77
+     },
+     {
+      "kind": "sphere40",
+      "dir": "left",
+      "raw_mm": 19.4,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 18.4,
+      "req": 5.0,
+      "fragile": "CSI_white_16mm_ribbon",
+      "centre_vehicle": [
+       98.9,
+       103.9,
+       66.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 39.95
+     },
+     {
+      "kind": "sphere40",
+      "dir": "roof",
+      "raw_mm": 16.9,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 15.9,
+      "req": 10.0,
+      "fragile": "Camera_Module_2_nominal_PCB",
+      "centre_vehicle": [
+       214.6,
+       14.0,
+       169.9
+      ],
+      "pass_": true,
+      "cable_raw_mm": 131.36
+     },
+     {
+      "kind": "sphere40",
+      "dir": "front_down20",
+      "raw_mm": 7.17,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.17,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.6,
+       2.0,
+       110.8
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.78
+     },
+     {
+      "kind": "edge15",
+      "dir": "front_horizontal",
+      "raw_mm": 18.99,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 17.99,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "axis_point_vehicle": [
+       247.1,
+       0.0,
+       122.5
+      ],
+      "pass_": true
+     },
+     {
+      "kind": "edge15",
+      "dir": "front_vertical",
+      "raw_mm": 25.99,
+      "contact": "BODY:BUMPER_LOWER",
+      "deflection": 5.0,
+      "eff_mm": 20.99,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "axis_point_vehicle": [
+       254.1,
+       -0.5,
+       0.0
+      ],
+      "pass_": true
+     },
+     {
+      "kind": "edge15",
+      "dir": "left_horizontal",
+      "raw_mm": 21.47,
+      "contact": "BODY:TAIL",
+      "deflection": 1.0,
+      "eff_mm": 20.47,
+      "req": 5.0,
+      "fragile": "CSI_white_16mm_ribbon",
+      "axis_point_vehicle": [
+       0.0,
+       93.5,
+       63.5
+      ],
+      "pass_": true
+     },
+     {
+      "kind": "edge15",
+      "dir": "roof_along_x",
+      "raw_mm": 16.89,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 15.89,
+      "req": 10.0,
+      "fragile": "Camera_Module_2_nominal_PCB",
+      "axis_point_vehicle": [
+       0.0,
+       12.5,
+       157.5
+      ],
+      "pass_": true
+     }
+    ],
+    "summary": {
+     "cases": 18,
+     "failed": 0,
+     "min_eff_mm": 6.12,
+     "worst": {
+      "kind": "sphere40",
+      "dir": "front",
+      "raw_mm": 7.12,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.12,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.4,
+       -2.0,
+       110.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.04
+     },
+     "failed_dirs": []
+    },
+    "sphere_worst": {
+     "front": {
+      "kind": "sphere40",
+      "dir": "front",
+      "raw_mm": 7.12,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.12,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.4,
+       -2.0,
+       110.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.04
+     },
+     "rear": {
+      "kind": "sphere40",
+      "dir": "rear",
+      "raw_mm": 63.15,
+      "contact": "Tyre_FL_pin_spikes",
+      "deflection": 0.0,
+      "eff_mm": 63.15,
+      "req": 5.0,
+      "fragile": "CSI_white_16mm_ribbon",
+      "centre_vehicle": [
+       141.7,
+       102.0,
+       -6.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 67.77
+     },
+     "left": {
+      "kind": "sphere40",
+      "dir": "left",
+      "raw_mm": 19.4,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 18.4,
+      "req": 5.0,
+      "fragile": "CSI_white_16mm_ribbon",
+      "centre_vehicle": [
+       98.9,
+       103.9,
+       66.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 39.95
+     },
+     "roof": {
+      "kind": "sphere40",
+      "dir": "roof",
+      "raw_mm": 16.9,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 15.9,
+      "req": 10.0,
+      "fragile": "Camera_Module_2_nominal_PCB",
+      "centre_vehicle": [
+       214.6,
+       14.0,
+       169.9
+      ],
+      "pass_": true,
+      "cable_raw_mm": 131.36
+     },
+     "front_down20": {
+      "kind": "sphere40",
+      "dir": "front_down20",
+      "raw_mm": 7.17,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.17,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.6,
+       2.0,
+       110.8
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.78
+     }
+    }
+   },
+   "ribbon_dressed": {
+    "sweeps": [
+     {
+      "kind": "wall",
+      "dir": "yaw0_front_left",
+      "raw_mm": 25.99,
+      "contact": "BODY:BUMPER_LOWER",
+      "deflection": 5.0,
+      "eff_mm": 20.99,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "cable_raw_mm": 123.44,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw0_rear_left",
+      "raw_mm": 96.38,
+      "contact": "BODY:TAIL",
+      "deflection": 1.0,
+      "eff_mm": 95.38,
+      "req": 5.0,
+      "fragile": "Balance_JST_XH_3pin_pair",
+      "cable_raw_mm": 95.0,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw30_front_left",
+      "raw_mm": 45.18,
+      "contact": "BODY:BUMPER_LOWER",
+      "deflection": 5.0,
+      "eff_mm": 40.18,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "cable_raw_mm": 126.56,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw30_front_right",
+      "raw_mm": 45.18,
+      "contact": "BODY:BUMPER_LOWER",
+      "deflection": 5.0,
+      "eff_mm": 40.18,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "cable_raw_mm": 130.6,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw30_rear_left",
+      "raw_mm": 100.57,
+      "contact": "BODY:TAIL",
+      "deflection": 1.0,
+      "eff_mm": 99.57,
+      "req": 5.0,
+      "fragile": "Balance_JST_XH_3pin_pair",
+      "cable_raw_mm": 95.08,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw30_rear_right",
+      "raw_mm": 108.0,
+      "contact": "BODY:TAIL",
+      "deflection": 1.0,
+      "eff_mm": 107.0,
+      "req": 5.0,
+      "fragile": "Raspberry_Pi_4_PCB_85x56_transverse",
+      "cable_raw_mm": 99.46,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw90_front_left",
+      "raw_mm": 39.7,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 38.7,
+      "req": 5.0,
+      "fragile": "Raspberry_Pi_4_PCB_85x56_transverse",
+      "cable_raw_mm": 40.25,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw90_front_right",
+      "raw_mm": 45.45,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 44.45,
+      "req": 5.0,
+      "fragile": "Pi_USB3_blue_tongue_14",
+      "cable_raw_mm": 48.73,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "roof_tilt0_phi0",
+      "raw_mm": 16.88,
+      "contact": "BODY:TAIL",
+      "deflection": 1.0,
+      "eff_mm": 15.88,
+      "req": 10.0,
+      "fragile": "Camera_Module_2_nominal_PCB",
+      "cable_raw_mm": 32.0,
+      "pass_": true
+     },
+     {
+      "kind": "sphere40",
+      "dir": "front",
+      "raw_mm": 7.12,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.12,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.4,
+       -2.0,
+       110.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.04
+     },
+     {
+      "kind": "sphere40",
+      "dir": "rear",
+      "raw_mm": 65.67,
+      "contact": "Tyre_RL_pin_spikes",
+      "deflection": 0.0,
+      "eff_mm": 65.67,
+      "req": 5.0,
+      "fragile": "Balance_JST_XH_3pin_pair",
+      "centre_vehicle": [
+       -1.7,
+       38.0,
+       -6.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 61.6
+     },
+     {
+      "kind": "sphere40",
+      "dir": "left",
+      "raw_mm": 31.85,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 30.85,
+      "req": 5.0,
+      "fragile": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+      "centre_vehicle": [
+       82.9,
+       97.6,
+       98.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 32.05
+     },
+     {
+      "kind": "sphere40",
+      "dir": "roof",
+      "raw_mm": 16.9,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 15.9,
+      "req": 10.0,
+      "fragile": "Camera_Module_2_nominal_PCB",
+      "centre_vehicle": [
+       214.6,
+       14.0,
+       169.9
+      ],
+      "pass_": true,
+      "cable_raw_mm": 131.36
+     },
+     {
+      "kind": "sphere40",
+      "dir": "front_down20",
+      "raw_mm": 7.17,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.17,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.6,
+       2.0,
+       110.8
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.78
+     },
+     {
+      "kind": "edge15",
+      "dir": "front_horizontal",
+      "raw_mm": 18.99,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 17.99,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "axis_point_vehicle": [
+       247.1,
+       0.0,
+       122.5
+      ],
+      "pass_": true
+     },
+     {
+      "kind": "edge15",
+      "dir": "front_vertical",
+      "raw_mm": 25.99,
+      "contact": "BODY:BUMPER_LOWER",
+      "deflection": 5.0,
+      "eff_mm": 20.99,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "axis_point_vehicle": [
+       254.1,
+       -0.5,
+       0.0
+      ],
+      "pass_": true
+     },
+     {
+      "kind": "edge15",
+      "dir": "left_horizontal",
+      "raw_mm": 31.28,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 30.28,
+      "req": 5.0,
+      "fragile": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+      "axis_point_vehicle": [
+       0.0,
+       84.8,
+       95.5
+      ],
+      "pass_": true
+     },
+     {
+      "kind": "edge15",
+      "dir": "roof_along_x",
+      "raw_mm": 16.89,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 15.89,
+      "req": 10.0,
+      "fragile": "Camera_Module_2_nominal_PCB",
+      "axis_point_vehicle": [
+       0.0,
+       12.5,
+       157.5
+      ],
+      "pass_": true
+     }
+    ],
+    "summary": {
+     "cases": 18,
+     "failed": 0,
+     "min_eff_mm": 6.12,
+     "worst": {
+      "kind": "sphere40",
+      "dir": "front",
+      "raw_mm": 7.12,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.12,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.4,
+       -2.0,
+       110.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.04
+     },
+     "failed_dirs": []
+    },
+    "sphere_worst": {
+     "front": {
+      "kind": "sphere40",
+      "dir": "front",
+      "raw_mm": 7.12,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.12,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.4,
+       -2.0,
+       110.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.04
+     },
+     "rear": {
+      "kind": "sphere40",
+      "dir": "rear",
+      "raw_mm": 65.67,
+      "contact": "Tyre_RL_pin_spikes",
+      "deflection": 0.0,
+      "eff_mm": 65.67,
+      "req": 5.0,
+      "fragile": "Balance_JST_XH_3pin_pair",
+      "centre_vehicle": [
+       -1.7,
+       38.0,
+       -6.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 61.6
+     },
+     "left": {
+      "kind": "sphere40",
+      "dir": "left",
+      "raw_mm": 31.85,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 30.85,
+      "req": 5.0,
+      "fragile": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+      "centre_vehicle": [
+       82.9,
+       97.6,
+       98.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 32.05
+     },
+     "roof": {
+      "kind": "sphere40",
+      "dir": "roof",
+      "raw_mm": 16.9,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 15.9,
+      "req": 10.0,
+      "fragile": "Camera_Module_2_nominal_PCB",
+      "centre_vehicle": [
+       214.6,
+       14.0,
+       169.9
+      ],
+      "pass_": true,
+      "cable_raw_mm": 131.36
+     },
+     "front_down20": {
+      "kind": "sphere40",
+      "dir": "front_down20",
+      "raw_mm": 7.17,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.17,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.6,
+       2.0,
+       110.8
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.78
+     }
+    }
+   },
+   "dressed_bumpers_crushed": {
+    "sweeps": [
+     {
+      "kind": "wall",
+      "dir": "yaw0_front_left",
+      "raw_mm": 20.99,
+      "contact": "BODY:BUMPER_LOWER",
+      "deflection": 0.0,
+      "eff_mm": 20.99,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "cable_raw_mm": 118.44,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw0_rear_left",
+      "raw_mm": 96.38,
+      "contact": "BODY:TAIL",
+      "deflection": 1.0,
+      "eff_mm": 95.38,
+      "req": 5.0,
+      "fragile": "Balance_JST_XH_3pin_pair",
+      "cable_raw_mm": 95.0,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw30_front_left",
+      "raw_mm": 45.14,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 44.14,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "cable_raw_mm": 126.51,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw30_front_right",
+      "raw_mm": 45.14,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 44.14,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "cable_raw_mm": 130.56,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw30_rear_left",
+      "raw_mm": 100.57,
+      "contact": "BODY:TAIL",
+      "deflection": 1.0,
+      "eff_mm": 99.57,
+      "req": 5.0,
+      "fragile": "Balance_JST_XH_3pin_pair",
+      "cable_raw_mm": 95.08,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw30_rear_right",
+      "raw_mm": 108.0,
+      "contact": "BODY:TAIL",
+      "deflection": 1.0,
+      "eff_mm": 107.0,
+      "req": 5.0,
+      "fragile": "Raspberry_Pi_4_PCB_85x56_transverse",
+      "cable_raw_mm": 99.46,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw90_front_left",
+      "raw_mm": 39.7,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 38.7,
+      "req": 5.0,
+      "fragile": "Raspberry_Pi_4_PCB_85x56_transverse",
+      "cable_raw_mm": 40.25,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "yaw90_front_right",
+      "raw_mm": 45.45,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 44.45,
+      "req": 5.0,
+      "fragile": "Pi_USB3_blue_tongue_14",
+      "cable_raw_mm": 48.73,
+      "pass_": true
+     },
+     {
+      "kind": "wall",
+      "dir": "roof_tilt0_phi0",
+      "raw_mm": 16.88,
+      "contact": "BODY:TAIL",
+      "deflection": 1.0,
+      "eff_mm": 15.88,
+      "req": 10.0,
+      "fragile": "Camera_Module_2_nominal_PCB",
+      "cable_raw_mm": 32.0,
+      "pass_": true
+     },
+     {
+      "kind": "sphere40",
+      "dir": "front",
+      "raw_mm": 7.12,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.12,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.4,
+       -2.0,
+       110.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.04
+     },
+     {
+      "kind": "sphere40",
+      "dir": "rear",
+      "raw_mm": 65.67,
+      "contact": "Tyre_RL_pin_spikes",
+      "deflection": 0.0,
+      "eff_mm": 65.67,
+      "req": 5.0,
+      "fragile": "Balance_JST_XH_3pin_pair",
+      "centre_vehicle": [
+       -1.7,
+       38.0,
+       -6.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 61.6
+     },
+     {
+      "kind": "sphere40",
+      "dir": "left",
+      "raw_mm": 31.85,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 30.85,
+      "req": 5.0,
+      "fragile": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+      "centre_vehicle": [
+       82.9,
+       97.6,
+       98.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 32.05
+     },
+     {
+      "kind": "sphere40",
+      "dir": "roof",
+      "raw_mm": 16.81,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 15.81,
+      "req": 10.0,
+      "fragile": "Camera_Module_2_nominal_PCB",
+      "centre_vehicle": [
+       213.6,
+       10.0,
+       169.9
+      ],
+      "pass_": true,
+      "cable_raw_mm": 130.17
+     },
+     {
+      "kind": "sphere40",
+      "dir": "front_down20",
+      "raw_mm": 7.17,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.17,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.6,
+       2.0,
+       110.8
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.78
+     },
+     {
+      "kind": "edge15",
+      "dir": "front_horizontal",
+      "raw_mm": 18.99,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 17.99,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "axis_point_vehicle": [
+       247.1,
+       0.0,
+       122.5
+      ],
+      "pass_": true
+     },
+     {
+      "kind": "edge15",
+      "dir": "front_vertical",
+      "raw_mm": 21.0,
+      "contact": "BODY:BUMPER_LOWER",
+      "deflection": 0.0,
+      "eff_mm": 21.0,
+      "req": 5.0,
+      "fragile": "Camera_lens_barrel",
+      "axis_point_vehicle": [
+       249.1,
+       -0.5,
+       0.0
+      ],
+      "pass_": true
+     },
+     {
+      "kind": "edge15",
+      "dir": "left_horizontal",
+      "raw_mm": 31.28,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 30.28,
+      "req": 5.0,
+      "fragile": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+      "axis_point_vehicle": [
+       0.0,
+       84.8,
+       95.5
+      ],
+      "pass_": true
+     },
+     {
+      "kind": "edge15",
+      "dir": "roof_along_x",
+      "raw_mm": 16.89,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 15.89,
+      "req": 10.0,
+      "fragile": "Camera_Module_2_nominal_PCB",
+      "axis_point_vehicle": [
+       0.0,
+       12.5,
+       157.5
+      ],
+      "pass_": true
+     }
+    ],
+    "summary": {
+     "cases": 18,
+     "failed": 0,
+     "min_eff_mm": 6.12,
+     "worst": {
+      "kind": "sphere40",
+      "dir": "front",
+      "raw_mm": 7.12,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.12,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.4,
+       -2.0,
+       110.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.04
+     },
+     "failed_dirs": []
+    },
+    "sphere_worst": {
+     "front": {
+      "kind": "sphere40",
+      "dir": "front",
+      "raw_mm": 7.12,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.12,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.4,
+       -2.0,
+       110.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.04
+     },
+     "rear": {
+      "kind": "sphere40",
+      "dir": "rear",
+      "raw_mm": 65.67,
+      "contact": "Tyre_RL_pin_spikes",
+      "deflection": 0.0,
+      "eff_mm": 65.67,
+      "req": 5.0,
+      "fragile": "Balance_JST_XH_3pin_pair",
+      "centre_vehicle": [
+       -1.7,
+       38.0,
+       -6.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 61.6
+     },
+     "left": {
+      "kind": "sphere40",
+      "dir": "left",
+      "raw_mm": 31.85,
+      "contact": "BODY:CABIN",
+      "deflection": 1.0,
+      "eff_mm": 30.85,
+      "req": 5.0,
+      "fragile": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+      "centre_vehicle": [
+       82.9,
+       97.6,
+       98.0
+      ],
+      "pass_": true,
+      "cable_raw_mm": 32.05
+     },
+     "roof": {
+      "kind": "sphere40",
+      "dir": "roof",
+      "raw_mm": 16.81,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 15.81,
+      "req": 10.0,
+      "fragile": "Camera_Module_2_nominal_PCB",
+      "centre_vehicle": [
+       213.6,
+       10.0,
+       169.9
+      ],
+      "pass_": true,
+      "cable_raw_mm": 130.17
+     },
+     "front_down20": {
+      "kind": "sphere40",
+      "dir": "front_down20",
+      "raw_mm": 7.17,
+      "contact": "BODY:FACE",
+      "deflection": 1.0,
+      "eff_mm": 6.17,
+      "req": 5.0,
+      "fragile": "Camera_lens_glass",
+      "centre_vehicle": [
+       245.6,
+       2.0,
+       110.8
+      ],
+      "pass_": true,
+      "cable_raw_mm": 120.78
+     }
+    }
+   }
+  },
+  "impactor_sets_note": "as_modelled: every cable/ribbon where the model routes it (several run outside the hull); ribbon_dressed: cables/ribbon assumed dressed CABLE_DRESS_IN inside the walls, bars at first contact with their deflection subtracted; dressed_bumpers_crushed: same but the bars are geometrically crushed by DEFLECTION_BUMPER (the pass criterion)",
+  "impactor_sweeps": [
+   {
+    "kind": "wall",
+    "dir": "yaw0_front_left",
+    "raw_mm": 20.99,
+    "contact": "BODY:BUMPER_LOWER",
+    "deflection": 0.0,
+    "eff_mm": 20.99,
+    "req": 5.0,
+    "fragile": "Camera_lens_barrel",
+    "cable_raw_mm": 118.44,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw0_rear_left",
+    "raw_mm": 96.38,
+    "contact": "BODY:TAIL",
+    "deflection": 1.0,
+    "eff_mm": 95.38,
+    "req": 5.0,
+    "fragile": "Balance_JST_XH_3pin_pair",
+    "cable_raw_mm": 95.0,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw30_front_left",
+    "raw_mm": 45.14,
+    "contact": "BODY:FACE",
+    "deflection": 1.0,
+    "eff_mm": 44.14,
+    "req": 5.0,
+    "fragile": "Camera_lens_barrel",
+    "cable_raw_mm": 126.51,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw30_front_right",
+    "raw_mm": 45.14,
+    "contact": "BODY:FACE",
+    "deflection": 1.0,
+    "eff_mm": 44.14,
+    "req": 5.0,
+    "fragile": "Camera_lens_barrel",
+    "cable_raw_mm": 130.56,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw30_rear_left",
+    "raw_mm": 100.57,
+    "contact": "BODY:TAIL",
+    "deflection": 1.0,
+    "eff_mm": 99.57,
+    "req": 5.0,
+    "fragile": "Balance_JST_XH_3pin_pair",
+    "cable_raw_mm": 95.08,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw30_rear_right",
+    "raw_mm": 108.0,
+    "contact": "BODY:TAIL",
+    "deflection": 1.0,
+    "eff_mm": 107.0,
+    "req": 5.0,
+    "fragile": "Raspberry_Pi_4_PCB_85x56_transverse",
+    "cable_raw_mm": 99.46,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw90_front_left",
+    "raw_mm": 39.7,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 38.7,
+    "req": 5.0,
+    "fragile": "Raspberry_Pi_4_PCB_85x56_transverse",
+    "cable_raw_mm": 40.25,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw90_front_right",
+    "raw_mm": 45.45,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 44.45,
+    "req": 5.0,
+    "fragile": "Pi_USB3_blue_tongue_14",
+    "cable_raw_mm": 48.73,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "roof_tilt0_phi0",
+    "raw_mm": 16.88,
+    "contact": "BODY:TAIL",
+    "deflection": 1.0,
+    "eff_mm": 15.88,
+    "req": 10.0,
+    "fragile": "Camera_Module_2_nominal_PCB",
+    "cable_raw_mm": 32.0,
+    "pass_": true
+   },
+   {
+    "kind": "sphere40",
+    "dir": "front",
+    "raw_mm": 7.12,
+    "contact": "BODY:FACE",
+    "deflection": 1.0,
+    "eff_mm": 6.12,
+    "req": 5.0,
+    "fragile": "Camera_lens_glass",
+    "centre_vehicle": [
+     245.4,
+     -2.0,
+     110.0
+    ],
+    "pass_": true,
+    "cable_raw_mm": 120.04
+   },
+   {
+    "kind": "sphere40",
+    "dir": "rear",
+    "raw_mm": 65.67,
+    "contact": "Tyre_RL_pin_spikes",
+    "deflection": 0.0,
+    "eff_mm": 65.67,
+    "req": 5.0,
+    "fragile": "Balance_JST_XH_3pin_pair",
+    "centre_vehicle": [
+     -1.7,
+     38.0,
+     -6.0
+    ],
+    "pass_": true,
+    "cable_raw_mm": 61.6
+   },
+   {
+    "kind": "sphere40",
+    "dir": "left",
+    "raw_mm": 31.85,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 30.85,
+    "req": 5.0,
+    "fragile": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+    "centre_vehicle": [
+     82.9,
+     97.6,
+     98.0
+    ],
+    "pass_": true,
+    "cable_raw_mm": 32.05
+   },
+   {
+    "kind": "sphere40",
+    "dir": "roof",
+    "raw_mm": 16.81,
+    "contact": "BODY:FACE",
+    "deflection": 1.0,
+    "eff_mm": 15.81,
+    "req": 10.0,
+    "fragile": "Camera_Module_2_nominal_PCB",
+    "centre_vehicle": [
+     213.6,
+     10.0,
+     169.9
+    ],
+    "pass_": true,
+    "cable_raw_mm": 130.17
+   },
+   {
+    "kind": "sphere40",
+    "dir": "front_down20",
+    "raw_mm": 7.17,
+    "contact": "BODY:FACE",
+    "deflection": 1.0,
+    "eff_mm": 6.17,
+    "req": 5.0,
+    "fragile": "Camera_lens_glass",
+    "centre_vehicle": [
+     245.6,
+     2.0,
+     110.8
+    ],
+    "pass_": true,
+    "cable_raw_mm": 120.78
+   },
+   {
+    "kind": "edge15",
+    "dir": "front_horizontal",
+    "raw_mm": 18.99,
+    "contact": "BODY:FACE",
+    "deflection": 1.0,
+    "eff_mm": 17.99,
+    "req": 5.0,
+    "fragile": "Camera_lens_barrel",
+    "axis_point_vehicle": [
+     247.1,
+     0.0,
+     122.5
+    ],
+    "pass_": true
+   },
+   {
+    "kind": "edge15",
+    "dir": "front_vertical",
+    "raw_mm": 21.0,
+    "contact": "BODY:BUMPER_LOWER",
+    "deflection": 0.0,
+    "eff_mm": 21.0,
+    "req": 5.0,
+    "fragile": "Camera_lens_barrel",
+    "axis_point_vehicle": [
+     249.1,
+     -0.5,
+     0.0
+    ],
+    "pass_": true
+   },
+   {
+    "kind": "edge15",
+    "dir": "left_horizontal",
+    "raw_mm": 31.28,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 30.28,
+    "req": 5.0,
+    "fragile": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+    "axis_point_vehicle": [
+     0.0,
+     84.8,
+     95.5
+    ],
+    "pass_": true
+   },
+   {
+    "kind": "edge15",
+    "dir": "roof_along_x",
+    "raw_mm": 16.89,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 15.89,
+    "req": 10.0,
+    "fragile": "Camera_Module_2_nominal_PCB",
+    "axis_point_vehicle": [
+     0.0,
+     12.5,
+     157.5
+    ],
+    "pass_": true
+   }
+  ],
+  "impactor_summary": {
+   "cases": 18,
+   "failed": 0,
+   "min_eff_mm": 6.12,
+   "worst": {
+    "kind": "sphere40",
+    "dir": "front",
+    "raw_mm": 7.12,
+    "contact": "BODY:FACE",
+    "deflection": 1.0,
+    "eff_mm": 6.12,
+    "req": 5.0,
+    "fragile": "Camera_lens_glass",
+    "centre_vehicle": [
+     245.4,
+     -2.0,
+     110.0
+    ],
+    "pass_": true,
+    "cable_raw_mm": 120.04
+   },
+   "failed_dirs": []
+  },
+  "impactor_summary_as_modelled": {
+   "cases": 18,
+   "failed": 0,
+   "min_eff_mm": 6.12,
+   "worst": {
+    "kind": "sphere40",
+    "dir": "front",
+    "raw_mm": 7.12,
+    "contact": "BODY:FACE",
+    "deflection": 1.0,
+    "eff_mm": 6.12,
+    "req": 5.0,
+    "fragile": "Camera_lens_glass",
+    "centre_vehicle": [
+     245.4,
+     -2.0,
+     110.0
+    ],
+    "pass_": true,
+    "cable_raw_mm": 120.04
+   },
+   "failed_dirs": []
+  },
+  "_sphere_worst": {
+   "front": {
+    "kind": "sphere40",
+    "dir": "front",
+    "raw_mm": 7.12,
+    "contact": "BODY:FACE",
+    "deflection": 1.0,
+    "eff_mm": 6.12,
+    "req": 5.0,
+    "fragile": "Camera_lens_glass",
+    "centre_vehicle": [
+     245.4,
+     -2.0,
+     110.0
+    ],
+    "pass_": true,
+    "cable_raw_mm": 120.04
+   },
+   "rear": {
+    "kind": "sphere40",
+    "dir": "rear",
+    "raw_mm": 65.67,
+    "contact": "Tyre_RL_pin_spikes",
+    "deflection": 0.0,
+    "eff_mm": 65.67,
+    "req": 5.0,
+    "fragile": "Balance_JST_XH_3pin_pair",
+    "centre_vehicle": [
+     -1.7,
+     38.0,
+     -6.0
+    ],
+    "pass_": true,
+    "cable_raw_mm": 61.6
+   },
+   "left": {
+    "kind": "sphere40",
+    "dir": "left",
+    "raw_mm": 31.85,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 30.85,
+    "req": 5.0,
+    "fragile": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+    "centre_vehicle": [
+     82.9,
+     97.6,
+     98.0
+    ],
+    "pass_": true,
+    "cable_raw_mm": 32.05
+   },
+   "roof": {
+    "kind": "sphere40",
+    "dir": "roof",
+    "raw_mm": 16.81,
+    "contact": "BODY:FACE",
+    "deflection": 1.0,
+    "eff_mm": 15.81,
+    "req": 10.0,
+    "fragile": "Camera_Module_2_nominal_PCB",
+    "centre_vehicle": [
+     213.6,
+     10.0,
+     169.9
+    ],
+    "pass_": true,
+    "cable_raw_mm": 130.17
+   },
+   "front_down20": {
+    "kind": "sphere40",
+    "dir": "front_down20",
+    "raw_mm": 7.17,
+    "contact": "BODY:FACE",
+    "deflection": 1.0,
+    "eff_mm": 6.17,
+    "req": 5.0,
+    "fragile": "Camera_lens_glass",
+    "centre_vehicle": [
+     245.6,
+     2.0,
+     110.8
+    ],
+    "pass_": true,
+    "cable_raw_mm": 120.78
+   }
+  },
+  "_skip_old": true,
+  "fov": {
+   "fov_h": 120.0,
+   "fov_v": 80.0,
+   "margin_required_deg": 5.0,
+   "min_margin_deg": 5.44,
+   "points_inside_fov_plus_margin": 0,
+   "closest_point_B": [
+    170.7,
+    -53.3,
+    40.4
+   ],
+   "closest_part": "FACE",
+   "pitch_deg_used": 15.89997743936524,
+   "pass_": true
+  },
+  "fov_lens_height_screen": {
+   "modelled_lens_z_vehicle": 118.7,
+   "note": "mouth cut for the modelled lens; a different real lens height needs a rebuild (the cut follows the model)",
+   "lens_z_111": {
+    "shift_mm": -7.7,
+    "min_margin_deg": -5.22,
+    "points_inside_fov": 129,
+    "points_inside_fov_plus_margin": 251
+   },
+   "lens_z_136": {
+    "shift_mm": 17.3,
+    "min_margin_deg": -39.79,
+    "points_inside_fov": 644,
+    "points_inside_fov_plus_margin": 953
+   }
+  },
+  "port_access": {
+   "usb_ethernet_right": {
+    "free_fraction": 0.0,
+    "rays": 84,
+    "direction": [
+     0,
+     -1,
+     0
+    ],
+    "note": "through the right port window"
+   },
+   "usb_c_rear": {
+    "free_fraction": 0.25,
+    "rays": 28,
+    "direction": [
+     -1,
+     0,
+     0
+    ],
+    "note": "through the rear USB-C slot"
+   },
+   "micro_hdmi_rear": {
+    "free_fraction": 0.0,
+    "rays": 56,
+    "direction": [
+     -1,
+     0,
+     0
+    ],
+    "note": "through the rear HDMI slot"
+   },
+   "audio_rear": {
+    "free_fraction": 0.0,
+    "rays": 28,
+    "direction": [
+     -1,
+     0,
+     0
+    ],
+    "note": "through the rear audio slot"
+   },
+   "sd_card_left": {
+    "free_fraction": 0.0,
+    "rays": 18,
+    "direction": [
+     0,
+     1,
+     0
+    ],
+    "note": "SD slot assumed under the Pi's non-USB end (car left); through the left foot window"
+   },
+   "power_switch_left": {
+    "free_fraction": 0.0,
+    "rays": 28,
+    "direction": [
+     0,
+     1,
+     0
+    ],
+    "note": "ESC switch in the tub, below the plate: the body does not reach below the plate"
+   },
+   "battery_connector": {
+    "free_fraction": 0.0,
+    "rays": 16,
+    "direction": [
+     0,
+     1,
+     0
+    ],
+    "note": "in the tub, below the plate"
+   },
+   "gpio_top": {
+    "free_fraction": 0.0,
+    "rays": 28,
+    "direction": [
+     0,
+     0,
+     1
+    ],
+    "note": "HAT header top: needs the cage lifted (4 screws)"
+   }
+  },
+  "ground_clearance": {
+   "body_min_z_mm": 26.0,
+   "part": "CABIN",
+   "car_ground_clearance_mm": null,
+   "required_mm": 22.0,
+   "pass_": true,
+   "car_chassis_min_z_mm": 18.95
+  },
+  "print": {
+   "TAIL": {
+    "min_thickness_mm": 0.05,
+    "p05_thickness_mm": 0.64,
+    "p20_thickness_mm": 1.33,
+    "median_thickness_mm": 1.78,
+    "thin_faces_lt_1mm": 1150,
+    "thin_faces_top": [
+     [
+      227.0,
+      [
+       -112.3,
+       71.2,
+       -12.0
+      ]
+     ],
+     [
+      227.0,
+      [
+       -112.3,
+       -71.2,
+       5.0
+      ]
+     ],
+     [
+      226.1,
+      [
+       -112.3,
+       61.9,
+       59.3
+      ]
+     ],
+     [
+      226.1,
+      [
+       -112.3,
+       -61.9,
+       59.3
+      ]
+     ],
+     [
+      144.4,
+      [
+       -112.0,
+       69.7,
+       -13.2
+      ]
+     ]
+    ],
+    "faces_measured": 8060,
+    "overhang_area_mm2": 3646.3,
+    "overhang_fraction": 0.0415,
+    "overhang_top_faces": [
+     [
+      56.4,
+      239.0,
+      [
+       -112.3,
+       14.8,
+       85.5
+      ]
+     ],
+     [
+      73.7,
+      227.0,
+      [
+       -113.2,
+       68.4,
+       5.0
+      ]
+     ],
+     [
+      73.7,
+      227.0,
+      [
+       -112.3,
+       71.2,
+       -12.0
+      ]
+     ],
+     [
+      73.7,
+      227.0,
+      [
+       -113.2,
+       -68.4,
+       -12.0
+      ]
+     ],
+     [
+      73.7,
+      227.0,
+      [
+       -112.3,
+       -71.2,
+       5.0
+      ]
+     ],
+     [
+      74.3,
+      226.1,
+      [
+       -112.3,
+       61.9,
+       59.3
+      ]
+     ]
+    ],
+    "note": "faces > 55 deg from vertical, not on the bed; flat bridges (window lintels) show here"
+   },
+   "CABIN": {
+    "min_thickness_mm": 0.07,
+    "p05_thickness_mm": 0.55,
+    "p20_thickness_mm": 1.31,
+    "median_thickness_mm": 1.78,
+    "thin_faces_lt_1mm": 2593,
+    "thin_faces_top": [
+     [
+      11.4,
+      [
+       -38.5,
+       80.0,
+       26.0
+      ]
+     ],
+     [
+      11.4,
+      [
+       -37.6,
+       82.0,
+       24.0
+      ]
+     ],
+     [
+      11.4,
+      [
+       -38.5,
+       -82.0,
+       24.0
+      ]
+     ],
+     [
+      11.4,
+      [
+       -37.6,
+       -80.0,
+       26.0
+      ]
+     ],
+     [
+      10.6,
+      [
+       -35.9,
+       80.0,
+       26.0
+      ]
+     ]
+    ],
+    "faces_measured": 15522,
+    "overhang_area_mm2": 9032.8,
+    "overhang_fraction": 0.0733,
+    "overhang_top_faces": [
+     [
+      90.0,
+      752.9,
+      [
+       -7.2,
+       64.3,
+       32.1
+      ]
+     ],
+     [
+      90.0,
+      752.9,
+      [
+       21.2,
+       -64.3,
+       32.1
+      ]
+     ],
+     [
+      90.0,
+      68.8,
+      [
+       21.3,
+       57.3,
+       32.4
+      ]
+     ],
+     [
+      90.0,
+      68.8,
+      [
+       -7.3,
+       57.8,
+       32.4
+      ]
+     ],
+     [
+      90.0,
+      68.8,
+      [
+       21.3,
+       -57.8,
+       32.4
+      ]
+     ],
+     [
+      90.0,
+      68.8,
+      [
+       -7.3,
+       -57.3,
+       32.4
+      ]
+     ]
+    ],
+    "note": "faces > 55 deg from vertical, not on the bed; flat bridges (window lintels) show here"
+   },
+   "NOSE": {
+    "min_thickness_mm": 0.05,
+    "p05_thickness_mm": 0.64,
+    "p20_thickness_mm": 1.53,
+    "median_thickness_mm": 1.87,
+    "thin_faces_lt_1mm": 636,
+    "thin_faces_top": [
+     [
+      16.9,
+      [
+       150.1,
+       79.6,
+       -10.4
+      ]
+     ],
+     [
+      16.9,
+      [
+       150.1,
+       -79.6,
+       -10.4
+      ]
+     ],
+     [
+      16.8,
+      [
+       150.1,
+       70.3,
+       63.2
+      ]
+     ],
+     [
+      16.8,
+      [
+       150.1,
+       -70.3,
+       63.2
+      ]
+     ],
+     [
+      12.7,
+      [
+       148.7,
+       77.9,
+       25.6
+      ]
+     ]
+    ],
+    "faces_measured": 5003,
+    "overhang_area_mm2": 1501.9,
+    "overhang_fraction": 0.0327,
+    "overhang_top_faces": [
+     [
+      90.0,
+      138.6,
+      [
+       140.3,
+       -21.0,
+       88.5
+      ]
+     ],
+     [
+      90.0,
+      103.3,
+      [
+       100.2,
+       -20.0,
+       86.7
+      ]
+     ],
+     [
+      90.0,
+      94.9,
+      [
+       140.3,
+       22.3,
+       89.0
+      ]
+     ],
+     [
+      90.0,
+      65.3,
+      [
+       100.2,
+       22.0,
+       86.1
+      ]
+     ],
+     [
+      90.0,
+      48.0,
+      [
+       140.3,
+       22.3,
+       89.7
+      ]
+     ],
+     [
+      90.0,
+      41.4,
+      [
+       100.2,
+       73.8,
+       47.0
+      ]
+     ]
+    ],
+    "note": "faces > 55 deg from vertical, not on the bed; flat bridges (window lintels) show here"
+   },
+   "FACE": {
+    "min_thickness_mm": 0.05,
+    "p05_thickness_mm": 0.74,
+    "p20_thickness_mm": 1.72,
+    "median_thickness_mm": 2.38,
+    "thin_faces_lt_1mm": 277,
+    "thin_faces_top": [
+     [
+      211.8,
+      [
+       160.3,
+       -53.4,
+       0.4
+      ]
+     ],
+     [
+      168.3,
+      [
+       161.0,
+       66.9,
+       62.7
+      ]
+     ],
+     [
+      168.3,
+      [
+       161.0,
+       -68.6,
+       45.3
+      ]
+     ],
+     [
+      165.0,
+      [
+       161.0,
+       76.2,
+       5.0
+      ]
+     ],
+     [
+      165.0,
+      [
+       161.0,
+       -76.2,
+       -12.0
+      ]
+     ]
+    ],
+    "faces_measured": 2415,
+    "overhang_area_mm2": 13355.4,
+    "overhang_fraction": 0.2619,
+    "overhang_top_faces": [
+     [
+      90.0,
+      1859.6,
+      [
+       160.3,
+       -13.1,
+       11.4
+      ]
+     ],
+     [
+      90.0,
+      1464.4,
+      [
+       160.3,
+       63.2,
+       11.7
+      ]
+     ],
+     [
+      90.0,
+      1463.3,
+      [
+       160.3,
+       16.7,
+       23.8
+      ]
+     ],
+     [
+      90.0,
+      1142.0,
+      [
+       160.3,
+       6.5,
+       77.1
+      ]
+     ],
+     [
+      90.0,
+      1091.1,
+      [
+       160.3,
+       -62.2,
+       8.3
+      ]
+     ],
+     [
+      90.0,
+      781.0,
+      [
+       160.3,
+       -58.5,
+       48.3
+      ]
+     ]
+    ],
+    "note": "faces > 55 deg from vertical, not on the bed; flat bridges (window lintels) show here"
+   },
+   "BUMPER_LOWER": {
+    "min_thickness_mm": 0.05,
+    "p05_thickness_mm": 2.98,
+    "p20_thickness_mm": 5.98,
+    "median_thickness_mm": 8.48,
+    "thin_faces_lt_1mm": 12,
+    "thin_faces_top": [
+     [
+      1.0,
+      [
+       166.9,
+       -13.8,
+       -25.2
+      ]
+     ],
+     [
+      1.0,
+      [
+       166.9,
+       -13.6,
+       -25.4
+      ]
+     ],
+     [
+      1.0,
+      [
+       166.9,
+       -10.4,
+       -25.4
+      ]
+     ],
+     [
+      1.0,
+      [
+       166.9,
+       -10.2,
+       -25.2
+      ]
+     ],
+     [
+      1.0,
+      [
+       166.9,
+       10.2,
+       -25.2
+      ]
+     ]
+    ],
+    "faces_measured": 581,
+    "overhang_area_mm2": 440.7,
+    "overhang_fraction": 0.0506,
+    "overhang_top_faces": [
+     [
+      90.0,
+      104.0,
+      [
+       167.7,
+       17.3,
+       -26.9
+      ]
+     ],
+     [
+      90.0,
+      104.0,
+      [
+       171.7,
+       17.3,
+       -21.1
+      ]
+     ],
+     [
+      90.0,
+      104.0,
+      [
+       171.7,
+       -17.3,
+       -21.7
+      ]
+     ],
+     [
+      90.0,
+      38.6,
+      [
+       167.7,
+       -39.1,
+       -26.3
+      ]
+     ],
+     [
+      90.0,
+      17.4,
+      [
+       167.7,
+       -17.3,
+       -26.6
+      ]
+     ],
+     [
+      90.0,
+      11.4,
+      [
+       167.7,
+       4.0,
+       -26.5
+      ]
+     ]
+    ],
+    "note": "faces > 55 deg from vertical, not on the bed; flat bridges (window lintels) show here"
+   },
+   "KEEPER_L": {
+    "min_thickness_mm": 1.99,
+    "p05_thickness_mm": 2.21,
+    "p20_thickness_mm": 2.38,
+    "median_thickness_mm": 4.85,
+    "thin_faces_lt_1mm": 0,
+    "thin_faces_top": [],
+    "faces_measured": 420,
+    "overhang_area_mm2": 0.0,
+    "overhang_fraction": 0.0,
+    "overhang_top_faces": [],
+    "note": "faces > 55 deg from vertical, not on the bed; flat bridges (window lintels) show here"
+   },
+   "KEEPER_R": {
+    "min_thickness_mm": 1.99,
+    "p05_thickness_mm": 2.21,
+    "p20_thickness_mm": 2.38,
+    "median_thickness_mm": 2.38,
+    "thin_faces_lt_1mm": 0,
+    "thin_faces_top": [],
+    "faces_measured": 404,
+    "overhang_area_mm2": 0.0,
+    "overhang_fraction": 0.0,
+    "overhang_top_faces": [],
+    "note": "faces > 55 deg from vertical, not on the bed; flat bridges (window lintels) show here"
+   }
+  },
+  "mass": {
+   "parts_g": {
+    "TAIL": 95.5,
+    "CABIN": 143.2,
+    "NOSE": 48.7,
+    "FACE": 73.2,
+    "BUMPER_LOWER": 13.7,
+    "KEEPER_L": 6.3,
+    "KEEPER_R": 2.1
+   },
+   "total_g": 382.7,
+   "target_g": 180.0,
+   "pass_": false,
+   "densities": {
+    "PETG": 1.27,
+    "PLA": 1.24,
+    "TPU": 1.21
+   },
+   "assumption": "walls <= 2.4 mm = 4-6 perimeters, i.e. solid; bumper bars at BUMPER_INFILL",
+   "cog_vehicle_mm": [
+    109.3,
+    0.7,
+    105.6
+   ],
+   "cog_note": "x from the rear axle (wheelbase 156): mid-wheelbase would be 78; z is high because the protected parts are high"
+  },
+  "csg_failures": [],
+  "elapsed_s": 49.1,
+  "summary": {
+   "impactor_failed": 0,
+   "impactor_min_eff_mm": 6.12,
+   "fov_pass": true,
+   "interference_count": 0,
+   "steering_ok": true,
+   "ground_ok": true,
+   "mass_g": 382.7,
+   "mass_ok": false,
+   "all_parts_fit_180": null
+  },
+  "mode": "smoke"
+ },
+ "build_log": [
+  "car_look_v1 C1 variant fable: loaded /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/model/out_fable/piracer_merged.blend",
+  "body frame: deck pose {'deck_pitch_deg': 0.0, 'deck_roll_deg': 0.0, 'rear_pin_x': 6.0, 'deck_offset_x': 0.0, 'deck_bottom_z': 52.0} origin (vehicle mm): [68.9, 0.0, 60.0] check plate top in B: {'plate_top_mean_B': [0.147, 8.634, -0.0], 'plate_bb_B': [[-55.0, -53.75, -4.0], [55.0, 53.75, -0.0]]}",
+  "model: 407 objects; classes: fragile=174, cable=22, tub=12, tyre=36, hard=163",
+  "strict motion: {'strict_lock_deg': 35.0, 'strict_bump': 15.0, 'strict_droop': 10.0, 'tyre_widen_mm': 3.2, 'shock_tower_top_mid': -4.416888058185577, 'MID_BOTTOM_Z': 11.583111941814423, 'env_bb': [[-96.05, -98.77, -68.2], [122.07, 98.77, 11.11]]}",
+  "X_FACE derived: 162.7",
+  "design (styled inner numbers): {\"W\": 56.75, \"W_out\": 58.35, \"X_rear_in\": -30.0, \"X_rear_out\": -32.4, \"Z_roof_in\": 69.0, \"Z_roof_out\": 71.4, \"Wn\": 30.8, \"Wn_out\": 33.2, \"X_front_out\": 162.71, \"X_front_in\": 160.31, \"front_wall_ahead_of_lens_actual\": 11.0, \"profile\": \"carlook\", \"Z_nose_in\": 88.31, \"Z_nose_out\": 90.71, \"X_ramp0\": 100.0, \"X_ramp1\": 135.0, \"Z_foot\": 0.3, \"arch_z\": 16.11, \"arch_x\": [54.63578274852912, 120.11601368778068], \"need_arch\": true, \"mouth_d\": 11.0}",
+  "  step outer: vol 5390.68 cm3 bbox x[-114.0,162.7] y[-84.0,84.0] z[-34.0,90.0] verts 2124 nonmanifold_edges 0 []",
+  "  step void: vol 5324.59 cm3 bbox x[-112.0,160.3] y[-82.4,82.4] z[-39.0,87.6] verts 2088 nonmanifold_edges 0 []",
+  "  step after arches: vol 245.94 cm3 bbox x[-114.0,162.7] y[-84.0,84.0] z[-34.0,90.0] verts 4452 nonmanifold_edges 0 []",
+  "  step after lips: vol 253.21 cm3 bbox x[-114.0,162.7] y[-86.0,86.0] z[-34.0,90.0] verts 5983 nonmanifold_edges 0 []",
+  "  step after window cutters: vol 237.22 cm3 bbox x[-114.0,162.7] y[-86.0,86.0] z[-34.0,90.0] verts 9036 nonmanifold_edges 0 []",
+  "  step after windows: vol 256.14 cm3 bbox x[-114.0,162.7] y[-86.0,86.0] z[-34.0,90.0] verts 12084 nonmanifold_edges 0 []",
+  "  step after features: vol 238.54 cm3 bbox x[-114.0,164.7] y[-86.0,86.0] z[-34.0,90.0] verts 12736 nonmanifold_edges 0 []",
+  "  step after mouth: vol 245.52 cm3 bbox x[-114.0,170.7] y[-86.0,86.0] z[-34.0,90.0] verts 12818 nonmanifold_edges 0 []",
+  "  step cabin: vol 112.76 cm3 bbox x[-40.0,100.0] y[-86.0,86.0] z[-34.0,90.0] verts 8089 nonmanifold_edges 0 []",
+  "  step tail: vol 75.23 cm3 bbox x[-114.0,-30.0] y[-86.0,86.0] z[-34.0,90.0] verts 4115 nonmanifold_edges 0 []",
+  "  step nose: vol 38.35 cm3 bbox x[90.0,150.3] y[-86.0,86.0] z[-34.0,90.0] verts 2547 nonmanifold_edges 0 []",
+  "  step face: vol 57.65 cm3 bbox x[140.3,170.7] y[-84.0,84.0] z[-34.0,90.0] verts 1213 nonmanifold_edges 0 []",
+  "part TAIL: manifold=True bad_edges=0 vol=75.23 cm3",
+  "part CABIN: manifold=False bad_edges=3 vol=112.76 cm3",
+  "part NOSE: manifold=False bad_edges=1 vol=38.35 cm3",
+  "part FACE: manifold=True bad_edges=0 vol=57.65 cm3",
+  "part BUMPER_LOWER: manifold=True bad_edges=0 vol=23.91 cm3",
+  "part KEEPER_L: manifold=True bad_edges=0 vol=4.93 cm3",
+  "part KEEPER_R: manifold=True bad_edges=0 vol=1.68 cm3",
+  "stl TAIL: [172.0, 124.0, 84.0] mm, 75.23 cm3, 95.5 g, manifold=True, 8282 triangles, 414184 bytes",
+  "stl CABIN: [140.0, 172.0, 124.0] mm, 112.76 cm3, 143.2 g, manifold=False, 16236 triangles, 811884 bytes",
+  "stl NOSE: [172.0, 124.0, 60.3] mm, 38.35 cm3, 48.7 g, manifold=False, 5096 triangles, 254884 bytes",
+  "stl FACE: [168.0, 124.0, 30.4] mm, 57.65 cm3, 73.2 g, manifold=True, 2454 triangles, 122784 bytes",
+  "stl BUMPER_LOWER: [104.0, 16.0, 15.5] mm, 23.91 cm3, 30.4 g, manifold=True, 610 triangles, 30584 bytes",
+  "stl KEEPER_L: [86.0, 18.0, 7.4] mm, 4.93 cm3, 6.3 g, manifold=True, 448 triangles, 22484 bytes",
+  "stl KEEPER_R: [40.0, 18.0, 2.4] mm, 1.68 cm3, 2.1 g, manifold=True, 404 triangles, 20284 bytes",
+  "on-car STL: 34934 triangles, 1746784 bytes",
+  "camera view: {'points_ahead': 29934, 'points_inside_view': 0, 'hood_band_deg_of_80': 0.0, 'top_edge_margin_deg': -40.0, 'side_edge_margin_deg': 5.44, 'bottom_edge_margin_deg': 5.67, 'note': 'Family H: the hood band is by design; the brief allows ~10 deg of the 80. Family C: every margin should be >= 5 deg. Angles from the barrel-front apex along the modelled axis (pitch 15.9 deg).'}"
+ ],
+ "csg_failures": [],
+ "elapsed_s": 83.2
+}

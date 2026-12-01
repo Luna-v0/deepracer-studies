@@ -1,0 +1,3096 @@
+{
+ "meta": {
+  "file": "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_compare/fable_build/piracer.blend",
+  "unit_to_mm": 1.0,
+  "scale_length": 0.0010000000474974513,
+  "length_unit": "MILLIMETERS",
+  "collections": {
+   "piracer_assembly": [],
+   "piracer_dim": []
+  },
+  "view_transform": "AgX",
+  "look": "AgX - Base Contrast",
+  "exposure": 0.3499999940395355
+ },
+ "objects": [
+  {
+   "name": "base_link",
+   "type": "EMPTY",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {},
+   "rot_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "battery_7v4_lipo",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    46.0,
+    24.0,
+    39.0
+   ],
+   "props": {},
+   "bbox_min": [
+    22.0,
+    12.0,
+    30.0
+   ],
+   "bbox_max": [
+    70.0,
+    36.0,
+    48.0
+   ],
+   "nverts": 152,
+   "z_mode": 33.0
+  },
+  {
+   "name": "battery_7v4_lipo_cage",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    30.0,
+    24.0,
+    48.5
+   ],
+   "props": {},
+   "bbox_min": [
+    21.0,
+    10.5,
+    31.0
+   ],
+   "bbox_max": [
+    71.0,
+    37.5,
+    51.0
+   ],
+   "nverts": 40,
+   "z_mode": 47.5
+  },
+  {
+   "name": "cable_battery_balance_to_hat_vin",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    69.33448791503906,
+    23.334487915039062,
+    41.7969856262207
+   ],
+   "bbox_max": [
+    85.19270324707031,
+    43.99174880981445,
+    102.48981475830078
+   ],
+   "nverts": 432,
+   "z_mode": 90.8
+  },
+  {
+   "name": "cable_battery_balance_to_hat_vin_1",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    69.33448791503906,
+    24.834487915039062,
+    42.19698715209961
+   ],
+   "bbox_max": [
+    85.19271087646484,
+    45.49174880981445,
+    102.88981628417969
+   ],
+   "nverts": 432,
+   "z_mode": 91.2
+  },
+  {
+   "name": "cable_battery_main_to_esc",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    69.02863311767578,
+    18.936304092407227,
+    41.15814971923828
+   ],
+   "bbox_max": [
+    86.16148376464844,
+    25.786577224731445,
+    50.45758056640625
+   ],
+   "nverts": 288,
+   "z_mode": 47.9
+  },
+  {
+   "name": "cable_battery_main_to_esc_1",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    69.02863311767578,
+    21.736303329467773,
+    41.15814971923828
+   ],
+   "bbox_max": [
+    86.1614761352539,
+    28.586576461791992,
+    50.45758056640625
+   ],
+   "nverts": 288,
+   "z_mode": 47.9
+  },
+  {
+   "name": "cable_csi_ribbon_camera_to_pi",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    98.24656677246094,
+    -12.188032150268555,
+    64.90611267089844
+   ],
+   "bbox_max": [
+    218.62400817871094,
+    -1.85011887550354,
+    115.97103881835938
+   ],
+   "nverts": 792,
+   "z_mode": 97.5
+  },
+  {
+   "name": "cable_esc_signal_to_hat_ch0",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    70.99052429199219,
+    17.442628860473633,
+    45.66557693481445
+   ],
+   "bbox_max": [
+    99.6500015258789,
+    39.66433334350586,
+    103.59632110595703
+   ],
+   "nverts": 576,
+   "z_mode": 64.9
+  },
+  {
+   "name": "cable_esc_signal_to_hat_ch0_1",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    70.99052429199219,
+    18.842628479003906,
+    46.26557540893555
+   ],
+   "bbox_max": [
+    99.6500015258789,
+    41.064334869384766,
+    104.19631958007812
+   ],
+   "nverts": 576,
+   "z_mode": 65.5
+  },
+  {
+   "name": "cable_esc_to_motor",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    72.79051208496094,
+    -21.865177154541016,
+    42.95643997192383
+   ],
+   "bbox_max": [
+    86.2408218383789,
+    10.656708717346191,
+    52.498382568359375
+   ],
+   "nverts": 288,
+   "z_mode": 49.9
+  },
+  {
+   "name": "cable_esc_to_motor_1",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    72.79051208496094,
+    -21.865177154541016,
+    45.75644302368164
+   ],
+   "bbox_max": [
+    86.2408218383789,
+    10.656708717346191,
+    55.29838180541992
+   ],
+   "nverts": 288,
+   "z_mode": 52.7
+  },
+  {
+   "name": "cable_led_to_hat_ch2_4",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    -16.669763565063477,
+    -2.5939698219299316,
+    71.83848571777344
+   ],
+   "bbox_max": [
+    71.67118072509766,
+    6.9070634841918945,
+    103.56395721435547
+   ],
+   "nverts": 432,
+   "z_mode": 79.7
+  },
+  {
+   "name": "cable_led_to_hat_ch2_4_1",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    -16.669763565063477,
+    -1.1939697265625,
+    71.83848571777344
+   ],
+   "bbox_max": [
+    71.67118072509766,
+    8.307064056396484,
+    103.56395721435547
+   ],
+   "nverts": 432,
+   "z_mode": 79.7
+  },
+  {
+   "name": "cable_led_to_hat_ch2_4_2",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    -16.669763565063477,
+    0.20603030920028687,
+    71.83848571777344
+   ],
+   "bbox_max": [
+    71.67118072509766,
+    9.707063674926758,
+    103.56395721435547
+   ],
+   "nverts": 432,
+   "z_mode": 79.7
+  },
+  {
+   "name": "cable_led_to_hat_ch2_4_3",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    -16.669763565063477,
+    1.6060302257537842,
+    71.83848571777344
+   ],
+   "bbox_max": [
+    71.67118072509766,
+    11.107063293457031,
+    103.56395721435547
+   ],
+   "nverts": 432,
+   "z_mode": 79.7
+  },
+  {
+   "name": "cable_servo_to_hat_ch1",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    44.711021423339844,
+    -34.63106155395508,
+    43.714195251464844
+   ],
+   "bbox_max": [
+    112.59012603759766,
+    29.32212257385254,
+    103.6056137084961
+   ],
+   "nverts": 576,
+   "z_mode": 81.4
+  },
+  {
+   "name": "cable_servo_to_hat_ch1_1",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    44.711021423339844,
+    -33.23106002807617,
+    44.31419372558594
+   ],
+   "bbox_max": [
+    112.59012603759766,
+    30.722122192382812,
+    104.20561218261719
+   ],
+   "nverts": 576,
+   "z_mode": 82.0
+  },
+  {
+   "name": "cable_servo_to_hat_ch1_2",
+   "type": "CURVE",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {
+    "ends": "[<bpy id property array [3]>, <bpy id property array [3]>]"
+   },
+   "bbox_min": [
+    44.711021423339844,
+    -31.831064224243164,
+    43.714195251464844
+   ],
+   "bbox_max": [
+    112.59012603759766,
+    32.12211990356445,
+    103.6056137084961
+   ],
+   "nverts": 576,
+   "z_mode": 81.4
+  },
+  {
+   "name": "camera_board",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    214.9600067138672,
+    -2.0,
+    120.0
+   ],
+   "props": {},
+   "bbox_min": [
+    211.19162541627884,
+    -14.5,
+    108.32212492823601
+   ],
+   "bbox_max": [
+    218.72838801145554,
+    10.5,
+    131.677875071764
+   ],
+   "nverts": 8,
+   "z_mode": 108.3
+  },
+  {
+   "name": "camera_lens",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    219.9600067138672,
+    -2.0,
+    119.0
+   ],
+   "props": {},
+   "bbox_min": [
+    217.46000653902163,
+    -6.0,
+    114.99999989072153
+   ],
+   "bbox_max": [
+    222.46000688871274,
+    2.0,
+    123.00000010927847
+   ],
+   "nverts": 64,
+   "z_mode": 115.1
+  },
+  {
+   "name": "camera_link",
+   "type": "EMPTY",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    218.4600067138672,
+    -2.0,
+    119.0
+   ],
+   "props": {},
+   "rot_euler_deg": [
+    0.0,
+    15.899999076419975,
+    0.0
+   ]
+  },
+  {
+   "name": "chassis_tub",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    85.0,
+    0.0,
+    29.5
+   ],
+   "props": {},
+   "bbox_min": [
+    -20.0,
+    -40.0,
+    28.0
+   ],
+   "bbox_max": [
+    190.0,
+    40.0,
+    50.0
+   ],
+   "nverts": 504,
+   "z_mode": 31.6
+  },
+  {
+   "name": "chassis_tub_screw_148_-1",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    148.0,
+    -36.0,
+    50.099998474121094
+   ],
+   "props": {},
+   "bbox_min": [
+    146.20000004768372,
+    -37.799999952316284,
+    49.499998450279236
+   ],
+   "bbox_max": [
+    149.79999995231628,
+    -34.200000047683716,
+    50.69999849796295
+   ],
+   "nverts": 96,
+   "z_mode": 49.5
+  },
+  {
+   "name": "chassis_tub_screw_148_1",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    148.0,
+    36.0,
+    50.099998474121094
+   ],
+   "props": {},
+   "bbox_min": [
+    146.20000004768372,
+    34.200000047683716,
+    49.499998450279236
+   ],
+   "bbox_max": [
+    149.79999995231628,
+    37.799999952316284,
+    50.69999849796295
+   ],
+   "nverts": 96,
+   "z_mode": 49.5
+  },
+  {
+   "name": "chassis_tub_screw_22_-1",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    22.0,
+    -36.0,
+    50.099998474121094
+   ],
+   "props": {},
+   "bbox_min": [
+    20.200000047683716,
+    -37.799999952316284,
+    49.499998450279236
+   ],
+   "bbox_max": [
+    23.799999952316284,
+    -34.200000047683716,
+    50.69999849796295
+   ],
+   "nverts": 96,
+   "z_mode": 49.5
+  },
+  {
+   "name": "chassis_tub_screw_22_1",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    22.0,
+    36.0,
+    50.099998474121094
+   ],
+   "props": {},
+   "bbox_min": [
+    20.200000047683716,
+    34.200000047683716,
+    49.499998450279236
+   ],
+   "bbox_max": [
+    23.799999952316284,
+    37.799999952316284,
+    50.69999849796295
+   ],
+   "nverts": 96,
+   "z_mode": 49.5
+  },
+  {
+   "name": "chassis_tub_screw_85_-1",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    85.0,
+    -36.0,
+    50.099998474121094
+   ],
+   "props": {},
+   "bbox_min": [
+    83.20000004768372,
+    -37.799999952316284,
+    49.499998450279236
+   ],
+   "bbox_max": [
+    86.79999995231628,
+    -34.200000047683716,
+    50.69999849796295
+   ],
+   "nverts": 96,
+   "z_mode": 49.5
+  },
+  {
+   "name": "chassis_tub_screw_85_1",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    85.0,
+    36.0,
+    50.099998474121094
+   ],
+   "props": {},
+   "bbox_min": [
+    83.20000004768372,
+    34.200000047683716,
+    49.499998450279236
+   ],
+   "bbox_max": [
+    86.79999995231628,
+    37.799999952316284,
+    50.69999849796295
+   ],
+   "nverts": 96,
+   "z_mode": 49.5
+  },
+  {
+   "name": "deck_adapter_bar",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    6.0,
+    -2.0,
+    52.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -27.50000488762055,
+    -32.000026604948346,
+    46.0
+   ],
+   "bbox_max": [
+    169.30000793937836,
+    28.000005457842946,
+    56.0
+   ],
+   "nverts": 1503,
+   "z_mode": 52.0
+  },
+  {
+   "name": "deck_back_bracket",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    68.9000015258789,
+    -2.0000102519989014,
+    56.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -12.5999570966124,
+    -29.00000389809219,
+    60.0
+   ],
+   "bbox_max": [
+    29.9000059247374,
+    25.000003026029464,
+    82.0
+   ],
+   "nverts": 726,
+   "z_mode": 77.0
+  },
+  {
+   "name": "deck_bar_frame",
+   "type": "EMPTY",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    6.0,
+    -2.0,
+    52.0
+   ],
+   "props": {},
+   "rot_euler_deg": [
+    0.0,
+    -0.0,
+    -90.00000933466734
+   ]
+  },
+  {
+   "name": "deck_front_upright",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    68.9000015258789,
+    -2.0000102519989014,
+    56.0
+   ],
+   "props": {},
+   "bbox_min": [
+    107.89999712702041,
+    -29.000035520754505,
+    60.0
+   ],
+   "bbox_max": [
+    223.9985166669249,
+    24.999983394094386,
+    141.5097885131836
+   ],
+   "nverts": 4800,
+   "z_mode": 77.0
+  },
+  {
+   "name": "deck_plate",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    68.9000015258789,
+    -2.0000102519989014,
+    44.0
+   ],
+   "props": {},
+   "bbox_min": [
+    13.89999439809894,
+    -55.750017583429724,
+    56.0
+   ],
+   "bbox_max": [
+    123.90000865365887,
+    51.74999707943192,
+    60.0
+   ],
+   "nverts": 3316,
+   "z_mode": 56.0
+  },
+  {
+   "name": "esc_receiver_box",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    99.0,
+    18.0,
+    38.0
+   ],
+   "props": {},
+   "bbox_min": [
+    85.0,
+    3.0,
+    31.0
+   ],
+   "bbox_max": [
+    113.0,
+    33.0,
+    45.0
+   ],
+   "nverts": 96,
+   "z_mode": 31.8
+  },
+  {
+   "name": "esc_receiver_box_label",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    99.0,
+    16.0,
+    45.099998474121094
+   ],
+   "props": {},
+   "bbox_min": [
+    89.0,
+    6.0,
+    44.94999846816063
+   ],
+   "bbox_max": [
+    109.0,
+    26.0,
+    45.24999848008156
+   ],
+   "nverts": 8,
+   "z_mode": 44.9
+  },
+  {
+   "name": "esc_receiver_box_shrink0",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    79.0,
+    12.0,
+    42.0
+   ],
+   "props": {},
+   "bbox_min": [
+    70.99999989509266,
+    9.599999904632568,
+    39.59999955494146
+   ],
+   "bbox_max": [
+    87.00000010490734,
+    14.400000095367432,
+    44.40000044505854
+   ],
+   "nverts": 32,
+   "z_mode": 39.8
+  },
+  {
+   "name": "esc_receiver_box_shrink1",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    79.0,
+    18.0,
+    42.0
+   ],
+   "props": {},
+   "bbox_min": [
+    70.99999989509266,
+    15.599999904632568,
+    39.59999955494146
+   ],
+   "bbox_max": [
+    87.00000010490734,
+    20.40000009536743,
+    44.40000044505854
+   ],
+   "nverts": 32,
+   "z_mode": 39.8
+  },
+  {
+   "name": "esc_receiver_box_shrink2",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    79.0,
+    24.0,
+    42.0
+   ],
+   "props": {},
+   "bbox_min": [
+    70.99999989509266,
+    21.59999990463257,
+    39.59999955494146
+   ],
+   "bbox_max": [
+    87.00000010490734,
+    26.40000009536743,
+    44.40000044505854
+   ],
+   "nverts": 32,
+   "z_mode": 39.8
+  },
+  {
+   "name": "front_body_pin",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    131.8000030517578,
+    -2.0,
+    44.5
+   ],
+   "props": {},
+   "bbox_min": [
+    129.8000030517578,
+    -4.0,
+    37.0
+   ],
+   "bbox_max": [
+    133.8000030517578,
+    0.0,
+    52.0
+   ],
+   "nverts": 64,
+   "z_mode": 37.0
+  },
+  {
+   "name": "front_bulkhead",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    156.0,
+    0.0,
+    40.0
+   ],
+   "props": {},
+   "bbox_min": [
+    150.0,
+    -22.0,
+    28.0
+   ],
+   "bbox_max": [
+    162.0,
+    22.0,
+    52.0
+   ],
+   "nverts": 8,
+   "z_mode": 28.0
+  },
+  {
+   "name": "front_left_axle",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    156.0,
+    42.75,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    154.2000000476836,
+    33.999999864103785,
+    28.199999387077078
+   ],
+   "bbox_max": [
+    157.7999999523164,
+    51.500000135896215,
+    31.800000612922922
+   ],
+   "nverts": 24,
+   "z_mode": 28.4
+  },
+  {
+   "name": "front_left_hub_nut",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    156.0,
+    86.06999969482422,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    153.0555136203766,
+    84.5699995462055,
+    26.599999839065486
+   ],
+   "bbox_max": [
+    158.9444863796234,
+    87.56999984344294,
+    33.40000016093451
+   ],
+   "nverts": 12,
+   "z_mode": 28.3
+  },
+  {
+   "name": "front_left_lower_arm",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    162.0,
+    45.75,
+    24.0
+   ],
+   "props": {},
+   "bbox_min": [
+    142.3519032772008,
+    36.798280081697754,
+    21.0
+   ],
+   "bbox_max": [
+    169.64808966024742,
+    57.00000374071648,
+    43.0
+   ],
+   "nverts": 224,
+   "z_mode": 22.8
+  },
+  {
+   "name": "front_left_rim",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    156.0,
+    72.0,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    130.5,
+    60.92999919053538,
+    4.4999995161149435
+   ],
+   "bbox_max": [
+    181.5,
+    85.56999993523685,
+    55.54345940499915
+   ],
+   "nverts": 408,
+   "z_mode": 30.0
+  },
+  {
+   "name": "front_left_shock",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    158.55999755859375,
+    53.92000198364258,
+    34.31999969482422
+   ],
+   "props": {},
+   "bbox_min": [
+    151.47421122338477,
+    19.93929929501966,
+    22.023241615325848
+   ],
+   "bbox_max": [
+    168.5258142164323,
+    72.06070196296523,
+    55.97676302304916
+   ],
+   "nverts": 208,
+   "z_mode": 27.0
+  },
+  {
+   "name": "front_left_shock_spring",
+   "type": "CURVE",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {},
+   "bbox_min": [
+    151.96337890625,
+    28.8778076171875,
+    26.24869155883789
+   ],
+   "bbox_max": [
+    168.16957092285156,
+    65.30705261230469,
+    50.764095306396484
+   ],
+   "nverts": 1120,
+   "z_mode": 43.6
+  },
+  {
+   "name": "front_left_steering_link",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    145.0,
+    31.25,
+    35.0
+   ],
+   "props": {},
+   "bbox_min": [
+    140.51789060649793,
+    11.761980326061757,
+    32.50197335148266
+   ],
+   "bbox_max": [
+    149.48210939350207,
+    50.73801967393824,
+    37.49802664851734
+   ],
+   "nverts": 24,
+   "z_mode": 34.7
+  },
+  {
+   "name": "front_left_tyre",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    156.0,
+    72.0,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    126.20000076293945,
+    59.31471432222424,
+    0.20000053083187908
+   ],
+   "bbox_max": [
+    185.79999923706055,
+    84.68528567777577,
+    59.79999916231398
+   ],
+   "nverts": 1336,
+   "z_mode": 30.0
+  },
+  {
+   "name": "front_left_upper_link",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    161.0,
+    47.75,
+    44.0
+   ],
+   "props": {},
+   "bbox_min": [
+    158.42366118273412,
+    41.42037687266926,
+    40.486404851777664
+   ],
+   "bbox_max": [
+    163.57633881726588,
+    54.07962312733074,
+    47.513595148222336
+   ],
+   "nverts": 24,
+   "z_mode": 40.7
+  },
+  {
+   "name": "front_left_wheel_joint",
+   "type": "EMPTY",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    156.0,
+    72.0,
+    30.0
+   ],
+   "props": {},
+   "rot_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "front_right_axle",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    156.0,
+    -42.75,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    154.20000004768372,
+    -51.50000029325722,
+    28.199998622127723
+   ],
+   "bbox_max": [
+    157.79999995231628,
+    -33.99999970674278,
+    31.800001377872277
+   ],
+   "nverts": 24,
+   "z_mode": 28.4
+  },
+  {
+   "name": "front_right_hub_nut",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    156.0,
+    -86.06999969482422,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    153.0555136203766,
+    -87.56999984344294,
+    26.599999839065486
+   ],
+   "bbox_max": [
+    158.9444863796234,
+    -84.5699995462055,
+    33.40000016093451
+   ],
+   "nverts": 12,
+   "z_mode": 28.3
+  },
+  {
+   "name": "front_right_lower_arm",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    162.0,
+    -45.75,
+    24.0
+   ],
+   "props": {},
+   "bbox_min": [
+    142.3519032772008,
+    -57.00000374071648,
+    21.0
+   ],
+   "bbox_max": [
+    169.6480904325845,
+    -36.798280458744216,
+    43.0
+   ],
+   "nverts": 224,
+   "z_mode": 22.8
+  },
+  {
+   "name": "front_right_rim",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    156.0,
+    -72.0,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    130.5,
+    -85.56999993523685,
+    4.4999995161149435
+   ],
+   "bbox_max": [
+    181.5,
+    -60.92999919053538,
+    55.54345856836321
+   ],
+   "nverts": 408,
+   "z_mode": 30.0
+  },
+  {
+   "name": "front_right_shock",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    158.55999755859375,
+    -53.92000198364258,
+    34.31999969482422
+   ],
+   "props": {},
+   "bbox_min": [
+    151.47419479716555,
+    -72.06070838251051,
+    22.023238327141453
+   ],
+   "bbox_max": [
+    168.52580143504144,
+    -19.93929565131014,
+    55.976765352582476
+   ],
+   "nverts": 208,
+   "z_mode": 27.0
+  },
+  {
+   "name": "front_right_shock_spring",
+   "type": "CURVE",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {},
+   "bbox_min": [
+    151.54335021972656,
+    -64.8092269897461,
+    26.248693466186523
+   ],
+   "bbox_max": [
+    167.7412872314453,
+    -28.391769409179688,
+    50.76409912109375
+   ],
+   "nverts": 1120,
+   "z_mode": 43.6
+  },
+  {
+   "name": "front_right_steering_link",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    145.0,
+    -31.25,
+    35.0
+   ],
+   "props": {},
+   "bbox_min": [
+    140.51789049626714,
+    -50.738019909823024,
+    32.50196870041043
+   ],
+   "bbox_max": [
+    149.48210950373286,
+    -11.761980090176976,
+    37.49803129958957
+   ],
+   "nverts": 24,
+   "z_mode": 34.7
+  },
+  {
+   "name": "front_right_tyre",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    156.0,
+    -72.0,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    126.20000076293945,
+    -84.68528567777577,
+    0.20000053083187908
+   ],
+   "bbox_max": [
+    185.79999923706055,
+    -59.31471432222424,
+    59.79999916231398
+   ],
+   "nverts": 1336,
+   "z_mode": 30.0
+  },
+  {
+   "name": "front_right_upper_link",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    161.0,
+    -47.75,
+    44.0
+   ],
+   "props": {},
+   "bbox_min": [
+    158.4236613728947,
+    -54.07962100694185,
+    40.486405197732736
+   ],
+   "bbox_max": [
+    163.5763386271053,
+    -41.42037899305815,
+    47.513594802267264
+   ],
+   "nverts": 24,
+   "z_mode": 40.7
+  },
+  {
+   "name": "front_right_wheel_joint",
+   "type": "EMPTY",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    156.0,
+    -72.0,
+    30.0
+   ],
+   "props": {},
+   "rot_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "front_shock_tower",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    164.0,
+    0.0,
+    43.0
+   ],
+   "props": {},
+   "bbox_min": [
+    162.5,
+    -27.0,
+    34.0
+   ],
+   "bbox_max": [
+    165.5,
+    27.0,
+    52.0
+   ],
+   "nverts": 56,
+   "z_mode": 43.0
+  },
+  {
+   "name": "front_tower_brace",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    160.0,
+    0.0,
+    31.0
+   ],
+   "props": {},
+   "bbox_min": [
+    155.0,
+    -15.0,
+    27.0
+   ],
+   "bbox_max": [
+    165.0,
+    15.0,
+    35.0
+   ],
+   "nverts": 8,
+   "z_mode": 27.0
+  },
+  {
+   "name": "hat_pca9685",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    93.5,
+    -3.1000142097473145,
+    94.80000305175781
+   ],
+   "props": {},
+   "bbox_min": [
+    88.99999926685689,
+    -7.600014942890425,
+    94.05000305175781
+   ],
+   "bbox_max": [
+    98.00000073314311,
+    1.3999865233957962,
+    95.55000305175781
+   ],
+   "nverts": 8,
+   "z_mode": 94.1
+  },
+  {
+   "name": "hat_servo_pins",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    71.5,
+    13.899989128112793,
+    98.19999694824219
+   ],
+   "props": {},
+   "bbox_min": [
+    67.49999666012604,
+    -6.600011523569947,
+    93.94999694824219
+   ],
+   "bbox_max": [
+    75.50000333987396,
+    34.39998977979553,
+    102.44999694824219
+   ],
+   "nverts": 8,
+   "z_mode": 93.9
+  },
+  {
+   "name": "hat_vin_terminal",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    84.50000762939453,
+    37.89999008178711,
+    99.0
+   ],
+   "props": {},
+   "bbox_min": [
+    79.50000697771179,
+    33.899989267183685,
+    94.0
+   ],
+   "bbox_max": [
+    89.50000828107727,
+    41.899990896390534,
+    104.0
+   ],
+   "nverts": 8,
+   "z_mode": 94.0
+  },
+  {
+   "name": "header_stack",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    114.0,
+    14.399982452392578,
+    82.9000015258789
+   ],
+   "props": {},
+   "bbox_min": [
+    111.49999584552234,
+    -11.100017954909134,
+    73.1500015258789
+   ],
+   "bbox_max": [
+    116.50000415447766,
+    39.89998285969429,
+    92.6500015258789
+   ],
+   "nverts": 8,
+   "z_mode": 73.2
+  },
+  {
+   "name": "heatsink_fan",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    87.5,
+    13.899986267089844,
+    77.9000015258789
+   ],
+   "props": {},
+   "bbox_min": [
+    67.49999657866556,
+    -7.100016991323855,
+    72.4000015258789
+   ],
+   "bbox_max": [
+    107.50000342133444,
+    34.89998952550354,
+    83.4000015258789
+   ],
+   "nverts": 8,
+   "z_mode": 72.4
+  },
+  {
+   "name": "key",
+   "type": "LIGHT",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    300.0,
+    -350.0,
+    520.0
+   ],
+   "props": {}
+  },
+  {
+   "name": "left_steering_hinge",
+   "type": "EMPTY",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    156.0,
+    60.0,
+    30.0
+   ],
+   "props": {},
+   "rot_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "motor_380_brushed",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    50.0,
+    -21.0,
+    42.0
+   ],
+   "props": {},
+   "bbox_min": [
+    26.99999947546334,
+    -33.0,
+    29.99999899463807
+   ],
+   "bbox_max": [
+    73.00000052453666,
+    -9.0,
+    54.00000100536193
+   ],
+   "nverts": 96,
+   "z_mode": 30.1
+  },
+  {
+   "name": "motor_380_brushed_endbell",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    74.0,
+    -21.0,
+    42.0
+   ],
+   "props": {},
+   "bbox_min": [
+    72.74999949731904,
+    -32.5,
+    30.499999945360763
+   ],
+   "bbox_max": [
+    75.25000050268096,
+    -9.5,
+    53.50000005463924
+   ],
+   "nverts": 96,
+   "z_mode": 30.6
+  },
+  {
+   "name": "motor_380_brushed_heatsink",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    40.0,
+    -21.0,
+    42.0
+   ],
+   "props": {},
+   "bbox_min": [
+    28.9999962314046,
+    -36.599342346191406,
+    26.3613085706884
+   ],
+   "bbox_max": [
+    51.00000056824813,
+    -5.400659561157227,
+    57.63869524400903
+   ],
+   "nverts": 304,
+   "z_mode": 27.9
+  },
+  {
+   "name": "motor_380_brushed_pinion",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    77.5,
+    -21.0,
+    42.0
+   ],
+   "props": {},
+   "bbox_min": [
+    74.99999980329875,
+    -25.5,
+    37.499999890721526
+   ],
+   "bbox_max": [
+    80.00000019670125,
+    -16.5,
+    46.500000109278474
+   ],
+   "nverts": 40,
+   "z_mode": 37.7
+  },
+  {
+   "name": "rear_body_pin",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    6.0,
+    -2.0,
+    45.5
+   ],
+   "props": {},
+   "bbox_min": [
+    4.0,
+    -4.0,
+    39.0
+   ],
+   "bbox_max": [
+    8.0,
+    0.0,
+    52.0
+   ],
+   "nverts": 64,
+   "z_mode": 39.0
+  },
+  {
+   "name": "rear_bulkhead",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    40.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -6.0,
+    -22.0,
+    28.0
+   ],
+   "bbox_max": [
+    6.0,
+    22.0,
+    52.0
+   ],
+   "nverts": 8,
+   "z_mode": 28.0
+  },
+  {
+   "name": "rear_left_axle",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    41.5,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -1.7999999523163697,
+    33.999999864103785,
+    28.199999481449456
+   ],
+   "bbox_max": [
+    1.7999999523163697,
+    49.000000135896215,
+    31.800000518550544
+   ],
+   "nverts": 24,
+   "z_mode": 28.4
+  },
+  {
+   "name": "rear_left_hub_nut",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    83.56999969482422,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -2.944486379623413,
+    82.0699995462055,
+    26.599999839065486
+   ],
+   "bbox_max": [
+    2.944486379623413,
+    85.06999984344294,
+    33.40000016093451
+   ],
+   "nverts": 12,
+   "z_mode": 28.3
+  },
+  {
+   "name": "rear_left_lower_arm",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    6.0,
+    44.5,
+    24.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -13.50590251694058,
+    36.635403355448574,
+    21.0
+   ],
+   "bbox_max": [
+    13.505902209015588,
+    54.49999701034022,
+    43.0
+   ],
+   "nverts": 224,
+   "z_mode": 22.8
+  },
+  {
+   "name": "rear_left_rim",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    69.5,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -25.5,
+    58.42999919053538,
+    4.4999995161149435
+   ],
+   "bbox_max": [
+    25.5,
+    83.06999993523684,
+    55.54345940499915
+   ],
+   "nverts": 408,
+   "z_mode": 30.0
+  },
+  {
+   "name": "rear_left_shock",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    -2.559999704360962,
+    53.92000198364258,
+    34.31999969482422
+   ],
+   "props": {},
+   "bbox_min": [
+    -12.525801521024754,
+    19.939291905999404,
+    22.023238317467133
+   ],
+   "bbox_max": [
+    4.525801300534142,
+    72.0606991399456,
+    55.97676137411969
+   ],
+   "nverts": 208,
+   "z_mode": 27.0
+  },
+  {
+   "name": "rear_left_shock_spring",
+   "type": "CURVE",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -11.741283416748047,
+    28.391769409179688,
+    26.248693466186523
+   ],
+   "bbox_max": [
+    4.456653118133545,
+    64.8092269897461,
+    50.76409912109375
+   ],
+   "nverts": 1120,
+   "z_mode": 43.6
+  },
+  {
+   "name": "rear_left_tyre",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    69.5,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -29.799999237060547,
+    56.81471432222424,
+    0.20000053083187908
+   ],
+   "bbox_max": [
+    29.799999237060547,
+    82.18528567777577,
+    59.79999916231398
+   ],
+   "nverts": 1336,
+   "z_mode": 30.0
+  },
+  {
+   "name": "rear_left_upper_link",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    -5.0,
+    46.5,
+    44.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -7.561898941395431,
+    41.28808308213761,
+    40.53219383436856
+   ],
+   "bbox_max": [
+    -2.438101058604569,
+    51.71191691786239,
+    47.46780616563144
+   ],
+   "nverts": 24,
+   "z_mode": 40.7
+  },
+  {
+   "name": "rear_left_wheel_joint",
+   "type": "EMPTY",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    69.5,
+    30.0
+   ],
+   "props": {},
+   "rot_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "rear_post_left",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    -18.0,
+    9.0,
+    74.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -20.5,
+    6.5,
+    52.0
+   ],
+   "bbox_max": [
+    -15.5,
+    11.5,
+    96.0
+   ],
+   "nverts": 64,
+   "z_mode": 52.0
+  },
+  {
+   "name": "rear_post_right",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    -18.0,
+    -9.0,
+    74.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -20.5,
+    -11.5,
+    52.0
+   ],
+   "bbox_max": [
+    -15.5,
+    -6.5,
+    96.0
+   ],
+   "nverts": 64,
+   "z_mode": 52.0
+  },
+  {
+   "name": "rear_right_axle",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    -41.5,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -1.7999999523162842,
+    -49.00000029325722,
+    28.19999882577858
+   ],
+   "bbox_max": [
+    1.7999999523162842,
+    -33.99999970674278,
+    31.80000117422142
+   ],
+   "nverts": 24,
+   "z_mode": 28.4
+  },
+  {
+   "name": "rear_right_hub_nut",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    -83.56999969482422,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -2.944486379623413,
+    -85.06999984344294,
+    26.599999839065486
+   ],
+   "bbox_max": [
+    2.944486379623413,
+    -82.0699995462055,
+    33.40000016093451
+   ],
+   "nverts": 12,
+   "z_mode": 28.3
+  },
+  {
+   "name": "rear_right_lower_arm",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    6.0,
+    -44.5,
+    24.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -13.50590251694058,
+    -54.49999701034022,
+    21.0
+   ],
+   "bbox_max": [
+    13.505902384206394,
+    -36.635403355448574,
+    43.0
+   ],
+   "nverts": 224,
+   "z_mode": 22.8
+  },
+  {
+   "name": "rear_right_rim",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    -69.5,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -25.5,
+    -83.06999993523684,
+    4.4999995161149435
+   ],
+   "bbox_max": [
+    25.5,
+    -58.42999919053538,
+    55.54345856836321
+   ],
+   "nverts": 408,
+   "z_mode": 30.0
+  },
+  {
+   "name": "rear_right_shock",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    -2.559999704360962,
+    -53.92000198364258,
+    34.31999969482422
+   ],
+   "props": {},
+   "bbox_min": [
+    -12.525799999131621,
+    -72.06070470974643,
+    22.02323790523476
+   ],
+   "bbox_max": [
+    4.525802767472442,
+    -19.939293383536274,
+    55.976763703653006
+   ],
+   "nverts": 208,
+   "z_mode": 27.0
+  },
+  {
+   "name": "rear_right_shock_spring",
+   "type": "CURVE",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -12.169569969177246,
+    -65.30705261230469,
+    26.248693466186523
+   ],
+   "bbox_max": [
+    4.036609649658203,
+    -28.877803802490234,
+    50.76409912109375
+   ],
+   "nverts": 1120,
+   "z_mode": 43.6
+  },
+  {
+   "name": "rear_right_tyre",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    -69.5,
+    30.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -29.799999237060547,
+    -82.18528567777577,
+    0.20000053083187908
+   ],
+   "bbox_max": [
+    29.799999237060547,
+    -56.81471432222424,
+    59.79999916231398
+   ],
+   "nverts": 1336,
+   "z_mode": 30.0
+  },
+  {
+   "name": "rear_right_upper_link",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    -5.0,
+    -46.5,
+    44.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -7.561899410244332,
+    -51.711916524650405,
+    40.53219241819523
+   ],
+   "bbox_max": [
+    -2.438100589755668,
+    -41.288083475349595,
+    47.46780758180477
+   ],
+   "nverts": 24,
+   "z_mode": 40.7
+  },
+  {
+   "name": "rear_right_wheel_joint",
+   "type": "EMPTY",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    0.0,
+    -69.5,
+    30.0
+   ],
+   "props": {},
+   "rot_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "rear_shock_tower",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    -8.0,
+    0.0,
+    43.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -9.5,
+    -27.0,
+    34.0
+   ],
+   "bbox_max": [
+    -6.5,
+    27.0,
+    52.0
+   ],
+   "nverts": 56,
+   "z_mode": 43.0
+  },
+  {
+   "name": "rear_tower_brace",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    -4.0,
+    0.0,
+    31.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -9.0,
+    -15.0,
+    27.0
+   ],
+   "bbox_max": [
+    1.0,
+    15.0,
+    35.0
+   ],
+   "nverts": 8,
+   "z_mode": 27.0
+  },
+  {
+   "name": "right_steering_hinge",
+   "type": "EMPTY",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    156.0,
+    -60.0,
+    30.0
+   ],
+   "props": {},
+   "rot_euler_deg": [
+    0.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "name": "rim",
+   "type": "LIGHT",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    -350.0,
+    300.0,
+    300.0
+   ],
+   "props": {}
+  },
+  {
+   "name": "rpi4",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    89.5,
+    1.8999865055084229,
+    71.0
+   ],
+   "props": {},
+   "bbox_min": [
+    58.74841473907682,
+    -44.59001322415958,
+    67.74514842033386
+   ],
+   "bbox_max": [
+    117.09710395046292,
+    44.34365074026232,
+    87.58835983276367
+   ],
+   "nverts": 8798,
+   "z_mode": 72.2
+  },
+  {
+   "name": "screw_M2p5_+0_113",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    118.56999969482422,
+    -2.0,
+    64.5
+   ],
+   "props": {},
+   "bbox_min": [
+    116.26999974250793,
+    -4.299999952316284,
+    63.75
+   ],
+   "bbox_max": [
+    120.8699996471405,
+    0.2999999523162842,
+    65.25
+   ],
+   "nverts": 64,
+   "z_mode": 63.8
+  },
+  {
+   "name": "screw_M2p5_+0_13",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    19.239999771118164,
+    -2.0,
+    64.5
+   ],
+   "props": {},
+   "bbox_min": [
+    16.93999981880188,
+    -4.299999952316284,
+    63.75
+   ],
+   "bbox_max": [
+    21.53999972343445,
+    0.2999999523162842,
+    65.25
+   ],
+   "nverts": 64,
+   "z_mode": 63.8
+  },
+  {
+   "name": "screw_M2p5_+20_107",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    113.2300033569336,
+    -22.25,
+    64.5
+   ],
+   "props": {},
+   "bbox_min": [
+    110.93000340461731,
+    -24.549999952316284,
+    63.75
+   ],
+   "bbox_max": [
+    115.53000330924988,
+    -19.950000047683716,
+    65.25
+   ],
+   "nverts": 64,
+   "z_mode": 63.8
+  },
+  {
+   "name": "screw_M2p5_+20_19",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    24.579999923706055,
+    -22.25,
+    64.5
+   ],
+   "props": {},
+   "bbox_min": [
+    22.27999997138977,
+    -24.549999952316284,
+    63.75
+   ],
+   "bbox_max": [
+    26.87999987602234,
+    -19.950000047683716,
+    65.25
+   ],
+   "nverts": 64,
+   "z_mode": 63.8
+  },
+  {
+   "name": "screw_M2p5_-20_107",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    113.2300033569336,
+    18.25,
+    64.5
+   ],
+   "props": {},
+   "bbox_min": [
+    110.93000340461731,
+    15.950000047683716,
+    63.75
+   ],
+   "bbox_max": [
+    115.53000330924988,
+    20.549999952316284,
+    65.25
+   ],
+   "nverts": 64,
+   "z_mode": 63.8
+  },
+  {
+   "name": "screw_M2p5_-20_19",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    24.579999923706055,
+    18.25,
+    64.5
+   ],
+   "props": {},
+   "bbox_min": [
+    22.27999997138977,
+    15.950000047683716,
+    63.75
+   ],
+   "bbox_max": [
+    26.87999987602234,
+    20.549999952316284,
+    65.25
+   ],
+   "nverts": 64,
+   "z_mode": 63.8
+  },
+  {
+   "name": "servo_hat",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    89.5,
+    11.899986267089844,
+    93.19999694824219
+   ],
+   "props": {},
+   "bbox_min": [
+    61.249994705077825,
+    -20.600018335419463,
+    92.39999693632126
+   ],
+   "bbox_max": [
+    117.75000529492218,
+    44.39999086959915,
+    93.99999696016312
+   ],
+   "nverts": 8,
+   "z_mode": 92.4
+  },
+  {
+   "name": "servo_horn",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    94.0,
+    -44.0,
+    44.0
+   ],
+   "props": {},
+   "bbox_min": [
+    88.0,
+    -45.00000026226833,
+    37.99999995628861
+   ],
+   "bbox_max": [
+    100.0,
+    -42.99999973773167,
+    50.00000004371139
+   ],
+   "nverts": 64,
+   "z_mode": 38.1
+  },
+  {
+   "name": "spacer_opt",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    114.0,
+    -17.15001678466797,
+    67.0
+   ],
+   "props": {},
+   "bbox_min": [
+    111.5,
+    -19.65001678466797,
+    63.0
+   ],
+   "bbox_max": [
+    116.5,
+    -14.650016784667969,
+    71.0
+   ],
+   "nverts": 64,
+   "z_mode": 63.0
+  },
+  {
+   "name": "standoff_0",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    65.00000762939453,
+    40.89999008178711,
+    65.5
+   ],
+   "props": {},
+   "bbox_min": [
+    62.50000762939453,
+    38.39999008178711,
+    60.0
+   ],
+   "bbox_max": [
+    67.50000762939453,
+    43.39999008178711,
+    71.0
+   ],
+   "nverts": 64,
+   "z_mode": 60.0
+  },
+  {
+   "name": "standoff_1",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    65.0,
+    -17.150009155273438,
+    65.5
+   ],
+   "props": {},
+   "bbox_min": [
+    62.5,
+    -19.650009155273438,
+    60.0
+   ],
+   "bbox_max": [
+    67.5,
+    -14.650009155273438,
+    71.0
+   ],
+   "nverts": 64,
+   "z_mode": 60.0
+  },
+  {
+   "name": "standoff_2",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": "deck_bar_frame",
+   "loc_mm": [
+    114.00000762939453,
+    40.89998245239258,
+    65.5
+   ],
+   "props": {},
+   "bbox_min": [
+    111.50000762939453,
+    38.39998245239258,
+    60.0
+   ],
+   "bbox_max": [
+    116.50000762939453,
+    43.39998245239258,
+    71.0
+   ],
+   "nverts": 64,
+   "z_mode": 60.0
+  },
+  {
+   "name": "steering_servo",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    100.0,
+    -34.0,
+    39.0
+   ],
+   "props": {},
+   "bbox_min": [
+    88.5,
+    -40.0,
+    30.0
+   ],
+   "bbox_max": [
+    111.5,
+    -28.0,
+    48.0
+   ],
+   "nverts": 56,
+   "z_mode": 39.0
+  },
+  {
+   "name": "tail_led_holder",
+   "type": "MESH",
+   "collections": [
+    "piracer_assembly"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    -15.600000381469727,
+    -2.0,
+    72.0
+   ],
+   "props": {},
+   "bbox_min": [
+    -17.600000578170974,
+    -6.5,
+    67.49999991257722
+   ],
+   "bbox_max": [
+    -13.60000018476848,
+    2.5,
+    76.50000008742278
+   ],
+   "nverts": 64,
+   "z_mode": 67.6
+  },
+  {
+   "name": "tail_led_marker",
+   "type": "MESH",
+   "collections": [
+    "piracer_dim"
+   ],
+   "hide_render": false,
+   "parent": null,
+   "loc_mm": [
+    -15.600000381469727,
+    -2.0,
+    72.0
+   ],
+   "props": {
+    "flag": "position ESTIMATED (no photo of the LED mounted)"
+   },
+   "bbox_min": [
+    -18.600000490748197,
+    -4.5,
+    69.49999986886584
+   ],
+   "bbox_max": [
+    -12.600000272191256,
+    0.5,
+    74.50000013113416
+   ],
+   "nverts": 64,
+   "z_mode": 69.5
+  }
+ ]
+}

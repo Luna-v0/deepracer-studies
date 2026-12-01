@@ -1,0 +1,351 @@
+{
+  "name": "VECTOR / supercar wedge",
+  "family": "C",
+  "color": [
+    0.67,
+    0.2,
+    0.055
+  ],
+  "round": 1.1,
+  "end": 258,
+  "profile": [
+    [
+      -50,
+      83,
+      87,
+      70
+    ],
+    [
+      -32,
+      115,
+      90,
+      77
+    ],
+    [
+      12,
+      139,
+      90,
+      73
+    ],
+    [
+      47,
+      166,
+      90,
+      62
+    ],
+    [
+      127,
+      173,
+      90,
+      59
+    ],
+    [
+      195,
+      170,
+      87,
+      65
+    ],
+    [
+      237,
+      163,
+      84,
+      64
+    ],
+    [
+      258,
+      73,
+      77,
+      62
+    ]
+  ],
+  "windows": [
+    [
+      33,
+      121
+    ],
+    [
+      192,
+      121
+    ],
+    [
+      185,
+      149
+    ],
+    [
+      126,
+      162
+    ],
+    [
+      72,
+      161
+    ]
+  ],
+  "rearwindow": [
+    25,
+    61
+  ],
+  "hood_intrusion": 0,
+  "camera_origin_mm": [
+    228.83881628513336,
+    0.0,
+    133.14461708068848
+  ],
+  "camera_axes": [
+    [
+      0.9614097290477348,
+      0.0,
+      0.27512057882383445
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      -0.27512057882383445,
+      0.0,
+      0.9614097290477348
+    ]
+  ],
+  "nominal_skin_mm": 1.6,
+  "strict_arch_radii_mm": [
+    [
+      39,
+      52
+    ],
+    [
+      44,
+      52
+    ]
+  ],
+  "vents_nominal_rectangles": [
+    {
+      "feature": "lower door intake",
+      "side": -1,
+      "area_mm2": 330,
+      "role": "intake"
+    },
+    {
+      "feature": "lower door intake",
+      "side": -1,
+      "area_mm2": 330,
+      "role": "intake"
+    },
+    {
+      "feature": "lower door intake",
+      "side": -1,
+      "area_mm2": 330,
+      "role": "intake"
+    },
+    {
+      "feature": "rocker intake",
+      "side": -1,
+      "area_mm2": 396,
+      "role": "intake"
+    },
+    {
+      "feature": "rocker intake",
+      "side": -1,
+      "area_mm2": 396,
+      "role": "intake"
+    },
+    {
+      "feature": "rocker intake",
+      "side": -1,
+      "area_mm2": 396,
+      "role": "intake"
+    },
+    {
+      "feature": "rocker intake",
+      "side": -1,
+      "area_mm2": 396,
+      "role": "intake"
+    },
+    {
+      "feature": "fender gill intake",
+      "side": -1,
+      "area_mm2": 168,
+      "role": "intake"
+    },
+    {
+      "feature": "fender gill intake",
+      "side": -1,
+      "area_mm2": 168,
+      "role": "intake"
+    },
+    {
+      "feature": "fender gill intake",
+      "side": -1,
+      "area_mm2": 168,
+      "role": "intake"
+    },
+    {
+      "feature": "side window exhaust",
+      "side": -1,
+      "area_mm2": 300,
+      "role": "exhaust"
+    },
+    {
+      "feature": "side window exhaust",
+      "side": -1,
+      "area_mm2": 300,
+      "role": "exhaust"
+    },
+    {
+      "feature": "side window exhaust",
+      "side": -1,
+      "area_mm2": 300,
+      "role": "exhaust"
+    },
+    {
+      "feature": "side window exhaust",
+      "side": -1,
+      "area_mm2": 300,
+      "role": "exhaust"
+    },
+    {
+      "feature": "lower door intake",
+      "side": 1,
+      "area_mm2": 330,
+      "role": "intake"
+    },
+    {
+      "feature": "lower door intake",
+      "side": 1,
+      "area_mm2": 330,
+      "role": "intake"
+    },
+    {
+      "feature": "lower door intake",
+      "side": 1,
+      "area_mm2": 330,
+      "role": "intake"
+    },
+    {
+      "feature": "rocker intake",
+      "side": 1,
+      "area_mm2": 396,
+      "role": "intake"
+    },
+    {
+      "feature": "rocker intake",
+      "side": 1,
+      "area_mm2": 396,
+      "role": "intake"
+    },
+    {
+      "feature": "rocker intake",
+      "side": 1,
+      "area_mm2": 396,
+      "role": "intake"
+    },
+    {
+      "feature": "rocker intake",
+      "side": 1,
+      "area_mm2": 396,
+      "role": "intake"
+    },
+    {
+      "feature": "fender gill intake",
+      "side": 1,
+      "area_mm2": 168,
+      "role": "intake"
+    },
+    {
+      "feature": "fender gill intake",
+      "side": 1,
+      "area_mm2": 168,
+      "role": "intake"
+    },
+    {
+      "feature": "fender gill intake",
+      "side": 1,
+      "area_mm2": 168,
+      "role": "intake"
+    },
+    {
+      "feature": "side window exhaust",
+      "side": 1,
+      "area_mm2": 300,
+      "role": "exhaust"
+    },
+    {
+      "feature": "side window exhaust",
+      "side": 1,
+      "area_mm2": 300,
+      "role": "exhaust"
+    },
+    {
+      "feature": "side window exhaust",
+      "side": 1,
+      "area_mm2": 300,
+      "role": "exhaust"
+    },
+    {
+      "feature": "side window exhaust",
+      "side": 1,
+      "area_mm2": 300,
+      "role": "exhaust"
+    },
+    {
+      "feature": "tail panel exhaust",
+      "area_mm2": 610,
+      "role": "exhaust",
+      "clipping_note": "CAD opening area measured separately; endpoint shape may trim slot"
+    },
+    {
+      "feature": "tail panel exhaust",
+      "area_mm2": 610,
+      "role": "exhaust",
+      "clipping_note": "CAD opening area measured separately; endpoint shape may trim slot"
+    },
+    {
+      "feature": "tail panel exhaust",
+      "area_mm2": 610,
+      "role": "exhaust",
+      "clipping_note": "CAD opening area measured separately; endpoint shape may trim slot"
+    },
+    {
+      "feature": "louvred sunroof exhaust",
+      "area_mm2": 390,
+      "role": "exhaust"
+    },
+    {
+      "feature": "louvred sunroof exhaust",
+      "area_mm2": 390,
+      "role": "exhaust"
+    },
+    {
+      "feature": "louvred sunroof exhaust",
+      "area_mm2": 390,
+      "role": "exhaust"
+    },
+    {
+      "feature": "louvred sunroof exhaust",
+      "area_mm2": 390,
+      "role": "exhaust"
+    },
+    {
+      "feature": "louvred sunroof exhaust",
+      "area_mm2": 390,
+      "role": "exhaust"
+    },
+    {
+      "feature": "louvred sunroof exhaust",
+      "area_mm2": 390,
+      "role": "exhaust"
+    },
+    {
+      "feature": "louvred sunroof exhaust",
+      "area_mm2": 390,
+      "role": "exhaust"
+    },
+    {
+      "feature": "louvred sunroof exhaust",
+      "area_mm2": 390,
+      "role": "exhaust"
+    }
+  ],
+  "source": "model/out/piracer_merged.blend",
+  "appearance_note": "Window/light/trim markings are paint, physical slots in CAD are separately counted."
+}

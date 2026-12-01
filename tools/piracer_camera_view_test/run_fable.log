@@ -1,0 +1,31 @@
+variant fable {'cam': (0.2185, 0.0, 0.119), 'pitch': 15.9, 'car': 'car_fable.obj', 'note': 'Fable set (lens 119 mm)'} lenses ['pin120x80', 'fish120x80', 'cm2_62x49'] 06:00:46
+track pass straight/wide (3072, 3072, 3) in 2.0s
+track pass straight/narrow (2048, 2048, 3) in 0.5s
+track pass corner/wide (3072, 3072, 3) in 0.5s
+track pass corner/narrow (2048, 2048, 3) in 0.5s
+concepts: ['bare', 'styled_v1', 'opus_C1', 'opus_C2', 'opus_C3', 'opus_H1', 'opus_H2', 'opus_H3', 'fable_C1', 'fable_C2', 'fable_H1', 'fable_H2']
+[bare] genesis passes in 1.4s; seg ids {0: -1, 1: 0}
+[bare] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[styled_v1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[styled_v1] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 5.64% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C1] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 4.33% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C2] done in 1.7s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 4.81% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C3] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C3] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 5.48% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H1] done in 1.7s; pin120x80: body 14.17% band 9.0deg; fish120x80: body 18.08% band 9.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H2] genesis passes in 1.5s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H2] done in 1.7s; pin120x80: body 14.18% band 9.0deg; fish120x80: body 18.15% band 9.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H3] genesis passes in 1.5s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H3] done in 1.8s; pin120x80: body 15.66% band 10.9deg; fish120x80: body 18.38% band 11.0deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_C1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C1] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 6.25% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C2] done in 1.7s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 6.25% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H1] done in 1.7s; pin120x80: body 15.21% band 9.7deg; fish120x80: body 20.09% band 9.8deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_H2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H2] done in 1.7s; pin120x80: body 15.21% band 9.7deg; fish120x80: body 20.08% band 9.8deg; cm2_62x49: body 0.00% band 0.0deg
+wrote /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_camera_view_test/metrics_fable.json 06:01:12

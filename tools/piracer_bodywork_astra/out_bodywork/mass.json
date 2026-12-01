@@ -1,0 +1,16 @@
+{
+  "tag": "estimate",
+  "method": "actual signed closed mesh volume x density, 100% solid, plus guessed nylon hardware; no infill discount",
+  "printed_petg_g": 168.87680090173762,
+  "printed_pla_g": 164.88758513240523,
+  "hardware_g_guess": 11.44,
+  "total_petg_g": 180.31680090173762,
+  "target_g": 120.0,
+  "pass": false,
+  "bodywork_only_centroid_mm": [
+    92.15849220830584,
+    -2.7466061907502315,
+    123.16713615072038
+  ],
+  "note": "Added-body centroid only; whole-car handling requires measured car mass and CG. No supports/bed adhesion included."
+}

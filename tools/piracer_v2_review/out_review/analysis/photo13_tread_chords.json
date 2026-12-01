@@ -1,0 +1,257 @@
+{
+  "digitized_chords": [
+    {
+      "row": 950,
+      "left": [
+        50,
+        201
+      ],
+      "right": [
+        939,
+        1102
+      ]
+    },
+    {
+      "row": 1000,
+      "left": [
+        43,
+        198
+      ],
+      "right": [
+        946,
+        1112
+      ]
+    },
+    {
+      "row": 1050,
+      "left": [
+        51,
+        202
+      ],
+      "right": [
+        950,
+        1110
+      ]
+    }
+  ],
+  "results": [
+    {
+      "calibration": "photo13_conditional",
+      "rolling_radius_delta_mm": -1,
+      "row": 950,
+      "left_tread_width": 23.874771715297086,
+      "right_tread_width": 24.730346599233968,
+      "rear_outer_at_chord": 162.9199277429788
+    },
+    {
+      "calibration": "photo13_conditional",
+      "rolling_radius_delta_mm": -1,
+      "row": 1000,
+      "left_tread_width": 24.418850576661498,
+      "right_tread_width": 25.071991488663045,
+      "rear_outer_at_chord": 164.88284102820145
+    },
+    {
+      "calibration": "photo13_conditional",
+      "rolling_radius_delta_mm": -1,
+      "row": 1050,
+      "left_tread_width": 23.969551455549023,
+      "right_tread_width": 24.321782802592807,
+      "rear_outer_at_chord": 164.49094801260082
+    },
+    {
+      "calibration": "photo13_conditional",
+      "rolling_radius_delta_mm": 0,
+      "row": 950,
+      "left_tread_width": 23.7561488782236,
+      "right_tread_width": 24.60738101063781,
+      "rear_outer_at_chord": 162.11015147724493
+    },
+    {
+      "calibration": "photo13_conditional",
+      "rolling_radius_delta_mm": 0,
+      "row": 1000,
+      "left_tread_width": 24.29635432944079,
+      "right_tread_width": 24.946618978992262,
+      "rear_outer_at_chord": 164.05704743303295
+    },
+    {
+      "calibration": "photo13_conditional",
+      "rolling_radius_delta_mm": 0,
+      "row": 1050,
+      "left_tread_width": 23.835333743023554,
+      "right_tread_width": 24.187981338991634,
+      "rear_outer_at_chord": 163.5780676908073
+    },
+    {
+      "calibration": "photo13_conditional",
+      "rolling_radius_delta_mm": 1,
+      "row": 950,
+      "left_tread_width": 23.637585829665667,
+      "right_tread_width": 24.48448450433166,
+      "rear_outer_at_chord": 161.3008066923869
+    },
+    {
+      "calibration": "photo13_conditional",
+      "rolling_radius_delta_mm": 1,
+      "row": 1000,
+      "left_tread_width": 24.17401155067371,
+      "right_tread_width": 24.82137218230436,
+      "rear_outer_at_chord": 163.2321837202502
+    },
+    {
+      "calibration": "photo13_conditional",
+      "rolling_radius_delta_mm": 1,
+      "row": 1050,
+      "left_tread_width": 23.702574030146252,
+      "right_tread_width": 24.055408497435366,
+      "rear_outer_at_chord": 162.67432914462364
+    },
+    {
+      "calibration": "photo13_calibration_free",
+      "rolling_radius_delta_mm": -1,
+      "row": 950,
+      "left_tread_width": 23.3642344405134,
+      "right_tread_width": 24.06620879493485,
+      "rear_outer_at_chord": 158.98848133123167
+    },
+    {
+      "calibration": "photo13_calibration_free",
+      "rolling_radius_delta_mm": -1,
+      "row": 1000,
+      "left_tread_width": 23.862887595777536,
+      "right_tread_width": 24.37426434330736,
+      "rear_outer_at_chord": 160.71045761707597
+    },
+    {
+      "calibration": "photo13_calibration_free",
+      "rolling_radius_delta_mm": -1,
+      "row": 1050,
+      "left_tread_width": 23.40116669368345,
+      "right_tread_width": 23.632459031132882,
+      "rear_outer_at_chord": 160.2095535042091
+    },
+    {
+      "calibration": "photo13_calibration_free",
+      "rolling_radius_delta_mm": 0,
+      "row": 950,
+      "left_tread_width": 23.23861832183718,
+      "right_tread_width": 23.93692306146812,
+      "rear_outer_at_chord": 158.13403897136106
+    },
+    {
+      "calibration": "photo13_calibration_free",
+      "rolling_radius_delta_mm": 0,
+      "row": 1000,
+      "left_tread_width": 23.734206001376222,
+      "right_tread_width": 24.24298247814903,
+      "rear_outer_at_chord": 159.8443424799721
+    },
+    {
+      "calibration": "photo13_calibration_free",
+      "rolling_radius_delta_mm": 0,
+      "row": 1050,
+      "left_tread_width": 23.261412497242134,
+      "right_tread_width": 23.492970686301845,
+      "rear_outer_at_chord": 159.25840189173772
+    },
+    {
+      "calibration": "photo13_calibration_free",
+      "rolling_radius_delta_mm": 1,
+      "row": 950,
+      "left_tread_width": 23.113097486276075,
+      "right_tread_width": 23.807727009875094,
+      "rear_outer_at_chord": 157.28021682129048
+    },
+    {
+      "calibration": "photo13_calibration_free",
+      "rolling_radius_delta_mm": 1,
+      "row": 1000,
+      "left_tread_width": 23.605653037656154,
+      "right_tread_width": 24.111819153267078,
+      "rear_outer_at_chord": 158.97905095791097
+    },
+    {
+      "calibration": "photo13_calibration_free",
+      "rolling_radius_delta_mm": 1,
+      "row": 1050,
+      "left_tread_width": 23.123068059286595,
+      "right_tread_width": 23.354731214193407,
+      "rear_outer_at_chord": 158.31630171855286
+    },
+    {
+      "calibration": "photo13_without_tape",
+      "rolling_radius_delta_mm": -1,
+      "row": 950,
+      "left_tread_width": 24.969241963388022,
+      "right_tread_width": 25.665709522929085,
+      "rear_outer_at_chord": 169.73218362513836
+    },
+    {
+      "calibration": "photo13_without_tape",
+      "rolling_radius_delta_mm": -1,
+      "row": 1000,
+      "left_tread_width": 25.54709938324779,
+      "right_tread_width": 26.024787885905347,
+      "rear_outer_at_chord": 171.82212587920037
+    },
+    {
+      "calibration": "photo13_without_tape",
+      "rolling_radius_delta_mm": -1,
+      "row": 1050,
+      "left_tread_width": 25.10245938849416,
+      "right_tread_width": 25.26393198936338,
+      "rear_outer_at_chord": 171.5613932347592
+    },
+    {
+      "calibration": "photo13_without_tape",
+      "rolling_radius_delta_mm": 0,
+      "row": 950,
+      "left_tread_width": 24.850107650784103,
+      "right_tread_width": 25.54315324778498,
+      "rear_outer_at_chord": 168.92202428453277
+    },
+    {
+      "calibration": "photo13_without_tape",
+      "rolling_radius_delta_mm": 0,
+      "row": 1000,
+      "left_tread_width": 25.42368354176927,
+      "right_tread_width": 25.89957435388581,
+      "rear_outer_at_chord": 170.99377711311382
+    },
+    {
+      "calibration": "photo13_without_tape",
+      "rolling_radius_delta_mm": 0,
+      "row": 1050,
+      "left_tread_width": 24.965101333621114,
+      "right_tread_width": 25.12884802346413,
+      "rear_outer_at_chord": 170.63351737780158
+    },
+    {
+      "calibration": "photo13_without_tape",
+      "rolling_radius_delta_mm": 1,
+      "row": 950,
+      "left_tread_width": 24.73103178392858,
+      "right_tread_width": 25.420664716257193,
+      "rear_outer_at_chord": 168.11228748677124
+    },
+    {
+      "calibration": "photo13_without_tape",
+      "rolling_radius_delta_mm": 1,
+      "row": 1000,
+      "left_tread_width": 25.300447598387215,
+      "right_tread_width": 25.774503431531713,
+      "rear_outer_at_chord": 170.16650188621685
+    },
+    {
+      "calibration": "photo13_without_tape",
+      "rolling_radius_delta_mm": 1,
+      "row": 1050,
+      "left_tread_width": 24.829459589475995,
+      "right_tread_width": 24.99514926270789,
+      "rear_outer_at_chord": 169.71618454289666
+    }
+  ],
+  "pixel_edge_sd_assumed": 3,
+  "warning": "Rolling surface, camera calibration and manual tread/sidewall boundary are assumptions; not independent of the prior chassis fit."
+}

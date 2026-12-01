@@ -1,0 +1,1624 @@
+{
+  "settings": {
+    "tag": "estimate",
+    "line_width_mm": 0.4,
+    "perimeters": 4,
+    "layer_mm": 0.2,
+    "top_layers": 4,
+    "bottom_layers": 4,
+    "infill_fraction": 0.2,
+    "voxel_steps_mm": [
+      0.2,
+      0.4
+    ],
+    "ray_epsilon_mm": 0.0001,
+    "density_PETG_g_cm3": 1.27,
+    "density_PLA_g_cm3": 1.24,
+    "uncertainty_relative": 0.05
+  },
+  "method": "Ray-cast occupancy in print orientation; erode occupied XY by four extrusion widths and Z by top/bottom skins; only the remaining core receives 20% infill. Normalize fractions to closed-mesh CAD volume; compare voxel grids. Per-part uniform fraction for estimated centroid. No support/brim/purge mass. Hardware separate guess, not included in printed centroid.",
+  "limitations": "No slicer toolpath, extrusion overlap, acceleration, shrinkage, moisture or measured density. Report +/-5% printing uncertainty or larger grid disagreement; hardware uncertainty additional. FDM thin ribs are nearly solid.",
+  "variants": {
+    "astra": {
+      "tag": "estimate",
+      "printed_PETG_20pct_g": 162.03013626956707,
+      "printed_PLA_20pct_g": 158.2026527356403,
+      "hardware_g_guess": 11.44,
+      "total_PETG_20pct_g": 173.47013626956706,
+      "total_PLA_20pct_g": 169.6426527356403,
+      "total_PETG_100pct_g": 180.31680096864727,
+      "total_PLA_100pct_g": 176.32758519773435,
+      "grid_disagreement_g": 0.28815303245190793,
+      "print_material_uncertainty_g": 8.101506813478354,
+      "total_PETG_estimate_range_g": [
+        165.3686294560887,
+        181.57164308304542
+      ],
+      "solid_printed_centroid_mm_CAD": [
+        92.1584921717942,
+        -2.7466061568548112,
+        123.16713612382117
+      ],
+      "estimated_printed_centroid_mm": [
+        90.81691342385797,
+        -2.7417262358244003,
+        122.75967069581526
+      ],
+      "target_g": 120.0,
+      "pass": false,
+      "printed_volume_mm3_CAD": 132973.85903043093
+    },
+    "fable": {
+      "tag": "estimate",
+      "printed_PETG_20pct_g": 165.13587383749268,
+      "printed_PLA_20pct_g": 161.23502642400862,
+      "hardware_g_guess": 11.44,
+      "total_PETG_20pct_g": 176.57587383749268,
+      "total_PLA_20pct_g": 172.67502642400862,
+      "total_PETG_100pct_g": 183.42054693942222,
+      "total_PLA_100pct_g": 179.35801433455399,
+      "grid_disagreement_g": 0.30649119099322203,
+      "print_material_uncertainty_g": 8.256793691874634,
+      "total_PETG_estimate_range_g": [
+        168.31908014561805,
+        184.8326675293673
+      ],
+      "solid_printed_centroid_mm_CAD": [
+        91.73537524682753,
+        -3.2716058398035317,
+        121.52773658888472
+      ],
+      "estimated_printed_centroid_mm": [
+        90.40128052316993,
+        -3.289575614883326,
+        121.0803071070198
+      ],
+      "target_g": 120.0,
+      "pass": false,
+      "printed_volume_mm3_CAD": 135417.75349560805
+    },
+    "roll4": {
+      "tag": "estimate",
+      "printed_PETG_20pct_g": 162.47660450567807,
+      "printed_PLA_20pct_g": 158.63857447798497,
+      "hardware_g_guess": 11.44,
+      "total_PETG_20pct_g": 173.91660450567807,
+      "total_PLA_20pct_g": 170.07857447798497,
+      "total_PETG_100pct_g": 180.63666102602002,
+      "total_PLA_100pct_g": 176.63988950572033,
+      "grid_disagreement_g": 0.27769991070162514,
+      "print_material_uncertainty_g": 8.123830225283903,
+      "total_PETG_estimate_range_g": [
+        165.79277428039416,
+        182.04043473096198
+      ],
+      "solid_printed_centroid_mm_CAD": [
+        92.16947697644112,
+        -3.0142636665570013,
+        122.99584544135038
+      ],
+      "estimated_printed_centroid_mm": [
+        90.81595113178595,
+        -3.050593952399469,
+        122.55555005533671
+      ],
+      "target_g": 120.0,
+      "pass": false,
+      "printed_volume_mm3_CAD": 133225.71734332285
+    }
+  },
+  "parts": {
+    "side_R_rear": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 13545.4843549938,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 1707488,
+          "infill_core_voxels": 45960,
+          "infill_core_fraction": 0.026916733821848237,
+          "voxel_volume_mm3": 13659.904000000004
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 213402,
+          "infill_core_voxels": 6188,
+          "infill_core_fraction": 0.028996916617463755,
+          "voxel_volume_mm3": 13657.728000000003
+        }
+      ],
+      "material_fraction_estimate": 0.9784666129425215,
+      "PETG_g": 16.832331330820807,
+      "PLA_g": 16.434717204895904,
+      "grid_disagreement_PETG_g": 0.028627916849754815
+    },
+    "side_R_front": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 11245.073189988128,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 1417904,
+          "infill_core_voxels": 42064,
+          "infill_core_fraction": 0.029666324377390852,
+          "voxel_volume_mm3": 11343.232000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 177696,
+          "infill_core_voxels": 5774,
+          "infill_core_fraction": 0.032493697100666304,
+          "voxel_volume_mm3": 11372.544000000004
+        }
+      ],
+      "material_fraction_estimate": 0.9762669404980873,
+      "PETG_g": 13.942305362560807,
+      "PLA_g": 13.612959566594803,
+      "grid_disagreement_PETG_g": 0.032302717419945726
+    },
+    "side_splice_-1_114": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1520.5158506567768,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 190621,
+          "infill_core_voxels": 36860,
+          "infill_core_fraction": 0.1933679919840941,
+          "voxel_volume_mm3": 1524.9680000000003
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 22920,
+          "infill_core_voxels": 4656,
+          "infill_core_fraction": 0.2031413612565445,
+          "voxel_volume_mm3": 1466.8800000000003
+        }
+      ],
+      "material_fraction_estimate": 0.8453056064127247,
+      "PETG_g": 1.632331727963475,
+      "PLA_g": 1.5937727107674875,
+      "grid_disagreement_PETG_g": 0.015098331899372047
+    },
+    "side_splice_-1_146": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1520.5160526625434,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 190623,
+          "infill_core_voxels": 36860,
+          "infill_core_fraction": 0.19336596318387603,
+          "voxel_volume_mm3": 1524.9840000000004
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 22920,
+          "infill_core_voxels": 4656,
+          "infill_core_fraction": 0.2031413612565445,
+          "voxel_volume_mm3": 1466.8800000000003
+        }
+      ],
+      "material_fraction_estimate": 0.8453072294528992,
+      "PETG_g": 1.632335079004838,
+      "PLA_g": 1.593775982650393,
+      "grid_disagreement_PETG_g": 0.015101468085709488
+    },
+    "side_L_rear": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 13236.759364773863,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 1668636,
+          "infill_core_voxels": 40848,
+          "infill_core_fraction": 0.02447987458019604,
+          "voxel_volume_mm3": 13349.088000000003
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 208530,
+          "infill_core_voxels": 5512,
+          "infill_core_fraction": 0.026432647580683834,
+          "voxel_volume_mm3": 13345.920000000004
+        }
+      ],
+      "material_fraction_estimate": 0.9804161003358431,
+      "PETG_g": 16.48146563681934,
+      "PLA_g": 16.092139676894472,
+      "grid_disagreement_PETG_g": 0.02626196048230701
+    },
+    "side_L_front": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 10906.940264796865,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 1375422,
+          "infill_core_voxels": 37328,
+          "infill_core_fraction": 0.02713930706357758,
+          "voxel_volume_mm3": 11003.376000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 172356,
+          "infill_core_voxels": 5134,
+          "infill_core_fraction": 0.029787184664299474,
+          "voxel_volume_mm3": 11030.784000000003
+        }
+      ],
+      "material_fraction_estimate": 0.978288554349138,
+      "PETG_g": 13.551071226506075,
+      "PLA_g": 13.230967181785457,
+      "grid_disagreement_PETG_g": 0.029342326704680288
+    },
+    "side_splice_1_114": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1520.5158578737291,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 190626,
+          "infill_core_voxels": 36860,
+          "infill_core_fraction": 0.19336292006337016,
+          "voxel_volume_mm3": 1525.0080000000003
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 22920,
+          "infill_core_voxels": 4656,
+          "infill_core_fraction": 0.2031413612565445,
+          "voxel_volume_mm3": 1466.8800000000003
+        }
+      ],
+      "material_fraction_estimate": 0.8453096639493038,
+      "PETG_g": 1.6323395710380135,
+      "PLA_g": 1.5937803685725487,
+      "grid_disagreement_PETG_g": 0.015106167297899448
+    },
+    "side_splice_1_146": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1520.5160527631706,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 190624,
+          "infill_core_voxels": 36860,
+          "infill_core_fraction": 0.1933649487997314,
+          "voxel_volume_mm3": 1524.9920000000004
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 22920,
+          "infill_core_voxels": 4656,
+          "infill_core_fraction": 0.2031413612565445,
+          "voxel_volume_mm3": 1466.8800000000003
+        }
+      ],
+      "material_fraction_estimate": 0.8453080409602148,
+      "PETG_g": 1.632336646178439,
+      "PLA_g": 1.5937775128041451,
+      "grid_disagreement_PETG_g": 0.015103035152282437
+    },
+    "roof_rear": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 15422.974621581196,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 1913166,
+          "infill_core_voxels": 42008,
+          "infill_core_fraction": 0.021957321006122837,
+          "voxel_volume_mm3": 15305.328000000003
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 243852,
+          "infill_core_voxels": 5584,
+          "infill_core_fraction": 0.022899135541229926,
+          "voxel_volume_mm3": 15606.528000000004
+        }
+      ],
+      "material_fraction_estimate": 0.9824341431951017,
+      "PETG_g": 19.24311220949861,
+      "PLA_g": 18.78855050376242,
+      "grid_disagreement_PETG_g": 0.01475799097996261
+    },
+    "roof_front": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 14248.694093680911,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 1765628,
+          "infill_core_voxels": 44712,
+          "infill_core_fraction": 0.025323567591814356,
+          "voxel_volume_mm3": 14125.024000000003
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 225276,
+          "infill_core_voxels": 5952,
+          "infill_core_fraction": 0.026420923666968518,
+          "voxel_volume_mm3": 14417.664000000004
+        }
+      ],
+      "material_fraction_estimate": 0.9797411459265485,
+      "PETG_g": 17.729240486710722,
+      "PLA_g": 17.310439530331728,
+      "grid_disagreement_PETG_g": 0.01588606528314089
+    },
+    "roof_splice_-1": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1520.5226885105794,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 190680,
+          "infill_core_voxels": 36860,
+          "infill_core_fraction": 0.1933081602685127,
+          "voxel_volume_mm3": 1525.4400000000003
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 24120,
+          "infill_core_voxels": 4744,
+          "infill_core_fraction": 0.1966832504145937,
+          "voxel_volume_mm3": 1543.6800000000003
+        }
+      ],
+      "material_fraction_estimate": 0.8453534717851898,
+      "PETG_g": 1.6324314997489227,
+      "PLA_g": 1.5938701257391055,
+      "grid_disagreement_PETG_g": 0.005214011561170895
+    },
+    "roof_splice_1": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1520.522660694732,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 190680,
+          "infill_core_voxels": 36860,
+          "infill_core_fraction": 0.1933081602685127,
+          "voxel_volume_mm3": 1525.4400000000003
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 24120,
+          "infill_core_voxels": 4744,
+          "infill_core_fraction": 0.1966832504145937,
+          "voxel_volume_mm3": 1543.6800000000003
+        }
+      ],
+      "material_fraction_estimate": 0.8453534717851898,
+      "PETG_g": 1.632431469885859,
+      "PLA_g": 1.593870096581469,
+      "grid_disagreement_PETG_g": 0.005214011465787806
+    },
+    "tail_grille": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 12866.15993003206,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 1603625,
+          "infill_core_voxels": 22152,
+          "infill_core_fraction": 0.013813703328396602,
+          "voxel_volume_mm3": 12829.000000000004
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 203472,
+          "infill_core_voxels": 3032,
+          "infill_core_fraction": 0.014901313202799402,
+          "voxel_volume_mm3": 13022.208000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9889490373372827,
+      "PETG_g": 16.15945012583156,
+      "PLA_g": 15.77773083152058,
+      "grid_disagreement_PETG_g": 0.01421725638691751
+    },
+    "bumper_lower": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 3786.1701418687758,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 469323,
+          "infill_core_voxels": 16720,
+          "infill_core_fraction": 0.03562578437451393,
+          "voxel_volume_mm3": 3754.5840000000007
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 57693,
+          "infill_core_voxels": 2120,
+          "infill_core_fraction": 0.036746225711958125,
+          "voxel_volume_mm3": 3692.3520000000008
+        }
+      ],
+      "material_fraction_estimate": 0.9714993725003889,
+      "PETG_g": 4.671392634596634,
+      "PLA_g": 4.561044777086478,
+      "grid_disagreement_PETG_g": 0.004310056442147645
+    },
+    "eyebrow": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 4906.274593526926,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 613300,
+          "infill_core_voxels": 145568,
+          "infill_core_fraction": 0.23735203000163052,
+          "voxel_volume_mm3": 4906.4000000000015
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 76944,
+          "infill_core_voxels": 18256,
+          "infill_core_fraction": 0.23726346433770015,
+          "voxel_volume_mm3": 4924.416000000001
+        }
+      ],
+      "material_fraction_estimate": 0.8101183759986956,
+      "PETG_g": 5.047822271507852,
+      "PLA_g": 4.9285823753305005,
+      "grid_disagreement_PETG_g": 0.00044147990626893744
+    },
+    "roof_cleat_-1_-20": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4669780535711,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105509,
+          "infill_core_voxels": 8566,
+          "infill_core_fraction": 0.08118738685799316,
+          "voxel_volume_mm3": 844.0720000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 13131,
+          "infill_core_voxels": 1114,
+          "infill_core_fraction": 0.08483740766125962,
+          "voxel_volume_mm3": 840.3840000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9350500905136054,
+      "PETG_g": 0.9956909521265093,
+      "PLA_g": 0.9721706934148594,
+      "grid_disagreement_PETG_g": 0.003109388663351383
+    },
+    "roof_cleat_-1_70": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4664561413819,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105254,
+          "infill_core_voxels": 8566,
+          "infill_core_fraction": 0.0813840804149961,
+          "voxel_volume_mm3": 842.0320000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 13131,
+          "infill_core_voxels": 1114,
+          "infill_core_fraction": 0.08483740766125962,
+          "voxel_volume_mm3": 840.3840000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9348927356680031,
+      "PETG_g": 0.9955227726637977,
+      "PLA_g": 0.9720064866953615,
+      "grid_disagreement_PETG_g": 0.00294182704300016
+    },
+    "roof_cleat_-1_140": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4664823264026,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105254,
+          "infill_core_voxels": 8566,
+          "infill_core_fraction": 0.0813840804149961,
+          "voxel_volume_mm3": 842.0320000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 13131,
+          "infill_core_voxels": 1114,
+          "infill_core_fraction": 0.08483740766125962,
+          "voxel_volume_mm3": 840.3840000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9348927356680031,
+      "PETG_g": 0.9955228037536334,
+      "PLA_g": 0.9720065170507918,
+      "grid_disagreement_PETG_g": 0.0029418271348724124
+    },
+    "roof_cleat_-1_232": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4675652619635,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105592,
+          "infill_core_voxels": 8566,
+          "infill_core_fraction": 0.08112356996742177,
+          "voxel_volume_mm3": 844.7360000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 13131,
+          "infill_core_voxels": 1114,
+          "infill_core_fraction": 0.08483740766125962,
+          "voxel_volume_mm3": 840.3840000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9351011440260626,
+      "PETG_g": 0.9957460139716159,
+      "PLA_g": 0.9722244545864596,
+      "grid_disagreement_PETG_g": 0.0031637553681131856
+    },
+    "rear_cleat_-1_48": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4658700017768,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105405,
+          "infill_core_voxels": 8565,
+          "infill_core_fraction": 0.08125800483848014,
+          "voxel_volume_mm3": 843.2400000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 12795,
+          "infill_core_voxels": 1034,
+          "infill_core_fraction": 0.08081281750683861,
+          "voxel_volume_mm3": 818.8800000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9349935961292158,
+      "PETG_g": 0.9956294781612076,
+      "PLA_g": 0.9721106715904704,
+      "grid_disagreement_PETG_g": 0.0003792467734720762
+    },
+    "rear_cleat_-1_144": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4663727446109,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105592,
+          "infill_core_voxels": 8565,
+          "infill_core_fraction": 0.08111409955299644,
+          "voxel_volume_mm3": 844.7360000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 12795,
+          "infill_core_voxels": 1034,
+          "infill_core_fraction": 0.08081281750683861,
+          "voxel_volume_mm3": 818.8800000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9351087203576028,
+      "PETG_g": 0.9957526654377193,
+      "PLA_g": 0.9722309489313165,
+      "grid_disagreement_PETG_g": 0.000256656702245704
+    },
+    "front_cleat_-1_40": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.465289044227,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105254,
+          "infill_core_voxels": 8565,
+          "infill_core_fraction": 0.08137457958842419,
+          "voxel_volume_mm3": 842.0320000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 12795,
+          "infill_core_voxels": 1034,
+          "infill_core_fraction": 0.08081281750683861,
+          "voxel_volume_mm3": 818.8800000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9349003363292606,
+      "PETG_g": 0.9955294805243805,
+      "PLA_g": 0.9720130361025445,
+      "grid_disagreement_PETG_g": 0.00047855429420857006
+    },
+    "front_cleat_-1_160": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4651687214719,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105592,
+          "infill_core_voxels": 8565,
+          "infill_core_fraction": 0.08111409955299644,
+          "voxel_volume_mm3": 844.7360000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 12795,
+          "infill_core_voxels": 1034,
+          "infill_core_fraction": 0.08081281750683861,
+          "voxel_volume_mm3": 818.8800000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9351087203576028,
+      "PETG_g": 0.9957512355541975,
+      "PLA_g": 0.9722295528245708,
+      "grid_disagreement_PETG_g": 0.0002566563336911401
+    },
+    "roof_cleat_1_-20": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.466984340694,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105488,
+          "infill_core_voxels": 8566,
+          "infill_core_fraction": 0.08120354921886849,
+          "voxel_volume_mm3": 843.9040000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 13131,
+          "infill_core_voxels": 1114,
+          "infill_core_fraction": 0.08483740766125962,
+          "voxel_volume_mm3": 840.3840000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9350371606249052,
+      "PETG_g": 0.9956771911608747,
+      "PLA_g": 0.9721572575114051,
+      "grid_disagreement_PETG_g": 0.0030956202549879803
+    },
+    "roof_cleat_1_70": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4664569681366,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105254,
+          "infill_core_voxels": 8566,
+          "infill_core_fraction": 0.0813840804149961,
+          "voxel_volume_mm3": 842.0320000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 13131,
+          "infill_core_voxels": 1114,
+          "infill_core_fraction": 0.08483740766125962,
+          "voxel_volume_mm3": 840.3840000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9348927356680031,
+      "PETG_g": 0.995522773645415,
+      "PLA_g": 0.9720064876537909,
+      "grid_disagreement_PETG_g": 0.0029418270459008957
+    },
+    "roof_cleat_1_140": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4665036919664,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105254,
+          "infill_core_voxels": 8566,
+          "infill_core_fraction": 0.0813840804149961,
+          "voxel_volume_mm3": 842.0320000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 13131,
+          "infill_core_voxels": 1114,
+          "infill_core_fraction": 0.08483740766125962,
+          "voxel_volume_mm3": 840.3840000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9348927356680031,
+      "PETG_g": 0.9955228291212618,
+      "PLA_g": 0.9720065418191847,
+      "grid_disagreement_PETG_g": 0.002941827209835213
+    },
+    "roof_cleat_1_232": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4675667728158,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105592,
+          "infill_core_voxels": 8566,
+          "infill_core_fraction": 0.08112356996742177,
+          "voxel_volume_mm3": 844.7360000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 13131,
+          "infill_core_voxels": 1114,
+          "infill_core_fraction": 0.08483740766125962,
+          "voxel_volume_mm3": 840.3840000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9351011440260626,
+      "PETG_g": 0.9957460157658714,
+      "PLA_g": 0.9722244563383311,
+      "grid_disagreement_PETG_g": 0.0031637553738140226
+    },
+    "rear_cleat_1_48": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4658702174753,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105408,
+          "infill_core_voxels": 8565,
+          "infill_core_fraction": 0.08125569216757741,
+          "voxel_volume_mm3": 843.2640000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 12795,
+          "infill_core_voxels": 1034,
+          "infill_core_fraction": 0.08081281750683861,
+          "voxel_volume_mm3": 818.8800000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9349954462659381,
+      "PETG_g": 0.9956314485384881,
+      "PLA_g": 0.9721125954234057,
+      "grid_disagreement_PETG_g": 0.00037727665241862727
+    },
+    "rear_cleat_1_144": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4663792956027,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105592,
+          "infill_core_voxels": 8565,
+          "infill_core_fraction": 0.08111409955299644,
+          "voxel_volume_mm3": 844.7360000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 12795,
+          "infill_core_voxels": 1034,
+          "infill_core_fraction": 0.08081281750683861,
+          "voxel_volume_mm3": 818.8800000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9351087203576028,
+      "PETG_g": 0.9957526732175991,
+      "PLA_g": 0.9722309565274195,
+      "grid_disagreement_PETG_g": 0.00025665670425097933
+    },
+    "front_cleat_1_40": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4652947843584,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105254,
+          "infill_core_voxels": 8565,
+          "infill_core_fraction": 0.08137457958842419,
+          "voxel_volume_mm3": 842.0320000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 12795,
+          "infill_core_voxels": 1034,
+          "infill_core_fraction": 0.08081281750683861,
+          "voxel_volume_mm3": 818.8800000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9349003363292606,
+      "PETG_g": 0.995529487339773,
+      "PLA_g": 0.9720130427569437,
+      "grid_disagreement_PETG_g": 0.00047855429748475163
+    },
+    "front_cleat_1_160": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 838.4651659468468,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 105592,
+          "infill_core_voxels": 8565,
+          "infill_core_fraction": 0.08111409955299644,
+          "voxel_volume_mm3": 844.7360000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 12795,
+          "infill_core_voxels": 1034,
+          "infill_core_fraction": 0.08081281750683861,
+          "voxel_volume_mm3": 818.8800000000002
+        }
+      ],
+      "material_fraction_estimate": 0.9351087203576028,
+      "PETG_g": 0.995751232259086,
+      "PLA_g": 0.9722295496072965,
+      "grid_disagreement_PETG_g": 0.0002566563328418203
+    },
+    "clamp_upper_0_L": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1935.1147697631634,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 242256,
+          "infill_core_voxels": 11995,
+          "infill_core_fraction": 0.04951373753384849,
+          "voxel_volume_mm3": 1938.0480000000005
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 29204,
+          "infill_core_voxels": 1568,
+          "infill_core_fraction": 0.053691275167785234,
+          "voxel_volume_mm3": 1869.0560000000005
+        }
+      ],
+      "material_fraction_estimate": 0.9603890099729212,
+      "PETG_g": 2.360247956554364,
+      "PLA_g": 2.3044940678168593,
+      "grid_disagreement_PETG_g": 0.008213359013099214
+    },
+    "clamp_lower_0_L": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8193560232438,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77146,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 617.1680000000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 8792,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 562.6880000000001
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846305821495196,
+      "PLA_g": 0.7660960014688223,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "clamp_upper_1_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1935.1143768085792,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 242564,
+          "infill_core_voxels": 12239,
+          "infill_core_fraction": 0.050456786662489074,
+          "voxel_volume_mm3": 1940.5120000000004
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 29211,
+          "infill_core_voxels": 1576,
+          "infill_core_fraction": 0.053952278251343674,
+          "voxel_volume_mm3": 1869.5040000000004
+        }
+      ],
+      "material_fraction_estimate": 0.9596345706700087,
+      "PETG_g": 2.3583933708162994,
+      "PLA_g": 2.3026832911907174,
+      "grid_disagreement_PETG_g": 0.00687240284404752
+    },
+    "clamp_lower_1_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8193544285353,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77121,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 616.9680000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 8778,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 561.7920000000001
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846305801242398,
+      "PLA_g": 0.7660959994913837,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "clamp_upper_2_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1953.628655953674,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 244289,
+          "infill_core_voxels": 12301,
+          "infill_core_fraction": 0.05035429348026313,
+          "voxel_volume_mm3": 1954.3120000000004
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 28623,
+          "infill_core_voxels": 1461,
+          "infill_core_fraction": 0.05104286762393879,
+          "voxel_volume_mm3": 1831.8720000000005
+        }
+      ],
+      "material_fraction_estimate": 0.9597165652157895,
+      "PETG_g": 2.3811608249167295,
+      "PLA_g": 2.324912931414759,
+      "grid_disagreement_PETG_g": 0.0013667416696950178
+    },
+    "clamp_lower_2_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8209243932743,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77176,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 617.4080000000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 9948,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 636.6720000000001
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846325739794584,
+      "PLA_g": 0.7660979462476601,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "clamp_upper_3_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1975.613880383776,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 246884,
+          "infill_core_voxels": 12287,
+          "infill_core_fraction": 0.04976831224380681,
+          "voxel_volume_mm3": 1975.0720000000006
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 29911,
+          "infill_core_voxels": 1603,
+          "infill_core_fraction": 0.053592323894219515,
+          "voxel_volume_mm3": 1914.3040000000005
+        }
+      ],
+      "material_fraction_estimate": 0.9601853502049545,
+      "PETG_g": 2.4091334921197025,
+      "PLA_g": 2.3522248269515207,
+      "grid_disagreement_PETG_g": 0.007675646823229611
+    },
+    "clamp_lower_3_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8193362152921,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77121,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 616.9680000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 8778,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 561.7920000000001
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846305569934209,
+      "PLA_g": 0.7660959769069622,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "astra/clamp_upper_0_L": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1935.1147697631634,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 242256,
+          "infill_core_voxels": 11995,
+          "infill_core_fraction": 0.04951373753384849,
+          "voxel_volume_mm3": 1938.0480000000005
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 29204,
+          "infill_core_voxels": 1568,
+          "infill_core_fraction": 0.053691275167785234,
+          "voxel_volume_mm3": 1869.0560000000005
+        }
+      ],
+      "material_fraction_estimate": 0.9603890099729212,
+      "PETG_g": 2.360247956554364,
+      "PLA_g": 2.3044940678168593,
+      "grid_disagreement_PETG_g": 0.008213359013099214
+    },
+    "astra/clamp_lower_0_L": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8193560232438,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77146,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 617.1680000000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 8792,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 562.6880000000001
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846305821495196,
+      "PLA_g": 0.7660960014688223,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "astra/clamp_upper_1_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1935.1143768085792,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 242564,
+          "infill_core_voxels": 12239,
+          "infill_core_fraction": 0.050456786662489074,
+          "voxel_volume_mm3": 1940.5120000000004
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 29211,
+          "infill_core_voxels": 1576,
+          "infill_core_fraction": 0.053952278251343674,
+          "voxel_volume_mm3": 1869.5040000000004
+        }
+      ],
+      "material_fraction_estimate": 0.9596345706700087,
+      "PETG_g": 2.3583933708162994,
+      "PLA_g": 2.3026832911907174,
+      "grid_disagreement_PETG_g": 0.00687240284404752
+    },
+    "astra/clamp_lower_1_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8193544285353,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77121,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 616.9680000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 8778,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 561.7920000000001
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846305801242398,
+      "PLA_g": 0.7660959994913837,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "astra/clamp_upper_2_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1953.628655953674,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 244289,
+          "infill_core_voxels": 12301,
+          "infill_core_fraction": 0.05035429348026313,
+          "voxel_volume_mm3": 1954.3120000000004
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 28623,
+          "infill_core_voxels": 1461,
+          "infill_core_fraction": 0.05104286762393879,
+          "voxel_volume_mm3": 1831.8720000000005
+        }
+      ],
+      "material_fraction_estimate": 0.9597165652157895,
+      "PETG_g": 2.3811608249167295,
+      "PLA_g": 2.324912931414759,
+      "grid_disagreement_PETG_g": 0.0013667416696950178
+    },
+    "astra/clamp_lower_2_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8209243932743,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77176,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 617.4080000000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 9948,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 636.6720000000001
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846325739794584,
+      "PLA_g": 0.7660979462476601,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "astra/clamp_upper_3_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1975.613880383776,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 246884,
+          "infill_core_voxels": 12287,
+          "infill_core_fraction": 0.04976831224380681,
+          "voxel_volume_mm3": 1975.0720000000006
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 29911,
+          "infill_core_voxels": 1603,
+          "infill_core_fraction": 0.053592323894219515,
+          "voxel_volume_mm3": 1914.3040000000005
+        }
+      ],
+      "material_fraction_estimate": 0.9601853502049545,
+      "PETG_g": 2.4091334921197025,
+      "PLA_g": 2.3522248269515207,
+      "grid_disagreement_PETG_g": 0.007675646823229611
+    },
+    "astra/clamp_lower_3_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8193362152921,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77121,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 616.9680000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 8778,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 561.7920000000001
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846305569934209,
+      "PLA_g": 0.7660959769069622,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "fable/clamp_upper_0_L": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 2560.842240441311,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 320505,
+          "infill_core_voxels": 11968,
+          "infill_core_fraction": 0.03734107112213538,
+          "voxel_volume_mm3": 2564.0400000000004
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 38325,
+          "infill_core_voxels": 1603,
+          "infill_core_fraction": 0.04182648401826484,
+          "voxel_volume_mm3": 2452.8000000000006
+        }
+      ],
+      "material_fraction_estimate": 0.9701271431022916,
+      "PETG_g": 3.155115059651851,
+      "PLA_g": 3.0805847826522013,
+      "grid_disagreement_PETG_g": 0.011670217767192053
+    },
+    "fable/clamp_lower_0_L": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8194098941641,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77193,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 617.5440000000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 8792,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 562.6880000000001
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846306505655883,
+      "PLA_g": 0.7660960682687634,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "fable/clamp_upper_1_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 2560.841853286343,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 320807,
+          "infill_core_voxels": 12217,
+          "infill_core_fraction": 0.03808208673750885,
+          "voxel_volume_mm3": 2566.4560000000006
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 38332,
+          "infill_core_voxels": 1611,
+          "infill_core_fraction": 0.04202754878430554,
+          "voxel_volume_mm3": 2453.2480000000005
+        }
+      ],
+      "material_fraction_estimate": 0.969534330609993,
+      "PETG_g": 3.153186596870516,
+      "PLA_g": 3.078701874109795,
+      "grid_disagreement_PETG_g": 0.010265363609429668
+    },
+    "fable/clamp_lower_1_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8194082995839,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77121,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 616.9680000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 8778,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 561.7920000000001
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846306485404715,
+      "PLA_g": 0.766096066291484,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "fable/clamp_upper_2_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 2560.8419354279536,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 320807,
+          "infill_core_voxels": 12217,
+          "infill_core_fraction": 0.03808208673750885,
+          "voxel_volume_mm3": 2566.4560000000006
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 38332,
+          "infill_core_voxels": 1611,
+          "infill_core_fraction": 0.04202754878430554,
+          "voxel_volume_mm3": 2453.2480000000005
+        }
+      ],
+      "material_fraction_estimate": 0.969534330609993,
+      "PETG_g": 3.153186698012188,
+      "PLA_g": 3.0787019728622935,
+      "grid_disagreement_PETG_g": 0.010265363938701661
+    },
+    "fable/clamp_lower_2_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8194015028475,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77121,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 616.9680000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 8778,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 561.7920000000001
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846306399086164,
+      "PLA_g": 0.766096057863531,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "fable/clamp_upper_3_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 2560.8418449623296,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 320807,
+          "infill_core_voxels": 12217,
+          "infill_core_fraction": 0.03808208673750885,
+          "voxel_volume_mm3": 2566.4560000000006
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 38332,
+          "infill_core_voxels": 1611,
+          "infill_core_fraction": 0.04202754878430554,
+          "voxel_volume_mm3": 2453.2480000000005
+        }
+      ],
+      "material_fraction_estimate": 0.969534330609993,
+      "PETG_g": 3.153186586621086,
+      "PLA_g": 3.0787018641024777,
+      "grid_disagreement_PETG_g": 0.010265363576062114
+    },
+    "fable/clamp_lower_3_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8193900858524,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77121,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 616.9680000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 8778,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 561.7920000000001
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846306254090326,
+      "PLA_g": 0.766096043706457,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "roll4/clamp_upper_0_L": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 1787.3319088704604,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 223597,
+          "infill_core_voxels": 9033,
+          "infill_core_fraction": 0.040398574220584356,
+          "voxel_volume_mm3": 1788.7760000000005
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 26638,
+          "infill_core_voxels": 1170,
+          "infill_core_fraction": 0.043922216382611304,
+          "voxel_volume_mm3": 1704.8320000000003
+        }
+      ],
+      "material_fraction_estimate": 0.9676811406235325,
+      "PETG_g": 2.1965505729157258,
+      "PLA_g": 2.1446635515082675,
+      "grid_disagreement_PETG_g": 0.00639868476077806
+    },
+    "roll4/clamp_lower_0_L": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8196078154582,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77261,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 618.0880000000002
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 9426,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 603.2640000000001
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846309019256319,
+      "PLA_g": 0.7660963136911682,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "roll4/clamp_upper_1_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 2068.3276500284255,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 258663,
+          "infill_core_voxels": 8070,
+          "infill_core_fraction": 0.0311988958606372,
+          "voxel_volume_mm3": 2069.3040000000005
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 30593,
+          "infill_core_voxels": 935,
+          "infill_core_fraction": 0.030562546987873043,
+          "voxel_volume_mm3": 1957.9520000000005
+        }
+      ],
+      "material_fraction_estimate": 0.9750408833114902,
+      "PETG_g": 2.5612141039538443,
+      "PLA_g": 2.5007129833880053,
+      "grid_disagreement_PETG_g": 0.00133723681610038
+    },
+    "roll4/clamp_lower_1_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8191335764867,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77247,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 617.9760000000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 9415,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 602.5600000000002
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.784630299642138,
+      "PLA_g": 0.7660957256348434,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "roll4/clamp_upper_2_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 2086.8434746394464,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 261245,
+          "infill_core_voxels": 8058,
+          "infill_core_fraction": 0.030844609466209878,
+          "voxel_volume_mm3": 2089.9600000000005
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 31664,
+          "infill_core_voxels": 1040,
+          "infill_core_fraction": 0.032844871147043965,
+          "voxel_volume_mm3": 2026.4960000000005
+        }
+      ],
+      "material_fraction_estimate": 0.9753243124270321,
+      "PETG_g": 2.5848934548478573,
+      "PLA_g": 2.52383297953649,
+      "grid_disagreement_PETG_g": 0.004241020764799582
+    },
+    "roll4/clamp_lower_2_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8190887606795,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77247,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 617.9760000000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 9415,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 602.5600000000002
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.784630242726063,
+      "PLA_g": 0.7660956700632425,
+      "grid_disagreement_PETG_g": 0.0
+    },
+    "roll4/clamp_upper_3_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 2108.8286633820553,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 263793,
+          "infill_core_voxels": 8060,
+          "infill_core_fraction": 0.030554260348075953,
+          "voxel_volume_mm3": 2110.3440000000005
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 31181,
+          "infill_core_voxels": 928,
+          "infill_core_fraction": 0.02976171386421218,
+          "voxel_volume_mm3": 1995.5840000000005
+        }
+      ],
+      "material_fraction_estimate": 0.9755565917215392,
+      "PETG_g": 2.6127477632845824,
+      "PLA_g": 2.551029312183372,
+      "grid_disagreement_PETG_g": 0.0016980862581105509
+    },
+    "roll4/clamp_lower_3_R": {
+      "tag": "estimate",
+      "exact_solid_volume_mm3_CAD": 617.8195546999337,
+      "raster_samples": [
+        {
+          "step_mm": 0.2,
+          "occupied_voxels": 77247,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 617.9760000000001
+        },
+        {
+          "step_mm": 0.4,
+          "occupied_voxels": 9415,
+          "infill_core_voxels": 0,
+          "infill_core_fraction": 0.0,
+          "voxel_volume_mm3": 602.5600000000002
+        }
+      ],
+      "material_fraction_estimate": 1.0,
+      "PETG_g": 0.7846308344689159,
+      "PLA_g": 0.7660962478279179,
+      "grid_disagreement_PETG_g": 0.0
+    }
+  }
+}

@@ -3,7 +3,7 @@
     "stadium": "lara_stadium",
     "tile": "lara_tile"
   },
-  "source": "/home/lunav0/.SecretProjects/physical_track/render_quarter.py",
+  "source": "../physical_track/render_quarter.py",
   "frame": "design frame of realtrack (trackmodel.py): corner C at the origin, tile straight along +x at y = R",
   "dimensions_m": {
     "centreline_radius": 1.17,

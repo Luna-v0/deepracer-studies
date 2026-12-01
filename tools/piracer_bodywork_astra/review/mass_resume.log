@@ -1,0 +1,81 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+MASS fable/astra/CAGE 56.37413425568377 seconds 4
+MASS fable/astra/NOSE 38.765541433109554 seconds 2
+MASS fable/astra/BUMPER_LOWER 7.298942553301772 seconds 0
+MASS fable/astra/BUMPER_UPPER 10.621371412232183 seconds 0
+MASS fable/astra/KEEPER_L 5.260559649177668 seconds 0
+MASS fable/astra/KEEPER_R 1.7386291388615833 seconds 0
+MASS_VARIANT fable astra {'parts': 6, 'closed': False, 'volume_mm3': 107297.76510493812, 'printed_PETG_g': 120.05917844236653, 'hardware_g': 11.44, 'total_g': 131.49917844236654, 'solid_total_g': 147.7081616832714, 'uncertainty_print_g': 6.002958922118327, 'grid_disagreement_g': 0.37843312943193874, 'bed_pass': True, 'axis_wall_min_mm': 0.05500146543979645, 'support_flag_parts': ['CAGE', 'NOSE', 'BUMPER_LOWER', 'BUMPER_UPPER', 'KEEPER_L']}
+MASS fable/fable/CAGE 54.605167458828724 seconds 4
+MASS fable/fable/NOSE 37.0911587476235 seconds 2
+MASS fable/fable/BUMPER_LOWER 7.1891566206533675 seconds 0
+MASS fable/fable/BUMPER_UPPER 10.471911150645418 seconds 0
+MASS fable/fable/KEEPER_L 5.260559652923307 seconds 0
+MASS fable/fable/KEEPER_R 1.7386291388615895 seconds 0
+MASS_VARIANT fable fable {'parts': 6, 'closed': False, 'volume_mm3': 104126.46409296825, 'printed_PETG_g': 116.3565827695359, 'hardware_g': 11.44, 'total_g': 127.7965827695359, 'solid_total_g': 143.6806093980697, 'uncertainty_print_g': 5.817829138476796, 'grid_disagreement_g': 0.4027855204625313, 'bed_pass': True, 'axis_wall_min_mm': 0.05500146543979645, 'support_flag_parts': ['CAGE', 'NOSE', 'BUMPER_LOWER', 'BUMPER_UPPER', 'KEEPER_L']}
+MASS fable/roll4/CAGE 55.72616371223401 seconds 4
+MASS fable/roll4/NOSE 38.576614799569036 seconds 2
+MASS fable/roll4/BUMPER_LOWER 7.253883202225114 seconds 0
+MASS fable/roll4/BUMPER_UPPER 10.622342237141497 seconds 0
+MASS fable/roll4/KEEPER_L 5.260559649645989 seconds 0
+MASS fable/roll4/KEEPER_R 1.7386291388615867 seconds 0
+MASS_VARIANT fable roll4 {'parts': 6, 'closed': False, 'volume_mm3': 106627.2010212444, 'printed_PETG_g': 119.17819273967723, 'hardware_g': 11.44, 'total_g': 130.61819273967723, 'solid_total_g': 146.85654529698039, 'uncertainty_print_g': 5.9589096369838614, 'grid_disagreement_g': 0.33385319525580553, 'bed_pass': True, 'axis_wall_min_mm': 0.05500146543979645, 'support_flag_parts': ['CAGE', 'NOSE', 'BUMPER_LOWER', 'BUMPER_UPPER', 'KEEPER_L']}
+MASS astra/astra/side_R_rear 16.832331330820807 seconds 1
+MASS astra/astra/side_R_front 13.942305362560807 seconds 1
+MASS astra/astra/side_splice_-1_114 1.632331727963475 seconds 0
+MASS astra/astra/side_splice_-1_146 1.632335079004838 seconds 0
+MASS astra/astra/side_L_rear 16.48146563681934 seconds 1
+MASS astra/astra/side_L_front 13.551071226506075 seconds 1
+MASS astra/astra/side_splice_1_114 1.6323395710380135 seconds 0
+MASS astra/astra/side_splice_1_146 1.632336646178439 seconds 0
+MASS astra/astra/roof_rear 19.24311220949861 seconds 2
+MASS astra/astra/roof_front 17.729240486710722 seconds 1
+MASS astra/astra/roof_splice_-1 1.6324314997489227 seconds 0
+MASS astra/astra/roof_splice_1 1.632431469885859 seconds 0
+MASS astra/astra/tail_grille 16.15945012583156 seconds 1
+MASS astra/astra/bumper_lower 4.671392634596634 seconds 0
+MASS astra/astra/eyebrow 5.047822271507852 seconds 0
+MASS astra/astra/roof_cleat_-1_-20 0.9956909521265093 seconds 0
+MASS astra/astra/roof_cleat_-1_70 0.9955227726637977 seconds 0
+MASS astra/astra/roof_cleat_-1_140 0.9955228037536334 seconds 0
+MASS astra/astra/roof_cleat_-1_232 0.9957460139716159 seconds 0
+MASS astra/astra/rear_cleat_-1_48 0.9956294781612076 seconds 0
+MASS astra/astra/rear_cleat_-1_144 0.9957526654377193 seconds 0
+MASS astra/astra/front_cleat_-1_40 0.9955294805243805 seconds 0
+MASS astra/astra/front_cleat_-1_160 0.9957512355541975 seconds 0
+MASS astra/astra/roof_cleat_1_-20 0.9956771911608747 seconds 0
+MASS astra/astra/roof_cleat_1_70 0.995522773645415 seconds 0
+MASS astra/astra/roof_cleat_1_140 0.9955228291212618 seconds 0
+MASS astra/astra/roof_cleat_1_232 0.9957460157658714 seconds 0
+MASS astra/astra/rear_cleat_1_48 0.9956314485384881 seconds 0
+MASS astra/astra/rear_cleat_1_144 0.9957526732175991 seconds 0
+MASS astra/astra/front_cleat_1_40 0.995529487339773 seconds 0
+MASS astra/astra/front_cleat_1_160 0.995751232259086 seconds 0
+MASS astra/astra/clamp_upper_0_L 2.360247956554364 seconds 0
+MASS astra/astra/clamp_lower_0_L 0.7846305821495196 seconds 0
+MASS astra/astra/clamp_upper_1_R 2.3583933708162994 seconds 0
+MASS astra/astra/clamp_lower_1_R 0.7846305801242398 seconds 0
+MASS astra/astra/clamp_upper_2_R 2.3811608249167295 seconds 0
+MASS astra/astra/clamp_lower_2_R 0.7846325739794584 seconds 0
+MASS astra/astra/clamp_upper_3_R 2.4091334921197025 seconds 0
+MASS astra/astra/clamp_lower_3_R 0.7846305569934209 seconds 0
+MASS_VARIANT astra astra {'parts': 39, 'closed': False, 'volume_mm3': 132973.8507766869, 'printed_PETG_g': 162.03013626956712, 'hardware_g': 11.44, 'total_g': 173.47013626956712, 'solid_total_g': 180.31679048639236, 'uncertainty_print_g': 8.101506813478357, 'grid_disagreement_g': 0.2881530324519078, 'bed_pass': True, 'axis_wall_min_mm': 2.399986577987671, 'support_flag_parts': []}
+MASS astra/fable/clamp_upper_0_L 3.155115059651851 seconds 0
+MASS astra/fable/clamp_lower_0_L 0.7846306505655883 seconds 0
+MASS astra/fable/clamp_upper_1_R 3.153186596870516 seconds 0
+MASS astra/fable/clamp_lower_1_R 0.7846306485404715 seconds 0
+MASS astra/fable/clamp_upper_2_R 3.153186698012188 seconds 0
+MASS astra/fable/clamp_lower_2_R 0.7846306399086164 seconds 0
+MASS astra/fable/clamp_upper_3_R 3.153186586621086 seconds 0
+MASS astra/fable/clamp_lower_3_R 0.7846306254090326 seconds 0
+MASS_VARIANT astra fable {'parts': 39, 'closed': False, 'volume_mm3': 135417.74560661774, 'printed_PETG_g': 165.13587383749274, 'hardware_g': 11.44, 'total_g': 176.57587383749274, 'solid_total_g': 183.42053692040454, 'uncertainty_print_g': 8.256793691874638, 'grid_disagreement_g': 0.306491190993222, 'bed_pass': True, 'axis_wall_min_mm': 2.399986577987671, 'support_flag_parts': []}
+MASS astra/roll4/clamp_upper_0_L 2.1965505729157258 seconds 0
+MASS astra/roll4/clamp_lower_0_L 0.7846309019256319 seconds 0
+MASS astra/roll4/clamp_upper_1_R 2.5612141039538443 seconds 0
+MASS astra/roll4/clamp_lower_1_R 0.784630299642138 seconds 0
+MASS astra/roll4/clamp_upper_2_R 2.5848934548478573 seconds 0
+MASS astra/roll4/clamp_lower_2_R 0.784630242726063 seconds 0
+MASS astra/roll4/clamp_upper_3_R 2.6127477632845824 seconds 0
+MASS astra/roll4/clamp_lower_3_R 0.7846308344689159 seconds 0
+MASS_VARIANT astra roll4 {'parts': 39, 'closed': False, 'volume_mm3': 133225.7092044903, 'printed_PETG_g': 162.47660450567815, 'hardware_g': 11.44, 'total_g': 173.91660450567815, 'solid_total_g': 180.6366506897027, 'uncertainty_print_g': 8.123830225283909, 'grid_disagreement_g': 0.27769991070162503, 'bed_pass': True, 'axis_wall_min_mm': 2.399986577987671, 'support_flag_parts': []}

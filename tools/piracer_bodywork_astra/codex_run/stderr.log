@@ -1,0 +1,19 @@
+Reading additional input from stdin...
+2026-11-03T19:07:53.852194Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852226Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852256Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852267Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852284Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852311Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852321Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852335Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852341Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852351Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852359Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852372Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852382Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852389Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852397Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852405Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852412Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found
+2026-11-03T19:07:53.852421Z ERROR codex_core::session: failed to record rollout items: thread 01a1a2a4-02ea-7fb1-a855-7c375bdb0447 not found

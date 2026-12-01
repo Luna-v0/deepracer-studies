@@ -1,0 +1,688 @@
+{
+  "cost": 734.6467853604454,
+  "success": true,
+  "rolls_deg": {
+    "3": 2.7261865718477982,
+    "5": 2.0568496821025515,
+    "6": -2.799800193811152
+  },
+  "rolls_formal_sd": {
+    "3": 1.9284737170082067,
+    "5": 2.422816888606976,
+    "6": 2.017391208045455
+  },
+  "derived_by_photo": {
+    "3": {
+      "plate_top_centre_z": 77.72150680146497,
+      "lens_hole_z": 135.26139621117852,
+      "lens_z_assumed_same_module_offset": 134.19139163144646,
+      "left_edge_top_z": 80.27790636439919,
+      "right_edge_top_z": 75.16510723853075
+    },
+    "5": {
+      "plate_top_centre_z": 77.7254063630562,
+      "lens_hole_z": 135.294055039505,
+      "lens_z_assumed_same_module_offset": 134.22354581862336,
+      "left_edge_top_z": 79.65446892001445,
+      "right_edge_top_z": 75.79634380609794
+    },
+    "6": {
+      "plate_top_centre_z": 77.7210113563024,
+      "lens_hole_z": 135.25724685794202,
+      "lens_z_assumed_same_module_offset": 134.18730639362667,
+      "left_edge_top_z": 75.09563706010219,
+      "right_edge_top_z": 80.3463856525026
+    }
+  },
+  "x": [
+    156.37318542410478,
+    150.8038718196893,
+    150.29039541549835,
+    29.007488496494137,
+    20.469420515872482,
+    11.14361557572734,
+    69.730906666356,
+    66.94979129260538,
+    65.23545043853758,
+    64.97576150385974,
+    32.36629266265092,
+    80.42479526876164,
+    22.32329968378913,
+    145.0,
+    27.0,
+    0.40312562926965595,
+    -0.5330257596324403,
+    1310.2217813054199,
+    9.999999984036096e-11,
+    33.31976520587085,
+    11.869345849392055,
+    -12.86851483047353,
+    1.523357758374184,
+    77.3976045999061,
+    35.197906650757275,
+    8.470871393192464,
+    2.7261865718477982,
+    2.0568496821025515,
+    -2.799800193811152,
+    2.20674615922332,
+    -2.175537897448852,
+    0.0873272571244886,
+    18.653059882205884,
+    107.58049894820473,
+    424.7638845848162,
+    1.8799370326861904,
+    -1.858466742121813,
+    0.6557453199218719,
+    6.380544343322507,
+    37.030645088930626,
+    307.46578190444524,
+    -17.019075706222342,
+    -88.91827899501473,
+    1.6223875493555067,
+    -0.035677214871103695,
+    -2.9909405317686586,
+    0.6680831806953766,
+    105.86374633534548,
+    -20.627209971914585,
+    448.4336395506615,
+    2.204007926155362,
+    2.1439441407465347,
+    -0.03229201575345115,
+    -6.471946194292723,
+    -67.48689853988151,
+    301.64163443200965,
+    2.2235824672850018,
+    2.1649202227518423,
+    -0.049283128173942425,
+    -5.742337263209384,
+    -73.06475736883657,
+    331.05314740403276,
+    -44.32380021065116,
+    -90.03009407891992,
+    1.5596616115556237,
+    0.11438162947929965,
+    2.7103966385885085,
+    -1.375290231281142,
+    58.39474406956482,
+    -22.4854435359062,
+    320.95975533899,
+    2.450503746668591,
+    0.03910232927138604,
+    -0.12825983808939664,
+    -67.840265185766,
+    2.914686080264095,
+    294.0178366762653
+  ],
+  "residuals": [
+    {
+      "photo": "3",
+      "feature": "sfp",
+      "residual_px": 4.874893139370659,
+      "n": 2
+    },
+    {
+      "photo": "3",
+      "feature": "sfc",
+      "residual_px": 4.580707325619411,
+      "n": 2
+    },
+    {
+      "photo": "3",
+      "feature": "sfm",
+      "residual_px": 5.278519046364071,
+      "n": 2
+    },
+    {
+      "photo": "3",
+      "feature": "srp",
+      "residual_px": 2.7938348554137247,
+      "n": 2
+    },
+    {
+      "photo": "3",
+      "feature": "src",
+      "residual_px": 3.6128250403446907,
+      "n": 2
+    },
+    {
+      "photo": "3",
+      "feature": "srm",
+      "residual_px": 2.544043741129513,
+      "n": 2
+    },
+    {
+      "photo": "3",
+      "feature": "tip_p",
+      "residual_px": 6.287506203128607,
+      "n": 2
+    },
+    {
+      "photo": "3",
+      "feature": "tip_m",
+      "residual_px": 5.403134469157305,
+      "n": 2
+    },
+    {
+      "photo": "3",
+      "feature": "aperture",
+      "residual_px": 2.9452792947703883,
+      "n": 2
+    },
+    {
+      "photo": "3",
+      "feature": "tyre_FL",
+      "residual_px": 5.737108966475495,
+      "n": 16
+    },
+    {
+      "photo": "3",
+      "feature": "tyre_FR",
+      "residual_px": 4.302217947219,
+      "n": 16
+    },
+    {
+      "photo": "3",
+      "feature": "tyre_RL",
+      "residual_px": 4.061860743848345,
+      "n": 16
+    },
+    {
+      "photo": "3",
+      "feature": "tyre_RR",
+      "residual_px": 7.315176043737286,
+      "n": 16
+    },
+    {
+      "photo": "5",
+      "feature": "sfp",
+      "residual_px": 1.4960245696767909,
+      "n": 2
+    },
+    {
+      "photo": "5",
+      "feature": "sfc",
+      "residual_px": 3.8381434687323512,
+      "n": 2
+    },
+    {
+      "photo": "5",
+      "feature": "sfm",
+      "residual_px": 5.351296136059389,
+      "n": 2
+    },
+    {
+      "photo": "5",
+      "feature": "srp",
+      "residual_px": 5.992463889890419,
+      "n": 2
+    },
+    {
+      "photo": "5",
+      "feature": "srm",
+      "residual_px": 0.9275147425988799,
+      "n": 2
+    },
+    {
+      "photo": "5",
+      "feature": "tyre_FL",
+      "residual_px": 16.692467406386534,
+      "n": 7
+    },
+    {
+      "photo": "5",
+      "feature": "tyre_FR",
+      "residual_px": 11.326005449317336,
+      "n": 7
+    },
+    {
+      "photo": "5",
+      "feature": "tyre_RL",
+      "residual_px": 8.009613727614344,
+      "n": 16
+    },
+    {
+      "photo": "5",
+      "feature": "tyre_RR",
+      "residual_px": 17.074453330933174,
+      "n": 16
+    },
+    {
+      "photo": "5",
+      "feature": "tape",
+      "residual_px": 4.209847227091528,
+      "n": 16
+    },
+    {
+      "photo": "6",
+      "feature": "sfp",
+      "residual_px": 5.256554449182295,
+      "n": 2
+    },
+    {
+      "photo": "6",
+      "feature": "sfc",
+      "residual_px": 4.327729443484628,
+      "n": 2
+    },
+    {
+      "photo": "6",
+      "feature": "sfm",
+      "residual_px": 5.060140409350859,
+      "n": 2
+    },
+    {
+      "photo": "6",
+      "feature": "srp",
+      "residual_px": 3.8608553658873777,
+      "n": 2
+    },
+    {
+      "photo": "6",
+      "feature": "src",
+      "residual_px": 0.9905107505667042,
+      "n": 2
+    },
+    {
+      "photo": "6",
+      "feature": "srm",
+      "residual_px": 1.0041203814061288,
+      "n": 2
+    },
+    {
+      "photo": "6",
+      "feature": "tip_p",
+      "residual_px": 2.208224551624721,
+      "n": 2
+    },
+    {
+      "photo": "6",
+      "feature": "tip_m",
+      "residual_px": 2.6291791068611126,
+      "n": 2
+    },
+    {
+      "photo": "6",
+      "feature": "aperture",
+      "residual_px": 3.8906585608011053,
+      "n": 2
+    },
+    {
+      "photo": "6",
+      "feature": "tyre_FL",
+      "residual_px": 4.579299513843055,
+      "n": 16
+    },
+    {
+      "photo": "6",
+      "feature": "tyre_FR",
+      "residual_px": 6.18923458137859,
+      "n": 7
+    },
+    {
+      "photo": "6",
+      "feature": "tyre_RL",
+      "residual_px": 8.156791762335137,
+      "n": 16
+    },
+    {
+      "photo": "6",
+      "feature": "tyre_RR",
+      "residual_px": 4.975154498785148,
+      "n": 7
+    },
+    {
+      "photo": "8",
+      "feature": "pin_r",
+      "residual_px": 7.611491997355678,
+      "n": 2
+    },
+    {
+      "photo": "8",
+      "feature": "pin_f",
+      "residual_px": 11.386657421920102,
+      "n": 2
+    },
+    {
+      "photo": "8",
+      "feature": "tower_rm",
+      "residual_px": 2.9210771252259335,
+      "n": 2
+    },
+    {
+      "photo": "8",
+      "feature": "tower_rp",
+      "residual_px": 1.8703770029962357,
+      "n": 2
+    },
+    {
+      "photo": "8",
+      "feature": "tower_fm",
+      "residual_px": 7.363904095770455,
+      "n": 2
+    },
+    {
+      "photo": "8",
+      "feature": "tower_fp",
+      "residual_px": 5.887960710584475,
+      "n": 2
+    },
+    {
+      "photo": "8",
+      "feature": "shock_rm",
+      "residual_px": 13.441881368443523,
+      "n": 2
+    },
+    {
+      "photo": "8",
+      "feature": "shock_rp",
+      "residual_px": 13.919918651816236,
+      "n": 2
+    },
+    {
+      "photo": "8",
+      "feature": "shock_fm",
+      "residual_px": 5.68295285877346,
+      "n": 2
+    },
+    {
+      "photo": "8",
+      "feature": "shock_fp",
+      "residual_px": 13.692203488514224,
+      "n": 2
+    },
+    {
+      "photo": "8",
+      "feature": "tyre_RR",
+      "residual_px": 7.2782946472014896,
+      "n": 16
+    },
+    {
+      "photo": "8",
+      "feature": "tyre_RL",
+      "residual_px": 4.72467286223256,
+      "n": 16
+    },
+    {
+      "photo": "8",
+      "feature": "tyre_FR",
+      "residual_px": 7.411709329311773,
+      "n": 16
+    },
+    {
+      "photo": "8",
+      "feature": "tyre_FL",
+      "residual_px": 5.2612181167361225,
+      "n": 16
+    },
+    {
+      "photo": "8",
+      "feature": "tub_top-1",
+      "residual_px": 10.114605448212568,
+      "n": 3
+    },
+    {
+      "photo": "8",
+      "feature": "tub_top1",
+      "residual_px": 11.442129718583052,
+      "n": 3
+    },
+    {
+      "photo": "9",
+      "feature": "pin_r",
+      "residual_px": 10.759836137584927,
+      "n": 2
+    },
+    {
+      "photo": "9",
+      "feature": "pin_f",
+      "residual_px": 10.260327742546822,
+      "n": 2
+    },
+    {
+      "photo": "9",
+      "feature": "tower_rm",
+      "residual_px": 4.9020320679181,
+      "n": 2
+    },
+    {
+      "photo": "9",
+      "feature": "tower_rp",
+      "residual_px": 1.1814620333741324,
+      "n": 2
+    },
+    {
+      "photo": "9",
+      "feature": "tower_fm",
+      "residual_px": 4.124626374428046,
+      "n": 2
+    },
+    {
+      "photo": "9",
+      "feature": "tower_fp",
+      "residual_px": 4.8508707042220065,
+      "n": 2
+    },
+    {
+      "photo": "9",
+      "feature": "shock_rm",
+      "residual_px": 6.0048743386020105,
+      "n": 2
+    },
+    {
+      "photo": "9",
+      "feature": "shock_rp",
+      "residual_px": 4.828945192099799,
+      "n": 2
+    },
+    {
+      "photo": "9",
+      "feature": "shock_fm",
+      "residual_px": 4.531445192154715,
+      "n": 2
+    },
+    {
+      "photo": "9",
+      "feature": "shock_fp",
+      "residual_px": 10.993040946503497,
+      "n": 2
+    },
+    {
+      "photo": "9",
+      "feature": "tyre_RR",
+      "residual_px": 12.524123084434363,
+      "n": 16
+    },
+    {
+      "photo": "9",
+      "feature": "tyre_RL",
+      "residual_px": 3.54921265684139,
+      "n": 16
+    },
+    {
+      "photo": "9",
+      "feature": "tyre_FR",
+      "residual_px": 8.769421739471495,
+      "n": 16
+    },
+    {
+      "photo": "9",
+      "feature": "tyre_FL",
+      "residual_px": 7.6853673799646,
+      "n": 16
+    },
+    {
+      "photo": "9",
+      "feature": "tub_top-1",
+      "residual_px": 9.955558255306343,
+      "n": 3
+    },
+    {
+      "photo": "9",
+      "feature": "tub_top1",
+      "residual_px": 12.713746000267593,
+      "n": 3
+    },
+    {
+      "photo": "9",
+      "feature": "tape",
+      "residual_px": 1.8682867339166989,
+      "n": 14
+    },
+    {
+      "photo": "11",
+      "feature": "hub_FL",
+      "residual_px": 3.8197896853295696,
+      "n": 2
+    },
+    {
+      "photo": "11",
+      "feature": "hub_RL",
+      "residual_px": 9.933529442526877,
+      "n": 2
+    },
+    {
+      "photo": "11",
+      "feature": "pin_f",
+      "residual_px": 7.8611405988116125,
+      "n": 2
+    },
+    {
+      "photo": "11",
+      "feature": "pin_r",
+      "residual_px": 14.99872452872303,
+      "n": 2
+    },
+    {
+      "photo": "11",
+      "feature": "tower_fp",
+      "residual_px": 7.273867381324083,
+      "n": 2
+    },
+    {
+      "photo": "11",
+      "feature": "tower_rp",
+      "residual_px": 4.390855264453829,
+      "n": 2
+    },
+    {
+      "photo": "11",
+      "feature": "shock_fp",
+      "residual_px": 40.464798019229754,
+      "n": 2
+    },
+    {
+      "photo": "11",
+      "feature": "shock_rp",
+      "residual_px": 21.72773435056253,
+      "n": 2
+    },
+    {
+      "photo": "11",
+      "feature": "tyre_FL",
+      "residual_px": 5.627348013941453,
+      "n": 16
+    },
+    {
+      "photo": "11",
+      "feature": "tyre_RL",
+      "residual_px": 10.537481614275759,
+      "n": 16
+    },
+    {
+      "photo": "11",
+      "feature": "tub_top1",
+      "residual_px": 3.250385346829824,
+      "n": 3
+    },
+    {
+      "photo": "11",
+      "feature": "tub_bottom1",
+      "residual_px": 1.255086013653619,
+      "n": 3
+    },
+    {
+      "photo": "12",
+      "feature": "hub_RR",
+      "residual_px": 2.5323921178009607,
+      "n": 2
+    },
+    {
+      "photo": "12",
+      "feature": "hub_FR",
+      "residual_px": 0.6755504005264606,
+      "n": 2
+    },
+    {
+      "photo": "12",
+      "feature": "pin_r",
+      "residual_px": 13.81563880560353,
+      "n": 2
+    },
+    {
+      "photo": "12",
+      "feature": "pin_f",
+      "residual_px": 9.05977788994214,
+      "n": 2
+    },
+    {
+      "photo": "12",
+      "feature": "tower_rm",
+      "residual_px": 11.861511729937526,
+      "n": 2
+    },
+    {
+      "photo": "12",
+      "feature": "tower_fm",
+      "residual_px": 4.929483300924194,
+      "n": 2
+    },
+    {
+      "photo": "12",
+      "feature": "shock_rm",
+      "residual_px": 9.54616266405264,
+      "n": 2
+    },
+    {
+      "photo": "12",
+      "feature": "shock_fm",
+      "residual_px": 28.20284432398688,
+      "n": 2
+    },
+    {
+      "photo": "12",
+      "feature": "tyre_RR",
+      "residual_px": 7.964482405920819,
+      "n": 16
+    },
+    {
+      "photo": "12",
+      "feature": "tyre_RL",
+      "residual_px": 1.7432852998729347,
+      "n": 7
+    },
+    {
+      "photo": "12",
+      "feature": "tyre_FR",
+      "residual_px": 27.266011603237803,
+      "n": 16
+    },
+    {
+      "photo": "12",
+      "feature": "tyre_FL",
+      "residual_px": 10.269246210829063,
+      "n": 7
+    },
+    {
+      "photo": "12",
+      "feature": "tub_top-1",
+      "residual_px": 3.2008868971535125,
+      "n": 3
+    },
+    {
+      "photo": "12",
+      "feature": "tub_bottom-1",
+      "residual_px": 0.7861909652783715,
+      "n": 3
+    }
+  ]
+}

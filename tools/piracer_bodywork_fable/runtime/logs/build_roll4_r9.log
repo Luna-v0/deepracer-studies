@@ -1,0 +1,845 @@
+00:00.259  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/model/out_roll4/piracer_merged.blend"
+[bw] variant roll4: loaded /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/model/out_roll4/piracer_merged.blend
+[bw] body frame: deck pose {'deck_pitch_deg': -0.9692, 'deck_roll_deg': 4.0, 'rear_pin_x': 11.0932, 'deck_offset_x': 0.3881, 'deck_bottom_z': 69.7834} origin (vehicle mm): [74.52, -0.56, 77.76] check plate top in B: {'plate_top_mean_B': [0.147, 8.634, -0.0], 'plate_bb_B': [[-55.0, -53.75, -4.0], [55.0, 53.75, 0.0]]}
+[bw] model: 407 objects; classes: fragile=174, cable=22, tub=12, tyre=36, hard=163
+[bw] derived: {"plate_bb_B": [[-55.0, -53.75, -4.0], [55.0, 53.75, 0.0]], "plate_half_w": 53.74999997490597, "plate_x": [-54.999999943917885, 55.0000038502631], "stack_bb": [[-17.62, -40.55, -0.0], [48.75, 46.3, 48.6]], "stack_rigid_top": 48.60001275203736, "stack_y": [-40.550003324663564, 46.30000448729973], "stack_x": [-17.619998902612153, 48.75000643245649], "side_ports_bb": [[-6.0, -40.2, 9.6], [46.25, -19.2, 25.1]], "rear_ports_bb": [[-9.0, -11.2, 9.6], [5.25, 39.6, 15.6]], "rear_port_face_x": -9.000004495280535, "usb_c_y": [30.600000276923097, 39.600002471683695], "hdmi_y": [3.0500001415556177, 24.050002610881634], "audio_y": [-11.200000527803802, -4.199999699568955], "pi_pcb_bb": [[-7.5, -38.7, 8.0], [48.5, 46.3, 9.6]], "cable_top_in_cage": 66.00248796793342, "cable_y_max_in_cage": 54.064770115273376, "camera_axis_B": [0.96593, -0.0, -0.25882], "camera_pitch_deg": 14.999984502697048, "camera_yaw_deg": -1.3644299977012515e-06, "lens_apex_B": [154.33, -0.0, 57.706], "lens_front_x": 155.4137589606575, "camera_bb": [[138.14, -12.5, 48.6], [155.41, 12.5, 71.99]], "upright_bb": [[135.14, -27.0, 30.46], [155.1, 27.0, 81.51]], "upright_top": 81.5097898723166, "upright_half_w": 27.00000180209539, "upright_x": [135.1425062704376, 155.09851787921542], "front_bracket_bb": [[39.0, -27.0, -0.0], [155.1, 27.0, 81.51]], "rear_bracket_bb": [[-81.5, -27.0, -0.0], [-39.0, 27.0, 22.0]], "adapter_bb": [[-96.4, -30.0, -14.0], [100.4, 30.0, -4.0]], "front_tyre_envelope_bb": [[51.6, -97.03, -90.24], [113.5
+[bw] design: {"W": 56.75, "W_out": 58.35, "X_rear_in": -30.0, "X_rear_out": -32.4, "Z_roof_in": 69.0, "Z_roof_out": 71.0, "Wn": 29.0, "Wn_out": 30.6, "X_front_out": 166.41, "X_front_in": 164.01, "front_wall_ahead_of_lens_actual": 11.0, "Z_nose_in": 86.51, "Z_nose_out": 88.51, "X_ramp0": 100.0, "X_ramp1": 135.0, "Z_foot": 0.3, "arch_z": 1.79, "arch_x": [55.422879184766074, 109.72411983238989], "need_arch": true, "mouth_d": 11.0}
+[bw]   step outer: vol 2593.47 cm3 bbox x[-32.4,166.4] y[-58.3,58.3] z[-60.0,88.5] verts 18 mods 0
+[bw]   step void: vol 2785.28 cm3 bbox x[-30.4,164.0] y[-56.8,56.8] z[-80.0,86.5] verts 20 mods 0
+[bw]   step shell: vol 175.36 cm3 bbox x[-32.4,166.4] y[-58.3,58.3] z[-60.0,88.5] verts 40 mods 0
+[bw]   step after bottom cuts: vol 113.24 cm3 bbox x[-32.4,166.4] y[-58.3,58.3] z[-2.7,88.5] verts 60 mods 0
+[bw]   step after flanges: vol 118.50 cm3 bbox x[-32.4,166.4] y[-58.3,58.3] z[-2.7,88.5] verts 86 mods 0
+[bw]   step after bosses: vol 121.35 cm3 bbox x[-35.0,166.4] y[-64.8,64.8] z[-3.8,88.5] verts 518 mods 0
+[bw]   step after openings: vol 75.92 cm3 bbox x[-35.0,166.4] y[-64.8,64.8] z[-3.8,88.5] verts 1524 mods 0
+[bw]   step after ribs: vol 77.05 cm3 bbox x[-35.0,166.4] y[-64.8,64.8] z[-3.8,90.5] verts 1562 mods 0
+[bw]   step after FOV cut: vol 73.28 cm3 bbox x[-35.0,166.4] y[-64.8,64.8] z[-3.8,90.5] verts 1582 mods 0
+[bw] stl CAGE: [135.0, 129.7, 74.8] mm, 47.4 cm3, 60.2 g, manifold=True, 3190 triangles, 159584 bytes
+[bw] stl NOSE: [90.7, 94.2, 80.4] mm, 31.92 cm3, 40.5 g, manifold=False, 2283 triangles, 114234 bytes
+[bw] stl BUMPER_LOWER: [12.5, 11.0, 58.0] mm, 6.99 cm3, 8.5 g, manifold=True, 972 triangles, 48684 bytes
+[bw] stl BUMPER_UPPER: [12.5, 19.4, 58.0] mm, 13.08 cm3, 15.8 g, manifold=True, 984 triangles, 49284 bytes
+[bw] stl KEEPER_L: [86.0, 18.0, 7.4] mm, 4.95 cm3, 6.3 g, manifold=True, 448 triangles, 22484 bytes
+[bw] stl KEEPER_R: [40.0, 18.0, 2.4] mm, 1.68 cm3, 2.1 g, manifold=True, 404 triangles, 20284 bytes
+INFO Draco is available, use library at /usr/lib/blender/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.so
+ERROR MeshOptimizer is not available because library could not be found at /usr/lib/blender/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_meshopt_bridge.so
+21:59:43 | INFO: Starting glTF 2.0 export
+21:59:43 | INFO: Extracting primitive: BUMPER_LOWER_0195.002
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: BUMPER_UPPER_0196.002
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: outer_0001.004
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: KEEPER_L_0218.002
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: KEEPER_R_0222.002
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | WARNING: Mesh outer_0001.005 is not valid, and may be exported wrongly
+21:59:43 | INFO: Extracting primitive: outer_0001.005
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.033
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.034
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.047
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.048
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.003
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.004
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.017
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.018
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Arm_web_front_L_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Arm_web_front_R_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Arm_web_rear_L_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Arm_web_rear_R_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.032
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.046
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.002
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.016
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.101
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.087
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.088
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.061
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.062
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.059
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.060
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.062
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.172
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.173
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.061
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.177
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.176
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.175
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.174
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.001
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Chassis_tub_floor_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: CSI_blue_stiffener_0_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: CSI_blue_stiffener_1_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: CSI_white_16mm_ribbon_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.193
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.195
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.197
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.199
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.201
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.203
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.194
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.196
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.198
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.200
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.202
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.204
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.008
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Differential_front_cap_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.002
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Differential_rear_cap_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.036
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.050
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.006
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.020
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.089
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.187
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.090
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.091
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Front_blue_gear_cover_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.071
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.070
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.073
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.072
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.075
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.074
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.077
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.076
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.079
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.078
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.081
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.080
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.083
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.082
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.085
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.084
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.087
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.086
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.089
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.088
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.091
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.090
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.093
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.092
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.095
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.094
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.097
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.096
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.099
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.098
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.101
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.100
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.103
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.102
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.105
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.104
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.107
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.106
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.109
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.108
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.043
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.118
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.119
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.041
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.117
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.113
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.115
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.111
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.116
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.112
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.114
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.110
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.042
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.044
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.122
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.120
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.121
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.045
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.125
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.123
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.124
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.046
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.128
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.126
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.127
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.047
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.131
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.129
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.130
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.048
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.134
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.132
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.133
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.049
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.137
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.135
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.136
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.050
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.140
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.138
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.139
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.051
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.143
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.141
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.142
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.052
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.146
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.144
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.145
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.053
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.149
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.147
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.148
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.054
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.152
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.150
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.151
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.055
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.155
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.153
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.154
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.056
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.158
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.156
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.157
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.057
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.161
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.159
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.160
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.058
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.164
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.162
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.163
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.059
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.167
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.165
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.166
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.168
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.170
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.060
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.169
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.171
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.009
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.011
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.003
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.005
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.097
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.098
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.099
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.100
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.086
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.184
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.068
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.069
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.070
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.071
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.072
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.073
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.074
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.075
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.076
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.077
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.078
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.079
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.080
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.092
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.191
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.189
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.190
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.188
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.185
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.186
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.085
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.084
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.081
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.082
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.083
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.018
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.028
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.030
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.031
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.032
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.033
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.034
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.035
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.036
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.037
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.038
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.069
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.019
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.020
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.039
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.066
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.068
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.064
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.065
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.067
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.063
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.016
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.017
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.021
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.023
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.027
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.029
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.026
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.024
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.025
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.022
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.015
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: PiMount_adapter_exact_STL_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: PiMount_back_exact_STL_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: PiMount_front_exact_STL_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: PiMount_plate_exact_STL_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.095
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.096
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cube.014
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.030
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.029
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Cylinder.031
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Rim_FL_inner_bead_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Rim_FL_outer_bead_mesh
+21:59:43 | INFO: Primitives created: 1
+21:59:43 | INFO: Extracting primitive: Rim_FL_swept_spoke_0_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_FL_swept_spoke_1_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_FL_swept_spoke_2_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.045
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_FR_inner_bead_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_FR_outer_bead_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_FR_swept_spoke_0_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_FR_swept_spoke_1_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_FR_swept_spoke_2_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.001
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_RL_inner_bead_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_RL_outer_bead_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_RL_swept_spoke_0_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_RL_swept_spoke_1_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_RL_swept_spoke_2_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.015
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_RR_inner_bead_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_RR_outer_bead_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_RR_swept_spoke_0_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_RR_swept_spoke_1_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Rim_RR_swept_spoke_2_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.037
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.043
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.039
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.040
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.041
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.038
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.042
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.051
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.057
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.053
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.054
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.055
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.052
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.056
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.010
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.012
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.004
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.006
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.007
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.013
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.009
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.010
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.011
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.008
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.012
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.021
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.027
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.023
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.024
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.025
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.022
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.026
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.013
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.007
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.093
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.192
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.094
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.178
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.179
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.066
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.065
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.067
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.064
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.063
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.182
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.181
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.183
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.180
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.044
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.058
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.014
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.028
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.206
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.205
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.208
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.207
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tub_wall_00_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tub_wall_01_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tub_wall_02_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tub_wall_03_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tub_wall_04_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tub_wall_05_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tub_wall_06_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tub_wall_07_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tub_wall_08_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tub_wall_09_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tub_wall_10_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tyre_FL_pin_spikes_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tyre_FL_rubber_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tyre_FR_pin_spikes_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tyre_FR_rubber_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tyre_RL_pin_spikes_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tyre_RL_rubber_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tyre_RR_pin_spikes_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Tyre_RR_rubber_mesh
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.035
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.049
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.005
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cylinder.019
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: Cube.040
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Finished glTF 2.0 export in 0.3025851249694824 s
+
+21:59:44 | INFO: Starting glTF 2.0 export
+21:59:44 | INFO: Extracting primitive: BUMPER_LOWER_0195.002
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: BUMPER_UPPER_0196.002
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: outer_0001.004
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: KEEPER_L_0218.002
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: KEEPER_R_0222.002
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Extracting primitive: outer_0001.005
+21:59:44 | INFO: Primitives created: 1
+21:59:44 | INFO: Finished glTF 2.0 export in 0.012524843215942383 s
+
+[bw] on-car STL: 9679 triangles, 484034 bytes
+[chk] body cloud: 37462 points
+[chk] clearance by class: {'fragile': 0.0, 'cable': 0.0, 'tub': 26.09, 'tyre': 20.09, 'hard': 0.2} interference: []
+[chk] steering/suspension: {'tyre_envelope_min_mm': 10.0, 'at': ('CAGE', (68.87, -61.59, -6.01)), 'lock_deg': 25.0, 'bump_mm': 15.0, 'droop_mm': 10.0, 'shocks_towers_min_mm': 17.76, 'pass_': True}
+[chk] sweep clouds: car 225700, fragile 25930, cables 113260
+[chk] dressed set: {'rule': 'cable/ribbon points dropped if < 11.0 mm inside a wall/roof or behind the rear wall', 'ribbon_points_dropped': 1759, 'ribbon_points': 5358, 'cable_points_dropped': 61010, 'cable_points': 113260, 'fraction_dropped_per_cable': {'Balance_black': 0.93, 'Balance_red': 0.93, 'Balance_white_UNCONNECTED': 0.93, 'Battery_main_neg': 1.0, 'Battery_main_pos': 1.0, 'ESC_power_lead_neg': 0.08, 'ESC_power_lead_pos': 0.07, 'PWM0_ESC_lead_0': 0.31, 'PWM0_ESC_lead_1': 0.44, 'PWM1_steering_lead_0': 0.72, 'PWM1_steering_lead_1': 0.73, 'PWM1_steering_lead_2': 0.73, 'Tail_LED_jumper_B': 0.67, 'Tail_LED_jumper_G': 0.67, 'Tail_LED_jumper_GND': 0.63, 'Tail_LED_jumper_R': 0.66, 'VIN_pigtail_black': 0.4, 'VIN_pigtail_red': 0.61}}
+[chk] sphere front: raw 0.00 eff 0.00 contact CSI_white_16mm_ribbon fragile CSI_white_16mm_ribbon at [131.2, 81.7, 88.3]
+[chk] sphere rear: raw 16.86 eff 15.86 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [224.4, -1.7, 184.3]
+[chk] sphere left: raw -0.00 eff -0.00 contact CSI_white_16mm_ribbon fragile CSI_white_16mm_ribbon at [91.0, 83.4, 88.3]
+[chk] sphere right: raw 16.55 eff 15.55 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [222.5, 2.6, 184.3]
+[chk] sphere roof: raw -0.00 eff -0.00 contact CSI_white_16mm_ribbon fragile CSI_white_16mm_ribbon at [114.5, 78.3, 99.1]
+[chk] sphere front_yaw45_left: raw 0.00 eff 0.00 contact CSI_white_16mm_ribbon fragile CSI_white_16mm_ribbon at [100.9, 83.4, 88.3]
+[chk] sphere front_yaw45_right: raw 7.67 eff 6.67 contact BODY:NOSE fragile Camera_lens_barrel at [255.7, -14.2, 124.3]
+[chk] sphere front_down20: raw 0.00 eff 0.00 contact CSI_white_16mm_ribbon fragile CSI_white_16mm_ribbon at [136.0, 77.7, 92.0]
+[chk] sphere front_up20: raw 0.00 eff 0.00 contact CSI_white_16mm_ribbon fragile CSI_white_16mm_ribbon at [114.4, 81.7, 93.9]
+[chk] sphere roof_pitch30_nose: raw -0.00 eff -0.00 contact CSI_white_16mm_ribbon fragile CSI_white_16mm_ribbon at [112.0, 81.7, 94.0]
+[chk] sphere roof_pitch30_tail: raw 0.00 eff 0.00 contact CSI_white_16mm_ribbon fragile CSI_white_16mm_ribbon at [86.3, 78.3, 99.4]
+[chk] sphere roof_roll30_left: raw 0.00 eff 0.00 contact CSI_white_16mm_ribbon fragile CSI_white_16mm_ribbon at [83.0, 82.0, 93.5]
+[chk] sphere roof_roll30_right: raw 16.28 eff 15.28 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [222.5, -15.1, 182.6]
+[chk] sphere rear_yaw45_left: raw 0.00 eff 0.00 contact CSI_white_16mm_ribbon fragile CSI_white_16mm_ribbon at [103.9, 83.4, 88.3]
+[chk] sphere rear_yaw45_right: raw 16.67 eff 15.67 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [224.0, 1.6, 184.3]
+[chk] impactor summary [as_modelled]: {'cases': 64, 'failed': 14, 'min_eff_mm': -0.61, 'worst': {'kind': 'edge15', 'dir': 'roof_along_x', 'raw_mm': 0.81, 'contact': 'BODY:CAGE', 'deflection': 1.0, 'eff_mm': -0.19, 'req': 10.0, 'fragile': 'CSI_white_16mm_ribbon', 'axis_point_vehicle': [0.0, 70.8, 90.5], 'pass_': False}, 'failed_dirs': [('sphere40', 'front', 0.0), ('sphere40', 'left', -0.0), ('sphere40', 'roof', -0.0), ('sphere40', 'front_yaw45_left', 0.0), ('sphere40', 'front_down20', 0.0), ('sphere40', 'front_up20', 0.0), ('sphere40', 'roof_pitch30_nose', -0.0), ('sphere40', 'roof_pitch30_tail', 0.0), ('sphere40', 'roof_roll30_left', 0.0), ('sphere40', 'rear_yaw45_left', 0.0), ('edge15', 'left_horizontal', -0.61), ('edge15', 'left_vertical', 1.05), ('edge15', 'roof_along_x', -0.19), ('edge15', 'front_yaw45_vertical', 0.97)]}
+[chk] sphere front: raw 7.66 eff 6.66 contact BODY:NOSE fragile Camera_lens_barrel at [255.6, -14.3, 124.3]
+[chk] sphere rear: raw 16.86 eff 15.86 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [224.4, -1.7, 184.3]
+[chk] sphere left: raw 11.54 eff 10.54 contact BODY:CAGE fragile Waveshare_Servo_Driver_HAT_PCB_65x56p5 at [123.0, 74.6, 116.3]
+[chk] sphere right: raw 16.55 eff 15.55 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [222.5, 2.6, 184.3]
+[chk] sphere roof: raw 11.85 eff 10.85 contact BODY:CAGE fragile CSI_white_16mm_ribbon at [154.5, 70.3, 100.2]
+[chk] sphere front_yaw45_left: raw 7.85 eff 6.85 contact BODY:NOSE fragile Camera_lens_glass at [256.5, -9.9, 124.3]
+[chk] sphere front_yaw45_right: raw 7.67 eff 6.67 contact BODY:NOSE fragile Camera_lens_barrel at [255.7, -14.2, 124.3]
+[chk] sphere front_down20: raw 7.02 eff 6.02 contact BODY:NOSE fragile Camera_lens_glass at [255.8, -10.3, 125.0]
+[chk] sphere front_up20: raw 7.72 eff 6.72 contact BODY:NOSE fragile Camera_lens_glass at [256.5, -6.3, 124.3]
+[chk] sphere roof_pitch30_nose: raw 11.68 eff 10.68 contact BODY:CAGE fragile CSI_white_16mm_ribbon at [165.2, 65.7, 106.2]
+[chk] sphere roof_pitch30_tail: raw 12.85 eff 11.85 contact BODY:CAGE fragile HAT_VIN_screw_terminal at [89.2, 74.3, 126.3]
+[chk] sphere roof_roll30_left: raw 11.44 eff 10.44 contact BODY:CAGE fragile CSI_white_16mm_ribbon at [163.0, 66.2, 106.0]
+[chk] sphere roof_roll30_right: raw 16.28 eff 15.28 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [222.5, -15.1, 182.6]
+[chk] sphere rear_yaw45_left: raw 11.53 eff 10.53 contact BODY:CAGE fragile CSI_white_16mm_ribbon at [149.4, 71.8, 96.3]
+[chk] sphere rear_yaw45_right: raw 16.67 eff 15.67 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [224.0, 1.6, 184.3]
+[chk] impactor summary [ribbon_dressed]: {'cases': 64, 'failed': 0, 'min_eff_mm': 6.02, 'worst': {'kind': 'sphere40', 'dir': 'roof_roll30_left', 'raw_mm': 11.44, 'contact': 'BODY:CAGE', 'deflection': 1.0, 'eff_mm': 10.44, 'req': 10.0, 'fragile': 'CSI_white_16mm_ribbon', 'centre_vehicle': [163.0, 66.2, 106.0], 'pass_': True, 'cable_raw_mm': 56.45}, 'failed_dirs': []}
+[chk] sphere front: raw 7.66 eff 6.66 contact BODY:NOSE fragile Camera_lens_barrel at [255.6, -14.3, 124.3]
+[chk] sphere rear: raw 16.86 eff 15.86 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [224.4, -1.7, 184.3]
+[chk] sphere left: raw 11.54 eff 10.54 contact BODY:CAGE fragile Waveshare_Servo_Driver_HAT_PCB_65x56p5 at [123.0, 74.6, 116.3]
+[chk] sphere right: raw 16.24 eff 15.24 contact BODY:CAGE fragile Pi_port_dark_insert_2 at [73.5, -78.1, 88.3]
+[chk] sphere roof: raw 11.97 eff 10.97 contact BODY:CAGE fragile CSI_white_16mm_ribbon at [173.5, 62.3, 116.2]
+[chk] sphere front_yaw45_left: raw 7.85 eff 6.85 contact BODY:NOSE fragile Camera_lens_glass at [256.5, -9.9, 124.3]
+[chk] sphere front_yaw45_right: raw 7.72 eff 6.72 contact BODY:NOSE fragile Camera_lens_glass at [255.8, -13.7, 124.3]
+[chk] sphere front_down20: raw 7.74 eff 6.74 contact BODY:NOSE fragile Camera_lens_glass at [257.0, 1.7, 127.1]
+[chk] sphere front_up20: raw 7.72 eff 6.72 contact BODY:NOSE fragile Camera_lens_glass at [256.5, -6.3, 124.3]
+[chk] sphere roof_pitch30_nose: raw 10.61 eff 9.61 contact BODY:NOSE fragile Camera_lens_glass at [258.2, 5.7, 123.3]
+[chk] sphere roof_pitch30_tail: raw 12.83 eff 11.83 contact BODY:CAGE fragile HAT_VIN_screw_terminal at [88.9, 74.3, 126.2]
+[chk] sphere roof_roll30_left: raw 11.44 eff 10.44 contact BODY:CAGE fragile CSI_white_16mm_ribbon at [163.0, 66.2, 106.0]
+[chk] sphere roof_roll30_right: raw 16.28 eff 15.28 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [221.5, -15.1, 182.6]
+[chk] sphere rear_yaw45_left: raw 11.53 eff 10.53 contact BODY:CAGE fragile CSI_white_16mm_ribbon at [149.4, 71.8, 96.3]
+[chk] sphere rear_yaw45_right: raw 16.68 eff 15.68 contact BODY:NOSE fragile Camera_Module_2_nominal_PCB at [224.1, 1.0, 184.3]
+[chk] impactor summary [dressed_bumpers_crushed]: {'cases': 64, 'failed': 1, 'min_eff_mm': 6.66, 'worst': {'kind': 'sphere40', 'dir': 'roof_pitch30_nose', 'raw_mm': 10.61, 'contact': 'BODY:NOSE', 'deflection': 1.0, 'eff_mm': 9.61, 'req': 10.0, 'fragile': 'Camera_lens_glass', 'centre_vehicle': [258.2, 5.7, 123.3], 'pass_': False, 'cable_raw_mm': 139.82}, 'failed_dirs': [('sphere40', 'roof_pitch30_nose', 9.61)]}
+[chk] fov: {'fov_h': 120.0, 'fov_v': 80.0, 'margin_required_deg': 5.0, 'min_margin_deg': 5.0, 'points_inside_fov_plus_margin': 0, 'closest_point_B': [166.4, -30.6, 47.7], 'closest_part': 'NOSE', 'pitch_deg_used': 14.999984502697048, 'pass_': True}
+[chk] port access: {'usb_ethernet_right': 0.833, 'usb_c_rear': 1.0, 'micro_hdmi_rear': 1.0, 'audio_rear': 1.0, 'sd_card_left': 0.778, 'power_switch_left': 1.0, 'battery_connector': 1.0, 'gpio_top': 0.5}
+[chk] print: {'CAGE': (0.26, 233.5), 'NOSE': (0.08, 1290.0), 'BUMPER_LOWER': (0.09, 72.0), 'BUMPER_UPPER': (0.09, 72.0), 'KEEPER_L': (1.99, 1273.2), 'KEEPER_R': (1.99, 0.0)}
+[chk] mass: {'parts_g': {'CAGE': np.float64(60.2), 'NOSE': np.float64(40.5), 'BUMPER_LOWER': np.float64(3.8), 'BUMPER_UPPER': np.float64(7.1), 'KEEPER_L': np.float64(6.3), 'KEEPER_R': np.float64(2.1)}, 'total_g': np.float64(120.1), 'target_g': 120.0, 'pass_': np.False_, 'densities': {'PETG': 1.27, 'PLA': 1.24, 'TPU': 1.21}, 'assumption': 'walls <= 2.4 mm = 4-6 perimeters, i.e. solid; bumper bars at BUMPER_INFILL', 'cog_vehicle_mm': [147.3, -2.4, 119.4], 'cog_note': 'x from the rear axle (wheelbase 156): mid-wheelbase would be 78; z is high because the protected parts are high'}
+Info: Saved copy as "bodywork.blend"
+[bw] done in 89 s -> /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/variant_roll4
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+
+Blender quit

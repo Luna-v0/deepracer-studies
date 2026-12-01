@@ -1,0 +1,20 @@
+00:00.235  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/model/out/piracer_merged.blend"
+[bw] styled_v1 variant astra: loaded /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/model/out/piracer_merged.blend
+[bw] body frame: deck pose {'deck_pitch_deg': -0.9692, 'deck_roll_deg': 0.0, 'rear_pin_x': 11.0932, 'deck_offset_x': 0.3881, 'deck_bottom_z': 69.7834} origin (vehicle mm): [74.52, 0.0, 77.78] check plate top in B: {'plate_top_mean_B': [0.147, 8.634, 0.0], 'plate_bb_B': [[-55.0, -53.75, -4.0], [55.0, 53.75, 0.0]]}
+[bw] model: 407 objects; classes: fragile=174, cable=22, tub=12, tyre=36, hard=163
+[bw] strict motion: {'strict_lock_deg': 35.0, 'strict_bump': 15.0, 'strict_droop': 10.0, 'tyre_widen_mm': 3.2, 'strict_tyre_top_inboard': -5.287202701421968, 'strict_tyre_x_inboard': [51.68586674744344, 113.46113225994472], 'shock_tower_top_mid': -7.7249244707696505, 'MID_BOTTOM_Z': 0.2750755292303495, 'NOSE_BOTTOM_Z': 4.0}
+[bw] design: {"W": 56.75, "W_out": 58.35, "X_rear_in": -30.0, "X_rear_out": -32.4, "Z_roof_in": 69.01, "Z_roof_out": 71.41, "Wn": 30.8, "Wn_out": 33.2, "X_front_out": 166.42, "X_front_in": 163.22, "front_wall_ahead_of_lens_actual": 11.0, "profile": "styled", "Z_nose_in": 88.31, "Z_nose_out": 90.71, "X_ramp0": 100.0, "X_ramp1": 135.0, "Z_foot": 0.3, "arch_z": -0.29, "arch_x": [51.68586674744344, 113.46113225994472], "need_arch": false, "mouth_d": 11.0, "FACE_SPLIT": 153.22}
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/styled_v1/build_styled.py:569: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mt = bpy.data.materials.new("BW_floor"); mt.use_nodes = True
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/styled_v1/build_styled.py:572: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = sc.world or bpy.data.worlds.new("W"); sc.world = w; w.use_nodes = True
+00:03.258  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/styled_v1/renders/concept_A_facet.png'
+[chk] rendered concept_A_facet.png in 3 s
+00:05.836  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/styled_v1/renders/concept_B_soft.png'
+[chk] rendered concept_B_soft.png in 3 s
+00:08.438  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/styled_v1/renders/concept_C_wedge.png'
+[chk] rendered concept_C_wedge.png in 3 s
+[bw] concepts: {'A_facet': '45-deg chamfer rails, flat cage roof, S-ramp hood in the nose', 'B_soft': '9 mm chamfers (reads as radii), same hood', 'C_wedge': 'hood ramp starts at the taper start (one long wedge)'}
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+
+Blender quit

@@ -1,0 +1,5 @@
+.venv/
+cache/
+__pycache__/
+# copies of the user photos (1600 px, from piracer_model_astra/out/photos)
+astra/out/photos/

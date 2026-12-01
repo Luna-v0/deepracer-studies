@@ -1,0 +1,23 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+00:00.393  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/review_fable/bodywork.blend"
+RECOVER astra NOSE 2289
+RECOVER astra CAGE 3186
+RECOVER astra BUMPER_LOWER 976
+RECOVER astra BUMPER_UPPER 980
+RECOVER astra KEEPER_L 448
+RECOVER astra KEEPER_R 404
+00:00.473  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/review_fable/variant_fable/bodywork.blend"
+RECOVER fable NOSE 2297
+RECOVER fable CAGE 3158
+RECOVER fable BUMPER_LOWER 980
+RECOVER fable BUMPER_UPPER 976
+RECOVER fable KEEPER_L 448
+RECOVER fable KEEPER_R 404
+00:00.581  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/review_fable/variant_roll4/bodywork.blend"
+RECOVER roll4 NOSE 2312
+RECOVER roll4 CAGE 3190
+RECOVER roll4 BUMPER_LOWER 976
+RECOVER roll4 BUMPER_UPPER 980
+RECOVER roll4 KEEPER_L 448
+RECOVER roll4 KEEPER_R 404

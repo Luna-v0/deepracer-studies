@@ -1,0 +1,14 @@
+CPU-only Blender: ['nice', '-n', '10', '/usr/bin/blender', '-b', '-t', '8', '-P', '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_model_astra/inspect_blend.py']
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+00:00.222  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_model_astra/out/piracer.blend"
+Tyre rubber | fine roughness [0.024000000208616257, 0.029999999329447746, 0.027000000700354576, 1.0]
+Moulded black nylon [0.02199999988079071, 0.027000000700354576, 0.029999999329447746, 1.0]
+Blue anodised aluminium [0.012000000104308128, 0.25999999046325684, 0.6399999856948853, 1.0]
+EXPOSURE 0.0 WORLD 0.3499999940395355
+STL options [('filepath', ''), ('check_existing', True), ('filter_blender', False), ('filter_backup', False), ('filter_image', False), ('filter_movie', False), ('filter_python', False), ('filter_font', False), ('filter_sound', False), ('filter_text', False), ('filter_archive', False), ('filter_btx', False), ('filter_alembic', False), ('filter_usd', False), ('filter_obj', False), ('filter_volume', False), ('filter_folder', True), ('filter_blenlib', False), ('ascii_format', False), ('use_batch', False), ('export_selected_objects', False), ('collection', ''), ('use_scene_unit', False), ('apply_modifiers', True), ('filter_glob', '*.stl')]
+COLLISION_SELECTED [('COLLISION_tyre_rear_-1', True, False, False), ('COLLISION_tyre_rear_1', True, False, False), ('COLLISION_tyre_front_-1', True, False, False), ('COLLISION_tyre_front_1', True, False, False), ('COLLISION_tub', True, False, False), ('COLLISION_adapter', True, False, False), ('COLLISION_plate', True, False, False), ('COLLISION_front_0', True, False, False), ('COLLISION_front_1', True, False, False), ('COLLISION_front_2', True, False, False), ('COLLISION_front_3', True, False, False), ('COLLISION_front_4', True, False, False), ('COLLISION_back_0', True, False, False), ('COLLISION_back_1', True, False, False), ('COLLISION_back_2', True, False, False)]
+Info: File exported successfully
+STL_SIZE 25884
+Timer 'STL Export' took 18.10 ms
+pa_write() failed while trying to wake up the mainloop: Operation not permitted

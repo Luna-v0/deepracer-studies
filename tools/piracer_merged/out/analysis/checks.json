@@ -1,0 +1,438 @@
+{
+ "dispute_set": "astra",
+ "cables": [
+  {
+   "name": "PWM0_ESC_lead_0",
+   "net": "HAT PWM0 -> ESC signal; red V+ removed (doc)",
+   "kind": "servo_lead",
+   "length_mm": 155.8,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.1,
+   "min_bend_at_mm": [
+    62.6,
+    32.0,
+    133.3
+   ],
+   "bend_radius_ok": true,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "PWM0_ESC_lead_1",
+   "net": "HAT PWM0 -> ESC signal; red V+ removed (doc)",
+   "kind": "servo_lead",
+   "length_mm": 155.8,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.1,
+   "min_bend_at_mm": [
+    62.6,
+    33.5,
+    133.3
+   ],
+   "bend_radius_ok": true,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "PWM1_steering_lead_0",
+   "net": "HAT PWM1 -> steering servo (doc)",
+   "kind": "servo_lead",
+   "length_mm": 227.6,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.0,
+   "min_bend_at_mm": [
+    60.7,
+    30.3,
+    133.1
+   ],
+   "bend_radius_ok": true,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "PWM1_steering_lead_1",
+   "net": "HAT PWM1 -> steering servo (doc)",
+   "kind": "servo_lead",
+   "length_mm": 227.6,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.0,
+   "min_bend_at_mm": [
+    62.2,
+    30.3,
+    133.1
+   ],
+   "bend_radius_ok": true,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "PWM1_steering_lead_2",
+   "net": "HAT PWM1 -> steering servo (doc)",
+   "kind": "servo_lead",
+   "length_mm": 227.6,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.0,
+   "min_bend_at_mm": [
+    63.7,
+    30.3,
+    133.1
+   ],
+   "bend_radius_ok": true,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "Tail_LED_jumper_R",
+   "net": "HAT ch2/ch3/ch4 PWM + GND -> KY-016 tail LED (position estimated)",
+   "kind": "jumper",
+   "length_mm": 87.3,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.2,
+   "min_bend_at_mm": [
+    12.3,
+    3.7,
+    115.4
+   ],
+   "bend_radius_ok": true,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "Tail_LED_jumper_G",
+   "net": "HAT ch2/ch3/ch4 PWM + GND -> KY-016 tail LED (position estimated)",
+   "kind": "jumper",
+   "length_mm": 87.4,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.2,
+   "min_bend_at_mm": [
+    12.3,
+    1.2,
+    115.4
+   ],
+   "bend_radius_ok": true,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "Tail_LED_jumper_B",
+   "net": "HAT ch2/ch3/ch4 PWM + GND -> KY-016 tail LED (position estimated)",
+   "kind": "jumper",
+   "length_mm": 87.6,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.2,
+   "min_bend_at_mm": [
+    12.3,
+    -1.3,
+    115.4
+   ],
+   "bend_radius_ok": true,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "Tail_LED_jumper_GND",
+   "net": "HAT ch2/ch3/ch4 PWM + GND -> KY-016 tail LED (position estimated)",
+   "kind": "jumper",
+   "length_mm": 90.6,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.2,
+   "min_bend_at_mm": [
+    12.3,
+    -3.8,
+    115.4
+   ],
+   "bend_radius_ok": true,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "Balance_red",
+   "net": "3-pin balance lead (JST-XH) -> VIN pigtail; white middle wire not connected",
+   "kind": "balance",
+   "length_mm": 71.9,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.4,
+   "min_bend_at_mm": [
+    25.3,
+    37.2,
+    35.7
+   ],
+   "bend_radius_ok": true,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "Balance_white_UNCONNECTED",
+   "net": "3-pin balance lead (JST-XH) -> VIN pigtail; white middle wire not connected",
+   "kind": "balance",
+   "length_mm": 71.9,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.4,
+   "min_bend_at_mm": [
+    25.3,
+    35.8,
+    35.7
+   ],
+   "bend_radius_ok": true,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "Balance_black",
+   "net": "3-pin balance lead (JST-XH) -> VIN pigtail; white middle wire not connected",
+   "kind": "balance",
+   "length_mm": 71.9,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.4,
+   "min_bend_at_mm": [
+    25.3,
+    34.4,
+    35.7
+   ],
+   "bend_radius_ok": true,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "VIN_pigtail_red",
+   "net": "JST pigtail -> HAT VIN +",
+   "kind": "balance",
+   "length_mm": 81.8,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 1.5,
+   "min_bend_at_mm": [
+    86.0,
+    46.7,
+    124.2
+   ],
+   "bend_radius_ok": false,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "VIN_pigtail_black",
+   "net": "JST pigtail -> HAT VIN -",
+   "kind": "balance",
+   "length_mm": 77.6,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 1.2,
+   "min_bend_at_mm": [
+    80.8,
+    47.0,
+    124.3
+   ],
+   "bend_radius_ok": false,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "Battery_main_pos",
+   "net": "battery 2-pin main lead -> connector on the pack (photo)",
+   "kind": "battery_main",
+   "length_mm": 39.1,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.6,
+   "min_bend_at_mm": [
+    24.0,
+    19.0,
+    52.3
+   ],
+   "bend_radius_ok": false,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "Battery_main_neg",
+   "net": "battery 2-pin main lead -> connector on the pack (photo)",
+   "kind": "battery_main",
+   "length_mm": 39.1,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.6,
+   "min_bend_at_mm": [
+    24.0,
+    25.0,
+    52.3
+   ],
+   "bend_radius_ok": false,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "ESC_power_lead_pos",
+   "net": "connector -> ESC power input",
+   "kind": "battery_main",
+   "length_mm": 56.5,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.4,
+   "min_bend_at_mm": [
+    100.2,
+    18.0,
+    48.0
+   ],
+   "bend_radius_ok": false,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "ESC_power_lead_neg",
+   "net": "connector -> ESC power input",
+   "kind": "battery_main",
+   "length_mm": 56.5,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 2.4,
+   "min_bend_at_mm": [
+    100.2,
+    22.0,
+    48.0
+   ],
+   "bend_radius_ok": false,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "Motor_lead_pos",
+   "net": "motor brush tab -> bullet (photos #14 #15)",
+   "kind": "motor",
+   "length_mm": 42.1,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 0.5,
+   "min_bend_at_mm": [
+    82.6,
+    -10.0,
+    29.4
+   ],
+   "bend_radius_ok": false,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "ESC_motor_lead_pos",
+   "net": "bullet -> ESC brushed output",
+   "kind": "motor",
+   "length_mm": 21.4,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 0.8,
+   "min_bend_at_mm": [
+    102.0,
+    4.5,
+    39.8
+   ],
+   "bend_radius_ok": false,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "Motor_lead_neg",
+   "net": "motor brush tab -> bullet (photos #14 #15)",
+   "kind": "motor",
+   "length_mm": 35.7,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 1.2,
+   "min_bend_at_mm": [
+    82.1,
+    -2.3,
+    38.7
+   ],
+   "bend_radius_ok": false,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "ESC_motor_lead_neg",
+   "net": "bullet -> ESC brushed output",
+   "kind": "motor",
+   "length_mm": 15.7,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 1.2,
+   "min_bend_at_mm": [
+    107.0,
+    4.5,
+    39.8
+   ],
+   "bend_radius_ok": false,
+   "clearance_violations": [],
+   "n_clearance_violations": 0
+  },
+  {
+   "name": "CSI_white_16mm_ribbon",
+   "net": "Raspberry Pi CSI -> camera module (20-25 cm ribbon, doc)",
+   "kind": "ribbon",
+   "length_mm": 234.2,
+   "end_a_to_anchor_mm": 0.0,
+   "end_b_to_anchor_mm": 0.0,
+   "connected": true,
+   "min_bend_radius_mm": 3.1,
+   "min_bend_at_mm": [
+    79.6,
+    1.1,
+    96.4
+   ],
+   "bend_radius_ok": true,
+   "clearance_violations": [],
+   "n_clearance_violations": 0,
+   "length_in_spec": true
+  }
+ ],
+ "summary": {
+  "cables": 23,
+  "connected": 23,
+  "clear_of_parts": 23,
+  "cables_with_violations": [],
+  "bend_radius_fail": [
+   "VIN_pigtail_red",
+   "VIN_pigtail_black",
+   "Battery_main_pos",
+   "Battery_main_neg",
+   "ESC_power_lead_pos",
+   "ESC_power_lead_neg",
+   "Motor_lead_pos",
+   "ESC_motor_lead_pos",
+   "Motor_lead_neg",
+   "ESC_motor_lead_neg"
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+00:00.229  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/model/out/piracer_merged.blend"
+[bw] variant astra: loaded /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/model/out/piracer_merged.blend
+[bw] body frame: deck pose {'deck_pitch_deg': -0.9692, 'deck_roll_deg': 0.0, 'rear_pin_x': 11.0932, 'deck_offset_x': 0.3881, 'deck_bottom_z': 69.7834} origin (vehicle mm): [74.52, 0.0, 77.78] check plate top in B: {'plate_top_mean_B': [0.147, 8.634, 0.0], 'plate_bb_B': [[-55.0, -53.75, -4.0], [55.0, 53.75, 0.0]]}
+[bw] model: 407 objects; classes: fragile=174, cable=22, tub=12, tyre=36, hard=163
+[bw] derived: {"plate_bb_B": [[-55.0, -53.75, -4.0], [55.0, 53.75, 0.0]], "plate_half_w": 53.75000089406967, "plate_x": [-55.00000039405248, 55.00000639057839], "stack_bb": [[-17.62, -40.55, -0.0], [48.75, 46.3, 48.6]], "stack_rigid_top": 48.60001151731743, "stack_y": [-40.55000096559525, 46.300001442432404], "stack_x": [-17.62000348220773, 48.75001298591337], "side_ports_bb": [[-6.0, -40.2, 9.6], [46.25, -19.2, 25.1]], "rear_ports_bb": [[-9.0, -11.2, 9.6], [5.25, 39.6, 15.6]], "rear_port_face_x": -9.000001192077349, "usb_c_y": [30.60000203549862, 39.60000351071358], "hdmi_y": [3.0500004068017006, 24.050001055002213], "audio_y": [-11.19999960064888, -4.19999985024333], "pi_pcb_bb": [[-7.5, -38.7, 8.0], [48.5, 46.3, 9.6]], "cable_top_in_cage": 66.00583904488253, "cable_y_max_in_cage": 54.07361686229706, "camera_axis_B": [0.96593, 0.0, -0.25882], "camera_pitch_deg": 15.000049074781069, "camera_yaw_deg": 0.0, "lens_apex_B": [154.33, 0.0, 57.706], "lens_front_x": 155.41662186255238, "camera_bb": [[138.14, -12.5, 48.6], [155.42, 12.5, 71.99]], "upright_bb": [[135.2, -27.0, 30.51], [155.1, 27.0, 81.51]], "upright_top": 81.50978977844052, "upright_half_w": 27.00000070035458, "upright_x": [135.20069081220308, 155.09851177588004], "front_bracket_bb": [[39.0, -27.0, -0.0], [155.1, 27.0, 81.51]], "rear_bracket_bb": [[-81.5, -27.0, -0.0], [-39.0, 27.0, 22.0]], "adapter_bb": [[-96.4, -30.0, -14.0], [100.4, 30.0, -4.0]], "front_tyre_envelope_bb": [[51.6, -94.37, -84.59], [113.55, 94.37, -5.29]], "tyre_e
+[bw] design: {"W": 54.95, "W_out": 56.95, "X_rear_in": -21.0, "X_rear_out": -23.4, "Z_roof_in": 69.01, "Z_roof_out": 71.41, "Wn": 29.0, "Wn_out": 31.0, "X_front_out": 166.42, "X_front_in": 164.02, "Z_nose_in": 86.51, "Z_nose_out": 88.91, "X_ramp0": 100.0, "X_ramp1": 135.0, "Z_foot": 0.3, "arch_z": -2.55, "arch_x": [55.61996255454423, 109.5270364624062], "need_arch": true, "mouth_d": 11.0}
+Info: File exported successfully
+[bw] stl CAGE: [122.4, 126.9, 77.2] mm, 8.34 cm3, 10.6 g, manifold=True
+Info: File exported successfully
+[bw] stl NOSE: [88.5, 91.6, 80.4] mm, 8.76 cm3, 11.1 g, manifold=True
+Info: File exported successfully
+[bw] stl BUMPER_LOWER: [10.5, 11.0, 58.0] mm, 5.73 cm3, 6.9 g, manifold=True
+Info: File exported successfully
+[bw] stl BUMPER_UPPER: [10.5, 18.0, 58.0] mm, 9.97 cm3, 12.1 g, manifold=True
+Traceback (most recent call last):
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/build_bodywork.py", line 661, in <module>
+    main()
+    ~~~~^^
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/build_bodywork.py", line 639, in main
+    stl_info = export_stls(parts, outdir, m)
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/build_bodywork.py", line 549, in export_stls
+    R, mat, note = PRINT_ORIENT[nm]
+                   ~~~~~~~~~~~~^^^^
+KeyError: 'KEEPER_L_0157'
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+Timer 'STL Export' took 22.68 ms
+Timer 'STL Export' took 19.82 ms
+Timer 'STL Export' took 20.56 ms
+Timer 'STL Export' took 19.57 ms
+
+Blender quit

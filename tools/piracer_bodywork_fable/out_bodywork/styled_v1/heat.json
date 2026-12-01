@@ -1,0 +1,42 @@
+{
+ "tag": "ESTIMATE",
+ "assumptions": {
+  "Q_pi_W": 6.5,
+  "Q_soc_W": 4.0,
+  "R_soc_air_open_KpW": 9.0,
+  "R_soc_in_shell_KpW": 10.35,
+  "T_amb_C": 25.0,
+  "Cd_louvre": 0.45,
+  "Cd_hex": 0.6,
+  "U_shell_Wm2K": 7.0,
+  "shell_area_m2": 0.0683,
+  "v_car_mps": 2.0,
+  "ram_eff": 0.15
+ },
+ "vents": {
+  "intake_face_cm2": 54.4,
+  "exhaust_face_cm2": 166.5,
+  "intake_throat_cm2": 43.1,
+  "exhaust_throat_cm2": 139.7,
+  "A_eff_cm2": 18.9,
+  "stack_height_mm": 50.9,
+  "total_face_cm2": 220.9,
+  "total_throat_cm2": 182.8
+ },
+ "results": {
+  "inside_air_rise_still_K": 7.8,
+  "vent_flow_still_lps": 0.3,
+  "stack_pressure_still_Pa": 0.015,
+  "inside_air_rise_moving_K": 2.9,
+  "vent_flow_moving_lps": 1.48,
+  "inside_air_rise_sealed_K": 13.6,
+  "soc_open_air_C": 61.0,
+  "soc_in_shell_still_C": 74.2,
+  "soc_in_shell_moving_C": 63.9,
+  "soc_penalty_still_K": 13.2,
+  "soc_penalty_moving_K": 2.9,
+  "throttle_C": 80.0
+ },
+ "uncertainty": "+-10 K on every absolute SoC temperature (R_soc and Q_soc are the dominant unknowns); the shell PENALTY (+5..+12 K still, +2..+6 K moving) is the more robust number. The model's cooler (20x20x7 passive, under the HAT with 10.3 mm clearance) is ASSUMED (yaml: 'the recommended active cooler is not modelled'); an active cooler (fan) makes the shell penalty ~+2 K.",
+ "airflow_path": "cool air: lower louvre rows (B Z 11..30, both flanks, raked 45 deg down-and-out) -> the 19 mm Pi/HAT gap and the plate strips -> across the SoC heatsink (under the HAT) -> up both sides of the stack (10-18 mm between the stack edge and the wall) and through the HAT's rear/front edges -> plenum 20 mm above the stack -> roof honeycomb (74 cells) + the upper louvre rows + rear louvres."
+}

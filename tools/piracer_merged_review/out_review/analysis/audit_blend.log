@@ -1,0 +1,25 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+00:00.278  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out/piracer.blend"
+00:00.377  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/piracer_review.blend"
+GEOMETRY_DIFF 391 494 106
+00:00.537  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+DEVICE [{'backend': 'OPTIX', 'devices': []}, {'backend': 'CUDA', 'devices': []}] CPU
+COLLECTIONS [('01_DIMENSIONAL', 0), ('02_COMPLETED_ASSEMBLY_ILLUSTRATIVE', 0), ('03_LINKS_ANCHORS_AND_ESTIMATES', 39), ('90_COLLISION', 50), ('99_STUDIO', 5), ('Boards_nominal', 164), ('Chassis_and_tub', 23), ('Exploded_guides', 0), ('Fasteners', 28), ('Motor_battery_ESC_servo', 35), ('PiMount_exact_CAD', 4), ('Suspension', 70), ('Tail_LED_estimated', 7), ('Wheels_metric', 36), ('Wiring_documented_nets', 37)]
+RENDER_PHOTO 3
+00:08.018  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/overlays/model_03.png'
+RENDER_PHOTO 5
+00:15.728  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/overlays/model_05.png'
+RENDER_PHOTO 6
+00:22.462  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/overlays/model_06.png'
+RENDER_PHOTO 8
+00:30.525  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/overlays/model_08.png'
+RENDER_PHOTO 9
+00:38.131  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/overlays/model_09.png'
+RENDER_PHOTO 11
+00:45.108  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/overlays/model_11.png'
+RENDER_PHOTO 12
+00:53.047  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/overlays/model_12.png'
+
+Blender quit
+pa_write() failed while trying to wake up the mainloop: Operation not permitted

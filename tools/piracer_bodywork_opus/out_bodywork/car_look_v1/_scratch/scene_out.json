@@ -1,0 +1,9408 @@
+{
+"unit": 1.0,
+"objects": {
+"anchor_battery_balance": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "LiPo_blue_wrapped_pack",
+"loc": [
+33.0,
+32.0,
+33.26
+]
+},
+"anchor_battery_main_neg": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "LiPo_blue_wrapped_pack",
+"loc": [
+33.0,
+25.0,
+38.26
+]
+},
+"anchor_battery_main_pos": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "LiPo_blue_wrapped_pack",
+"loc": [
+33.0,
+19.0,
+38.26
+]
+},
+"anchor_bullet_neg_esc_side": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Motor_bullet_heatshrink_neg",
+"loc": [
+108.0,
+-7.0,
+39.81
+]
+},
+"anchor_bullet_neg_motor_side": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Motor_bullet_heatshrink_neg",
+"loc": [
+92.0,
+-7.0,
+39.81
+]
+},
+"anchor_bullet_pos_esc_side": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Motor_bullet_heatshrink_pos",
+"loc": [
+108.0,
+-1.0,
+39.81
+]
+},
+"anchor_bullet_pos_motor_side": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Motor_bullet_heatshrink_pos",
+"loc": [
+92.0,
+-1.0,
+39.81
+]
+},
+"anchor_con2_bat_neg": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Battery_main_2pin_connector_pair",
+"loc": [
+40.0,
+24.0,
+48.76
+]
+},
+"anchor_con2_bat_pos": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Battery_main_2pin_connector_pair",
+"loc": [
+40.0,
+20.0,
+48.76
+]
+},
+"anchor_con2_esc_neg": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Battery_main_2pin_connector_pair",
+"loc": [
+52.0,
+24.0,
+48.76
+]
+},
+"anchor_con2_esc_pos": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Battery_main_2pin_connector_pair",
+"loc": [
+52.0,
+20.0,
+48.76
+]
+},
+"anchor_CSI_camera": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Camera_FFC_connector",
+"loc": [
+214.88,
+0.0,
+125.44
+]
+},
+"anchor_CSI_pi": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Pi_CSI_connector",
+"loc": [
+81.97,
+1.3,
+89.76
+]
+},
+"anchor_esc_motor_neg": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "ESC_case",
+"loc": [
+121.0,
+5.5,
+35.76
+]
+},
+"anchor_esc_motor_pos": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "ESC_case",
+"loc": [
+114.0,
+5.5,
+35.76
+]
+},
+"anchor_esc_power_neg": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "ESC_case",
+"loc": [
+101.0,
+22.0,
+41.26
+]
+},
+"anchor_esc_power_pos": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "ESC_case",
+"loc": [
+101.0,
+18.0,
+41.26
+]
+},
+"anchor_esc_signal": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "ESC_case",
+"loc": [
+105.0,
+34.5,
+36.76
+]
+},
+"anchor_JST_bat_black": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Balance_JST_XH_3pin_pair",
+"loc": [
+56.98,
+34.5,
+82.58
+]
+},
+"anchor_JST_bat_red": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Balance_JST_XH_3pin_pair",
+"loc": [
+56.98,
+29.5,
+82.58
+]
+},
+"anchor_JST_bat_white": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Balance_JST_XH_3pin_pair",
+"loc": [
+56.98,
+32.0,
+82.58
+]
+},
+"anchor_JST_hat_black": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Balance_JST_XH_3pin_pair",
+"loc": [
+68.47,
+34.5,
+82.39
+]
+},
+"anchor_JST_hat_red": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Balance_JST_XH_3pin_pair",
+"loc": [
+68.47,
+29.5,
+82.39
+]
+},
+"anchor_Jumper_housing_ch2_R": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+"loc": [
+68.55,
+27.77,
+126.49
+]
+},
+"anchor_Jumper_housing_ch3_G": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+"loc": [
+68.55,
+25.23,
+126.49
+]
+},
+"anchor_Jumper_housing_ch4_B": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+"loc": [
+68.55,
+22.69,
+126.49
+]
+},
+"anchor_Jumper_housing_ch5_GND": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+"loc": [
+73.63,
+20.15,
+126.4
+]
+},
+"anchor_LED_B": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Tail_LED_KY016_module_ESTIMATE",
+"loc": [
+12.66,
+-1.27,
+116.43
+]
+},
+"anchor_LED_G": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Tail_LED_KY016_module_ESTIMATE",
+"loc": [
+12.66,
+1.27,
+116.43
+]
+},
+"anchor_LED_GND": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Tail_LED_KY016_module_ESTIMATE",
+"loc": [
+12.66,
+-3.81,
+116.43
+]
+},
+"anchor_LED_R": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Tail_LED_KY016_module_ESTIMATE",
+"loc": [
+12.66,
+3.81,
+116.43
+]
+},
+"anchor_motor_neg": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Motor_540_size_can",
+"loc": [
+82.7,
+-28.76,
+28.75
+]
+},
+"anchor_motor_pos": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Motor_540_size_can",
+"loc": [
+82.7,
+-36.5,
+36.49
+]
+},
+"anchor_Plug_JR_ch0_ESC": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+"loc": [
+71.0,
+32.85,
+120.95
+]
+},
+"anchor_Plug_JR_ch0_ESC_GND": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+"loc": [
+73.54,
+32.85,
+120.91
+]
+},
+"anchor_Plug_JR_ch0_ESC_PWM": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+"loc": [
+68.46,
+32.85,
+120.99
+]
+},
+"anchor_Plug_JR_ch0_ESC_V+": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+"loc": [
+71.0,
+32.85,
+120.95
+]
+},
+"anchor_Plug_JR_ch1_servo": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+"loc": [
+71.0,
+30.31,
+120.95
+]
+},
+"anchor_Plug_JR_ch1_servo_GND": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+"loc": [
+73.54,
+30.31,
+120.91
+]
+},
+"anchor_Plug_JR_ch1_servo_PWM": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+"loc": [
+68.46,
+30.31,
+120.99
+]
+},
+"anchor_Plug_JR_ch1_servo_V+": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+"loc": [
+71.0,
+30.31,
+120.95
+]
+},
+"anchor_servo_lead": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "Steering_servo",
+"loc": [
+100.5,
+-23.0,
+29.26
+]
+},
+"anchor_VIN_minus": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "HAT_VIN_screw_terminal",
+"loc": [
+80.56,
+45.5,
+112.28
+]
+},
+"anchor_VIN_plus": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "HAT_VIN_screw_terminal",
+"loc": [
+85.64,
+45.5,
+112.2
+]
+},
+"Arm_front_L_0": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+141.23,
+10.52,
+14.86
+],
+"hi": [
+158.32,
+67.73,
+21.05
+],
+"nv": 64
+},
+"Arm_front_L_1": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+154.23,
+10.52,
+14.86
+],
+"hi": [
+171.32,
+67.73,
+21.05
+],
+"nv": 64
+},
+"Arm_front_R_0": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+141.23,
+-67.73,
+14.86
+],
+"hi": [
+158.32,
+-10.52,
+21.05
+],
+"nv": 64
+},
+"Arm_front_R_1": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+154.23,
+-67.73,
+14.86
+],
+"hi": [
+171.32,
+-10.52,
+21.05
+],
+"nv": 64
+},
+"Arm_rear_L_0": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-15.05,
+10.52,
+14.86
+],
+"hi": [
+2.05,
+67.51,
+21.05
+],
+"nv": 64
+},
+"Arm_rear_L_1": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-2.05,
+10.52,
+14.86
+],
+"hi": [
+15.05,
+67.51,
+21.05
+],
+"nv": 64
+},
+"Arm_rear_R_0": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-15.05,
+-67.51,
+14.86
+],
+"hi": [
+2.05,
+-10.52,
+21.05
+],
+"nv": 64
+},
+"Arm_rear_R_1": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-2.05,
+-67.51,
+14.86
+],
+"hi": [
+15.05,
+-10.52,
+21.05
+],
+"nv": 64
+},
+"Arm_web_front_L": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+146.28,
+12.0,
+15.95
+],
+"hi": [
+166.28,
+63.25,
+18.95
+],
+"nv": 16
+},
+"Arm_web_front_R": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+146.28,
+-63.25,
+15.95
+],
+"hi": [
+166.28,
+-12.0,
+18.95
+],
+"nv": 16
+},
+"Arm_web_rear_L": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-10.0,
+12.0,
+15.95
+],
+"hi": [
+10.0,
+63.03,
+18.95
+],
+"nv": 16
+},
+"Arm_web_rear_R": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-10.0,
+-63.03,
+15.95
+],
+"hi": [
+10.0,
+-12.0,
+18.95
+],
+"nv": 16
+},
+"Axle_FL_hex_nut": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+154.02,
+78.28,
+26.35
+],
+"hi": [
+158.53,
+80.28,
+31.55
+],
+"nv": 12
+},
+"Axle_FR_hex_nut": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+154.02,
+-80.28,
+26.35
+],
+"hi": [
+158.53,
+-78.28,
+31.55
+],
+"nv": 12
+},
+"Axle_RL_hex_nut": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-2.25,
+78.05,
+26.35
+],
+"hi": [
+2.25,
+80.05,
+31.55
+],
+"nv": 12
+},
+"Axle_RR_hex_nut": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-2.25,
+-80.05,
+26.35
+],
+"hi": [
+2.25,
+-78.05,
+31.55
+],
+"nv": 12
+},
+"Balance_black": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+24.48,
+33.71,
+32.75
+],
+"hi": [
+56.99,
+39.34,
+83.28
+],
+"nv": 610
+},
+"Balance_JST_XH_3pin_pair": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+56.92,
+28.05,
+78.89
+],
+"hi": [
+68.52,
+35.95,
+86.07
+],
+"nv": 56
+},
+"Balance_red": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+24.48,
+28.83,
+32.75
+],
+"hi": [
+56.99,
+34.94,
+83.28
+],
+"nv": 610
+},
+"Balance_white_UNCONNECTED": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+24.48,
+31.34,
+32.75
+],
+"hi": [
+56.99,
+37.14,
+83.28
+],
+"nv": 610
+},
+"base_link": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": null,
+"loc": [
+0.0,
+0.0,
+0.0
+]
+},
+"Battery_centre_strap": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+62.0,
+7.0,
+47.26
+],
+"hi": [
+70.0,
+37.0,
+49.26
+],
+"nv": 56
+},
+"Battery_main_2pin_connector_pair": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+40.0,
+18.0,
+45.26
+],
+"hi": [
+52.0,
+26.0,
+52.26
+],
+"nv": 56
+},
+"Battery_main_neg": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+23.36,
+22.96,
+37.31
+],
+"hi": [
+40.64,
+26.06,
+52.95
+],
+"nv": 850
+},
+"Battery_main_pos": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+23.36,
+17.94,
+37.31
+],
+"hi": [
+40.64,
+21.04,
+52.95
+],
+"nv": 850
+},
+"Battery_retainer_rail_16": {
+"type": "CURVE",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+34.86,
+14.5,
+44.84
+],
+"hi": [
+97.14,
+17.5,
+50.68
+],
+"nv": 30
+},
+"Battery_retainer_rail_28": {
+"type": "CURVE",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+34.86,
+26.5,
+44.84
+],
+"hi": [
+97.14,
+29.5,
+50.68
+],
+"nv": 30
+},
+"Body_pin_front_base": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+129.59,
+-7.3,
+40.95
+],
+"hi": [
+144.19,
+7.3,
+53.83
+],
+"nv": 64
+},
+"Body_pin_front_shaft": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+134.89,
+-2.0,
+53.83
+],
+"hi": [
+138.89,
+2.0,
+68.83
+],
+"nv": 64
+},
+"Body_pin_rear_base": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+3.79,
+-7.3,
+40.95
+],
+"hi": [
+18.39,
+7.3,
+53.83
+],
+"nv": 64
+},
+"Body_pin_rear_shaft": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+9.09,
+-2.0,
+53.83
+],
+"hi": [
+13.09,
+2.0,
+66.83
+],
+"nv": 64
+},
+"Camera_FFC_connector": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+213.49,
+-9.0,
+125.08
+],
+"hi": [
+217.23,
+9.0,
+129.16
+],
+"nv": 56
+},
+"Camera_lens_barrel": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+222.88,
+-4.2,
+128.83
+],
+"hi": [
+230.96,
+4.2,
+138.56
+],
+"nv": 64
+},
+"Camera_lens_glass": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+228.8,
+-3.3,
+129.64
+],
+"hi": [
+230.9,
+3.3,
+136.07
+],
+"nv": 64
+},
+"camera_link": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "base_link",
+"loc": [
+228.84,
+0.0,
+133.14
+]
+},
+"Camera_Module_2_nominal_PCB": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+216.23,
+-12.5,
+123.97
+],
+"hi": [
+224.15,
+12.5,
+147.27
+],
+"nv": 56
+},
+"Camera_mount_M2_-10.5_-8.5": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+215.51,
+-12.0,
+125.46
+],
+"hi": [
+220.18,
+-9.0,
+129.44
+],
+"nv": 32
+},
+"Camera_mount_M2_-10.5_4.5": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+219.09,
+-12.0,
+137.95
+],
+"hi": [
+223.76,
+-9.0,
+141.94
+],
+"nv": 32
+},
+"Camera_mount_M2_10.5_-8.5": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+215.51,
+9.0,
+125.46
+],
+"hi": [
+220.18,
+12.0,
+129.44
+],
+"nv": 32
+},
+"Camera_mount_M2_10.5_4.5": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+219.09,
+9.0,
+137.95
+],
+"hi": [
+223.76,
+12.0,
+141.94
+],
+"nv": 32
+},
+"camera_optical_frame": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "camera_link",
+"loc": [
+228.84,
+0.0,
+133.14
+]
+},
+"Chassis_central_upper_rail": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+15.5,
+-2.5,
+30.81
+],
+"hi": [
+140.78,
+2.5,
+35.81
+],
+"nv": 56
+},
+"Chassis_tub_floor": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+22.0,
+-40.17,
+22.26
+],
+"hi": [
+141.0,
+40.17,
+25.26
+],
+"nv": 98
+},
+"COLLISION_adapter": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-22.0,
+-30.0,
+68.09
+],
+"hi": [
+174.83,
+30.0,
+75.41
+],
+"nv": 8
+},
+"COLLISION_arm_front_L": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+143.28,
+11.0,
+14.95
+],
+"hi": [
+169.28,
+67.25,
+22.95
+],
+"nv": 8
+},
+"COLLISION_arm_front_R": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+143.28,
+-67.25,
+14.95
+],
+"hi": [
+169.28,
+-11.0,
+22.95
+],
+"nv": 8
+},
+"COLLISION_arm_rear_L": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-13.0,
+11.0,
+14.95
+],
+"hi": [
+13.0,
+67.03,
+22.95
+],
+"nv": 8
+},
+"COLLISION_arm_rear_R": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-13.0,
+-67.03,
+14.95
+],
+"hi": [
+13.0,
+-11.0,
+22.95
+],
+"nv": 8
+},
+"COLLISION_back_0": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+24.52,
+-27.0,
+78.18
+],
+"hi": [
+36.58,
+27.0,
+81.88
+],
+"nv": 8
+},
+"COLLISION_back_1": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+10.82,
+-27.0,
+78.2
+],
+"hi": [
+27.52,
+27.0,
+96.24
+],
+"nv": 8
+},
+"COLLISION_back_2": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+4.28,
+-27.0,
+92.34
+],
+"hi": [
+14.34,
+27.0,
+98.94
+],
+"nv": 8
+},
+"COLLISION_back_3": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-7.7,
+-27.0,
+95.18
+],
+"hi": [
+6.86,
+27.0,
+98.92
+],
+"nv": 8
+},
+"COLLISION_battery": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+34.0,
+6.5,
+25.26
+],
+"hi": [
+98.0,
+37.5,
+48.26
+],
+"nv": 8
+},
+"COLLISION_body_pin_front_base": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+129.59,
+-7.3,
+40.95
+],
+"hi": [
+144.19,
+7.3,
+53.83
+],
+"nv": 32
+},
+"COLLISION_body_pin_front_shaft": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+134.89,
+-2.0,
+53.83
+],
+"hi": [
+138.89,
+2.0,
+68.83
+],
+"nv": 24
+},
+"COLLISION_body_pin_rear_base": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+3.79,
+-7.3,
+40.95
+],
+"hi": [
+18.39,
+7.3,
+53.83
+],
+"nv": 32
+},
+"COLLISION_body_pin_rear_shaft": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+9.09,
+-2.0,
+53.83
+],
+"hi": [
+13.09,
+2.0,
+66.83
+],
+"nv": 24
+},
+"COLLISION_camera_module": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+213.73,
+-13.5,
+120.65
+],
+"hi": [
+232.42,
+13.5,
+148.94
+],
+"nv": 8
+},
+"COLLISION_central_rail": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+15.5,
+-2.5,
+30.81
+],
+"hi": [
+140.78,
+2.5,
+35.81
+],
+"nv": 8
+},
+"COLLISION_differential_cap_front": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+138.28,
+-11.0,
+37.95
+],
+"hi": [
+174.28,
+11.0,
+41.95
+],
+"nv": 12
+},
+"COLLISION_differential_cap_rear": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-18.0,
+-11.0,
+37.95
+],
+"hi": [
+18.0,
+11.0,
+41.95
+],
+"nv": 12
+},
+"COLLISION_differential_front": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+142.78,
+-11.0,
+18.95
+],
+"hi": [
+169.78,
+11.0,
+40.95
+],
+"nv": 8
+},
+"COLLISION_differential_rear": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-13.5,
+-11.0,
+18.95
+],
+"hi": [
+13.5,
+11.0,
+40.95
+],
+"nv": 8
+},
+"COLLISION_esc": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+97.98,
+6.5,
+25.26
+],
+"hi": [
+128.0,
+33.5,
+40.26
+],
+"nv": 8
+},
+"COLLISION_front_0": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+112.51,
+-27.0,
+76.7
+],
+"hi": [
+123.56,
+27.0,
+80.39
+],
+"nv": 8
+},
+"COLLISION_front_1": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+120.56,
+-27.0,
+76.56
+],
+"hi": [
+136.74,
+27.0,
+94.17
+],
+"nv": 8
+},
+"COLLISION_front_2": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+133.74,
+-27.0,
+89.69
+],
+"hi": [
+183.79,
+27.0,
+94.03
+],
+"nv": 8
+},
+"COLLISION_front_3": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+180.98,
+-27.0,
+89.44
+],
+"hi": [
+218.92,
+27.0,
+115.39
+],
+"nv": 8
+},
+"COLLISION_front_4": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+215.18,
+-27.0,
+111.92
+],
+"hi": [
+231.31,
+27.0,
+156.62
+],
+"nv": 8
+},
+"COLLISION_front_gear_cover": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+161.28,
+-10.0,
+21.95
+],
+"hi": [
+183.28,
+10.0,
+33.95
+],
+"nv": 10
+},
+"COLLISION_motor_can": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+30.0,
+-40.0,
+25.26
+],
+"hi": [
+83.0,
+-4.0,
+61.26
+],
+"nv": 40
+},
+"COLLISION_motor_heatsink": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+39.0,
+-46.0,
+19.26
+],
+"hi": [
+61.0,
+2.0,
+67.26
+],
+"nv": 40
+},
+"COLLISION_pi_hat_stack": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+66.77,
+-33.7,
+76.96
+],
+"hi": [
+124.0,
+51.3,
+121.51
+],
+"nv": 8
+},
+"COLLISION_plate": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+19.46,
+-53.75,
+72.85
+],
+"hi": [
+129.51,
+53.75,
+78.71
+],
+"nv": 8
+},
+"COLLISION_propeller_shaft": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-10.0,
+-1.6,
+23.35
+],
+"hi": [
+166.28,
+1.6,
+26.55
+],
+"nv": 24
+},
+"COLLISION_rear_shell_support_-1": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-25.93,
+-10.7,
+57.81
+],
+"hi": [
+-8.65,
+-3.3,
+90.95
+],
+"nv": 8
+},
+"COLLISION_rear_shell_support_1": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-25.93,
+3.3,
+57.81
+],
+"hi": [
+-8.65,
+10.7,
+90.95
+],
+"nv": 8
+},
+"COLLISION_servo": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+101.5,
+-30.0,
+25.26
+],
+"hi": [
+128.5,
+-16.0,
+47.26
+],
+"nv": 8
+},
+"COLLISION_shock_front_L": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+158.69,
+9.96,
+29.62
+],
+"hi": [
+174.1,
+45.34,
+70.65
+],
+"nv": 8
+},
+"COLLISION_shock_front_R": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+158.69,
+-45.34,
+29.62
+],
+"hi": [
+174.1,
+-9.96,
+70.65
+],
+"nv": 8
+},
+"COLLISION_shock_rear_L": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-19.04,
+9.78,
+29.6
+],
+"hi": [
+-2.19,
+45.52,
+70.4
+],
+"nv": 8
+},
+"COLLISION_shock_rear_R": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-19.04,
+-45.52,
+29.6
+],
+"hi": [
+-2.19,
+-9.78,
+70.4
+],
+"nv": 8
+},
+"COLLISION_tower_front_crossbar": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+164.56,
+-20.13,
+57.64
+],
+"hi": [
+171.56,
+20.13,
+64.64
+],
+"nv": 8
+},
+"COLLISION_tower_front_L_post": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+164.86,
+13.43,
+35.95
+],
+"hi": [
+171.26,
+19.83,
+63.14
+],
+"nv": 24
+},
+"COLLISION_tower_front_R_post": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+164.86,
+-19.83,
+35.95
+],
+"hi": [
+171.26,
+-13.43,
+63.14
+],
+"nv": 24
+},
+"COLLISION_tower_rear_crossbar": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-16.29,
+-20.13,
+57.38
+],
+"hi": [
+-9.29,
+20.13,
+64.38
+],
+"nv": 8
+},
+"COLLISION_tower_rear_L_post": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-15.99,
+13.43,
+35.95
+],
+"hi": [
+-9.59,
+19.83,
+62.88
+],
+"nv": 24
+},
+"COLLISION_tower_rear_R_post": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-15.99,
+-19.83,
+35.95
+],
+"hi": [
+-9.59,
+-13.43,
+62.88
+],
+"nv": 24
+},
+"COLLISION_tub_hull": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+22.0,
+-40.17,
+22.26
+],
+"hi": [
+141.0,
+40.17,
+32.31
+],
+"nv": 16
+},
+"COLLISION_tyre_front_-1": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+127.32,
+-85.53,
+0.0
+],
+"hi": [
+185.23,
+-64.97,
+57.91
+],
+"nv": 48
+},
+"COLLISION_tyre_front_1": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+127.32,
+64.97,
+0.0
+],
+"hi": [
+185.23,
+85.53,
+57.91
+],
+"nv": 48
+},
+"COLLISION_tyre_rear_-1": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-28.95,
+-85.3,
+0.0
+],
+"hi": [
+28.95,
+-64.75,
+57.91
+],
+"nv": 48
+},
+"COLLISION_tyre_rear_1": {
+"type": "MESH",
+"cols": [
+"90_COLLISION"
+],
+"hide_render": true,
+"parent": "base_link",
+"lo": [
+-28.95,
+64.75,
+0.0
+],
+"hi": [
+28.95,
+85.3,
+57.91
+],
+"nv": 48
+},
+"CSI_blue_stiffener_0": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.97,
+-0.35,
+89.55
+],
+"hi": [
+90.05,
+1.54,
+94.76
+],
+"nv": 8
+},
+"CSI_blue_stiffener_1": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+214.36,
+-8.0,
+120.43
+],
+"hi": [
+215.13,
+8.0,
+125.45
+],
+"nv": 8
+},
+"CSI_white_16mm_ribbon": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.82,
+-8.0,
+80.42
+],
+"hi": [
+214.95,
+64.54,
+125.44
+],
+"nv": 1268
+},
+"Deck_M2p5_screw_0": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.46,
+-21.5,
+69.01
+],
+"hi": [
+120.16,
+-19.0,
+81.05
+],
+"nv": 32
+},
+"Deck_M2p5_screw_1": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+122.79,
+-1.25,
+68.92
+],
+"hi": [
+125.5,
+1.25,
+80.96
+],
+"nv": 32
+},
+"Deck_M2p5_screw_2": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.46,
+19.0,
+69.01
+],
+"hi": [
+120.16,
+21.5,
+81.05
+],
+"nv": 32
+},
+"Deck_M2p5_screw_3": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+28.81,
+-21.5,
+70.51
+],
+"hi": [
+31.51,
+-19.0,
+82.55
+],
+"nv": 32
+},
+"Deck_M2p5_screw_4": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+23.47,
+-1.25,
+70.6
+],
+"hi": [
+26.17,
+1.25,
+82.64
+],
+"nv": 32
+},
+"Deck_M2p5_screw_5": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+28.81,
+19.0,
+70.51
+],
+"hi": [
+31.51,
+21.5,
+82.55
+],
+"nv": 32
+},
+"Deck_screw_cross_0_-1": {
+"type": "CURVE",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.6,
+-21.56,
+81.26
+],
+"hi": [
+120.23,
+-18.94,
+81.6
+],
+"nv": 20
+},
+"Deck_screw_cross_0_1": {
+"type": "CURVE",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.6,
+-21.56,
+81.26
+],
+"hi": [
+120.23,
+-18.94,
+81.6
+],
+"nv": 20
+},
+"Deck_screw_cross_1_-1": {
+"type": "CURVE",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+122.94,
+-1.31,
+81.17
+],
+"hi": [
+125.57,
+1.31,
+81.51
+],
+"nv": 20
+},
+"Deck_screw_cross_1_1": {
+"type": "CURVE",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+122.94,
+-1.31,
+81.17
+],
+"hi": [
+125.57,
+1.31,
+81.51
+],
+"nv": 20
+},
+"Deck_screw_cross_2_-1": {
+"type": "CURVE",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.6,
+18.94,
+81.26
+],
+"hi": [
+120.23,
+21.56,
+81.6
+],
+"nv": 20
+},
+"Deck_screw_cross_2_1": {
+"type": "CURVE",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.6,
+18.94,
+81.26
+],
+"hi": [
+120.23,
+21.56,
+81.6
+],
+"nv": 20
+},
+"Deck_screw_cross_3_-1": {
+"type": "CURVE",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+28.95,
+-21.56,
+82.76
+],
+"hi": [
+31.58,
+-18.94,
+83.1
+],
+"nv": 20
+},
+"Deck_screw_cross_3_1": {
+"type": "CURVE",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+28.95,
+-21.56,
+82.76
+],
+"hi": [
+31.58,
+-18.94,
+83.1
+],
+"nv": 20
+},
+"Deck_screw_cross_4_-1": {
+"type": "CURVE",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+23.62,
+-1.31,
+82.85
+],
+"hi": [
+26.24,
+1.31,
+83.19
+],
+"nv": 20
+},
+"Deck_screw_cross_4_1": {
+"type": "CURVE",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+23.62,
+-1.31,
+82.85
+],
+"hi": [
+26.24,
+1.31,
+83.19
+],
+"nv": 20
+},
+"Deck_screw_cross_5_-1": {
+"type": "CURVE",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+28.95,
+18.94,
+82.76
+],
+"hi": [
+31.58,
+21.56,
+83.1
+],
+"nv": 20
+},
+"Deck_screw_cross_5_1": {
+"type": "CURVE",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+28.95,
+18.94,
+82.76
+],
+"hi": [
+31.58,
+21.56,
+83.1
+],
+"nv": 20
+},
+"Deck_screw_head_0": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+116.5,
+-22.66,
+79.99
+],
+"hi": [
+121.3,
+-17.84,
+81.37
+],
+"nv": 48
+},
+"Deck_screw_head_1": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+121.84,
+-2.41,
+79.9
+],
+"hi": [
+126.64,
+2.41,
+81.28
+],
+"nv": 48
+},
+"Deck_screw_head_2": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+116.5,
+17.84,
+79.99
+],
+"hi": [
+121.3,
+22.66,
+81.37
+],
+"nv": 48
+},
+"Deck_screw_head_3": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+27.85,
+-22.66,
+81.49
+],
+"hi": [
+32.65,
+-17.84,
+82.87
+],
+"nv": 48
+},
+"Deck_screw_head_4": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+22.52,
+-2.41,
+81.58
+],
+"hi": [
+27.32,
+2.41,
+82.96
+],
+"nv": 48
+},
+"Deck_screw_head_5": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+27.85,
+17.84,
+81.49
+],
+"hi": [
+32.65,
+22.66,
+82.87
+],
+"nv": 48
+},
+"Differential_front": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+142.78,
+-11.0,
+18.95
+],
+"hi": [
+169.78,
+11.0,
+40.95
+],
+"nv": 56
+},
+"Differential_front_cap": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+138.28,
+-11.0,
+37.95
+],
+"hi": [
+174.28,
+11.0,
+41.95
+],
+"nv": 12
+},
+"Differential_rear": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-13.5,
+-11.0,
+18.95
+],
+"hi": [
+13.5,
+11.0,
+40.95
+],
+"nv": 56
+},
+"Differential_rear_cap": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-18.0,
+-11.0,
+37.95
+],
+"hi": [
+18.0,
+11.0,
+41.95
+],
+"nv": 12
+},
+"Dogbone_front_L": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+154.98,
+10.0,
+27.65
+],
+"hi": [
+157.58,
+75.25,
+30.25
+],
+"nv": 64
+},
+"Dogbone_front_R": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+154.98,
+-75.25,
+27.65
+],
+"hi": [
+157.58,
+-10.0,
+30.25
+],
+"nv": 64
+},
+"Dogbone_rear_L": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-1.3,
+10.0,
+27.65
+],
+"hi": [
+1.3,
+75.03,
+30.25
+],
+"nv": 64
+},
+"Dogbone_rear_R": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-1.3,
+-75.03,
+27.65
+],
+"hi": [
+1.3,
+-10.0,
+30.25
+],
+"nv": 64
+},
+"ESC_case": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+98.0,
+6.5,
+25.26
+],
+"hi": [
+128.0,
+33.5,
+40.26
+],
+"nv": 56
+},
+"ESC_green_QC_sticker": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.0,
+24.0,
+40.46
+],
+"hi": [
+124.0,
+30.0,
+40.66
+],
+"nv": 64
+},
+"ESC_label": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+102.0,
+10.0,
+40.26
+],
+"hi": [
+124.0,
+30.0,
+40.46
+],
+"nv": 8
+},
+"ESC_label_print": {
+"type": "FONT",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link"
+},
+"ESC_motor_lead_neg": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+107.83,
+-8.09,
+34.74
+],
+"hi": [
+123.15,
+6.02,
+40.86
+],
+"nv": 610
+},
+"ESC_motor_lead_pos": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+107.84,
+-2.09,
+34.96
+],
+"hi": [
+115.3,
+6.23,
+40.86
+],
+"nv": 610
+},
+"ESC_power_lead_neg": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+51.7,
+20.93,
+41.1
+],
+"hi": [
+101.98,
+25.21,
+53.77
+],
+"nv": 850
+},
+"ESC_power_lead_pos": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+51.7,
+16.93,
+41.1
+],
+"hi": [
+101.98,
+21.21,
+53.77
+],
+"nv": 850
+},
+"ESC_power_switch": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+101.0,
+33.5,
+31.76
+],
+"hi": [
+107.0,
+36.5,
+35.76
+],
+"nv": 56
+},
+"Fill_softbox": {
+"type": "LIGHT",
+"cols": [
+"99_STUDIO"
+],
+"hide_render": false,
+"parent": null,
+"loc": [
+-200.0,
+-300.0,
+350.0
+]
+},
+"Front_blue_gear_cover": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+161.28,
+-10.0,
+21.95
+],
+"hi": [
+183.28,
+10.0,
+33.95
+],
+"nv": 10
+},
+"GPIO_pin_0_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+37.65,
+91.59
+],
+"hi": [
+121.5,
+38.21,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_0_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+37.65,
+91.64
+],
+"hi": [
+118.96,
+38.21,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_10_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+12.25,
+91.59
+],
+"hi": [
+121.5,
+12.81,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_10_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+12.25,
+91.64
+],
+"hi": [
+118.96,
+12.81,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_11_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+9.71,
+91.59
+],
+"hi": [
+121.5,
+10.27,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_11_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+9.71,
+91.64
+],
+"hi": [
+118.96,
+10.27,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_12_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+7.17,
+91.59
+],
+"hi": [
+121.5,
+7.73,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_12_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+7.17,
+91.64
+],
+"hi": [
+118.96,
+7.73,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_13_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+4.63,
+91.59
+],
+"hi": [
+121.5,
+5.19,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_13_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+4.63,
+91.64
+],
+"hi": [
+118.96,
+5.19,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_14_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+2.09,
+91.59
+],
+"hi": [
+121.5,
+2.65,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_14_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+2.09,
+91.64
+],
+"hi": [
+118.96,
+2.65,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_15_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+-0.45,
+91.59
+],
+"hi": [
+121.5,
+0.11,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_15_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+-0.45,
+91.64
+],
+"hi": [
+118.96,
+0.11,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_16_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+-2.99,
+91.59
+],
+"hi": [
+121.5,
+-2.43,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_16_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+-2.99,
+91.64
+],
+"hi": [
+118.96,
+-2.43,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_17_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+-5.53,
+91.59
+],
+"hi": [
+121.5,
+-4.97,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_17_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+-5.53,
+91.64
+],
+"hi": [
+118.96,
+-4.97,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_18_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+-8.07,
+91.59
+],
+"hi": [
+121.5,
+-7.51,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_18_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+-8.07,
+91.64
+],
+"hi": [
+118.96,
+-7.51,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_19_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+-10.61,
+91.59
+],
+"hi": [
+121.5,
+-10.05,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_19_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+-10.61,
+91.64
+],
+"hi": [
+118.96,
+-10.05,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_1_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+35.11,
+91.59
+],
+"hi": [
+121.5,
+35.67,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_1_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+35.11,
+91.64
+],
+"hi": [
+118.96,
+35.67,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_2_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+32.57,
+91.59
+],
+"hi": [
+121.5,
+33.13,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_2_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+32.57,
+91.64
+],
+"hi": [
+118.96,
+33.13,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_3_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+30.03,
+91.59
+],
+"hi": [
+121.5,
+30.59,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_3_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+30.03,
+91.64
+],
+"hi": [
+118.96,
+30.59,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_4_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+27.49,
+91.59
+],
+"hi": [
+121.5,
+28.05,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_4_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+27.49,
+91.64
+],
+"hi": [
+118.96,
+28.05,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_5_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+24.95,
+91.59
+],
+"hi": [
+121.5,
+25.51,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_5_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+24.95,
+91.64
+],
+"hi": [
+118.96,
+25.51,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_6_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+22.41,
+91.59
+],
+"hi": [
+121.5,
+22.97,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_6_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+22.41,
+91.64
+],
+"hi": [
+118.96,
+22.97,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_7_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+19.87,
+91.59
+],
+"hi": [
+121.5,
+20.43,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_7_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+19.87,
+91.64
+],
+"hi": [
+118.96,
+20.43,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_8_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+17.33,
+91.59
+],
+"hi": [
+121.5,
+17.89,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_8_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+17.33,
+91.64
+],
+"hi": [
+118.96,
+17.89,
+100.64
+],
+"nv": 12
+},
+"GPIO_pin_9_+1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.71,
+14.79,
+91.59
+],
+"hi": [
+121.5,
+15.35,
+100.6
+],
+"nv": 12
+},
+"GPIO_pin_9_-1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.17,
+14.79,
+91.64
+],
+"hi": [
+118.96,
+15.35,
+100.64
+],
+"nv": 12
+},
+"HAT_buck_inductor": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+99.55,
+-8.2,
+108.83
+],
+"hi": [
+107.64,
+-0.2,
+114.96
+],
+"nv": 56
+},
+"HAT_capacitor_0": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+106.75,
+29.0,
+108.75
+],
+"hi": [
+112.45,
+34.6,
+114.84
+],
+"nv": 64
+},
+"HAT_capacitor_1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+106.75,
+3.0,
+108.75
+],
+"hi": [
+112.45,
+8.6,
+114.84
+],
+"nv": 64
+},
+"HAT_GPIO_stackable_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.27,
+-11.7,
+91.98
+],
+"hi": [
+122.51,
+39.3,
+107.06
+],
+"nv": 56
+},
+"HAT_M2p5_screw_head_-43_-4": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+68.87,
+40.59,
+109.41
+],
+"hi": [
+73.27,
+45.01,
+111.08
+],
+"nv": 32
+},
+"HAT_M2p5_screw_head_-43_45": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.86,
+40.59,
+108.58
+],
+"hi": [
+122.26,
+45.01,
+110.25
+],
+"nv": 32
+},
+"HAT_M2p5_screw_head_15_-4": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+68.87,
+-17.41,
+109.41
+],
+"hi": [
+73.27,
+-12.99,
+111.08
+],
+"nv": 32
+},
+"HAT_M2p5_screw_head_15_45": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.86,
+-17.41,
+108.58
+],
+"hi": [
+122.26,
+-12.99,
+110.25
+],
+"nv": 32
+},
+"HAT_M2p5_standoff_-43_-4": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+68.28,
+40.72,
+87.41
+],
+"hi": [
+73.42,
+44.88,
+107.89
+],
+"nv": 12
+},
+"HAT_M2p5_standoff_-43_45": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.27,
+40.72,
+86.58
+],
+"hi": [
+122.42,
+44.88,
+107.06
+],
+"nv": 12
+},
+"HAT_M2p5_standoff_15_-4": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+68.28,
+-17.28,
+87.41
+],
+"hi": [
+73.42,
+-13.12,
+107.89
+],
+"nv": 12
+},
+"HAT_M2p5_standoff_15_45": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.27,
+-17.28,
+86.58
+],
+"hi": [
+122.42,
+-13.12,
+107.06
+],
+"nv": 12
+},
+"HAT_PCA9685": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+91.55,
+9.8,
+108.97
+],
+"hi": [
+99.57,
+17.8,
+110.89
+],
+"nv": 56
+},
+"HAT_PWM_0_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+31.6,
+109.38
+],
+"hi": [
+74.85,
+34.1,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_0_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+32.59,
+110.9
+],
+"hi": [
+73.78,
+33.11,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_0_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+32.59,
+110.99
+],
+"hi": [
+68.7,
+33.11,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_0_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+32.59,
+110.94
+],
+"hi": [
+71.24,
+33.11,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_10_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+6.2,
+109.38
+],
+"hi": [
+74.85,
+8.7,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_10_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+7.19,
+110.9
+],
+"hi": [
+73.78,
+7.71,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_10_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+7.19,
+110.99
+],
+"hi": [
+68.7,
+7.71,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_10_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+7.19,
+110.94
+],
+"hi": [
+71.24,
+7.71,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_11_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+3.66,
+109.38
+],
+"hi": [
+74.85,
+6.16,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_11_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+4.65,
+110.9
+],
+"hi": [
+73.78,
+5.17,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_11_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+4.65,
+110.99
+],
+"hi": [
+68.7,
+5.17,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_11_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+4.65,
+110.94
+],
+"hi": [
+71.24,
+5.17,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_12_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+1.12,
+109.38
+],
+"hi": [
+74.85,
+3.62,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_12_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+2.11,
+110.9
+],
+"hi": [
+73.78,
+2.63,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_12_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+2.11,
+110.99
+],
+"hi": [
+68.7,
+2.63,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_12_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+2.11,
+110.94
+],
+"hi": [
+71.24,
+2.63,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_13_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+-1.42,
+109.38
+],
+"hi": [
+74.85,
+1.08,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_13_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+-0.43,
+110.9
+],
+"hi": [
+73.78,
+0.09,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_13_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+-0.43,
+110.99
+],
+"hi": [
+68.7,
+0.09,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_13_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+-0.43,
+110.94
+],
+"hi": [
+71.24,
+0.09,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_14_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+-3.96,
+109.38
+],
+"hi": [
+74.85,
+-1.46,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_14_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+-2.97,
+110.9
+],
+"hi": [
+73.78,
+-2.45,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_14_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+-2.97,
+110.99
+],
+"hi": [
+68.7,
+-2.45,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_14_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+-2.97,
+110.94
+],
+"hi": [
+71.24,
+-2.45,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_15_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+-6.5,
+109.38
+],
+"hi": [
+74.85,
+-4.0,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_15_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+-5.51,
+110.9
+],
+"hi": [
+73.78,
+-4.99,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_15_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+-5.51,
+110.99
+],
+"hi": [
+68.7,
+-4.99,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_15_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+-5.51,
+110.94
+],
+"hi": [
+71.24,
+-4.99,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_1_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+29.06,
+109.38
+],
+"hi": [
+74.85,
+31.56,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_1_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+30.05,
+110.9
+],
+"hi": [
+73.78,
+30.57,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_1_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+30.05,
+110.99
+],
+"hi": [
+68.7,
+30.57,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_1_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+30.05,
+110.94
+],
+"hi": [
+71.24,
+30.57,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_2_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+26.52,
+109.38
+],
+"hi": [
+74.85,
+29.02,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_2_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+27.51,
+110.9
+],
+"hi": [
+73.78,
+28.03,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_2_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+27.51,
+110.99
+],
+"hi": [
+68.7,
+28.03,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_2_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+27.51,
+110.94
+],
+"hi": [
+71.24,
+28.03,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_3_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+23.98,
+109.38
+],
+"hi": [
+74.85,
+26.48,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_3_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+24.97,
+110.9
+],
+"hi": [
+73.78,
+25.49,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_3_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+24.97,
+110.99
+],
+"hi": [
+68.7,
+25.49,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_3_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+24.97,
+110.94
+],
+"hi": [
+71.24,
+25.49,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_4_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+21.44,
+109.38
+],
+"hi": [
+74.85,
+23.94,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_4_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+22.43,
+110.9
+],
+"hi": [
+73.78,
+22.95,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_4_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+22.43,
+110.99
+],
+"hi": [
+68.7,
+22.95,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_4_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+22.43,
+110.94
+],
+"hi": [
+71.24,
+22.95,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_5_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+18.9,
+109.38
+],
+"hi": [
+74.85,
+21.4,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_5_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+19.89,
+110.9
+],
+"hi": [
+73.78,
+20.41,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_5_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+19.89,
+110.99
+],
+"hi": [
+68.7,
+20.41,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_5_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+19.89,
+110.94
+],
+"hi": [
+71.24,
+20.41,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_6_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+16.36,
+109.38
+],
+"hi": [
+74.85,
+18.86,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_6_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+17.35,
+110.9
+],
+"hi": [
+73.78,
+17.87,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_6_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+17.35,
+110.99
+],
+"hi": [
+68.7,
+17.87,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_6_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+17.35,
+110.94
+],
+"hi": [
+71.24,
+17.87,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_7_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+13.82,
+109.38
+],
+"hi": [
+74.85,
+16.32,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_7_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+14.81,
+110.9
+],
+"hi": [
+73.78,
+15.33,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_7_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+14.81,
+110.99
+],
+"hi": [
+68.7,
+15.33,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_7_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+14.81,
+110.94
+],
+"hi": [
+71.24,
+15.33,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_8_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+11.28,
+109.38
+],
+"hi": [
+74.85,
+13.78,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_8_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+12.27,
+110.9
+],
+"hi": [
+73.78,
+12.79,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_8_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+12.27,
+110.99
+],
+"hi": [
+68.7,
+12.79,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_8_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+12.27,
+110.94
+],
+"hi": [
+71.24,
+12.79,
+117.45
+],
+"nv": 12
+},
+"HAT_PWM_9_header": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.8,
+8.74,
+109.38
+],
+"hi": [
+74.85,
+11.24,
+112.52
+],
+"nv": 8
+},
+"HAT_PWM_9_pin_GND": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+73.07,
+9.73,
+110.9
+],
+"hi": [
+73.78,
+10.25,
+117.41
+],
+"nv": 12
+},
+"HAT_PWM_9_pin_PWM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.99,
+9.73,
+110.99
+],
+"hi": [
+68.7,
+10.25,
+117.5
+],
+"nv": 12
+},
+"HAT_PWM_9_pin_V+": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.53,
+9.73,
+110.94
+],
+"hi": [
+71.24,
+10.25,
+117.45
+],
+"nv": 12
+},
+"HAT_silkscreen": {
+"type": "FONT",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link"
+},
+"HAT_VIN_screw_minus": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+79.15,
+39.49,
+117.26
+],
+"hi": [
+82.15,
+42.51,
+118.31
+],
+"nv": 32
+},
+"HAT_VIN_screw_plus": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+84.23,
+39.49,
+117.17
+],
+"hi": [
+87.23,
+42.51,
+118.22
+],
+"nv": 32
+},
+"HAT_VIN_screw_terminal": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+77.06,
+36.5,
+109.15
+],
+"hi": [
+89.18,
+45.5,
+117.34
+],
+"nv": 56
+},
+"HAT_VIN_wire_entry_minus": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+79.46,
+44.5,
+111.18
+],
+"hi": [
+81.66,
+45.5,
+113.38
+],
+"nv": 24
+},
+"HAT_VIN_wire_entry_plus": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+84.54,
+44.5,
+111.1
+],
+"hi": [
+86.74,
+45.5,
+113.3
+],
+"nv": 24
+},
+"Hub_carrier_front_L": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+152.28,
+65.75,
+21.95
+],
+"hi": [
+160.28,
+70.75,
+35.95
+],
+"nv": 56
+},
+"Hub_carrier_front_R": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+152.28,
+-70.75,
+21.95
+],
+"hi": [
+160.28,
+-65.75,
+35.95
+],
+"nv": 56
+},
+"Hub_carrier_rear_L": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-4.0,
+65.53,
+21.95
+],
+"hi": [
+4.0,
+70.53,
+35.95
+],
+"nv": 56
+},
+"Hub_carrier_rear_R": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-4.0,
+-70.53,
+21.95
+],
+"hi": [
+4.0,
+-65.53,
+35.95
+],
+"nv": 56
+},
+"Jumper_housing_ch2_R": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.05,
+26.5,
+112.47
+],
+"hi": [
+69.82,
+29.04,
+126.51
+],
+"nv": 56
+},
+"Jumper_housing_ch3_G": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.05,
+23.96,
+112.47
+],
+"hi": [
+69.82,
+26.5,
+126.51
+],
+"nv": 56
+},
+"Jumper_housing_ch4_B": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.05,
+21.42,
+112.47
+],
+"hi": [
+69.82,
+23.96,
+126.51
+],
+"nv": 56
+},
+"Jumper_housing_ch5_GND": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+72.12,
+18.88,
+112.39
+],
+"hi": [
+74.9,
+21.42,
+126.42
+],
+"nv": 56
+},
+"Key_softbox": {
+"type": "LIGHT",
+"cols": [
+"99_STUDIO"
+],
+"hide_render": false,
+"parent": null,
+"loc": [
+250.0,
+350.0,
+600.0
+]
+},
+"LiPo_blue_wrapped_pack": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+34.0,
+7.5,
+25.26
+],
+"hi": [
+98.0,
+36.5,
+45.26
+],
+"nv": 56
+},
+"Motor_540_size_can": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+30.0,
+-40.0,
+25.26
+],
+"hi": [
+80.0,
+-4.0,
+61.26
+],
+"nv": 96
+},
+"Motor_blue_heatsink_fin_0": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+39.0,
+-43.44,
+44.17
+],
+"hi": [
+61.0,
+-38.41,
+45.66
+],
+"nv": 56
+},
+"Motor_blue_heatsink_fin_1": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+39.0,
+-42.54,
+47.91
+],
+"hi": [
+61.0,
+-37.6,
+50.35
+],
+"nv": 56
+},
+"Motor_blue_heatsink_fin_10": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+39.0,
+-10.62,
+54.64
+],
+"hi": [
+61.0,
+-6.51,
+58.74
+],
+"nv": 56
+},
+"Motor_blue_heatsink_fin_11": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+39.0,
+-8.2,
+51.63
+],
+"hi": [
+61.0,
+-3.58,
+55.01
+],
+"nv": 56
+},
+"Motor_blue_heatsink_fin_12": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+39.0,
+-6.5,
+48.19
+],
+"hi": [
+61.0,
+-1.57,
+50.69
+],
+"nv": 56
+},
+"Motor_blue_heatsink_fin_2": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+39.0,
+-40.61,
+51.38
+],
+"hi": [
+61.0,
+-35.96,
+54.7
+],
+"nv": 56
+},
+"Motor_blue_heatsink_fin_3": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+39.0,
+-37.74,
+54.43
+],
+"hi": [
+61.0,
+-33.59,
+58.48
+],
+"nv": 56
+},
+"Motor_blue_heatsink_fin_4": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+39.0,
+-34.07,
+56.9
+],
+"hi": [
+61.0,
+-30.63,
+61.49
+],
+"nv": 56
+},
+"Motor_blue_heatsink_fin_5": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+39.0,
+-29.78,
+58.66
+],
+"hi": [
+61.0,
+-27.21,
+63.56
+],
+"nv": 56
+},
+"Motor_blue_heatsink_fin_6": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+39.0,
+-25.14,
+59.6
+],
+"hi": [
+61.0,
+-23.5,
+64.63
+],
+"nv": 56
+},
+"Motor_blue_heatsink_fin_7": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+39.0,
+-20.8,
+59.63
+],
+"hi": [
+61.0,
+-19.23,
+64.67
+],
+"nv": 56
+},
+"Motor_blue_heatsink_fin_8": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+39.0,
+-17.07,
+58.76
+],
+"hi": [
+61.0,
+-14.56,
+63.68
+],
+"nv": 56
+},
+"Motor_blue_heatsink_fin_9": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+39.0,
+-13.62,
+57.06
+],
+"hi": [
+61.0,
+-10.24,
+61.68
+],
+"nv": 56
+},
+"Motor_bullet_cable_tie": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+98.9,
+-9.6,
+36.51
+],
+"hi": [
+101.1,
+1.6,
+43.11
+],
+"nv": 56
+},
+"Motor_bullet_heatshrink_neg": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+92.0,
+-9.6,
+37.21
+],
+"hi": [
+108.0,
+-4.4,
+42.41
+],
+"nv": 64
+},
+"Motor_bullet_heatshrink_pos": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+92.0,
+-3.6,
+37.21
+],
+"hi": [
+108.0,
+1.6,
+42.41
+],
+"nv": 64
+},
+"Motor_bullet_neg": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+96.0,
+-8.8,
+38.01
+],
+"hi": [
+104.0,
+-5.2,
+41.61
+],
+"nv": 64
+},
+"Motor_bullet_pos": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+96.0,
+-2.8,
+38.01
+],
+"hi": [
+104.0,
+0.8,
+41.61
+],
+"nv": 64
+},
+"Motor_endbell_30.0": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+29.2,
+-39.1,
+26.16
+],
+"hi": [
+30.8,
+-4.9,
+60.36
+],
+"nv": 64
+},
+"Motor_endbell_80.0": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+79.2,
+-39.1,
+26.16
+],
+"hi": [
+80.8,
+-4.9,
+60.36
+],
+"nv": 64
+},
+"Motor_lead_neg": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+81.94,
+-29.63,
+27.81
+],
+"hi": [
+94.0,
+-5.89,
+40.89
+],
+"nv": 1690
+},
+"Motor_lead_pos": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+81.63,
+-36.8,
+35.46
+],
+"hi": [
+92.0,
+0.12,
+40.89
+],
+"nv": 1210
+},
+"Motor_tab_neg": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+80.25,
+-30.26,
+28.15
+],
+"hi": [
+82.75,
+-27.26,
+29.35
+],
+"nv": 8
+},
+"Motor_tab_pos": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+80.25,
+-38.0,
+35.89
+],
+"hi": [
+82.75,
+-35.0,
+37.09
+],
+"nv": 8
+},
+"Motor_vent_0": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.0,
+-9.07,
+30.67
+],
+"hi": [
+74.0,
+-6.27,
+34.05
+],
+"nv": 56
+},
+"Motor_vent_1": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.0,
+-9.07,
+52.46
+],
+"hi": [
+74.0,
+-6.27,
+55.84
+],
+"nv": 56
+},
+"Motor_vent_2": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+66.0,
+-37.81,
+52.33
+],
+"hi": [
+74.0,
+-35.03,
+55.72
+],
+"nv": 56
+},
+"Pi_audio_jack": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.44,
+-11.2,
+87.3
+],
+"hi": [
+80.02,
+-4.2,
+93.5
+],
+"nv": 56
+},
+"Pi_BCM2711_package": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+83.69,
+2.8,
+86.99
+],
+"hi": [
+98.71,
+17.8,
+89.62
+],
+"nv": 56
+},
+"Pi_cooler_base": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+81.23,
+0.3,
+89.34
+],
+"hi": [
+101.24,
+20.3,
+91.66
+],
+"nv": 56
+},
+"Pi_cooler_fin_0": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+81.76,
+18.9,
+91.34
+],
+"hi": [
+100.83,
+19.7,
+96.66
+],
+"nv": 56
+},
+"Pi_cooler_fin_1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+81.76,
+16.4,
+91.34
+],
+"hi": [
+100.83,
+17.2,
+96.66
+],
+"nv": 56
+},
+"Pi_cooler_fin_2": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+81.76,
+13.9,
+91.34
+],
+"hi": [
+100.83,
+14.7,
+96.66
+],
+"nv": 56
+},
+"Pi_cooler_fin_3": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+81.76,
+11.4,
+91.34
+],
+"hi": [
+100.83,
+12.2,
+96.66
+],
+"nv": 56
+},
+"Pi_cooler_fin_4": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+81.76,
+8.9,
+91.34
+],
+"hi": [
+100.83,
+9.7,
+96.66
+],
+"nv": 56
+},
+"Pi_cooler_fin_5": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+81.76,
+6.4,
+91.34
+],
+"hi": [
+100.83,
+7.2,
+96.66
+],
+"nv": 56
+},
+"Pi_cooler_fin_6": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+81.76,
+3.9,
+91.34
+],
+"hi": [
+100.83,
+4.7,
+96.66
+],
+"nv": 56
+},
+"Pi_cooler_fin_7": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+81.76,
+1.4,
+91.34
+],
+"hi": [
+100.83,
+2.2,
+96.66
+],
+"nv": 56
+},
+"Pi_corner_spacer_unscrewed": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.11,
+-17.6,
+76.98
+],
+"hi": [
+122.05,
+-12.8,
+85.06
+],
+"nv": 24
+},
+"Pi_CSI_connector": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+68.68,
+-0.45,
+87.12
+],
+"hi": [
+90.21,
+3.05,
+89.98
+],
+"nv": 56
+},
+"Pi_Ethernet_RJ45": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+104.93,
+-40.2,
+86.61
+],
+"hi": [
+121.14,
+-19.2,
+100.36
+],
+"nv": 56
+},
+"Pi_GPIO_40pin": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.18,
+-11.7,
+86.58
+],
+"hi": [
+122.3,
+39.3,
+94.66
+],
+"nv": 56
+},
+"Pi_M2p5_screw_head_-43_-4": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+68.49,
+40.59,
+87.41
+],
+"hi": [
+72.89,
+45.01,
+89.09
+],
+"nv": 32
+},
+"Pi_M2p5_screw_head_-43_45": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.49,
+40.59,
+86.58
+],
+"hi": [
+121.89,
+45.01,
+88.26
+],
+"nv": 32
+},
+"Pi_M2p5_screw_head_15_-4": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+68.49,
+-17.41,
+87.41
+],
+"hi": [
+72.89,
+-12.99,
+89.09
+],
+"nv": 32
+},
+"Pi_M2p5_standoff_-43_-4": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+68.12,
+40.72,
+77.81
+],
+"hi": [
+73.05,
+44.88,
+85.89
+],
+"nv": 12
+},
+"Pi_M2p5_standoff_-43_45": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+117.11,
+40.72,
+76.98
+],
+"hi": [
+122.05,
+44.88,
+85.06
+],
+"nv": 12
+},
+"Pi_M2p5_standoff_15_-4": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+68.12,
+-17.28,
+77.81
+],
+"hi": [
+73.05,
+-13.12,
+85.89
+],
+"nv": 12
+},
+"Pi_micro_HDMI_0": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.44,
+16.55,
+87.4
+],
+"hi": [
+73.97,
+24.05,
+90.5
+],
+"nv": 56
+},
+"Pi_micro_HDMI_1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.44,
+3.05,
+87.4
+],
+"hi": [
+73.97,
+10.55,
+90.5
+],
+"nv": 56
+},
+"Pi_port_dark_insert_0": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+106.95,
+-40.4,
+88.13
+],
+"hi": [
+119.12,
+-40.2,
+98.33
+],
+"nv": 56
+},
+"Pi_port_dark_insert_1": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+88.2,
+-40.4,
+88.45
+],
+"hi": [
+100.37,
+-40.2,
+98.65
+],
+"nv": 56
+},
+"Pi_port_dark_insert_2": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+70.21,
+-40.4,
+88.76
+],
+"hi": [
+82.37,
+-40.2,
+98.95
+],
+"nv": 56
+},
+"Pi_RAM": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+102.18,
+3.8,
+86.72
+],
+"hi": [
+114.19,
+16.8,
+88.21
+],
+"nv": 56
+},
+"Pi_silkscreen": {
+"type": "FONT",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link"
+},
+"Pi_USB2_stack": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+68.69,
+-40.2,
+87.24
+],
+"hi": [
+83.93,
+-23.2,
+102.97
+],
+"nv": 56
+},
+"Pi_USB3_blue_tongue_14": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+89.74,
+-40.55,
+90.47
+],
+"hi": [
+98.75,
+-40.25,
+91.63
+],
+"nv": 8
+},
+"Pi_USB3_blue_tongue_20": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+89.85,
+-40.55,
+96.97
+],
+"hi": [
+98.86,
+-40.25,
+98.13
+],
+"nv": 8
+},
+"Pi_USB3_stack": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+86.69,
+-40.2,
+86.93
+],
+"hi": [
+101.93,
+-23.2,
+102.67
+],
+"nv": 56
+},
+"Pi_USB_C": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+65.69,
+30.6,
+87.42
+],
+"hi": [
+72.73,
+39.6,
+90.73
+],
+"nv": 56
+},
+"PiMount_adapter_exact_STL": {
+"type": "MESH",
+"cols": [
+"PiMount_exact_CAD"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-22.0,
+-30.0,
+62.63
+],
+"hi": [
+174.83,
+30.0,
+75.41
+],
+"nv": 1467
+},
+"PiMount_back_exact_STL": {
+"type": "MESH",
+"cols": [
+"PiMount_exact_CAD"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-6.7,
+-27.0,
+78.44
+],
+"hi": [
+35.54,
+27.0,
+101.16
+],
+"nv": 724
+},
+"PiMount_front_exact_STL": {
+"type": "MESH",
+"cols": [
+"PiMount_exact_CAD"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+113.51,
+-27.0,
+76.85
+],
+"hi": [
+230.95,
+27.0,
+156.7
+],
+"nv": 4800
+},
+"PiMount_plate_exact_STL": {
+"type": "MESH",
+"cols": [
+"PiMount_exact_CAD"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+19.46,
+-53.75,
+72.85
+],
+"hi": [
+129.51,
+53.75,
+78.71
+],
+"nv": 3316
+},
+"Plug_JR_ch0_ESC": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.05,
+31.6,
+111.89
+],
+"hi": [
+74.79,
+34.1,
+121.01
+],
+"nv": 56
+},
+"Plug_JR_ch1_servo": {
+"type": "MESH",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.05,
+29.06,
+111.89
+],
+"hi": [
+74.79,
+31.56,
+121.01
+],
+"nv": 56
+},
+"Propeller_shaft": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-10.0,
+-1.6,
+23.35
+],
+"hi": [
+166.28,
+1.6,
+26.55
+],
+"nv": 64
+},
+"PWM0_ESC_lead_0": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+61.54,
+31.96,
+37.85
+],
+"hi": [
+106.19,
+49.51,
+135.89
+],
+"nv": 3610
+},
+"PWM0_ESC_lead_1": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+59.22,
+32.17,
+34.93
+],
+"hi": [
+105.03,
+52.01,
+136.01
+],
+"nv": 3610
+},
+"PWM1_steering_lead_0": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+42.84,
+-35.81,
+30.32
+],
+"hi": [
+103.12,
+31.04,
+143.8
+],
+"nv": 4210
+},
+"PWM1_steering_lead_1": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+40.3,
+-35.81,
+28.91
+],
+"hi": [
+101.05,
+31.04,
+143.84
+],
+"nv": 4210
+},
+"PWM1_steering_lead_2": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+37.76,
+-35.81,
+27.49
+],
+"hi": [
+98.98,
+31.05,
+143.89
+],
+"nv": 4210
+},
+"Raspberry_Pi_4_PCB_85x56_transverse": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.16,
+-38.7,
+84.97
+],
+"hi": [
+123.16,
+46.3,
+87.5
+],
+"nv": 56
+},
+"Rear_shell_support_-1": {
+"type": "CURVE",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-23.35,
+-8.8,
+60.44
+],
+"hi": [
+-11.14,
+-5.2,
+87.59
+],
+"nv": 30
+},
+"Rear_shell_support_1": {
+"type": "CURVE",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-23.35,
+5.2,
+60.44
+],
+"hi": [
+-11.14,
+8.8,
+87.59
+],
+"nv": 30
+},
+"Rear_shell_support_cap_-1": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-25.49,
+-10.7,
+85.88
+],
+"hi": [
+-18.09,
+-3.3,
+87.88
+],
+"nv": 64
+},
+"Rear_shell_support_cap_1": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-25.49,
+3.3,
+85.88
+],
+"hi": [
+-18.09,
+10.7,
+87.88
+],
+"nv": 64
+},
+"Rim_FL_hub": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+151.28,
+74.78,
+23.95
+],
+"hi": [
+161.28,
+78.78,
+33.95
+],
+"nv": 64
+},
+"Rim_FL_inner_bead": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+135.28,
+65.17,
+7.96
+],
+"hi": [
+177.27,
+66.77,
+49.95
+],
+"nv": 256
+},
+"Rim_FL_outer_bead": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+135.28,
+83.73,
+7.96
+],
+"hi": [
+177.27,
+85.33,
+49.95
+],
+"nv": 256
+},
+"Rim_FL_swept_spoke_0": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+159.06,
+75.98,
+25.1
+],
+"hi": [
+176.35,
+85.33,
+40.85
+],
+"nv": 40
+},
+"Rim_FL_swept_spoke_1": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+137.33,
+75.98,
+29.93
+],
+"hi": [
+157.37,
+85.33,
+43.43
+],
+"nv": 40
+},
+"Rim_FL_swept_spoke_2": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+147.67,
+75.98,
+8.03
+],
+"hi": [
+158.25,
+85.33,
+27.98
+],
+"nv": 40
+},
+"Rim_FR_hub": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+151.28,
+-78.78,
+23.95
+],
+"hi": [
+161.28,
+-74.78,
+33.95
+],
+"nv": 64
+},
+"Rim_FR_inner_bead": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+135.28,
+-66.77,
+7.96
+],
+"hi": [
+177.27,
+-65.17,
+49.95
+],
+"nv": 256
+},
+"Rim_FR_outer_bead": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+135.28,
+-85.33,
+7.96
+],
+"hi": [
+177.27,
+-83.73,
+49.95
+],
+"nv": 256
+},
+"Rim_FR_swept_spoke_0": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+159.06,
+-85.33,
+25.1
+],
+"hi": [
+176.35,
+-75.98,
+40.85
+],
+"nv": 40
+},
+"Rim_FR_swept_spoke_1": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+137.33,
+-85.33,
+29.93
+],
+"hi": [
+157.37,
+-75.98,
+43.43
+],
+"nv": 40
+},
+"Rim_FR_swept_spoke_2": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+147.67,
+-85.33,
+8.03
+],
+"hi": [
+158.25,
+-75.98,
+27.98
+],
+"nv": 40
+},
+"Rim_RL_hub": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-5.0,
+74.55,
+23.95
+],
+"hi": [
+5.0,
+78.55,
+33.95
+],
+"nv": 64
+},
+"Rim_RL_inner_bead": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-20.99,
+64.95,
+7.96
+],
+"hi": [
+20.99,
+66.55,
+49.95
+],
+"nv": 256
+},
+"Rim_RL_outer_bead": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-20.99,
+83.5,
+7.96
+],
+"hi": [
+20.99,
+85.1,
+49.95
+],
+"nv": 256
+},
+"Rim_RL_swept_spoke_0": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+2.79,
+75.75,
+25.1
+],
+"hi": [
+20.07,
+85.1,
+40.85
+],
+"nv": 40
+},
+"Rim_RL_swept_spoke_1": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-18.95,
+75.75,
+29.93
+],
+"hi": [
+1.09,
+85.1,
+43.43
+],
+"nv": 40
+},
+"Rim_RL_swept_spoke_2": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-8.61,
+75.75,
+8.03
+],
+"hi": [
+1.98,
+85.1,
+27.98
+],
+"nv": 40
+},
+"Rim_RR_hub": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-5.0,
+-78.55,
+23.95
+],
+"hi": [
+5.0,
+-74.55,
+33.95
+],
+"nv": 64
+},
+"Rim_RR_inner_bead": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-20.99,
+-66.55,
+7.96
+],
+"hi": [
+20.99,
+-64.95,
+49.95
+],
+"nv": 256
+},
+"Rim_RR_outer_bead": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-20.99,
+-85.1,
+7.96
+],
+"hi": [
+20.99,
+-83.5,
+49.95
+],
+"nv": 256
+},
+"Rim_RR_swept_spoke_0": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+2.79,
+-85.1,
+25.1
+],
+"hi": [
+20.07,
+-75.75,
+40.85
+],
+"nv": 40
+},
+"Rim_RR_swept_spoke_1": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-18.95,
+-85.1,
+29.93
+],
+"hi": [
+1.09,
+-75.75,
+43.43
+],
+"nv": 40
+},
+"Rim_RR_swept_spoke_2": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-8.61,
+-85.1,
+8.03
+],
+"hi": [
+1.98,
+-75.75,
+27.98
+],
+"nv": 40
+},
+"Rim_strip": {
+"type": "LIGHT",
+"cols": [
+"99_STUDIO"
+],
+"hide_render": false,
+"parent": null,
+"loc": [
+350.0,
+-120.0,
+450.0
+]
+},
+"Shock_front_L_blue_body": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+162.02,
+15.17,
+44.15
+],
+"hi": [
+171.77,
+33.52,
+65.12
+],
+"nv": 64
+},
+"Shock_front_L_bottom_eye": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+162.72,
+35.37,
+31.83
+],
+"hi": [
+166.72,
+41.97,
+38.43
+],
+"nv": 64
+},
+"Shock_front_L_collar_0": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+162.71,
+12.98,
+59.53
+],
+"hi": [
+173.06,
+22.64,
+67.54
+],
+"nv": 64
+},
+"Shock_front_L_collar_1": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+160.89,
+25.03,
+43.13
+],
+"hi": [
+171.23,
+34.68,
+51.14
+],
+"nv": 64
+},
+"Shock_front_L_collar_2": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+159.73,
+32.66,
+32.73
+],
+"hi": [
+170.07,
+42.31,
+40.74
+],
+"nv": 64
+},
+"Shock_front_L_piston": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+163.23,
+25.34,
+34.23
+],
+"hi": [
+168.05,
+39.88,
+52.53
+],
+"nv": 64
+},
+"Shock_front_L_steel_spring": {
+"type": "CURVE",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+159.76,
+14.95,
+34.82
+],
+"hi": [
+172.94,
+39.78,
+63.15
+],
+"nv": 1800
+},
+"Shock_front_L_top_eye": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+166.06,
+13.33,
+61.84
+],
+"hi": [
+170.06,
+19.93,
+68.44
+],
+"nv": 64
+},
+"Shock_front_R_blue_body": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+162.02,
+-33.52,
+44.15
+],
+"hi": [
+171.77,
+-15.17,
+65.12
+],
+"nv": 64
+},
+"Shock_front_R_bottom_eye": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+162.72,
+-41.97,
+31.83
+],
+"hi": [
+166.72,
+-35.37,
+38.43
+],
+"nv": 64
+},
+"Shock_front_R_collar_0": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+162.71,
+-22.64,
+59.53
+],
+"hi": [
+173.06,
+-12.98,
+67.54
+],
+"nv": 64
+},
+"Shock_front_R_collar_1": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+160.89,
+-34.68,
+43.13
+],
+"hi": [
+171.23,
+-25.03,
+51.14
+],
+"nv": 64
+},
+"Shock_front_R_collar_2": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+159.73,
+-42.31,
+32.73
+],
+"hi": [
+170.07,
+-32.66,
+40.74
+],
+"nv": 64
+},
+"Shock_front_R_piston": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+163.23,
+-39.88,
+34.23
+],
+"hi": [
+168.05,
+-25.34,
+52.53
+],
+"nv": 64
+},
+"Shock_front_R_steel_spring": {
+"type": "CURVE",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+159.76,
+-40.93,
+36.32
+],
+"hi": [
+172.94,
+-16.11,
+64.64
+],
+"nv": 1800
+},
+"Shock_front_R_top_eye": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+166.06,
+-19.93,
+61.84
+],
+"hi": [
+170.06,
+-13.33,
+68.44
+],
+"nv": 64
+},
+"Shock_lower_clevis_front_L": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+161.72,
+36.17,
+18.95
+],
+"hi": [
+167.72,
+41.17,
+35.13
+],
+"nv": 56
+},
+"Shock_lower_clevis_front_R": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+161.72,
+-41.17,
+18.95
+],
+"hi": [
+167.72,
+-36.17,
+35.13
+],
+"nv": 56
+},
+"Shock_lower_clevis_rear_L": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-11.45,
+36.17,
+18.95
+],
+"hi": [
+-5.45,
+41.17,
+35.13
+],
+"nv": 56
+},
+"Shock_lower_clevis_rear_R": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-11.45,
+-41.17,
+18.95
+],
+"hi": [
+-5.45,
+-36.17,
+35.13
+],
+"nv": 56
+},
+"Shock_rear_L_blue_body": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-16.41,
+15.18,
+44.02
+],
+"hi": [
+-6.13,
+33.52,
+64.89
+],
+"nv": 64
+},
+"Shock_rear_L_bottom_eye": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-10.45,
+35.37,
+31.83
+],
+"hi": [
+-6.45,
+41.97,
+38.43
+],
+"nv": 64
+},
+"Shock_rear_L_collar_0": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-17.76,
+13.0,
+59.25
+],
+"hi": [
+-7.36,
+22.63,
+67.31
+],
+"nv": 64
+},
+"Shock_rear_L_collar_1": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-15.39,
+25.03,
+43.0
+],
+"hi": [
+-4.98,
+34.67,
+51.06
+],
+"nv": 64
+},
+"Shock_rear_L_collar_2": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-13.88,
+32.66,
+32.69
+],
+"hi": [
+-3.48,
+42.3,
+40.75
+],
+"nv": 64
+},
+"Shock_rear_L_piston": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-12.32,
+25.34,
+34.22
+],
+"hi": [
+-6.96,
+39.87,
+52.39
+],
+"nv": 64
+},
+"Shock_rear_L_steel_spring": {
+"type": "CURVE",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-17.64,
+14.99,
+34.79
+],
+"hi": [
+-3.47,
+39.71,
+62.82
+],
+"nv": 1800
+},
+"Shock_rear_L_top_eye": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-14.79,
+13.33,
+61.58
+],
+"hi": [
+-10.79,
+19.93,
+68.18
+],
+"nv": 64
+},
+"Shock_rear_R_blue_body": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-16.41,
+-33.52,
+44.02
+],
+"hi": [
+-6.13,
+-15.18,
+64.89
+],
+"nv": 64
+},
+"Shock_rear_R_bottom_eye": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-10.45,
+-41.97,
+31.83
+],
+"hi": [
+-6.45,
+-35.37,
+38.43
+],
+"nv": 64
+},
+"Shock_rear_R_collar_0": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-17.76,
+-22.63,
+59.25
+],
+"hi": [
+-7.36,
+-13.0,
+67.31
+],
+"nv": 64
+},
+"Shock_rear_R_collar_1": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-15.39,
+-34.67,
+43.0
+],
+"hi": [
+-4.98,
+-25.03,
+51.06
+],
+"nv": 64
+},
+"Shock_rear_R_collar_2": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-13.88,
+-42.3,
+32.69
+],
+"hi": [
+-3.48,
+-32.66,
+40.75
+],
+"nv": 64
+},
+"Shock_rear_R_piston": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-12.32,
+-39.87,
+34.22
+],
+"hi": [
+-6.96,
+-25.34,
+52.39
+],
+"nv": 64
+},
+"Shock_rear_R_steel_spring": {
+"type": "CURVE",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-17.63,
+-40.9,
+36.39
+],
+"hi": [
+-3.48,
+-16.18,
+64.4
+],
+"nv": 1800
+},
+"Shock_rear_R_top_eye": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-14.79,
+-19.93,
+61.58
+],
+"hi": [
+-10.79,
+-13.33,
+68.18
+],
+"nv": 64
+},
+"Shock_tower_front_crossbar": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+164.56,
+-20.13,
+57.64
+],
+"hi": [
+171.56,
+20.13,
+64.64
+],
+"nv": 56
+},
+"Shock_tower_rear_crossbar": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-16.29,
+-20.13,
+57.38
+],
+"hi": [
+-9.29,
+20.13,
+64.38
+],
+"nv": 56
+},
+"Steering_drag_link": {
+"type": "CURVE",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+128.51,
+-36.03,
+32.95
+],
+"hi": [
+152.77,
+-24.97,
+42.26
+],
+"nv": 20
+},
+"Steering_servo": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+101.5,
+-30.0,
+25.26
+],
+"hi": [
+128.5,
+-16.0,
+47.26
+],
+"nv": 56
+},
+"Steering_servo_output": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+120.0,
+-35.0,
+38.26
+],
+"hi": [
+126.0,
+-29.0,
+44.26
+],
+"nv": 64
+},
+"Steering_servo_white_horn": {
+"type": "MESH",
+"cols": [
+"Motor_battery_ESC_servo"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+116.5,
+-36.25,
+39.26
+],
+"hi": [
+129.5,
+-33.75,
+43.26
+],
+"nv": 56
+},
+"Studio_camera_50mm": {
+"type": "CAMERA",
+"cols": [
+"99_STUDIO"
+],
+"hide_render": false,
+"parent": null,
+"loc": [
+430.0,
+370.0,
+330.0
+],
+"lens": 50.0
+},
+"Studio_table": {
+"type": "MESH",
+"cols": [
+"99_STUDIO"
+],
+"hide_render": false,
+"parent": null,
+"lo": [
+-1410.0,
+-1500.0,
+-10.0
+],
+"hi": [
+1590.0,
+1500.0,
+0.0
+],
+"nv": 8
+},
+"Tail_LED_body_ESTIMATE": {
+"type": "MESH",
+"cols": [
+"Tail_LED_estimated"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-9.07,
+-2.5,
+103.06
+],
+"hi": [
+-0.98,
+2.5,
+108.2
+],
+"nv": 64
+},
+"tail_LED_ESTIMATE": {
+"type": "EMPTY",
+"cols": [
+"03_LINKS_ANCHORS_AND_ESTIMATES"
+],
+"hide_render": false,
+"parent": "base_link",
+"loc": [
+-9.02,
+0.0,
+105.7
+]
+},
+"Tail_LED_flange_ESTIMATE": {
+"type": "MESH",
+"cols": [
+"Tail_LED_estimated"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-2.07,
+-3.0,
+102.56
+],
+"hi": [
+-0.97,
+3.0,
+108.58
+],
+"nv": 64
+},
+"Tail_LED_jumper_B": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+12.02,
+-1.96,
+116.43
+],
+"hi": [
+69.29,
+23.63,
+137.25
+],
+"nv": 970
+},
+"Tail_LED_jumper_G": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+12.02,
+0.53,
+116.43
+],
+"hi": [
+69.3,
+26.15,
+137.26
+],
+"nv": 970
+},
+"Tail_LED_jumper_GND": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+12.02,
+-4.44,
+116.43
+],
+"hi": [
+74.37,
+21.06,
+137.13
+],
+"nv": 970
+},
+"Tail_LED_jumper_housing_B": {
+"type": "MESH",
+"cols": [
+"Tail_LED_estimated"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+11.16,
+-2.54,
+102.42
+],
+"hi": [
+13.93,
+0.0,
+116.45
+],
+"nv": 56
+},
+"Tail_LED_jumper_housing_G": {
+"type": "MESH",
+"cols": [
+"Tail_LED_estimated"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+11.16,
+0.0,
+102.42
+],
+"hi": [
+13.93,
+2.54,
+116.45
+],
+"nv": 56
+},
+"Tail_LED_jumper_housing_GND": {
+"type": "MESH",
+"cols": [
+"Tail_LED_estimated"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+11.16,
+-5.08,
+102.42
+],
+"hi": [
+13.93,
+-2.54,
+116.45
+],
+"nv": 56
+},
+"Tail_LED_jumper_housing_R": {
+"type": "MESH",
+"cols": [
+"Tail_LED_estimated"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+11.16,
+2.54,
+102.42
+],
+"hi": [
+13.93,
+5.08,
+116.45
+],
+"nv": 56
+},
+"Tail_LED_jumper_R": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+12.02,
+3.02,
+116.43
+],
+"hi": [
+69.31,
+28.67,
+137.27
+],
+"nv": 970
+},
+"Tail_LED_KY016_module_ESTIMATE": {
+"type": "MESH",
+"cols": [
+"Tail_LED_estimated"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-4.59,
+-7.5,
+100.81
+],
+"hi": [
+14.42,
+7.5,
+102.72
+],
+"nv": 56
+},
+"Tail_LED_pin_B": {
+"type": "MESH",
+"cols": [
+"Tail_LED_estimated"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+12.12,
+-1.53,
+102.43
+],
+"hi": [
+12.85,
+-1.01,
+109.84
+],
+"nv": 12
+},
+"Tail_LED_pin_G": {
+"type": "MESH",
+"cols": [
+"Tail_LED_estimated"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+12.12,
+1.01,
+102.43
+],
+"hi": [
+12.85,
+1.53,
+109.84
+],
+"nv": 12
+},
+"Tail_LED_pin_GND": {
+"type": "MESH",
+"cols": [
+"Tail_LED_estimated"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+12.12,
+-4.07,
+102.43
+],
+"hi": [
+12.85,
+-3.55,
+109.84
+],
+"nv": 12
+},
+"Tail_LED_pin_R": {
+"type": "MESH",
+"cols": [
+"Tail_LED_estimated"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+12.12,
+3.55,
+102.43
+],
+"hi": [
+12.85,
+4.07,
+109.84
+],
+"nv": 12
+},
+"Tower_front_L_post": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+164.86,
+13.43,
+35.95
+],
+"hi": [
+171.26,
+19.83,
+63.14
+],
+"nv": 64
+},
+"Tower_front_R_post": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+164.86,
+-19.83,
+35.95
+],
+"hi": [
+171.26,
+-13.43,
+63.14
+],
+"nv": 64
+},
+"Tower_rear_L_post": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-15.99,
+13.43,
+35.95
+],
+"hi": [
+-9.59,
+19.83,
+62.88
+],
+"nv": 64
+},
+"Tower_rear_R_post": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-15.99,
+-19.83,
+35.95
+],
+"hi": [
+-9.59,
+-13.43,
+62.88
+],
+"nv": 64
+},
+"Tub_fastener_123_-35": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+121.0,
+-37.0,
+31.81
+],
+"hi": [
+125.0,
+-33.0,
+33.31
+],
+"nv": 32
+},
+"Tub_fastener_123_34": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+121.0,
+32.0,
+31.81
+],
+"hi": [
+125.0,
+36.0,
+33.31
+],
+"nv": 32
+},
+"Tub_fastener_32_-35": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+30.0,
+-37.0,
+31.81
+],
+"hi": [
+34.0,
+-33.0,
+33.31
+],
+"nv": 32
+},
+"Tub_fastener_32_34": {
+"type": "MESH",
+"cols": [
+"Fasteners"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+30.0,
+32.0,
+31.81
+],
+"hi": [
+34.0,
+36.0,
+33.31
+],
+"nv": 32
+},
+"Tub_wall_00": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+22.09,
+-31.91,
+23.26
+],
+"hi": [
+29.38,
+0.29,
+32.31
+],
+"nv": 56
+},
+"Tub_wall_01": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+27.24,
+-39.94,
+23.26
+],
+"hi": [
+42.96,
+-30.04,
+32.31
+],
+"nv": 56
+},
+"Tub_wall_02": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+42.0,
+-40.17,
+23.26
+],
+"hi": [
+113.0,
+-37.67,
+32.31
+],
+"nv": 56
+},
+"Tub_wall_03": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+112.15,
+-39.94,
+23.26
+],
+"hi": [
+131.77,
+-28.98,
+32.31
+],
+"nv": 56
+},
+"Tub_wall_04": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+130.0,
+-30.76,
+23.26
+],
+"hi": [
+139.76,
+-14.12,
+32.31
+],
+"nv": 56
+},
+"Tub_wall_05": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+137.55,
+-14.96,
+23.26
+],
+"hi": [
+140.96,
+0.13,
+32.31
+],
+"nv": 56
+},
+"Tub_wall_06": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+133.7,
+-0.42,
+23.26
+],
+"hi": [
+140.87,
+21.87,
+32.31
+],
+"nv": 56
+},
+"Tub_wall_07": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+118.37,
+20.6,
+23.26
+],
+"hi": [
+135.75,
+39.93,
+32.31
+],
+"nv": 56
+},
+"Tub_wall_08": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+42.0,
+37.67,
+23.26
+],
+"hi": [
+120.0,
+40.17,
+32.31
+],
+"nv": 56
+},
+"Tub_wall_09": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+28.13,
+34.69,
+23.26
+],
+"hi": [
+42.42,
+40.04,
+32.31
+],
+"nv": 56
+},
+"Tub_wall_10": {
+"type": "MESH",
+"cols": [
+"Chassis_and_tub"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+22.1,
+-0.3,
+23.26
+],
+"hi": [
+30.37,
+36.9,
+32.31
+],
+"nv": 56
+},
+"Tyre_FL_pin_spikes": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+127.32,
+64.79,
+0.0
+],
+"hi": [
+185.23,
+85.71,
+57.91
+],
+"nv": 2240
+},
+"Tyre_FL_rubber": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+129.12,
+64.97,
+1.8
+],
+"hi": [
+183.43,
+85.53,
+56.11
+],
+"nv": 640
+},
+"Tyre_FR_pin_spikes": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+127.32,
+-85.71,
+0.0
+],
+"hi": [
+185.23,
+-64.79,
+57.91
+],
+"nv": 2240
+},
+"Tyre_FR_rubber": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+129.12,
+-85.53,
+1.8
+],
+"hi": [
+183.43,
+-64.97,
+56.11
+],
+"nv": 640
+},
+"Tyre_RL_pin_spikes": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-28.95,
+64.57,
+0.0
+],
+"hi": [
+28.95,
+85.49,
+57.91
+],
+"nv": 2240
+},
+"Tyre_RL_rubber": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-27.15,
+64.75,
+1.8
+],
+"hi": [
+27.15,
+85.3,
+56.11
+],
+"nv": 640
+},
+"Tyre_RR_pin_spikes": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-28.95,
+-85.49,
+0.0
+],
+"hi": [
+28.95,
+-64.57,
+57.91
+],
+"nv": 2240
+},
+"Tyre_RR_rubber": {
+"type": "MESH",
+"cols": [
+"Wheels_metric"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-27.15,
+-85.3,
+1.8
+],
+"hi": [
+27.15,
+-64.75,
+56.11
+],
+"nv": 640
+},
+"Upper_link_front_L": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+150.78,
+11.97,
+31.45
+],
+"hi": [
+153.78,
+69.28,
+35.45
+],
+"nv": 64
+},
+"Upper_link_front_R": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+150.78,
+-69.28,
+31.45
+],
+"hi": [
+153.78,
+-11.97,
+35.45
+],
+"nv": 64
+},
+"Upper_link_rear_L": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-5.5,
+11.97,
+31.45
+],
+"hi": [
+-2.5,
+69.05,
+35.45
+],
+"nv": 64
+},
+"Upper_link_rear_R": {
+"type": "MESH",
+"cols": [
+"Suspension"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+-5.5,
+-69.05,
+31.45
+],
+"hi": [
+-2.5,
+-11.97,
+35.45
+],
+"nv": 64
+},
+"VIN_pigtail_black": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+56.1,
+33.86,
+81.66
+],
+"hi": [
+81.13,
+52.47,
+113.42
+],
+"nv": 2410
+},
+"VIN_pigtail_red": {
+"type": "CURVE",
+"cols": [
+"Wiring_documented_nets"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+53.53,
+28.85,
+81.72
+],
+"hi": [
+86.22,
+54.07,
+113.54
+],
+"nv": 2410
+},
+"Waveshare_Servo_Driver_HAT_PCB_65x56p5": {
+"type": "MESH",
+"cols": [
+"Boards_nominal"
+],
+"hide_render": false,
+"parent": "base_link",
+"lo": [
+67.29,
+-18.7,
+106.96
+],
+"hi": [
+123.78,
+46.3,
+109.5
+],
+"nv": 56
+}
+}
+}

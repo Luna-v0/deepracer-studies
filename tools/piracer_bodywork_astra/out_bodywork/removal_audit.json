@@ -1,0 +1,1255 @@
+{
+  "settings": {
+    "tag": "estimate",
+    "lift_step_mm": 2.0,
+    "lift_end_mm": 160.0,
+    "surface_contact_tolerance_mm": 0.0
+  },
+  "variants": {
+    "astra": {
+      "tag": "CAD",
+      "sampled_lift_pass": true,
+      "poses_tested": 81,
+      "rows": [
+        {
+          "lift_mm": 0.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 2.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 4.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 6.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 8.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 10.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 12.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 14.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 16.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 18.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 20.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 22.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 24.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 26.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 28.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 30.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 32.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 34.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 36.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 38.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 40.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 42.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 44.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 46.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 48.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 50.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 52.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 54.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 56.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 58.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 60.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 62.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 64.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 66.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 68.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 70.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 72.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 74.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 76.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 78.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 80.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 82.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 84.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 86.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 88.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 90.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 92.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 94.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 96.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 98.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 100.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 102.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 104.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 106.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 108.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 110.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 112.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 114.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 116.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 118.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 120.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 122.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 124.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 126.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 128.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 130.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 132.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 134.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 136.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 138.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 140.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 142.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 144.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 146.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 148.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 150.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 152.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 154.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 156.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 158.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 160.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        }
+      ],
+      "fully_above_source_at_end": true,
+      "time_under_60s": null,
+      "limitation": "Discrete translation surface-intersection screen, not continuous swept-volume proof; excludes added screw heads and hands. Four thumb screws must be fully withdrawn first. Time and captive-nut handling need physical trial."
+    },
+    "fable": {
+      "tag": "CAD",
+      "sampled_lift_pass": true,
+      "poses_tested": 81,
+      "rows": [
+        {
+          "lift_mm": 0.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 2.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 4.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 6.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 8.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 10.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 12.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 14.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 16.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 18.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 20.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 22.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 24.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 26.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 28.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 30.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 32.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 34.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 36.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 38.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 40.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 42.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 44.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 46.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 48.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 50.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 52.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 54.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 56.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 58.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 60.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 62.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 64.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 66.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 68.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 70.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 72.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 74.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 76.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 78.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 80.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 82.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 84.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 86.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 88.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 90.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 92.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 94.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 96.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 98.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 100.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 102.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 104.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 106.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 108.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 110.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 112.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 114.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 116.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 118.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 120.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 122.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 124.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 126.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 128.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 130.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 132.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 134.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 136.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 138.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 140.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 142.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 144.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 146.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 148.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 150.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 152.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 154.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 156.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 158.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 160.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        }
+      ],
+      "fully_above_source_at_end": true,
+      "time_under_60s": null,
+      "limitation": "Discrete translation surface-intersection screen, not continuous swept-volume proof; excludes added screw heads and hands. Four thumb screws must be fully withdrawn first. Time and captive-nut handling need physical trial."
+    },
+    "roll4": {
+      "tag": "CAD",
+      "sampled_lift_pass": true,
+      "poses_tested": 81,
+      "rows": [
+        {
+          "lift_mm": 0.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 2.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 4.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 6.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 8.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 10.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 12.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 14.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 16.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 18.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 20.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 22.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 24.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 26.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 28.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 30.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 32.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 34.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 36.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 38.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 40.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 42.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 44.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 46.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 48.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 50.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 52.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 54.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 56.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 58.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 60.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 62.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 64.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 66.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 68.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 70.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 72.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 74.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 76.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 78.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 80.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 82.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 84.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 86.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 88.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 90.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 92.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 94.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 96.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 98.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 100.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 102.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 104.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 106.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 108.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 110.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 112.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 114.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 116.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 118.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 120.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 122.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 124.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 126.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 128.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 130.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 132.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 134.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 136.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 138.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 140.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 142.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 144.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 146.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 148.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 150.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 152.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 154.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 156.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 158.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        },
+        {
+          "lift_mm": 160.0,
+          "intersecting_triangle_pairs": 0,
+          "source_objects": []
+        }
+      ],
+      "fully_above_source_at_end": true,
+      "time_under_60s": null,
+      "limitation": "Discrete translation surface-intersection screen, not continuous swept-volume proof; excludes added screw heads and hands. Four thumb screws must be fully withdrawn first. Time and captive-nut handling need physical trial."
+    }
+  }
+}

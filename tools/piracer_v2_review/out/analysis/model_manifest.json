@@ -1,0 +1,34 @@
+{
+  "objects": 390,
+  "mesh_objects": 346,
+  "collision_objects": 15,
+  "scene_units": "m",
+  "base_link": [
+    0,
+    0,
+    0
+  ],
+  "camera_link_m": [
+    0.22883881628513336,
+    0.0,
+    0.13314461708068848
+  ],
+  "CPU_only": true,
+  "collections": [
+    "01_DIMENSIONAL",
+    "02_COMPLETED_ASSEMBLY_ILLUSTRATIVE",
+    "03_LINKS_AND_ESTIMATES",
+    "90_COLLISION",
+    "99_STUDIO",
+    "Boards_nominal",
+    "Chassis_and_tub",
+    "Exploded_guides",
+    "Fasteners",
+    "Motor_battery_ESC_servo",
+    "PiMount_exact_CAD",
+    "Suspension",
+    "Tail_LED_estimated",
+    "Wheels_metric",
+    "Wiring_documented_nets"
+  ]
+}

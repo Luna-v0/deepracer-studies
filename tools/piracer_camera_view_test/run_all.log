@@ -1,0 +1,246 @@
+200 MiB, 0 %
+variant astra {'cam': (0.228839, 0.0, 0.133145), 'pitch': 15.9692, 'car': 'car_astra.obj', 'note': 'model default (lens 133 mm)'} lenses ['pin120x80', 'fish120x80', 'cm2_62x49'] 06:00:11
+track pass straight/wide (3072, 3072, 3) in 2.1s
+track pass straight/narrow (2048, 2048, 3) in 0.5s
+track pass corner/wide (3072, 3072, 3) in 0.5s
+track pass corner/narrow (2048, 2048, 3) in 0.5s
+concepts: ['bare', 'styled_v1', 'opus_C1', 'opus_C2', 'opus_C3', 'opus_H1', 'opus_H2', 'opus_H3', 'fable_C1', 'fable_C2', 'fable_H1', 'fable_H2', 'astra_C3', 'astra_C4', 'astra_H3', 'astra_H4']
+[bare] genesis passes in 1.4s; seg ids {0: -1, 1: 0}
+[bare] done in 1.5s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[styled_v1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[styled_v1] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 5.72% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C1] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 4.37% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C2] done in 1.7s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 4.32% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C3] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C3] done in 1.7s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 4.36% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H1] done in 1.7s; pin120x80: body 14.38% band 9.1deg; fish120x80: body 18.23% band 9.2deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H2] genesis passes in 1.5s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H2] done in 1.8s; pin120x80: body 14.17% band 9.0deg; fish120x80: body 17.99% band 9.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H3] genesis passes in 1.6s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H3] done in 1.8s; pin120x80: body 14.46% band 9.1deg; fish120x80: body 18.29% band 9.2deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_C1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C1] done in 1.7s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 6.25% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C2] done in 1.7s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 6.25% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H1] done in 1.7s; pin120x80: body 15.42% band 9.9deg; fish120x80: body 20.14% band 9.8deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_H2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H2] done in 1.7s; pin120x80: body 15.42% band 9.9deg; fish120x80: body 20.18% band 9.8deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_C3] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_C3] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 4.41% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_C4] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_C4] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 4.41% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_H3] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_H3] done in 1.6s; pin120x80: body 12.71% band 8.0deg; fish120x80: body 17.07% band 8.0deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_H4] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_H4] done in 1.6s; pin120x80: body 15.40% band 0.0deg; fish120x80: body 19.11% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+wrote /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_camera_view_test/metrics_astra.json 06:00:43
+variant fable {'cam': (0.2185, 0.0, 0.119), 'pitch': 15.9, 'car': 'car_fable.obj', 'note': 'Fable set (lens 119 mm)'} lenses ['pin120x80', 'fish120x80', 'cm2_62x49'] 06:00:46
+track pass straight/wide (3072, 3072, 3) in 2.0s
+track pass straight/narrow (2048, 2048, 3) in 0.5s
+track pass corner/wide (3072, 3072, 3) in 0.5s
+track pass corner/narrow (2048, 2048, 3) in 0.5s
+concepts: ['bare', 'styled_v1', 'opus_C1', 'opus_C2', 'opus_C3', 'opus_H1', 'opus_H2', 'opus_H3', 'fable_C1', 'fable_C2', 'fable_H1', 'fable_H2']
+[bare] genesis passes in 1.4s; seg ids {0: -1, 1: 0}
+[bare] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[styled_v1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[styled_v1] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 5.64% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C1] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 4.33% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C2] done in 1.7s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 4.81% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C3] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C3] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 5.48% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H1] done in 1.7s; pin120x80: body 14.17% band 9.0deg; fish120x80: body 18.08% band 9.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H2] genesis passes in 1.5s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H2] done in 1.7s; pin120x80: body 14.18% band 9.0deg; fish120x80: body 18.15% band 9.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H3] genesis passes in 1.5s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H3] done in 1.8s; pin120x80: body 15.66% band 10.9deg; fish120x80: body 18.38% band 11.0deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_C1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C1] done in 1.6s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 6.25% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C2] done in 1.7s; pin120x80: body 0.00% band 0.0deg; fish120x80: body 6.25% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H1] done in 1.7s; pin120x80: body 15.21% band 9.7deg; fish120x80: body 20.09% band 9.8deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_H2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H2] done in 1.7s; pin120x80: body 15.21% band 9.7deg; fish120x80: body 20.08% band 9.8deg; cm2_62x49: body 0.00% band 0.0deg
+wrote /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_camera_view_test/metrics_fable.json 06:01:12
+variant astra {'cam': (0.228839, 0.0, 0.133145), 'pitch': 7.969200000000001, 'car': 'car_astra.obj', 'note': 'model default (lens 133 mm)'} lenses ['pin120x80', 'cm2_62x49'] 06:01:15
+track pass straight/wide (3072, 3072, 3) in 2.0s
+track pass straight/narrow (2048, 2048, 3) in 0.5s
+track pass corner/wide (3072, 3072, 3) in 0.5s
+track pass corner/narrow (2048, 2048, 3) in 0.5s
+concepts: ['bare', 'styled_v1', 'opus_C1', 'opus_C2', 'opus_C3', 'opus_H1', 'opus_H2', 'opus_H3', 'fable_C1', 'fable_C2', 'fable_H1', 'fable_H2', 'astra_C3', 'astra_C4', 'astra_H3', 'astra_H4']
+[bare] genesis passes in 1.4s; seg ids {0: -1, 1: 0}
+[bare] done in 1.5s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[styled_v1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[styled_v1] done in 1.5s; pin120x80: body 7.29% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C1] done in 1.5s; pin120x80: body 3.12% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C2] done in 1.6s; pin120x80: body 3.12% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C3] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C3] done in 1.6s; pin120x80: body 3.12% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H1] done in 1.6s; pin120x80: body 5.29% band 1.1deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H2] genesis passes in 1.5s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H2] done in 1.7s; pin120x80: body 5.00% band 1.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H3] genesis passes in 1.5s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H3] done in 1.7s; pin120x80: body 5.45% band 1.1deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_C1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C1] done in 1.6s; pin120x80: body 7.29% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C2] done in 1.6s; pin120x80: body 7.29% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H1] done in 1.6s; pin120x80: body 10.42% band 1.8deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_H2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H2] done in 1.6s; pin120x80: body 10.42% band 1.8deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_C3] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_C3] done in 1.5s; pin120x80: body 3.52% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_C4] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_C4] done in 1.5s; pin120x80: body 3.52% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_H3] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_H3] done in 1.6s; pin120x80: body 3.52% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_H4] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_H4] done in 1.5s; pin120x80: body 6.63% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+wrote /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_camera_view_test/metrics_astra_pitch-8.json 06:01:46
+variant astra {'cam': (0.228839, 0.0, 0.133145), 'pitch': 10.9692, 'car': 'car_astra.obj', 'note': 'model default (lens 133 mm)'} lenses ['pin120x80', 'cm2_62x49'] 06:01:49
+track pass straight/wide (3072, 3072, 3) in 2.0s
+track pass straight/narrow (2048, 2048, 3) in 0.5s
+track pass corner/wide (3072, 3072, 3) in 0.5s
+track pass corner/narrow (2048, 2048, 3) in 0.5s
+concepts: ['bare', 'styled_v1', 'opus_C1', 'opus_C2', 'opus_C3', 'opus_H1', 'opus_H2', 'opus_H3', 'fable_C1', 'fable_C2', 'fable_H1', 'fable_H2', 'astra_C3', 'astra_C4', 'astra_H3', 'astra_H4']
+[bare] genesis passes in 1.4s; seg ids {0: -1, 1: 0}
+[bare] done in 1.5s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[styled_v1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[styled_v1] done in 1.5s; pin120x80: body 2.29% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C1] done in 1.5s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C2] done in 1.6s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C3] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C3] done in 1.6s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H1] done in 1.6s; pin120x80: body 6.84% band 4.1deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H2] genesis passes in 1.5s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H2] done in 1.7s; pin120x80: body 6.67% band 4.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H3] genesis passes in 1.5s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H3] done in 1.7s; pin120x80: body 7.04% band 4.1deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_C1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C1] done in 1.6s; pin120x80: body 2.29% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C2] done in 1.6s; pin120x80: body 2.29% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H1] done in 1.6s; pin120x80: body 10.21% band 4.8deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_H2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H2] done in 1.6s; pin120x80: body 10.21% band 4.8deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_C3] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_C3] done in 1.5s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_C4] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_C4] done in 1.5s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_H3] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_H3] done in 1.6s; pin120x80: body 5.21% band 2.9deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_H4] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_H4] done in 1.5s; pin120x80: body 7.91% band 2.8deg; cm2_62x49: body 0.00% band 0.0deg
+wrote /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_camera_view_test/metrics_astra_pitch-5.json 06:02:20
+variant astra {'cam': (0.228839, 0.0, 0.133145), 'pitch': 20.9692, 'car': 'car_astra.obj', 'note': 'model default (lens 133 mm)'} lenses ['pin120x80', 'cm2_62x49'] 06:02:23
+track pass straight/wide (3072, 3072, 3) in 2.0s
+track pass straight/narrow (2048, 2048, 3) in 0.5s
+track pass corner/wide (3072, 3072, 3) in 0.5s
+track pass corner/narrow (2048, 2048, 3) in 0.5s
+concepts: ['bare', 'styled_v1', 'opus_C1', 'opus_C2', 'opus_C3', 'opus_H1', 'opus_H2', 'opus_H3', 'fable_C1', 'fable_C2', 'fable_H1', 'fable_H2', 'astra_C3', 'astra_C4', 'astra_H3', 'astra_H4']
+[bare] genesis passes in 1.4s; seg ids {0: -1, 1: 0}
+[bare] done in 1.5s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[styled_v1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[styled_v1] done in 1.5s; pin120x80: body 1.22% band 0.8deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C1] done in 1.5s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C2] done in 1.6s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C3] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C3] done in 1.6s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H1] done in 1.6s; pin120x80: body 21.07% band 14.1deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H2] genesis passes in 1.5s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H2] done in 1.7s; pin120x80: body 20.37% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H3] genesis passes in 1.5s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H3] done in 1.7s; pin120x80: body 21.22% band 14.1deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_C1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C1] done in 1.6s; pin120x80: body 1.46% band 0.8deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C2] done in 1.6s; pin120x80: body 1.46% band 0.8deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H1] done in 1.6s; pin120x80: body 22.02% band 14.9deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_H2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H2] done in 1.6s; pin120x80: body 22.08% band 14.9deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_C3] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_C3] done in 1.5s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_C4] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_C4] done in 1.5s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_H3] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_H3] done in 1.6s; pin120x80: body 19.56% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_H4] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_H4] done in 1.5s; pin120x80: body 22.02% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+wrote /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_camera_view_test/metrics_astra_pitch+5.json 06:02:54
+variant astra {'cam': (0.228839, 0.0, 0.133145), 'pitch': 23.9692, 'car': 'car_astra.obj', 'note': 'model default (lens 133 mm)'} lenses ['pin120x80', 'cm2_62x49'] 06:02:57
+track pass straight/wide (3072, 3072, 3) in 2.0s
+track pass straight/narrow (2048, 2048, 3) in 0.5s
+track pass corner/wide (3072, 3072, 3) in 0.5s
+track pass corner/narrow (2048, 2048, 3) in 0.5s
+concepts: ['bare', 'styled_v1', 'opus_C1', 'opus_C2', 'opus_C3', 'opus_H1', 'opus_H2', 'opus_H3', 'fable_C1', 'fable_C2', 'fable_H1', 'fable_H2', 'astra_C3', 'astra_C4', 'astra_H3', 'astra_H4']
+[bare] genesis passes in 1.4s; seg ids {0: -1, 1: 0}
+[bare] done in 1.5s; pin120x80: body 0.00% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[styled_v1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[styled_v1] done in 1.5s; pin120x80: body 5.53% band 3.8deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C1] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C1] done in 1.5s; pin120x80: body 3.65% band 2.1deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C2] done in 1.6s; pin120x80: body 3.93% band 2.7deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_C3] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_C3] done in 1.6s; pin120x80: body 3.60% band 2.1deg; cm2_62x49: body 0.00% band 0.0deg
+[opus_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H1] done in 1.6s; pin120x80: body 24.85% band 17.1deg; cm2_62x49: body 3.31% band 1.5deg
+[opus_H2] genesis passes in 1.5s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H2] done in 1.7s; pin120x80: body 23.75% band 0.0deg; cm2_62x49: body 3.12% band 1.4deg
+[opus_H3] genesis passes in 1.6s; seg ids {0: -1, 1: 0, 2: 1}
+[opus_H3] done in 1.7s; pin120x80: body 22.43% band 0.0deg; cm2_62x49: body 3.33% band 1.5deg
+[fable_C1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C1] done in 1.6s; pin120x80: body 6.46% band 3.8deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_C2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_C2] done in 1.6s; pin120x80: body 6.46% band 3.8deg; cm2_62x49: body 0.00% band 0.0deg
+[fable_H1] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H1] done in 1.6s; pin120x80: body 25.57% band 17.8deg; cm2_62x49: body 5.00% band 2.2deg
+[fable_H2] genesis passes in 1.4s; seg ids {0: -1, 1: 0, 2: 1}
+[fable_H2] done in 1.6s; pin120x80: body 25.62% band 17.8deg; cm2_62x49: body 5.00% band 2.2deg
+[astra_C3] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_C3] done in 1.5s; pin120x80: body 3.53% band 0.0deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_C4] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_C4] done in 1.5s; pin120x80: body 3.54% band 0.8deg; cm2_62x49: body 0.00% band 0.0deg
+[astra_H3] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_H3] done in 1.5s; pin120x80: body 23.51% band 0.0deg; cm2_62x49: body 0.83% band 0.0deg
+[astra_H4] genesis passes in 1.3s; seg ids {0: -1, 1: 0, 2: 1}
+[astra_H4] done in 1.5s; pin120x80: body 25.56% band 0.0deg; cm2_62x49: body 4.98% band 0.0deg
+wrote /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_camera_view_test/metrics_astra_pitch+8.json 06:03:28
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_camera_view_test/camera_view_sheet.png
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_camera_view_test/camera_view_sheet_fisheye.png
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_camera_view_test/camera_view_sheet_cm2.png
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_camera_view_test/camera_view_sheet_lens119mm.png
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_camera_view_test/camera_view_sheet_fisheye_lens119mm.png
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_camera_view_test/camera_view_sheet_cm2_lens119mm.png
+{'concept': 'opus_H1', 'lens': 'pin120x80', 'rays': 1500, 'agree_pct_all': np.float64(97.33333333333334), 'agree_pct_random': np.float64(99.8888888888889), 'agree_pct_edge_band': np.float64(93.5), 'mask_pct': np.float64(14.378580729166668), 'hits_random': 127, 'mismatch_random': 1}
+{'concept': 'opus_H1', 'lens': 'fish120x80', 'rays': 1500, 'agree_pct_all': np.float64(99.2), 'agree_pct_random': np.float64(100.0), 'agree_pct_edge_band': np.float64(98.0), 'mask_pct': np.float64(18.229817708333336), 'hits_random': 179, 'mismatch_random': 0}
+{'concept': 'fable_H1', 'lens': 'pin120x80', 'rays': 1500, 'agree_pct_all': np.float64(99.86666666666667), 'agree_pct_random': np.float64(99.77777777777777), 'agree_pct_edge_band': np.float64(100.0), 'mask_pct': np.float64(15.416666666666668), 'hits_random': 129, 'mismatch_random': 2}
+{'concept': 'fable_H1', 'lens': 'fish120x80', 'rays': 1500, 'agree_pct_all': np.float64(98.53333333333333), 'agree_pct_random': np.float64(99.77777777777777), 'agree_pct_edge_band': np.float64(96.66666666666667), 'mask_pct': np.float64(20.136067708333332), 'hits_random': 190, 'mismatch_random': 2}
+{'concept': 'styled_v1', 'lens': 'pin120x80', 'rays': 900, 'agree_pct_all': np.float64(100.0), 'agree_pct_random': np.float64(100.0), 'agree_pct_edge_band': None, 'mask_pct': np.float64(0.0), 'hits_random': 0, 'mismatch_random': 0}
+{'concept': 'styled_v1', 'lens': 'fish120x80', 'rays': 1500, 'agree_pct_all': np.float64(99.33333333333333), 'agree_pct_random': np.float64(100.0), 'agree_pct_edge_band': np.float64(98.33333333333333), 'mask_pct': np.float64(5.720052083333333), 'hits_random': 58, 'mismatch_random': 0}
+{'concept': 'opus_C2', 'lens': 'pin120x80', 'rays': 900, 'agree_pct_all': np.float64(100.0), 'agree_pct_random': np.float64(100.0), 'agree_pct_edge_band': None, 'mask_pct': np.float64(0.0), 'hits_random': 0, 'mismatch_random': 0}
+{'concept': 'opus_C2', 'lens': 'fish120x80', 'rays': 1500, 'agree_pct_all': np.float64(99.93333333333332), 'agree_pct_random': np.float64(100.0), 'agree_pct_edge_band': np.float64(99.83333333333333), 'mask_pct': np.float64(4.319661458333333), 'hits_random': 37, 'mismatch_random': 0}
+{'concept': 'astra_C3', 'lens': 'pin120x80', 'rays': 900, 'agree_pct_all': np.float64(100.0), 'agree_pct_random': np.float64(100.0), 'agree_pct_edge_band': None, 'mask_pct': np.float64(0.0), 'hits_random': 0, 'mismatch_random': 0}
+{'concept': 'astra_C3', 'lens': 'fish120x80', 'rays': 1500, 'agree_pct_all': np.float64(99.4), 'agree_pct_random': np.float64(100.0), 'agree_pct_edge_band': np.float64(98.5), 'mask_pct': np.float64(4.412760416666667), 'hits_random': 37, 'mismatch_random': 0}
+README.md written 33253 chars
+ALL DONE
+run_all exit=0

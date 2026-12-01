@@ -1,0 +1,338 @@
+[
+  {
+    "photo": 1,
+    "file": "20261016_110400.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 6,
+    "transposed_size": [
+      6936,
+      9248
+    ],
+    "analysis_size": [
+      1200,
+      1600
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": false,
+    "role": "excluded_grid",
+    "sha256": "77a5233069ac338564f51af5c3e664cc4899b3319c87135eed69529cdc09902b"
+  },
+  {
+    "photo": 2,
+    "file": "20261018_170057.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 6,
+    "transposed_size": [
+      6936,
+      9248
+    ],
+    "analysis_size": [
+      1200,
+      1600
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "visual_reference",
+    "sha256": "744dd491e91f62fa75049b8a9258be4bf30758d387cccaec82f221b81c627d71"
+  },
+  {
+    "photo": 3,
+    "file": "20261018_170235.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 6,
+    "transposed_size": [
+      6936,
+      9248
+    ],
+    "analysis_size": [
+      1200,
+      1600
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "bundle_fit",
+    "sha256": "7bda5528a727d9d4eaa3511d1e72b75abe955ce627ace28d3bba44b606a2e9f8"
+  },
+  {
+    "photo": 4,
+    "file": "20261018_170240.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 6,
+    "transposed_size": [
+      6936,
+      9248
+    ],
+    "analysis_size": [
+      1200,
+      1600
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "visual_reference",
+    "sha256": "896f2dc1c089c45a71550e8f81b3d7ce6a1612ca17404ccd298e21ae7d38d5dc"
+  },
+  {
+    "photo": 5,
+    "file": "20261018_170244.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 6,
+    "transposed_size": [
+      6936,
+      9248
+    ],
+    "analysis_size": [
+      1200,
+      1600
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "bundle_fit",
+    "sha256": "50eeab1b99196cb3e9b58ff523185d5d25bc606ddf48fcd32f89a3353a4a7c4e"
+  },
+  {
+    "photo": 6,
+    "file": "20261018_170248.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 6,
+    "transposed_size": [
+      6936,
+      9248
+    ],
+    "analysis_size": [
+      1200,
+      1600
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "bundle_fit",
+    "sha256": "7d6b73b531618c3dc25494c1d4ae49e5c07cef823eec44b729e68d7dc1911231"
+  },
+  {
+    "photo": 7,
+    "file": "20261018_170253.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 6,
+    "transposed_size": [
+      6936,
+      9248
+    ],
+    "analysis_size": [
+      1200,
+      1600
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "visual_reference",
+    "sha256": "f586ba448f06b4644e497e6cc43d2abb89437211c7fe4e41404cdd2fafff793e"
+  },
+  {
+    "photo": 8,
+    "file": "20261018_170638.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 6,
+    "transposed_size": [
+      6936,
+      9248
+    ],
+    "analysis_size": [
+      1200,
+      1600
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "bundle_fit",
+    "sha256": "d6782fcab5fad42c9f8ff08ada18f2152c4bb36a952c6cb2deb74334f758618c"
+  },
+  {
+    "photo": 9,
+    "file": "20261018_170653.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 6,
+    "transposed_size": [
+      6936,
+      9248
+    ],
+    "analysis_size": [
+      1200,
+      1600
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "bundle_fit",
+    "sha256": "3a927afce5f2232cf0792f4153ca7a1ae2837c94547577acb5305cf9ea93c42c"
+  },
+  {
+    "photo": 10,
+    "file": "20261018_170657.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 6,
+    "transposed_size": [
+      6936,
+      9248
+    ],
+    "analysis_size": [
+      1200,
+      1600
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "visual_reference",
+    "sha256": "0d4742ddb02cf16166abd0ac2deca4b52758a6bf2f788df9df6cfacc77988cd3"
+  },
+  {
+    "photo": 11,
+    "file": "20261018_170703.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 3,
+    "transposed_size": [
+      9248,
+      6936
+    ],
+    "analysis_size": [
+      1600,
+      1200
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "bundle_fit",
+    "sha256": "4b81e767955168c61ab1e1722202b0896cfa85ebd8a39d175b1fce0c0e67b049"
+  },
+  {
+    "photo": 12,
+    "file": "20261018_170708.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 1,
+    "transposed_size": [
+      9248,
+      6936
+    ],
+    "analysis_size": [
+      1600,
+      1200
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "bundle_fit",
+    "sha256": "9700e3876fc59981b2888404cacce9163ba29677a092895ef92e5ecb6244084c"
+  },
+  {
+    "photo": 13,
+    "file": "20261018_170716.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 8,
+    "transposed_size": [
+      6936,
+      9248
+    ],
+    "analysis_size": [
+      1200,
+      1600
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "visual_reference",
+    "sha256": "b5cb35d969b6bc07d7414602ea935603c3c449250deb96e36442b14f80d1c778"
+  },
+  {
+    "photo": 14,
+    "file": "20261018_170733.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 6,
+    "transposed_size": [
+      6936,
+      9248
+    ],
+    "analysis_size": [
+      1200,
+      1600
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "visual_reference",
+    "sha256": "cb59b7fbe17269f45165c84bfd03d17a6879be5d587666463b1e9c7387ea7989"
+  },
+  {
+    "photo": 15,
+    "file": "20261018_170738.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 3,
+    "transposed_size": [
+      9248,
+      6936
+    ],
+    "analysis_size": [
+      1600,
+      1200
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "visual_reference",
+    "sha256": "63cef5ba2a204e740fb683341e869125b1d6bbaba879dcc720986fe23278c418"
+  },
+  {
+    "photo": 16,
+    "file": "20261018_170747.jpg",
+    "original_size": [
+      9248,
+      6936
+    ],
+    "orientation": 3,
+    "transposed_size": [
+      9248,
+      6936
+    ],
+    "analysis_size": [
+      1600,
+      1200
+    ],
+    "scale": 0.17301038062283736,
+    "used_for_car": true,
+    "role": "visual_reference",
+    "sha256": "5c90711c4a527b902972dc860e003af232226597c6f70f8bfec571722c11ca80"
+  }
+]

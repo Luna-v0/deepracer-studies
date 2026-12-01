@@ -1,0 +1,49 @@
+00:00.230  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/model/out/piracer_merged.blend"
+[carlook] variant dbg: lens [228.8   0.  133.1] upright top 156.7 cable top 143.9 plate 78.7
+[carlook] C1 shell (True, 0, 275340.18498559576)
+[carlook] DBG DIFFERENCE sillcut: proud faces in the windshield zone: 0, area 0
+[carlook] DBG DIFFERENCE arch_F1: proud faces in the windshield zone: 0, area 0
+[carlook] DBG DIFFERENCE arch_F-1: proud faces in the windshield zone: 0, area 0
+[carlook] DBG DIFFERENCE arch_R1: proud faces in the windshield zone: 0, area 0
+[carlook] DBG DIFFERENCE arch_R-1: proud faces in the windshield zone: 0, area 0
+[carlook] glass windshield: 106 faces, bbox [247.5, -64.1, 95.0] .. [248.1, 64.1, 149.3]
+[carlook] DBG UNION windshield: proud faces in the windshield zone: 41, area 2
+[carlook] glass door_win: 324 faces, bbox [198.0, -82.3, 117.0] .. [239.8, 82.3, 151.0]
+[carlook] DBG UNION door_win: proud faces in the windshield zone: 41, area 2
+[carlook] glass rear_win1: 26 faces, bbox [-46.3, 6.0, 124.0] .. [-45.7, 68.0, 151.0]
+[carlook] DBG UNION rear_win1: proud faces in the windshield zone: 41, area 2
+[carlook] glass rear_win-1: 26 faces, bbox [-46.3, -68.0, 124.0] .. [-45.7, -6.0, 151.0]
+[carlook] DBG UNION rear_win-1: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE grille_0: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE grille_1: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE grille_2: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE grille_3: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE grille_4: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE cargo_louvres_0: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE cargo_louvres_1: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE cargo_louvres_2: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE cargo_louvres_3: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE roof_slots_0: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE roof_slots_1: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE roof_slots_2: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE roof_slots_3: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE roof_slots_4: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE roof_slots_5: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE roof_slots_6: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE roof_slots_7: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE tail_led_slot_0: proud faces in the windshield zone: 41, area 2
+[carlook] DBG UNION head1: proud faces in the windshield zone: 41, area 2
+[carlook] DBG UNION ind1: proud faces in the windshield zone: 41, area 2
+[carlook] DBG UNION head-1: proud faces in the windshield zone: 41, area 2
+[carlook] DBG UNION ind-1: proud faces in the windshield zone: 41, area 2
+[carlook] glass tail1: 35 faces, bbox [-46.3, 64.0, 92.0] .. [-43.7, 78.0, 128.0]
+[carlook] DBG UNION tail1: proud faces in the windshield zone: 41, area 2
+[carlook] glass tail-1: 40 faces, bbox [-46.3, -78.0, 92.0] .. [-43.7, -64.0, 128.0]
+[carlook] DBG UNION tail-1: proud faces in the windshield zone: 41, area 2
+[carlook] DBG UNION bezel_o: proud faces in the windshield zone: 41, area 2
+[carlook] DBG DIFFERENCE mouth: proud faces in the windshield zone: 0, area 0
+[carlook] C1 dbg done in 2 s
+[carlook] all done in 3 s
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+
+Blender quit

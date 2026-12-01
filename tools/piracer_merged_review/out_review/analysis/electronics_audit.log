@@ -1,0 +1,64 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+00:00.240  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_merged_review/out_review/piracer_review.blend"
+{
+  "header_conductors": [
+    {
+      "wire": "PWM0_ESC_lead_0",
+      "intended_contact": "HAT_PWM_0_pin_GND",
+      "lateral_error_mm": 2.648408729012405,
+      "delta_along_front_mm": -2.5399931816200447,
+      "delta_car_left_mm": -0.7500022888183651
+    },
+    {
+      "wire": "PWM0_ESC_lead_1",
+      "intended_contact": "HAT_PWM_0_pin_PWM",
+      "lateral_error_mm": 2.648416893352179,
+      "delta_along_front_mm": 2.54000304610359,
+      "delta_car_left_mm": 0.7499977111816349
+    },
+    {
+      "wire": "PWM1_steering_lead_0",
+      "intended_contact": "HAT_PWM_1_pin_GND",
+      "lateral_error_mm": 4.039778580268308,
+      "delta_along_front_mm": -4.039778580268075,
+      "delta_car_left_mm": -1.3732910204566906e-06
+    },
+    {
+      "wire": "PWM1_steering_lead_1",
+      "intended_contact": "HAT_PWM_1_pin_V+",
+      "lateral_error_mm": 5.18204685084159e-06,
+      "delta_along_front_mm": 4.996767088566445e-06,
+      "delta_car_left_mm": -1.3732910204566906e-06
+    },
+    {
+      "wire": "PWM1_steering_lead_2",
+      "intended_contact": "HAT_PWM_1_pin_PWM",
+      "lateral_error_mm": 4.039788444751853,
+      "delta_along_front_mm": 4.039788444751619,
+      "delta_car_left_mm": -1.3732910204566906e-06
+    }
+  ],
+  "full_width_ribbon_probe": {
+    "Pi_cooler_fin_7": {
+      "n_samples": 3,
+      "n_inside": 0,
+      "min_surface_distance_mm": 0.4142685793340206,
+      "first_xyz_mm": [
+        83.52283477783205,
+        0.9857314825057985,
+        95.98397064208984
+      ]
+    },
+    "PiMount_front_exact_STL": {
+      "n_samples": 3,
+      "n_inside": 0,
+      "min_surface_distance_mm": 0.006542695700773038,
+      "first_xyz_mm": [
+        156.67901611328125,
+        26.237258911132816,
+        93.40126037597656
+      ]
+    }
+  }
+}

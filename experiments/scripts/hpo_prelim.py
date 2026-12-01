@@ -102,15 +102,14 @@ STORAGE = f"sqlite:///{ROOT}/study.db"
 UNIT = "dr-hpo-prelim.service"
 #: Optional phone-notification hook (notify() degrades to log-only when the
 #: script is missing). Env override first (DR_NOTIFY_SCRIPT), repo-relative
-#: ``tools/notify.sh`` second; the original machine keeps its hook at
-#: ``/mnt/hd/Repos/maintenance/_global/scripts/notify.sh`` — export the env
-#: var to that path to keep notifications.
+#: ``tools/notify.sh`` second; neither ships with the repo, so export
+#: DR_NOTIFY_SCRIPT at your own hook to get notifications.
 NOTIFY = Path(os.environ.get("DR_NOTIFY_SCRIPT")
               or STUDIES_ROOT / "tools" / "notify.sh")
 #: car-timing eval battery checkout (feature_eval_phase() skips with a log
 #: line when its run_all.py is missing). Env override first
-#: (DR_FEATURE_EVAL_DIR); the default reproduces the original machine's
-#: scratch copy under ``~/.cache`` (``/home/lunav0/.cache/...`` pre-portability).
+#: (DR_FEATURE_EVAL_DIR); the default is the scratch copy under ``~/.cache``,
+#: which holds nothing on a fresh machine — the phase then skips.
 FEATURE_EVAL_DIR = Path(
     os.environ.get("DR_FEATURE_EVAL_DIR")
     or Path.home() / ".cache/claude-agent-scratch/car-timing-eval/feature_hpo"

@@ -1,0 +1,59 @@
+{
+  "tag": "CAD",
+  "display": "Magenta solid sphere: minimum swept keep-out separation. Amber wire sphere: later first shell contact at rear grille. Yellow line: inward path from open front. Near shield/roof removed for visibility only; source sweep used complete bodywork. Keep-outs are source object AABBs, not an actual crash simulation.",
+  "sweep": {
+    "tag": "CAD",
+    "direction": "front",
+    "impactor": "sphere_40",
+    "trajectories": 264,
+    "min_by_category_mm": {
+      "Pi": -20.0,
+      "Pi_connectors": -20.0,
+      "cooler": -20.0,
+      "HAT": -20.0,
+      "camera": -20.0,
+      "battery": 3.151450806986226,
+      "ESC": 15.012052088975906,
+      "servo": 8.012052804231644,
+      "wiring": -20.0,
+      "ribbon": -20.0
+    },
+    "required_mm": 5.0,
+    "pass": false,
+    "counts": {
+      "pass": 49,
+      "fail": 215,
+      "no_shell_contact": 0
+    },
+    "worst": {
+      "min_gap_mm": -20.0,
+      "object": "PWM0_ESC_lead_0",
+      "category": "wiring",
+      "start_mm": [
+        294.3999946117401,
+        46.536742866039276,
+        129.2676545381546
+      ],
+      "direction_inward": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "first_shell_contact_centre_mm": [
+        -30.19381299018852,
+        46.536742866039276,
+        129.2676545381546
+      ],
+      "closest_path_centre_mm": [
+        106.1921939253807,
+        46.536742866039276,
+        129.2676545381546
+      ],
+      "contact_found": true,
+      "radius_mm": 20.0,
+      "capsule_axis": null,
+      "capsule_length_mm": 0
+    },
+    "capsule_clearance_sampling_error_mm": 0
+  }
+}

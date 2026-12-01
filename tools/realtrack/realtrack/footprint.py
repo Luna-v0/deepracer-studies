@@ -21,8 +21,8 @@ LAST valid heading of the attempt is held (`footprint_heading_src` = 2); before 
 (src 0) and is not tested (`footprint_off` False, NaN distances).
 
 Dimensions (URDF / mesh assets of the AWS DeepRacer Evo; NOT measured on the lab car):
-    /home/lunav0/.SecretProjects/deepracer-genesis/deepracer_genesis/assets/urdf/deepracer/deepracer_processed.urdf
-    (identical joint origins and meshes in /mnt/hd/Repos/deepracer-env/simulation/urdf/deepracer/deepracer_single_cam.urdf)
+    deepracer-genesis: deepracer_genesis/assets/urdf/deepracer/deepracer_processed.urdf
+    (identical joint origins and meshes in the simulation repo's urdf/deepracer/deepracer_single_cam.urdf)
     * body shell, meshes/deepracer/car_body_link_v3.STL (identical in both repos): x in [-0.0822, 0.2420] (0.3242 m long),
       y in +-0.0939 (0.1877 m wide), placed at x = -0.0762 in the chassis frame by car_body_joint
     * wheels: rear axle x = -0.081663, y = +-0.08105; front hinges x = +0.082311, y = +-0.079601 (wheelbase 0.163974 m =

@@ -177,9 +177,9 @@ GRADIENT_LENGTH: int = 24
 
 # --- Background photo bank --------------------------------------------------
 #: BG-20k leaf dir holding the jpgs (image_aug globs non-recursively). Env
-#: override first (DR_BACKGROUND_BANK), repo-relative ``data/bg20k`` second;
-#: the original machine's downloaded bank lives at ``/mnt/hd/data/bg20k/testval``
-#: — export the env var to retarget there, or once the real train split lands.
+#: override first (DR_BACKGROUND_BANK), repo-relative ``data/bg20k`` second.
+#: The bank is downloaded, never committed; export the env var to point at
+#: your copy, or at the real train split once it lands.
 BACKGROUND_BANK: str = os.environ.get("DR_BACKGROUND_BANK") or str(
     Path(_REPO_ROOT) / "data/bg20k")
 

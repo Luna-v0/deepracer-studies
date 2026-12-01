@@ -1,0 +1,413 @@
+[
+ {
+  "id": "C3",
+  "name": "compact hatch, two-tone roof",
+  "family": "C",
+  "mass_g": 293.9,
+  "plastic_g": 282.5,
+  "parts": 6,
+  "fits": true,
+  "camera": {
+   "min_margin_deg_all": 5.82,
+   "pass": true
+  },
+  "vents": {
+   "grille": [
+    672.0,
+    "intake",
+    "low grille, 4 slots 56 x 3"
+   ],
+   "hatch_louvres": [
+    912.0,
+    "exhaust",
+    "louvred hatch glass (4 slots 76 x 3)"
+   ],
+   "roof_slots": [
+    1536.0,
+    "exhaust",
+    "roof slots over the Pi stack (in the white roof)"
+   ],
+   "tail_led_slot": [
+    160.0,
+    "exhaust",
+    "slot at the rear LED (centre tail light)"
+   ]
+  },
+  "sweep_astra": "14/14",
+  "arch_astra": 5.7,
+  "cam_astra": {
+   "min_margin_deg_all": 5.82,
+   "pass": true
+  },
+  "worst_astra": "sphere front: eff 5.46 vs 5.0 (Camera_lens_glass)",
+  "sweep_roll4": "14/14",
+  "arch_roll4": 0.24,
+  "cam_roll4": {
+   "min_margin_deg_all": 5.82,
+   "pass": true
+  },
+  "worst_roll4": "sphere front: eff 5.71 vs 5.0 (Camera_lens_glass)",
+  "sweep_fable": "14/14",
+  "arch_fable": 5.7,
+  "cam_fable": {
+   "min_margin_deg_all": 1.32,
+   "pass": false
+  },
+  "worst_fable": "sphere front: eff 5.49 vs 5.0 (Camera_lens_glass)",
+  "intake_cm2": 6.7,
+  "exhaust_cm2": 26.1
+ },
+ {
+  "id": "H1",
+  "name": "crew-cab pickup",
+  "family": "H",
+  "mass_g": 339.5,
+  "plastic_g": 328.1,
+  "parts": 4,
+  "fits": true,
+  "camera": {
+   "min_margin_deg_all": -9.13,
+   "hood_band_deg": 9.17,
+   "hood_band_centre_deg": 9.08,
+   "hood_band_edge_deg": 9.17,
+   "margin_outside_band_deg": 5.77,
+   "pass": true
+  },
+  "vents": {
+   "grille": [
+    1232.0,
+    "intake",
+    "grille, 4 slots 88 x 3.5"
+   ],
+   "cowl_slots": [
+    304.0,
+    "intake",
+    "cowl slots at the windshield base"
+   ],
+   "tonneau_slots": [
+    3584.0,
+    "exhaust",
+    "slots in the bed tonneau"
+   ],
+   "roof_slots": [
+    1792.0,
+    "exhaust",
+    "roof slots over the Pi stack"
+   ],
+   "tail_led_slot": [
+    160.0,
+    "exhaust",
+    "slot at the rear LED (centre tail light)"
+   ]
+  },
+  "sweep_astra": "14/14",
+  "arch_astra": 5.74,
+  "cam_astra": {
+   "min_margin_deg_all": -9.13,
+   "hood_band_deg": 9.17,
+   "hood_band_centre_deg": 9.08,
+   "hood_band_edge_deg": 9.17,
+   "margin_outside_band_deg": 5.77,
+   "pass": true
+  },
+  "worst_astra": "edge roof_along_x: eff 12.54 vs 10.0 (Camera_Module_2_nominal_PCB)",
+  "sweep_roll4": "14/14",
+  "arch_roll4": 1.57,
+  "cam_roll4": {
+   "min_margin_deg_all": -9.13,
+   "hood_band_deg": 9.17,
+   "hood_band_centre_deg": 9.08,
+   "hood_band_edge_deg": 9.17,
+   "margin_outside_band_deg": 5.77,
+   "pass": true
+  },
+  "worst_roll4": "edge roof_across: eff 12.45 vs 10.0 (Camera_Module_2_nominal_PCB)",
+  "sweep_fable": "14/14",
+  "arch_fable": 5.74,
+  "cam_fable": {
+   "min_margin_deg_all": -8.97,
+   "hood_band_deg": 8.97,
+   "hood_band_centre_deg": 8.97,
+   "hood_band_edge_deg": 8.97,
+   "margin_outside_band_deg": 5.8,
+   "pass": true
+  },
+  "worst_fable": "edge roof_along_x: eff 11.51 vs 10.0 (Camera_Module_2_nominal_PCB)",
+  "intake_cm2": 15.4,
+  "exhaust_cm2": 55.4
+ },
+ {
+  "id": "C1",
+  "name": "van",
+  "family": "C",
+  "mass_g": 335.8,
+  "plastic_g": 324.3,
+  "parts": 4,
+  "fits": true,
+  "camera": {
+   "min_margin_deg_all": 5.7,
+   "pass": true
+  },
+  "vents": {
+   "grille": [
+    1400.0,
+    "intake",
+    "front grille, 5 slots 80 x 3.5"
+   ],
+   "cargo_louvres": [
+    960.0,
+    "exhaust",
+    "louvred cargo panels high at the rear, both sides"
+   ],
+   "roof_slots": [
+    1920.0,
+    "exhaust",
+    "transverse roof slots over the Pi stack"
+   ],
+   "tail_led_slot": [
+    160.0,
+    "exhaust",
+    "slot at the rear LED (centre tail light)"
+   ]
+  },
+  "sweep_astra": "14/14",
+  "arch_astra": 5.41,
+  "cam_astra": {
+   "min_margin_deg_all": 5.7,
+   "pass": true
+  },
+  "worst_astra": "sphere front: eff 5.47 vs 5.0 (Camera_lens_glass)",
+  "sweep_roll4": "14/14",
+  "arch_roll4": -0.43,
+  "cam_roll4": {
+   "min_margin_deg_all": 5.7,
+   "pass": true
+  },
+  "worst_roll4": "sphere front: eff 5.71 vs 5.0 (Camera_lens_glass)",
+  "sweep_fable": "14/14",
+  "arch_fable": 5.37,
+  "cam_fable": {
+   "min_margin_deg_all": 5.81,
+   "pass": true
+  },
+  "worst_fable": "sphere front: eff 5.55 vs 5.0 (Camera_lens_glass)",
+  "intake_cm2": 14.0,
+  "exhaust_cm2": 30.4
+ },
+ {
+  "id": "H2",
+  "name": "hot-rod gasser",
+  "family": "H",
+  "mass_g": 322.7,
+  "plastic_g": 311.2,
+  "parts": 4,
+  "fits": true,
+  "camera": {
+   "min_margin_deg_all": -8.96,
+   "hood_band_deg": 8.96,
+   "hood_band_centre_deg": 8.95,
+   "hood_band_edge_deg": 8.96,
+   "margin_outside_band_deg": 5.97,
+   "pass": true
+  },
+  "vents": {
+   "grille": [
+    1231.8383943518202,
+    "intake",
+    "upright grille, 9 bars"
+   ],
+   "hood_louvres": [
+    546.0,
+    "exhaust",
+    "hood-side louvres, both sides"
+   ],
+   "trunk_louvres": [
+    2464.0,
+    "exhaust",
+    "trunk-lid louvres"
+   ],
+   "roof_slots": [
+    1664.0,
+    "exhaust",
+    "roof slots"
+   ],
+   "tail_led_slot": [
+    160.0,
+    "exhaust",
+    "slot at the rear LED (centre tail light)"
+   ]
+  },
+  "sweep_astra": "14/14",
+  "arch_astra": 5.37,
+  "cam_astra": {
+   "min_margin_deg_all": -8.96,
+   "hood_band_deg": 8.96,
+   "hood_band_centre_deg": 8.95,
+   "hood_band_edge_deg": 8.96,
+   "margin_outside_band_deg": 5.97,
+   "pass": true
+  },
+  "worst_astra": "sphere left: eff 6.33 vs 5.0 (CSI_white_16mm_ribbon)",
+  "sweep_roll4": "14/14",
+  "arch_roll4": 0.83,
+  "cam_roll4": {
+   "min_margin_deg_all": -8.96,
+   "hood_band_deg": 8.96,
+   "hood_band_centre_deg": 8.95,
+   "hood_band_edge_deg": 8.96,
+   "margin_outside_band_deg": 5.97,
+   "pass": true
+  },
+  "worst_roll4": "sphere left: eff 6.29 vs 5.0 (CSI_white_16mm_ribbon)",
+  "sweep_fable": "14/14",
+  "arch_fable": 5.39,
+  "cam_fable": {
+   "min_margin_deg_all": -8.96,
+   "hood_band_deg": 9.31,
+   "hood_band_centre_deg": 8.96,
+   "hood_band_edge_deg": 9.31,
+   "margin_outside_band_deg": 0.17,
+   "pass": false
+  },
+  "worst_fable": "edge roof_across: eff 12.2 vs 10.0 (Camera_Module_2_nominal_PCB)",
+  "intake_cm2": 12.3,
+  "exhaust_cm2": 48.3
+ },
+ {
+  "id": "H3",
+  "name": "coupe-SUV",
+  "family": "H",
+  "mass_g": 358.3,
+  "plastic_g": 346.9,
+  "parts": 4,
+  "fits": true,
+  "camera": {
+   "min_margin_deg_all": -9.34,
+   "hood_band_deg": 9.34,
+   "hood_band_centre_deg": 9.08,
+   "hood_band_edge_deg": 9.16,
+   "margin_outside_band_deg": 5.77,
+   "pass": true
+  },
+  "vents": {
+   "grille": [
+    840.0,
+    "intake",
+    "grille, 3 slots 80 x 3.5"
+   ],
+   "side_gills": [
+    315.0,
+    "intake",
+    "gills behind the front arches, both sides"
+   ],
+   "roof_slots": [
+    2560.0,
+    "exhaust",
+    "roof slots between the rails"
+   ],
+   "tail_louvres": [
+    396.0,
+    "exhaust",
+    "tailgate louvres beside the spare wheel"
+   ],
+   "tail_led_slot": [
+    160.0,
+    "exhaust",
+    "slot at the rear LED (centre tail light)"
+   ]
+  },
+  "sweep_astra": "14/14",
+  "arch_astra": 5.74,
+  "cam_astra": {
+   "min_margin_deg_all": -9.34,
+   "hood_band_deg": 9.34,
+   "hood_band_centre_deg": 9.08,
+   "hood_band_edge_deg": 9.16,
+   "margin_outside_band_deg": 5.77,
+   "pass": true
+  },
+  "worst_astra": "edge roof_along_x: eff 12.53 vs 10.0 (Camera_Module_2_nominal_PCB)",
+  "sweep_roll4": "14/14",
+  "arch_roll4": 1.74,
+  "cam_roll4": {
+   "min_margin_deg_all": -9.34,
+   "hood_band_deg": 9.34,
+   "hood_band_centre_deg": 9.08,
+   "hood_band_edge_deg": 9.16,
+   "margin_outside_band_deg": 5.77,
+   "pass": true
+  },
+  "worst_roll4": "edge roof_across: eff 12.49 vs 10.0 (Camera_Module_2_nominal_PCB)",
+  "sweep_fable": "14/14",
+  "arch_fable": 5.74,
+  "cam_fable": {
+   "min_margin_deg_all": -10.9,
+   "hood_band_deg": 10.9,
+   "hood_band_centre_deg": 10.9,
+   "hood_band_edge_deg": 9.15,
+   "margin_outside_band_deg": -60.0,
+   "pass": false
+  },
+  "worst_fable": "edge roof_along_x: eff 11.37 vs 10.0 (Camera_Module_2_nominal_PCB)",
+  "intake_cm2": 11.6,
+  "exhaust_cm2": 31.2
+ },
+ {
+  "id": "C2",
+  "name": "rally-raid buggy",
+  "family": "C",
+  "mass_g": 319.8,
+  "plastic_g": 308.4,
+  "parts": 4,
+  "fits": true,
+  "camera": {
+   "min_margin_deg_all": 5.41,
+   "pass": true
+  },
+  "vents": {
+   "scoop_mouth": [
+    150.0,
+    "intake",
+    "roof scoop mouth 30 x 5 (ram air)"
+   ],
+   "deck_louvres": [
+    2576.0,
+    "exhaust",
+    "transverse louvres in the rear deck, both sides of the fin"
+   ],
+   "canopy_rear": [
+    420.0,
+    "exhaust",
+    "slots in the canopy back wall"
+   ],
+   "tail_led_slot": [
+    160.0,
+    "exhaust",
+    "slot at the rear LED (centre tail light)"
+   ]
+  },
+  "sweep_astra": "14/14",
+  "arch_astra": 5.47,
+  "cam_astra": {
+   "min_margin_deg_all": 5.41,
+   "pass": true
+  },
+  "worst_astra": "sphere front: eff 5.49 vs 5.0 (Camera_lens_glass)",
+  "sweep_roll4": "14/14",
+  "arch_roll4": 0.3,
+  "cam_roll4": {
+   "min_margin_deg_all": 5.41,
+   "pass": true
+  },
+  "worst_roll4": "sphere front: eff 5.69 vs 5.0 (Camera_lens_glass)",
+  "sweep_fable": "14/14",
+  "arch_fable": 5.44,
+  "cam_fable": {
+   "min_margin_deg_all": 0.19,
+   "pass": false
+  },
+  "worst_fable": "sphere front: eff 5.53 vs 5.0 (Camera_lens_glass)",
+  "intake_cm2": 1.5,
+  "exhaust_cm2": 31.6
+ }
+]

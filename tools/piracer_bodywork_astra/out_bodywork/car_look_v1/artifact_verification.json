@@ -1,0 +1,395 @@
+{
+  "scope": "Artifact integrity only, not engineering acceptance",
+  "concepts": {
+    "C3": {
+      "parts": [
+        {
+          "part": "C3_rear_R",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 1892,
+          "passed": true
+        },
+        {
+          "part": "C3_rear_L",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 1922,
+          "passed": true
+        },
+        {
+          "part": "C3_front_R",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 1060,
+          "passed": true
+        },
+        {
+          "part": "C3_front_L",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 1092,
+          "passed": true
+        },
+        {
+          "part": "C3_keeper_-1",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 276,
+          "passed": true
+        },
+        {
+          "part": "C3_keeper_1",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 276,
+          "passed": true
+        },
+        {
+          "part": "C3_splice",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 540,
+          "passed": true
+        }
+      ],
+      "renders": [
+        {
+          "file": "astra_C3_front34.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "3458c9dcc3fa8245860c6ce9fdf3f633988708cd987e7835555c513198aec835"
+        },
+        {
+          "file": "astra_C3_side.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "dbce8d7f9311a1269f2d6f08e54864edfb6cde45e0ab2d3e90b111f238ce4553"
+        },
+        {
+          "file": "astra_C3_rear34.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "dd78902508a4444755999827911878a3d97a5bd2b6d977f7edd0e6476c732571"
+        },
+        {
+          "file": "astra_C3_front.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "639dda6e7ed4bebf825b2020dc3c0aba4b5a8f5fb84d22498f1a2e13abb14250"
+        },
+        {
+          "file": "astra_C3_pov.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "0ac39495d8934d747e7d382022e4487036de31cc0c3acd4feaa82ee51088c5a3"
+        },
+        {
+          "file": "astra_C3_exploded.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "d7624e1d6a887070291aff887cbdc19c322db044522f3ba9a67f8f4de974e983"
+        }
+      ],
+      "geometry_sha256": "f1e00f12e2487ff065eb8fc62643c27ccc8f4b24068a9c2ca60b6956d8e705c0"
+    },
+    "C4": {
+      "parts": [
+        {
+          "part": "C4_rear_R",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 1808,
+          "passed": true
+        },
+        {
+          "part": "C4_rear_L",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 1928,
+          "passed": true
+        },
+        {
+          "part": "C4_front_R",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 1114,
+          "passed": true
+        },
+        {
+          "part": "C4_front_L",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 1088,
+          "passed": true
+        },
+        {
+          "part": "C4_keeper_-1",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 276,
+          "passed": true
+        },
+        {
+          "part": "C4_keeper_1",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 276,
+          "passed": true
+        },
+        {
+          "part": "C4_splice",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 540,
+          "passed": true
+        }
+      ],
+      "renders": [
+        {
+          "file": "astra_C4_front34.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "5d2eb1ee6065c22bd8fd9e2134876cab495aec95dd6568f63691af3a34f175bc"
+        },
+        {
+          "file": "astra_C4_side.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "fac4c41e2893ecb903d6a911b4fed6a67b47fbacd597938cfaa34f9efc1f9cae"
+        },
+        {
+          "file": "astra_C4_rear34.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "b7aebfd5c0d24f2c35205ca2a8d9c6e15d54cf82fb688229af582b9f45737787"
+        },
+        {
+          "file": "astra_C4_front.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "7ad4c52abb8cfe844176337e9b3588ca452c861076c5f0964e3ac7e29e26f81a"
+        },
+        {
+          "file": "astra_C4_pov.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "a18311c733cef25e669a44a134bea29d22be587b8ec4fa9aa0ec4ca1ae8dc8ed"
+        },
+        {
+          "file": "astra_C4_section.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "010de65996c21ecf0c78075d909af7671e6ad2f83d1f6f7eb0f73dca04070666"
+        }
+      ],
+      "geometry_sha256": "c0ba2c7875c258eb2d7d5d4d647d57b9d844195cc29fe1a049492d238bcf34ac"
+    },
+    "H3": {
+      "parts": [
+        {
+          "part": "H3_rear_R",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 4890,
+          "passed": true
+        },
+        {
+          "part": "H3_rear_L",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 4876,
+          "passed": true
+        },
+        {
+          "part": "H3_front_R",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 2582,
+          "passed": true
+        },
+        {
+          "part": "H3_front_L",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 2570,
+          "passed": true
+        },
+        {
+          "part": "H3_keeper_-1",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 276,
+          "passed": true
+        },
+        {
+          "part": "H3_keeper_1",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 276,
+          "passed": true
+        },
+        {
+          "part": "H3_splice",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 540,
+          "passed": true
+        }
+      ],
+      "renders": [
+        {
+          "file": "astra_H3_front34.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "e94c8a89ae5f1ed324c9e9a0ac286453bfd47474c416ec9e70ddbfbd80270cf2"
+        },
+        {
+          "file": "astra_H3_side.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "840f655e754094fe73aa0fbc2e0cab7129457f9eaeac3a85bff123042bf89c6d"
+        },
+        {
+          "file": "astra_H3_rear34.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "25b0726fe636cbb376120a04a1e7753b7ebc12e24a7d8b60c5fceabdd8759566"
+        },
+        {
+          "file": "astra_H3_front.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "f2b688674812c638529ac11b0153800c65be5f1bb23980364b6b43584db6a647"
+        },
+        {
+          "file": "astra_H3_pov.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "359d342b66497dafcdcc6a6d289d62df9d6545266557e0bdb400a342c655bfba"
+        },
+        {
+          "file": "astra_H3_section.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "00cc6926f39338e5eb0025b434fd2dc22682789f9fb2af4fde4eaaf57f04bebb"
+        }
+      ],
+      "geometry_sha256": "646dc603125370f0f07a0509a61aa7a6bf34247ebe2554f9ad41b66ef6464ac9"
+    },
+    "H4": {
+      "parts": [
+        {
+          "part": "H4_rear_R",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 1952,
+          "passed": true
+        },
+        {
+          "part": "H4_rear_L",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 1914,
+          "passed": true
+        },
+        {
+          "part": "H4_front_R",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 1182,
+          "passed": true
+        },
+        {
+          "part": "H4_front_L",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 1118,
+          "passed": true
+        },
+        {
+          "part": "H4_keeper_-1",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 276,
+          "passed": true
+        },
+        {
+          "part": "H4_keeper_1",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 276,
+          "passed": true
+        },
+        {
+          "part": "H4_splice",
+          "checked_mesh_matches_scene": true,
+          "STL_triangle_count": 540,
+          "passed": true
+        }
+      ],
+      "renders": [
+        {
+          "file": "astra_H4_front34.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "3efbfa004b1e068ba429fb9ed640be67b59d8f5654c31977d21688f686bc9e61"
+        },
+        {
+          "file": "astra_H4_side.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "9fcf6e70d8444177910603b5b4fa74a078f5384d43584ea8b73bee0ede265154"
+        },
+        {
+          "file": "astra_H4_rear34.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "e7be030b545560bd5175f212628b5f01d07d0d53ade86667075df2389f11af55"
+        },
+        {
+          "file": "astra_H4_front.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "5b8f1e9b7a02a1889d0f60b99072aab6aa0f8e5a0f63c089300894dbd9a65072"
+        },
+        {
+          "file": "astra_H4_pov.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "fe9071ef627c7ad7dbc2916594293845c43433928d05ae0f21b9f84bd0a84a8b"
+        },
+        {
+          "file": "astra_H4_exploded.png",
+          "pixels": [
+            1400,
+            1000
+          ],
+          "sha256": "c805e6208d97ead4e70a6be522abb491be2a9425adaa7c734a9a1a7eef4b79ab"
+        }
+      ],
+      "geometry_sha256": "ac723979fd5594324b9aff0a81019e591d1bda83fde1693fc41f269e8ae285b6"
+    }
+  },
+  "errors": [],
+  "passed": true
+}

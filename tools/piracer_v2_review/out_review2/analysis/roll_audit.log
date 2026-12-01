@@ -1,0 +1,71 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+00:00.234  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/v2/out/piracer_merged.blend"
+DISPUTE_SET astra {'wheel_width': 20.55, 'deck_bottom_z': 69.78, 'rail_top_z': 32.31, 'camera_z': 133.14, 'deck_roll_deg': 4.0}
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/v2/build_merged.py:139: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/v2/build_merged.py:1648: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+Info: Saved as "piracer_roll4_audited.blend"
+{
+  "roll_input_deg": 4,
+  "actual_plate_top_plane_normal": [
+    0.016873706346129752,
+    -0.06975645321018456,
+    0.9974213328727635
+  ],
+  "plate_width_mm": 107.5,
+  "plate_top_datums": {
+    "left": {
+      "world_xyz_mm": [
+        74.57971075855345,
+        53.06101591151255,
+        81.51164411453082
+      ],
+      "expected_z_mm": 81.51164469428832
+    },
+    "centre": {
+      "world_xyz_mm": [
+        74.51628976399536,
+        -0.5580517899530024,
+        77.76277117907533
+      ],
+      "expected_z_mm": 77.76277064957799
+    },
+    "right": {
+      "world_xyz_mm": [
+        74.45286876943729,
+        -54.17711949141856,
+        74.01389824361983
+      ],
+      "expected_z_mm": 74.01389660486767
+    }
+  },
+  "camera_zero_mm": [
+    228.83881628513336,
+    0.0,
+    133.14461708068848
+  ],
+  "camera_four_mm": [
+    228.8360893726349,
+    -4.601470194756985,
+    132.98393785953522
+  ],
+  "camera_delta_mm": [
+    -0.002726912498474121,
+    -4.601470194756985,
+    -0.16067922115325928
+  ],
+  "camera_transform_error_mm": 1.772495116354914e-05,
+  "camera_euler_XYZ_deg": [
+    4.159456253051758,
+    15.931632041931152,
+    1.075818419456482
+  ],
+  "maximum_deck_vertex_set_distance_mm": 0.6833044290542603,
+  "maximum_deck_centroid_error_mm": 2.368802657433051e-05,
+  "maximum_CAD_transform_error_mm": 2.1663316147169098e-05,
+  "maximum_fixed_core_movement_mm": 0.0,
+  "max_round_contact_lateral_mm": 9.263978013840033e-06,
+  "comparison_note": "CAD merge can reorder vertex indices; compare unordered vertex sets. Rebuilt cylinders may change facet phase about their own axis; report their centroid separately."
+}

@@ -1,0 +1,5 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+astra {'closed_edges': False, 'boundary_edges': 0, 'nonmanifold_edges': 3240, 'inconsistent_winding_edges': 79, 'signed_volume_mm3': 60551.61475479301, 'size_mm': [80.4166259765625, 90.66148376464844, 94.20978856086731]}
+fable {'closed_edges': False, 'boundary_edges': 0, 'nonmanifold_edges': 3236, 'inconsistent_winding_edges': 93, 'signed_volume_mm3': 57964.01514130274, 'size_mm': [76.71237182617188, 90.66148376464844, 94.20978856086731]}
+roll4 {'closed_edges': False, 'boundary_edges': 0, 'nonmanifold_edges': 3354, 'inconsistent_winding_edges': 62, 'signed_volume_mm3': 63074.28417356385, 'size_mm': [80.41375732421875, 90.66148376464844, 94.20978856086731]}

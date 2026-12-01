@@ -1,0 +1,15 @@
+00:00.217  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/model/out/piracer_merged.blend"
+[carlook] variant astra: lens [228.8   0.  133.1] upright top 156.7 cable top 143.9 plate 78.7
+[carlook] C1 shell (True, 0, 275340.18498559576)
+[carlook] glass door_win: 324 faces, bbox [198.0, -82.3, 117.0] .. [239.8, 82.3, 151.0]
+[carlook] glass rear_win1: 26 faces, bbox [-46.3, 6.0, 124.0] .. [-45.7, 68.0, 151.0]
+[carlook] glass rear_win-1: 26 faces, bbox [-46.3, -68.0, 124.0] .. [-45.7, -6.0, 151.0]
+[carlook] glass tail1: 35 faces, bbox [-46.3, 64.0, 92.0] .. [-43.7, 78.0, 128.0]
+[carlook] glass tail-1: 40 faces, bbox [-46.3, -78.0, 92.0] .. [-43.7, -64.0, 128.0]
+[carlook] C1 REAR: 1 non-manifold edges after the 0.03 mm weld
+[carlook] C1 astra camera {'min_margin_deg_all': 5.7, 'pass': True} arches {'strict_tyre_min_mm': 5.41, 'wheel': 'FR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 30.23, 'pass': True} sweep 0 / 14 sphere front: eff 5.47 vs 5.0 (Camera_lens_glass)
+[carlook] C1 astra done in 117 s
+[carlook] all done in 117 s
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+
+Blender quit

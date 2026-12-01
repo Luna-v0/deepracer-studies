@@ -1,0 +1,5 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+00:00.247  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/out/piracer.blend"
+00:00.354  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_v2_review/v2/out/piracer_merged.blend"
+GEOMETRY_DIFF 395 515 119

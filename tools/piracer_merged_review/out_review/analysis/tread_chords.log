@@ -1,0 +1,3 @@
+photo13_calibration_free [(np.float64(23.24), np.float64(23.94), np.float64(158.13)), (np.float64(23.73), np.float64(24.24), np.float64(159.84)), (np.float64(23.26), np.float64(23.49), np.float64(159.26))]
+photo13_conditional [(np.float64(23.76), np.float64(24.61), np.float64(162.11)), (np.float64(24.3), np.float64(24.95), np.float64(164.06)), (np.float64(23.84), np.float64(24.19), np.float64(163.58))]
+photo13_without_tape [(np.float64(24.85), np.float64(25.54), np.float64(168.92)), (np.float64(25.42), np.float64(25.9), np.float64(170.99)), (np.float64(24.97), np.float64(25.13), np.float64(170.63))]

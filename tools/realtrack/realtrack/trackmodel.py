@@ -1,6 +1,6 @@
 """Metric model of the lab track: the DESIGN of the printed quarter tile and its full stadium.
 
-Source of the geometry (read-only): /home/lunav0/.SecretProjects/physical_track/render_quarter.py
+Source of the geometry (read-only): ../physical_track/render_quarter.py
 (the user's design; the 1:1 print quarter_1to1.pdf is 345 x 220 cm, laid in a 350 x 225 cm room
 walled with foam). All lengths here are metres.
 
@@ -34,7 +34,7 @@ from dataclasses import asdict, dataclass, field
 import numpy as np
 from scipy.spatial import cKDTree
 
-DESIGN_SOURCE = "/home/lunav0/.SecretProjects/physical_track/render_quarter.py"
+DESIGN_SOURCE = "../physical_track/render_quarter.py"
 
 
 @dataclass

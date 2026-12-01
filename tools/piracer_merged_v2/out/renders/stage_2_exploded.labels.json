@@ -1,0 +1,129 @@
+{
+ "resolution": [
+  1500,
+  1700
+ ],
+ "guides": 26,
+ "lift_scale": 0.42,
+ "labels": [
+  {
+   "object": "Raspberry_Pi_4_PCB_85x56_transverse",
+   "text": "Raspberry Pi 4B, transverse on 3 of the plate's 4 holes (nominal board)",
+   "x": 777.3717641830444,
+   "y": 589.5869016647339,
+   "depth": 0.5015305876731873
+  },
+  {
+   "object": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+   "text": "Servo Driver HAT (PCA9685), 22 mm stacking header (layout nominal)",
+   "x": 811.856746673584,
+   "y": 425.1092314720154,
+   "depth": 0.4796137511730194
+  },
+  {
+   "object": "Camera_Module_2_nominal_PCB",
+   "text": "camera module behind the upright's face (lens pose = CAD aperture + 4 mm)",
+   "x": 358.445942401886,
+   "y": 432.1643888950348,
+   "depth": 0.39041706919670105
+  },
+  {
+   "object": "Tail_LED_KY016_module_ESTIMATE",
+   "text": "tail RGB LED on the back bracket: ESTIMATE, not photographed",
+   "x": 970.1626896858215,
+   "y": 427.9019296169281,
+   "depth": 0.5597990155220032
+  },
+  {
+   "object": "PiMount_front_exact_STL",
+   "text": "PiMount front upright (user CAD)",
+   "x": 544.2636162042618,
+   "y": 621.7056155204773,
+   "depth": 0.4440540075302124
+  },
+  {
+   "object": "PiMount_back_exact_STL",
+   "text": "PiMount back bracket (user CAD)",
+   "x": 945.1503753662109,
+   "y": 584.8828554153442,
+   "depth": 0.5690649747848511
+  },
+  {
+   "object": "PiMount_plate_exact_STL",
+   "text": "PiMount plate (user CAD): 3 slots, window over the bar",
+   "x": 813.3738040924072,
+   "y": 743.2979762554169,
+   "depth": 0.536717414855957
+  },
+  {
+   "object": "PiMount_adapter_exact_STL",
+   "text": "PiMount adapter bar on the two body pins (user CAD)",
+   "x": 808.0018758773804,
+   "y": 822.642582654953,
+   "depth": 0.5437012910842896
+  },
+  {
+   "object": "Shock_tower_front_crossbar",
+   "text": "shock towers",
+   "x": 577.112540602684,
+   "y": 1138.6298269033432,
+   "depth": 0.4975324273109436
+  },
+  {
+   "object": "Shock_front_L_blue_body",
+   "text": "oil shocks (4)",
+   "x": 658.0877155065536,
+   "y": 1170.7435250282288,
+   "depth": 0.48466458916664124
+  },
+  {
+   "object": "Tyre_FL_rubber",
+   "text": "pin-spike tyres, swept rims (fitted radius / width)",
+   "x": 859.942764043808,
+   "y": 1370.3970730304718,
+   "depth": 0.4788036048412323
+  },
+  {
+   "object": "ESC_case",
+   "text": "ESC (final type unknown)",
+   "x": 783.1803560256958,
+   "y": 1071.3173002004623,
+   "depth": 0.5257433652877808
+  },
+  {
+   "object": "Steering_servo",
+   "text": "steering servo",
+   "x": 648.2018083333969,
+   "y": 1013.3071303367615,
+   "depth": 0.547294020652771
+  },
+  {
+   "object": "LiPo_blue_wrapped_pack",
+   "text": "2S LiPo pack, leads out of its rear end (photo)",
+   "x": 894.6146070957184,
+   "y": 1018.6886042356491,
+   "depth": 0.5601869821548462
+  },
+  {
+   "object": "Motor_540_size_can",
+   "text": "brushed 540-size motor + heatsink",
+   "x": 788.6298894882202,
+   "y": 954.8715859651566,
+   "depth": 0.5924374461174011
+  },
+  {
+   "object": "Chassis_tub_floor",
+   "text": "WLToys R7 chassis tub (fitted outline)",
+   "x": 792.9549515247345,
+   "y": 1186.6079777479172,
+   "depth": 0.5823157429695129
+  },
+  {
+   "object": "CSI_white_16mm_ribbon",
+   "text": "CSI ribbon, routed as a creased FFC (route assumed)",
+   "x": 615.0938272476196,
+   "y": 388.1785571575165,
+   "depth": 0.44297048449516296
+  }
+ ]
+}

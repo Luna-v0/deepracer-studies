@@ -1,0 +1,100 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+VARIANT astra
+CLEAR {'Pi': {'min_clearance_lower_bound_mm': 7.68338082148403, 'sample_gap_mm': 8.838081359863281, 'object': 'Raspberry_Pi_4_PCB_85x56_transverse', 'pass': True}, 'Pi_connectors': {'min_clearance_lower_bound_mm': 9.839253166454732, 'sample_gap_mm': 10.993953704833984, 'object': 'Pi_Ethernet_RJ45', 'pass': True}, 'cooler': {'min_clearance_lower_bound_mm': 32.831211784618795, 'sample_gap_mm': 33.98591232299805, 'object': 'Pi_cooler_base', 'pass': True}, 'HAT': {'min_clearance_lower_bound_mm': 8.621479728954732, 'sample_gap_mm': 9.776180267333984, 'object': 'HAT_GPIO_stackable_header', 'pass': True}, 'camera': {'min_clearance_lower_bound_mm': 18.377648094433248, 'sample_gap_mm': 19.5323486328125, 'object': 'Camera_Module_2_nominal_PCB', 'pass': True}, 'battery': {'min_clearance_lower_bound_mm': 22.28435395075649, 'sample_gap_mm': 23.439054489135742, 'object': 'Battery_main_neg', 'pass': True}, 'ESC': {'min_clearance_lower_bound_mm': 22.25260231806606, 'sample_gap_mm': 23.407302856445312, 'object': 'ESC_case', 'pass': True}, 'servo': {'min_clearance_lower_bound_mm': 15.510845878857076, 'sample_gap_mm': 16.665546417236328, 'object': 'Steering_servo', 'pass': True}, 'wiring': {'min_clearance_lower_bound_mm': 21.916390159862935, 'sample_gap_mm': 23.071090698242188, 'object': 'PWM1_steering_lead_0', 'pass': True}, 'ribbon': {'min_clearance_lower_bound_mm': 0.0, 'sample_gap_mm': 0.00012969970703125, 'object': 'CSI_white_16mm_ribbon', 'pass': False}}
+FOV {'tag': 'CAD', 'pass': True, 'min_angular_margin_deg': 3.9410493168353335, 'intruding_sample_count': 0, 'surface_sample_error_mm': 1.1547005383792517, 'method': 'rectangular perspective FOV (half-angle 65/45 deg), sampled triangles with angular error bound; bodywork only; no lens window'}
+WALL True
+SWEEP front sphere_40 {'pass': 54, 'fail': 210, 'no_shell_contact': 0} -20.0
+SWEEP front edge_15_axis_u {'pass': 53, 'fail': 211, 'no_shell_contact': 0} -9.0
+SWEEP front edge_15_axis_v {'pass': 92, 'fail': 172, 'no_shell_contact': 0} -9.0
+SWEEP rear sphere_40 {'pass': 264, 'fail': 0, 'no_shell_contact': 0} 29.505
+SWEEP rear edge_15_axis_u {'pass': 264, 'fail': 0, 'no_shell_contact': 0} 28.838
+SWEEP rear edge_15_axis_v {'pass': 264, 'fail': 0, 'no_shell_contact': 0} 28.825
+SWEEP left sphere_40 {'pass': 180, 'fail': 9, 'no_shell_contact': 6} -20.0
+SWEEP left edge_15_axis_u {'pass': 188, 'fail': 1, 'no_shell_contact': 1} -9.0
+SWEEP left edge_15_axis_v {'pass': 181, 'fail': 8, 'no_shell_contact': 6} -9.0
+SWEEP right sphere_40 {'pass': 182, 'fail': 7, 'no_shell_contact': 7} -20.0
+SWEEP right edge_15_axis_u {'pass': 188, 'fail': 1, 'no_shell_contact': 1} -9.0
+SWEEP right edge_15_axis_v {'pass': 183, 'fail': 6, 'no_shell_contact': 4} -9.0
+SWEEP roof sphere_40 {'pass': 305, 'fail': 0, 'no_shell_contact': 0} 18.421
+SWEEP roof edge_15_axis_u {'pass': 305, 'fail': 0, 'no_shell_contact': 0} 17.435
+SWEEP roof edge_15_axis_v {'pass': 305, 'fail': 0, 'no_shell_contact': 0} 17.435
+SWEEP front_left_45 sphere_40 {'pass': 275, 'fail': 17, 'no_shell_contact': 1} -20.0
+SWEEP front_left_45 edge_15_axis_u {'pass': 286, 'fail': 6, 'no_shell_contact': 0} -9.0
+SWEEP front_left_45 edge_15_axis_v {'pass': 280, 'fail': 12, 'no_shell_contact': 1} -9.0
+SWEEP front_right_45 sphere_40 {'pass': 274, 'fail': 32, 'no_shell_contact': 2} -20.0
+SWEEP front_right_45 edge_15_axis_u {'pass': 287, 'fail': 19, 'no_shell_contact': 0} -9.0
+SWEEP front_right_45 edge_15_axis_v {'pass': 286, 'fail': 20, 'no_shell_contact': 3} -9.0
+SWEEP roof_left_45 sphere_40 {'pass': 334, 'fail': 0, 'no_shell_contact': 0} 15.899
+SWEEP roof_left_45 edge_15_axis_u {'pass': 334, 'fail': 0, 'no_shell_contact': 0} 15.055
+SWEEP roof_left_45 edge_15_axis_v {'pass': 334, 'fail': 0, 'no_shell_contact': 0} 13.674
+SWEEP roof_right_45 sphere_40 {'pass': 334, 'fail': 0, 'no_shell_contact': 0} 19.663
+SWEEP roof_right_45 edge_15_axis_u {'pass': 334, 'fail': 0, 'no_shell_contact': 0} 18.329
+SWEEP roof_right_45 edge_15_axis_v {'pass': 334, 'fail': 0, 'no_shell_contact': 0} 19.477
+MOTION False -4.957603454589844
+VARIANT fable
+CLEAR {'Pi': {'min_clearance_lower_bound_mm': 13.445297935741841, 'sample_gap_mm': 14.599998474121094, 'object': 'Raspberry_Pi_4_PCB_85x56_transverse', 'pass': True}, 'Pi_connectors': {'min_clearance_lower_bound_mm': 15.697968223827779, 'sample_gap_mm': 16.85266876220703, 'object': 'Pi_Ethernet_RJ45', 'pass': True}, 'cooler': {'min_clearance_lower_bound_mm': 37.96830056025356, 'sample_gap_mm': 39.12300109863281, 'object': 'Pi_cooler_base', 'pass': True}, 'HAT': {'min_clearance_lower_bound_mm': 13.19529030634731, 'sample_gap_mm': 14.349990844726562, 'object': 'Waveshare_Servo_Driver_HAT_PCB_65x56p5', 'pass': True}, 'camera': {'min_clearance_lower_bound_mm': 32.529198387402, 'sample_gap_mm': 33.68389892578125, 'object': 'Camera_Module_2_nominal_PCB', 'pass': True}, 'battery': {'min_clearance_lower_bound_mm': 12.203402260082662, 'sample_gap_mm': 13.358102798461914, 'object': 'Battery_main_neg', 'pass': True}, 'ESC': {'min_clearance_lower_bound_mm': 3.6836778910335903, 'sample_gap_mm': 4.838378429412842, 'object': 'ESC_case', 'pass': True}, 'servo': {'min_clearance_lower_bound_mm': 0.0, 'sample_gap_mm': 0.10878419876098633, 'object': 'Steering_drag_link', 'pass': False}, 'wiring': {'min_clearance_lower_bound_mm': 14.465133407848775, 'sample_gap_mm': 15.619833946228027, 'object': 'Balance_red', 'pass': True}, 'ribbon': {'min_clearance_lower_bound_mm': 0.0, 'sample_gap_mm': 0.0008900596876628697, 'object': 'CSI_white_16mm_ribbon', 'pass': False}}
+FOV {'tag': 'CAD', 'pass': False, 'min_angular_margin_deg': -2.6954648542661594, 'intruding_sample_count': 1093, 'surface_sample_error_mm': 1.1547005383792517, 'method': 'rectangular perspective FOV (half-angle 65/45 deg), sampled triangles with angular error bound; bodywork only; no lens window'}
+WALL True
+SWEEP front sphere_40 {'pass': 48, 'fail': 145, 'no_shell_contact': 0} -20.0
+SWEEP front edge_15_axis_u {'pass': 39, 'fail': 154, 'no_shell_contact': 1} -9.0
+SWEEP front edge_15_axis_v {'pass': 116, 'fail': 77, 'no_shell_contact': 0} -9.0
+SWEEP rear sphere_40 {'pass': 193, 'fail': 0, 'no_shell_contact': 0} 23.47
+SWEEP rear edge_15_axis_u {'pass': 193, 'fail': 0, 'no_shell_contact': 0} 22.803
+SWEEP rear edge_15_axis_v {'pass': 193, 'fail': 0, 'no_shell_contact': 0} 22.786
+SWEEP left sphere_40 {'pass': 167, 'fail': 8, 'no_shell_contact': 1} -7.976
+SWEEP left edge_15_axis_u {'pass': 173, 'fail': 2, 'no_shell_contact': 0} -6.55
+SWEEP left edge_15_axis_v {'pass': 174, 'fail': 1, 'no_shell_contact': 0} -9.0
+SWEEP right sphere_40 {'pass': 171, 'fail': 4, 'no_shell_contact': 1} -6.264
+SWEEP right edge_15_axis_u {'pass': 173, 'fail': 2, 'no_shell_contact': 0} 1.172
+SWEEP right edge_15_axis_v {'pass': 174, 'fail': 1, 'no_shell_contact': 0} 2.477
+SWEEP roof sphere_40 {'pass': 264, 'fail': 0, 'no_shell_contact': 0} 32.829
+SWEEP roof edge_15_axis_u {'pass': 264, 'fail': 0, 'no_shell_contact': 0} 31.587
+SWEEP roof edge_15_axis_v {'pass': 264, 'fail': 0, 'no_shell_contact': 0} 31.587
+SWEEP front_left_45 sphere_40 {'pass': 209, 'fail': 24, 'no_shell_contact': 0} -20.0
+SWEEP front_left_45 edge_15_axis_u {'pass': 217, 'fail': 16, 'no_shell_contact': 0} -9.0
+SWEEP front_left_45 edge_15_axis_v {'pass': 222, 'fail': 11, 'no_shell_contact': 1} -9.0
+SWEEP front_right_45 sphere_40 {'pass': 210, 'fail': 34, 'no_shell_contact': 0} -20.0
+SWEEP front_right_45 edge_15_axis_u {'pass': 227, 'fail': 17, 'no_shell_contact': 0} -9.0
+SWEEP front_right_45 edge_15_axis_v {'pass': 230, 'fail': 14, 'no_shell_contact': 0} -9.0
+SWEEP roof_left_45 sphere_40 {'pass': 320, 'fail': 0, 'no_shell_contact': 0} 15.912
+SWEEP roof_left_45 edge_15_axis_u {'pass': 320, 'fail': 0, 'no_shell_contact': 0} 15.058
+SWEEP roof_left_45 edge_15_axis_v {'pass': 320, 'fail': 0, 'no_shell_contact': 0} 25.13
+SWEEP roof_right_45 sphere_40 {'pass': 333, 'fail': 0, 'no_shell_contact': 0} 33.826
+SWEEP roof_right_45 edge_15_axis_u {'pass': 333, 'fail': 0, 'no_shell_contact': 0} 32.482
+SWEEP roof_right_45 edge_15_axis_v {'pass': 333, 'fail': 0, 'no_shell_contact': 0} 38.3
+MOTION False -4.968223571777344
+VARIANT roll4
+CLEAR {'Pi': {'min_clearance_lower_bound_mm': 7.6301505358394985, 'sample_gap_mm': 8.78485107421875, 'object': 'Raspberry_Pi_4_PCB_85x56_transverse', 'pass': True}, 'Pi_connectors': {'min_clearance_lower_bound_mm': 9.829983452099263, 'sample_gap_mm': 10.984683990478516, 'object': 'Pi_Ethernet_RJ45', 'pass': True}, 'cooler': {'min_clearance_lower_bound_mm': 32.88866875483364, 'sample_gap_mm': 34.04336929321289, 'object': 'Pi_cooler_base', 'pass': True}, 'HAT': {'min_clearance_lower_bound_mm': 8.7783324511227, 'sample_gap_mm': 9.933032989501953, 'object': 'HAT_M2p5_standoff_-43_45', 'pass': True}, 'camera': {'min_clearance_lower_bound_mm': 17.728539207714498, 'sample_gap_mm': 18.88323974609375, 'object': 'Camera_Module_2_nominal_PCB', 'pass': True}, 'battery': {'min_clearance_lower_bound_mm': 24.05093643977016, 'sample_gap_mm': 25.205636978149414, 'object': 'Battery_main_neg', 'pass': True}, 'ESC': {'min_clearance_lower_bound_mm': 24.75806114985317, 'sample_gap_mm': 25.912761688232422, 'object': 'ESC_case', 'pass': True}, 'servo': {'min_clearance_lower_bound_mm': 13.114802101391255, 'sample_gap_mm': 14.269502639770508, 'object': 'Steering_servo', 'pass': True}, 'wiring': {'min_clearance_lower_bound_mm': 20.54833100153774, 'sample_gap_mm': 21.703031539916992, 'object': 'PWM1_steering_lead_0', 'pass': True}, 'ribbon': {'min_clearance_lower_bound_mm': 0.0, 'sample_gap_mm': 8.529922524758149e-06, 'object': 'CSI_white_16mm_ribbon', 'pass': False}}
+FOV {'tag': 'CAD', 'pass': True, 'min_angular_margin_deg': 3.6765233516792892, 'intruding_sample_count': 0, 'surface_sample_error_mm': 1.1547005383792517, 'method': 'rectangular perspective FOV (half-angle 65/45 deg), sampled triangles with angular error bound; bodywork only; no lens window'}
+WALL True
+SWEEP front sphere_40 {'pass': 54, 'fail': 210, 'no_shell_contact': 0} -20.0
+SWEEP front edge_15_axis_u {'pass': 50, 'fail': 214, 'no_shell_contact': 0} -9.0
+SWEEP front edge_15_axis_v {'pass': 91, 'fail': 173, 'no_shell_contact': 0} -9.0
+SWEEP rear sphere_40 {'pass': 264, 'fail': 0, 'no_shell_contact': 0} 29.488
+SWEEP rear edge_15_axis_u {'pass': 264, 'fail': 0, 'no_shell_contact': 0} 28.836
+SWEEP rear edge_15_axis_v {'pass': 264, 'fail': 0, 'no_shell_contact': 0} 28.82
+SWEEP left sphere_40 {'pass': 307, 'fail': 7, 'no_shell_contact': 6} -20.0
+SWEEP left edge_15_axis_u {'pass': 312, 'fail': 2, 'no_shell_contact': 1} -9.0
+SWEEP left edge_15_axis_v {'pass': 307, 'fail': 7, 'no_shell_contact': 6} -9.0
+SWEEP right sphere_40 {'pass': 308, 'fail': 6, 'no_shell_contact': 7} -20.0
+SWEEP right edge_15_axis_u {'pass': 313, 'fail': 1, 'no_shell_contact': 1} -9.0
+SWEEP right edge_15_axis_v {'pass': 308, 'fail': 6, 'no_shell_contact': 4} -9.0
+SWEEP roof sphere_40 {'pass': 305, 'fail': 0, 'no_shell_contact': 0} 17.687
+SWEEP roof edge_15_axis_u {'pass': 305, 'fail': 0, 'no_shell_contact': 0} 16.786
+SWEEP roof edge_15_axis_v {'pass': 305, 'fail': 0, 'no_shell_contact': 0} 16.786
+SWEEP front_left_45 sphere_40 {'pass': 279, 'fail': 20, 'no_shell_contact': 1} -20.0
+SWEEP front_left_45 edge_15_axis_u {'pass': 289, 'fail': 10, 'no_shell_contact': 0} -9.0
+SWEEP front_left_45 edge_15_axis_v {'pass': 286, 'fail': 13, 'no_shell_contact': 1} -9.0
+SWEEP front_right_45 sphere_40 {'pass': 274, 'fail': 32, 'no_shell_contact': 1} -20.0
+SWEEP front_right_45 edge_15_axis_u {'pass': 288, 'fail': 18, 'no_shell_contact': 0} -9.0
+SWEEP front_right_45 edge_15_axis_v {'pass': 286, 'fail': 20, 'no_shell_contact': 3} -9.0
+SWEEP roof_left_45 sphere_40 {'pass': 334, 'fail': 0, 'no_shell_contact': 0} 16.904
+SWEEP roof_left_45 edge_15_axis_u {'pass': 334, 'fail': 0, 'no_shell_contact': 0} 16.059
+SWEEP roof_left_45 edge_15_axis_v {'pass': 334, 'fail': 0, 'no_shell_contact': 0} 15.132
+SWEEP roof_right_45 sphere_40 {'pass': 334, 'fail': 0, 'no_shell_contact': 0} 18.86
+SWEEP roof_right_45 edge_15_axis_u {'pass': 334, 'fail': 0, 'no_shell_contact': 0} 17.68
+SWEEP roof_right_45 edge_15_axis_v {'pass': 334, 'fail': 0, 'no_shell_contact': 0} 16.927
+MOTION False -4.957603454589844
+CHECKS_WRITTEN
+pa_write() failed while trying to wake up the mainloop: Operation not permitted

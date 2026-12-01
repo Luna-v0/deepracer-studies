@@ -1,0 +1,153 @@
+00:00.225  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/model/out/piracer_merged.blend"
+[carlook] variant astra: lens [228.8   0.  133.1] upright top 156.7 cable top 143.9 plate 78.7
+[carlook] C1 shell (True, 0, 275340.18498559576)
+[carlook] C1 astra camera {'min_margin_deg_all': 5.82, 'pass': True} arches {'strict_tyre_min_mm': 5.41, 'wheel': 'FR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 30.23, 'pass': True} sweep 0 / 14 sphere front: eff 5.51 vs 5.0 (Camera_lens_glass)
+INFO Draco is available, use library at /usr/lib/blender/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.so
+ERROR MeshOptimizer is not available because library could not be found at /usr/lib/blender/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_meshopt_bridge.so
+16:53:38 | INFO: Starting glTF 2.0 export
+16:53:38 | INFO: Extracting primitive: BUMPER_F_o.001
+16:53:38 | INFO: Primitives created: 1
+16:53:38 | INFO: Extracting primitive: BUMPER_R_o.001
+16:53:38 | INFO: Primitives created: 1
+16:53:38 | INFO: Extracting primitive: lower_o.004
+16:53:38 | INFO: Primitives created: 7
+16:53:38 | INFO: Extracting primitive: lower_o.003
+16:53:38 | INFO: Primitives created: 5
+16:53:38 | INFO: Finished glTF 2.0 export in 0.031623125076293945 s
+
+[carlook] glb /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/C1/C1_on_car.glb
+02:03.834  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C1_front34.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C1_front34.png
+02:06.483  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C1_side.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C1_side.png
+02:09.756  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C1_front.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C1_front.png
+02:11.893  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_C1.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_C1.png
+[carlook] pov /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C1_pov.png
+[carlook] C1 astra done in 132 s
+[carlook] C2 shell (True, 0, 255286.27878552716)
+[carlook] C2 astra camera {'min_margin_deg_all': 5.41, 'pass': True} arches {'strict_tyre_min_mm': 5.62, 'wheel': 'RR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 31.11, 'pass': True} sweep 0 / 14 sphere front: eff 5.49 vs 5.0 (Camera_lens_glass)
+16:55:58 | INFO: Starting glTF 2.0 export
+16:55:58 | INFO: Extracting primitive: BUMPER_F_o.003
+16:55:58 | INFO: Primitives created: 1
+16:55:58 | INFO: Extracting primitive: BUMPER_R_o.003
+16:55:59 | INFO: Primitives created: 1
+16:55:59 | INFO: Extracting primitive: lower_o.010
+16:55:59 | INFO: Primitives created: 6
+16:55:59 | INFO: Extracting primitive: lower_o.008
+16:55:59 | INFO: Primitives created: 5
+16:55:59 | INFO: Finished glTF 2.0 export in 0.04569816589355469 s
+
+[carlook] glb /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/C2/C2_on_car.glb
+04:25.202  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C2_front34.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C2_front34.png
+04:29.044  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C2_side.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C2_side.png
+04:33.349  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C2_front.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C2_front.png
+04:36.329  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_C2.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_C2.png
+[carlook] pov /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C2_pov.png
+[carlook] C2 astra done in 144 s
+[carlook] C3 shell (True, 0, 253482.44346604642)
+[carlook] C3 astra camera {'min_margin_deg_all': 5.83, 'pass': True} arches {'strict_tyre_min_mm': 5.46, 'wheel': 'RL', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 27.15, 'pass': True} sweep 0 / 14 sphere front: eff 5.52 vs 5.0 (Camera_lens_glass)
+16:58:21 | INFO: Starting glTF 2.0 export
+16:58:21 | INFO: Extracting primitive: BUMPER_F_o.005
+16:58:21 | INFO: Primitives created: 1
+16:58:21 | INFO: Extracting primitive: BUMPER_R_o.005
+16:58:21 | INFO: Primitives created: 1
+16:58:21 | INFO: Extracting primitive: lower_o.016
+16:58:21 | INFO: Primitives created: 6
+16:58:21 | INFO: Extracting primitive: lower_o.015
+16:58:21 | INFO: Primitives created: 5
+16:58:21 | INFO: Finished glTF 2.0 export in 0.02815866470336914 s
+
+[carlook] glb /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/C3/C3_on_car.glb
+06:44.790  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C3_front34.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C3_front34.png
+06:46.449  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C3_side.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C3_side.png
+06:48.299  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C3_front.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C3_front.png
+06:49.556  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_C3.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_C3.png
+[carlook] pov /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_C3_pov.png
+[carlook] C3 astra done in 133 s
+[carlook] H1 shell (True, 0, 272964.8846603008)
+[carlook] H1 astra camera {'min_margin_deg_all': -9.13, 'hood_band_deg': 9.16, 'hood_band_centre_deg': 9.08, 'hood_band_edge_deg': 9.16, 'margin_outside_band_deg': 5.89, 'pass': True} arches {'strict_tyre_min_mm': 5.74, 'wheel': 'RR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 24.97, 'pass': True} sweep 0 / 14 sphere roof: eff 12.54 vs 10.0 (Camera_Module_2_nominal_PCB)
+17:01:09 | INFO: Starting glTF 2.0 export
+17:01:09 | INFO: Extracting primitive: BUMPER_F_o.007
+17:01:09 | INFO: Primitives created: 1
+17:01:09 | INFO: Extracting primitive: BUMPER_R_o.007
+17:01:09 | INFO: Primitives created: 1
+17:01:09 | INFO: Extracting primitive: lower_o.022
+17:01:09 | INFO: Primitives created: 6
+17:01:09 | INFO: Extracting primitive: lower_o.020
+17:01:09 | INFO: Primitives created: 6
+17:01:09 | INFO: Finished glTF 2.0 export in 0.03597378730773926 s
+
+[carlook] glb /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/H1/H1_on_car.glb
+09:33.339  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H1_front34.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H1_front34.png
+09:35.055  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H1_side.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H1_side.png
+09:37.006  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H1_front.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H1_front.png
+09:38.424  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_H1.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_H1.png
+[carlook] pov /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H1_pov.png
+[carlook] H1 astra done in 169 s
+[carlook] H2 shell (True, 0, 216933.5395536442)
+[carlook] H2 astra camera {'min_margin_deg_all': -8.96, 'hood_band_deg': 8.96, 'hood_band_centre_deg': 8.96, 'hood_band_edge_deg': 8.95, 'margin_outside_band_deg': 5.89, 'pass': True} arches {'strict_tyre_min_mm': 5.61, 'wheel': 'RR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 24.95, 'pass': True} sweep 4 / 14 edge roof_across: eff -0.44 vs 10.0 (CSI_white_16mm_ribbon)
+17:05:39 | INFO: Starting glTF 2.0 export
+17:05:39 | INFO: Extracting primitive: BUMPER_F_o.009
+17:05:39 | INFO: Primitives created: 1
+17:05:39 | INFO: Extracting primitive: BUMPER_R_o.009
+17:05:39 | INFO: Primitives created: 1
+17:05:39 | INFO: Extracting primitive: body_o.004
+17:05:39 | INFO: Primitives created: 7
+17:05:39 | INFO: Extracting primitive: body_o.003
+17:05:39 | INFO: Primitives created: 5
+17:05:39 | INFO: Finished glTF 2.0 export in 0.03631997108459473 s
+
+[carlook] glb /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/H2/H2_on_car.glb
+14:02.874  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H2_front34.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H2_front34.png
+14:04.269  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H2_side.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H2_side.png
+14:05.924  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H2_front.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H2_front.png
+14:07.103  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_H2.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_H2.png
+[carlook] pov /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H2_pov.png
+[carlook] H2 astra done in 269 s
+[carlook] H3 shell (True, 0, 272019.2591220568)
+[carlook] H3 astra camera {'min_margin_deg_all': -9.34, 'hood_band_deg': 9.34, 'hood_band_centre_deg': 9.06, 'hood_band_edge_deg': 9.15, 'margin_outside_band_deg': 5.75, 'pass': True} arches {'strict_tyre_min_mm': 5.74, 'wheel': 'RR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 24.95, 'pass': True} sweep 0 / 14 edge roof_along_x: eff 12.54 vs 10.0 (Camera_Module_2_nominal_PCB)
+17:08:06 | INFO: Starting glTF 2.0 export
+17:08:06 | INFO: Extracting primitive: BUMPER_F_o.011
+17:08:06 | INFO: Primitives created: 1
+17:08:06 | INFO: Extracting primitive: BUMPER_R_o.011
+17:08:06 | INFO: Primitives created: 1
+17:08:06 | INFO: Extracting primitive: lower_o.028
+17:08:06 | INFO: Primitives created: 6
+17:08:06 | INFO: Extracting primitive: lower_o.026
+17:08:06 | INFO: Primitives created: 6
+17:08:06 | INFO: Finished glTF 2.0 export in 0.03802013397216797 s
+
+[carlook] glb /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/H3/H3_on_car.glb
+16:29.718  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H3_front34.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H3_front34.png
+16:31.167  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H3_side.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H3_side.png
+16:32.795  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H3_front.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H3_front.png
+16:33.982  render           | Saved: '/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_H3.png'
+[carlook] render /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/_pov_raw_H3.png
+[carlook] pov /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/out_bodywork/car_look_v1/_scratch/preview/opus_H3_pov.png
+[carlook] H3 astra done in 147 s
+[carlook] all done in 994 s
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+
+Blender quit
+EXIT 0

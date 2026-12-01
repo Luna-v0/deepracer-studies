@@ -1,0 +1,230 @@
+{
+ "print_orient": {
+  "REAR": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  "FRONT": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  "BUMPER_F": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  "BUMPER_R": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  "ROOF_R": [
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    0,
+    0,
+    -1
+   ]
+  ],
+  "ROOF_F": [
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    0,
+    0,
+    -1
+   ]
+  ]
+ },
+ "explode": {
+  "REAR": [
+   -35,
+   0,
+   75
+  ],
+  "FRONT": [
+   45,
+   0,
+   75
+  ],
+  "BUMPER_F": [
+   90,
+   0,
+   0
+  ],
+  "BUMPER_R": [
+   -65,
+   0,
+   0
+  ],
+  "ROOF_R": [
+   -35,
+   0,
+   120
+  ],
+  "ROOF_F": [
+   45,
+   0,
+   120
+  ]
+ },
+ "split": "x 120",
+ "roof_z": 145.6097862482071,
+ "front_x": 249.50000321865082,
+ "rear_face_x": -42.0,
+ "camera_as": "in the dark band at the windshield base (black bezel)",
+ "part_rgb": {
+  "ROOF_R": [
+   0.92,
+   0.92,
+   0.9
+  ],
+  "ROOF_F": [
+   0.92,
+   0.92,
+   0.9
+  ]
+ },
+ "clean": {
+  "REAR": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": -0.842
+  },
+  "FRONT": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 3.221
+  },
+  "ROOF_R": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 0.001
+  },
+  "ROOF_F": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": -0.821
+  },
+  "BUMPER_F": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 0.0
+  },
+  "BUMPER_R": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": -0.001
+  }
+ },
+ "vents": {
+  "grille": [
+   672.0,
+   "intake",
+   "low grille, 4 slots 56 x 3"
+  ],
+  "hatch_louvres": [
+   912.0,
+   "exhaust",
+   "louvred hatch glass (4 slots 76 x 3)"
+  ],
+  "roof_slots": [
+   1536.0,
+   "exhaust",
+   "roof slots over the Pi stack (in the white roof)"
+  ],
+  "tail_led_slot": [
+   160.0,
+   "exhaust",
+   "slot at the rear LED (centre tail light)"
+  ]
+ },
+ "notes": {
+  "arches": {
+   "F": {
+    "cx": 156.3,
+    "ax": 47.8,
+    "top": 82.1,
+    "yin": 35.5,
+    "n": 2.2
+   },
+   "R": {
+    "cx": 0.0,
+    "ax": 37.5,
+    "top": 78.9,
+    "yin": 47.9,
+    "n": 2.2
+   }
+  },
+  "mouth_cutter_deg": {
+   "h": 65.3,
+   "v_up": 45.3,
+   "v_down": 45.3,
+   "apex_back": 0.5
+  }
+ },
+ "family": "C",
+ "name": "compact hatch, two-tone roof",
+ "csg_failures": []
+}

@@ -1,0 +1,291 @@
+{
+ "units": "metres in the STL; pieces built in mm",
+ "dispute_set": "fable",
+ "stl_check": {
+  "triangles": 1404,
+  "bytes": 70284,
+  "nonmanifold_edges": 0,
+  "surface_shells_edge_connected": 50,
+  "vertex_connected_components": 50,
+  "shells_sharing_a_vertex": [],
+  "shells": 50,
+  "shells_note": "shells = closed surfaces (edge-connected); vertex_connected_components joins surfaces that share a vertex (v2 reported that number as \"shells\")",
+  "all_volumes_positive": true,
+  "min_volume_m3": 1.5599997789499567e-07,
+  "bounds_min_m": [
+   -0.0289545,
+   -0.08550001,
+   0.0
+  ],
+  "bounds_max_m": [
+   0.22435197,
+   0.08550001,
+   0.14142665
+  ],
+  "dimensions_m": [
+   0.25330647,
+   0.17100002,
+   0.14142665
+  ],
+  "width_matches_params": true,
+  "volume_centroid_m": [
+   0.08140527269234382,
+   0.0009073404302221308,
+   0.048588235269618335
+  ],
+  "compound_volume_m3": 0.0010975927902624055,
+  "pass": true
+ },
+ "pieces": [
+  {
+   "name": "COLLISION_tyre_rear_-1",
+   "kind": "cylinder",
+   "built_from": "wheel_radius, wheel_width, tracks (solid tyre incl. pins)"
+  },
+  {
+   "name": "COLLISION_tyre_rear_1",
+   "kind": "cylinder",
+   "built_from": "wheel_radius, wheel_width, tracks (solid tyre incl. pins)"
+  },
+  {
+   "name": "COLLISION_tyre_front_-1",
+   "kind": "cylinder",
+   "built_from": "wheel_radius, wheel_width, tracks (solid tyre incl. pins)"
+  },
+  {
+   "name": "COLLISION_tyre_front_1",
+   "kind": "cylinder",
+   "built_from": "wheel_radius, wheel_width, tracks (solid tyre incl. pins)"
+  },
+  {
+   "name": "COLLISION_tub_hull",
+   "kind": "convex prism",
+   "built_from": "tub outline x 22..141 (Astra), tub_bottom_z..rail_top_z"
+  },
+  {
+   "name": "COLLISION_central_rail",
+   "kind": "box",
+   "built_from": "Chassis_central_upper_rail"
+  },
+  {
+   "name": "COLLISION_propeller_shaft",
+   "kind": "cylinder",
+   "built_from": "Propeller_shaft"
+  },
+  {
+   "name": "COLLISION_differential_rear",
+   "kind": "box",
+   "built_from": "Differential_rear (27 x 22 x 22 box, Astra)"
+  },
+  {
+   "name": "COLLISION_differential_cap_rear",
+   "kind": "convex prism",
+   "built_from": "Differential_rear_cap"
+  },
+  {
+   "name": "COLLISION_tower_rear_crossbar",
+   "kind": "box",
+   "built_from": "Shock_tower_rear_crossbar"
+  },
+  {
+   "name": "COLLISION_tower_rear_L_post",
+   "kind": "cylinder",
+   "built_from": "Tower post"
+  },
+  {
+   "name": "COLLISION_shock_rear_L",
+   "kind": "box",
+   "built_from": "shock envelope (collar radius 5.1)"
+  },
+  {
+   "name": "COLLISION_arm_rear_L",
+   "kind": "box",
+   "built_from": "A-arm legs and web, inner pivots y 11 to the hub carrier"
+  },
+  {
+   "name": "COLLISION_tower_rear_R_post",
+   "kind": "cylinder",
+   "built_from": "Tower post"
+  },
+  {
+   "name": "COLLISION_shock_rear_R",
+   "kind": "box",
+   "built_from": "shock envelope (collar radius 5.1)"
+  },
+  {
+   "name": "COLLISION_arm_rear_R",
+   "kind": "box",
+   "built_from": "A-arm legs and web, inner pivots y 11 to the hub carrier"
+  },
+  {
+   "name": "COLLISION_rear_shell_support_-1",
+   "kind": "box",
+   "built_from": "Rear_shell_support + cap"
+  },
+  {
+   "name": "COLLISION_rear_shell_support_1",
+   "kind": "box",
+   "built_from": "Rear_shell_support + cap"
+  },
+  {
+   "name": "COLLISION_differential_front",
+   "kind": "box",
+   "built_from": "Differential_front (27 x 22 x 22 box, Astra)"
+  },
+  {
+   "name": "COLLISION_differential_cap_front",
+   "kind": "convex prism",
+   "built_from": "Differential_front_cap"
+  },
+  {
+   "name": "COLLISION_front_gear_cover",
+   "kind": "convex prism",
+   "built_from": "Front_blue_gear_cover"
+  },
+  {
+   "name": "COLLISION_tower_front_crossbar",
+   "kind": "box",
+   "built_from": "Shock_tower_front_crossbar"
+  },
+  {
+   "name": "COLLISION_tower_front_L_post",
+   "kind": "cylinder",
+   "built_from": "Tower post"
+  },
+  {
+   "name": "COLLISION_shock_front_L",
+   "kind": "box",
+   "built_from": "shock envelope (collar radius 5.1)"
+  },
+  {
+   "name": "COLLISION_arm_front_L",
+   "kind": "box",
+   "built_from": "A-arm legs and web, inner pivots y 11 to the hub carrier"
+  },
+  {
+   "name": "COLLISION_tower_front_R_post",
+   "kind": "cylinder",
+   "built_from": "Tower post"
+  },
+  {
+   "name": "COLLISION_shock_front_R",
+   "kind": "box",
+   "built_from": "shock envelope (collar radius 5.1)"
+  },
+  {
+   "name": "COLLISION_arm_front_R",
+   "kind": "box",
+   "built_from": "A-arm legs and web, inner pivots y 11 to the hub carrier"
+  },
+  {
+   "name": "COLLISION_body_pin_rear_base",
+   "kind": "cylinder",
+   "built_from": "Body_pin_rear_base"
+  },
+  {
+   "name": "COLLISION_body_pin_rear_shaft",
+   "kind": "cylinder",
+   "built_from": "Body_pin_rear_shaft"
+  },
+  {
+   "name": "COLLISION_body_pin_front_base",
+   "kind": "cylinder",
+   "built_from": "Body_pin_front_base"
+  },
+  {
+   "name": "COLLISION_body_pin_front_shaft",
+   "kind": "cylinder",
+   "built_from": "Body_pin_front_shaft"
+  },
+  {
+   "name": "COLLISION_adapter",
+   "kind": "hexahedron",
+   "built_from": "PiMount adapter outline, 4 mm"
+  },
+  {
+   "name": "COLLISION_plate",
+   "kind": "hexahedron",
+   "built_from": "PiMount plate outline, 4 mm"
+  },
+  {
+   "name": "COLLISION_front_0",
+   "kind": "box",
+   "built_from": "PiMount front CAD profile, beam 0"
+  },
+  {
+   "name": "COLLISION_front_1",
+   "kind": "box",
+   "built_from": "PiMount front CAD profile, beam 1"
+  },
+  {
+   "name": "COLLISION_front_2",
+   "kind": "box",
+   "built_from": "PiMount front CAD profile, beam 2"
+  },
+  {
+   "name": "COLLISION_front_3",
+   "kind": "box",
+   "built_from": "PiMount front CAD profile, beam 3"
+  },
+  {
+   "name": "COLLISION_front_4",
+   "kind": "box",
+   "built_from": "PiMount front CAD profile, beam 4"
+  },
+  {
+   "name": "COLLISION_back_0",
+   "kind": "box",
+   "built_from": "PiMount back CAD profile, beam 0"
+  },
+  {
+   "name": "COLLISION_back_1",
+   "kind": "box",
+   "built_from": "PiMount back CAD profile, beam 1"
+  },
+  {
+   "name": "COLLISION_back_2",
+   "kind": "box",
+   "built_from": "PiMount back CAD profile, beam 2"
+  },
+  {
+   "name": "COLLISION_back_3",
+   "kind": "box",
+   "built_from": "PiMount back CAD profile, beam 3"
+  },
+  {
+   "name": "COLLISION_motor_can",
+   "kind": "cylinder",
+   "built_from": "Motor_540_size_can"
+  },
+  {
+   "name": "COLLISION_motor_heatsink",
+   "kind": "cylinder",
+   "built_from": "heatsink fin envelope (r + 6)"
+  },
+  {
+   "name": "COLLISION_battery",
+   "kind": "box",
+   "built_from": "LiPo pack + retainer rails"
+  },
+  {
+   "name": "COLLISION_esc",
+   "kind": "box",
+   "built_from": "ESC_case (+0.02 mm toward the battery piece, v3: no shared vertex)"
+  },
+  {
+   "name": "COLLISION_servo",
+   "kind": "box",
+   "built_from": "Steering_servo"
+  },
+  {
+   "name": "COLLISION_pi_hat_stack",
+   "kind": "box",
+   "built_from": "Pi + standoffs + HAT + pins + plugs over the Pi footprint, plate top to plug tops"
+  },
+  {
+   "name": "COLLISION_camera_module",
+   "kind": "box",
+   "built_from": "camera board + lens barrel envelope (follows the deck roll)"
+  }
+ ]
+}

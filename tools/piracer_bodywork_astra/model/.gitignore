@@ -1,0 +1,4 @@
+runtime/
+__pycache__/
+out/renders/*.png
+out/*.blend1

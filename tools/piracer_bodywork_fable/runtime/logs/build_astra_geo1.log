@@ -1,0 +1,44 @@
+00:00.231  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/model/out/piracer_merged.blend"
+[bw] variant astra: loaded /home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/model/out/piracer_merged.blend
+[bw] body frame origin (vehicle mm): [0.0, 0.0, 16.0] X_B: [0.0, 1.0, 0.0] Z_B: [0.0, -0.0, 1.0]
+[bw] model: 407 objects; classes: fragile=174, cable=22, tub=12, tyre=36, hard=163
+[bw] derived: {"plate_bb_B": [[-53.75, -129.51, 56.85], [53.75, -19.46, 62.71]], "plate_half_w": -19.456828013062477, "plate_x": [-53.75000089406967, 53.75000089406967], "stack_bb": [[-40.55, -123.78, 60.98], [46.3, -56.92, 110.51]], "stack_rigid_top": 110.50910019874573, "stack_y": [-123.78402054309845, -56.92451074719429], "stack_x": [-40.55000096559525, 46.300001442432404], "side_ports_bb": [[-40.2, -121.14, 70.61], [-19.2, -68.69, 86.97]], "rear_ports_bb": [[-11.2, -80.02, 71.3], [39.6, -65.69, 77.5]], "rear_port_face_x": -11.19999960064888, "usb_c_y": [-72.72834330797195, -65.68536907434464], "hdmi_y": [-73.97478818893433, -67.4351155757904], "audio_y": [-80.02467453479767, -67.4351155757904], "pi_pcb_bb": [[-38.7, -123.16, 68.97], [46.3, -67.16, 71.5]], "cable_top_in_cage": 110.50910019874573, "cable_y_max_in_cage": 0.0, "camera_axis_B": [0.0, -0.96141, -0.27512], "camera_pitch_deg": 15.96924907478091, "camera_yaw_deg": -90.0, "lens_apex_B": [0.0, -229.8, 116.869], "lens_front_x": 4.200000781565905, "camera_bb": [[-12.5, -230.96, 107.97], [12.5, -213.49, 131.27]], "upright_bb": [[-15.48, -230.95, 60.85], [27.0, -113.51, 140.7]], "upright_top": 140.70211613178253, "upright_half_w": 230.94671964645386, "upright_x": [-15.476588474085316, 27.00000070035458], "front_bracket_bb": [[-27.0, -230.95, 60.85], [27.0, -113.51, 140.7]], "rear_bracket_bb": [[-27.0, -35.54, 62.44], [27.0, 6.7, 85.16]], "adapter_bb": [[-30.0, -174.83, 46.63], [30.0, 22.0, 59.41]], "front_tyre_envelope_bb": [[-94.37,
+[bw] design: {"W": 131.78, "W_out": 133.78, "X_rear_in": -23.2, "X_rear_out": -25.6, "Z_roof_in": 124.51, "Z_roof_out": 126.91, "Wn": 232.95, "Wn_out": 234.95, "X_front_out": 15.2, "X_front_in": 12.8, "Z_nose_in": 145.7, "Z_nose_out": 148.1, "X_ramp0": 100.0, "X_ramp1": 135.0, "Z_foot": 0.3, "arch_z": -99, "arch_x": [0, 0], "need_arch": false, "mouth_d": 11.0}
+/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/build_bodywork.py:465: RuntimeWarning: divide by zero encountered in scalar divide
+  d = (ax + which * tv_ * up); t = (x - apex[0]) / d[0]
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: Applied modifier was not first, result may not be as expected
+Info: File exported successfully
+[bw] stl CAGE: [125.6, 457.9, 350.1] mm, 165.2 cm3, 209.8 g, manifold=False
+Info: File exported successfully
+[bw] stl NOSE: [457.9, 152.6, 93.2] mm, 5.31 cm3, 6.7 g, manifold=False
+Traceback (most recent call last):
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/build_bodywork.py", line 653, in <module>
+    main()
+    ~~~~^^
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/build_bodywork.py", line 631, in main
+    stl_info = export_stls(parts, outdir, m)
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/build_bodywork.py", line 541, in export_stls
+    R, mat, note = PRINT_ORIENT[nm]
+                   ~~~~~~~~~~~~^^^^
+KeyError: 'BUMPER_LOWER_0181'
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+Timer 'STL Export' took 18.76 ms
+Timer 'STL Export' took 19.00 ms
+
+Blender quit

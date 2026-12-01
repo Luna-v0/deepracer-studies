@@ -1,0 +1,415 @@
+{
+ "model": "fable",
+ "cables": [
+  {
+   "name": "cable_battery_balance_to_hat_vin",
+   "length_mm": 81.9,
+   "radius_mm": 0.7,
+   "n_violations": 9,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_adapter_bar",
+    "deck_plate",
+    "hat_vin_terminal",
+    "heatsink_fan",
+    "rpi4"
+   ],
+   "end_a_nearest_mm": 0.0,
+   "end_a_part": "battery_7v4_lipo",
+   "end_b_nearest_mm": 2.0,
+   "end_b_part": "hat_vin_terminal",
+   "end_a_mm": [
+    70.0,
+    24.0,
+    42.0
+   ],
+   "end_b_mm": [
+    84.5,
+    37.9,
+    102.0
+   ]
+  },
+  {
+   "name": "cable_battery_balance_to_hat_vin_1",
+   "length_mm": 81.9,
+   "radius_mm": 0.7,
+   "n_violations": 10,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_adapter_bar",
+    "deck_plate",
+    "heatsink_fan",
+    "rpi4"
+   ],
+   "end_a_nearest_mm": 0.0,
+   "end_a_part": "battery_7v4_lipo",
+   "end_b_nearest_mm": 1.6,
+   "end_b_part": "hat_vin_terminal",
+   "end_a_mm": [
+    70.0,
+    25.5,
+    42.4
+   ],
+   "end_b_mm": [
+    84.5,
+    39.4,
+    102.4
+   ]
+  },
+  {
+   "name": "cable_battery_main_to_esc",
+   "length_mm": 26.9,
+   "radius_mm": 1.3,
+   "n_violations": 7,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_adapter_bar"
+   ],
+   "end_a_nearest_mm": 0.0,
+   "end_a_part": "battery_7v4_lipo",
+   "end_b_nearest_mm": 1.4,
+   "end_b_part": "esc_receiver_box",
+   "end_a_mm": [
+    70.0,
+    24.0,
+    42.0
+   ],
+   "end_b_mm": [
+    85.0,
+    20.0,
+    46.0
+   ]
+  },
+  {
+   "name": "cable_battery_main_to_esc_1",
+   "length_mm": 26.9,
+   "radius_mm": 1.3,
+   "n_violations": 8,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_adapter_bar"
+   ],
+   "end_a_nearest_mm": 0.0,
+   "end_a_part": "battery_7v4_lipo",
+   "end_b_nearest_mm": 1.4,
+   "end_b_part": "esc_receiver_box",
+   "end_a_mm": [
+    70.0,
+    26.8,
+    42.0
+   ],
+   "end_b_mm": [
+    85.0,
+    22.8,
+    46.0
+   ]
+  },
+  {
+   "name": "cable_csi_ribbon_camera_to_pi",
+   "length_mm": 123.4,
+   "radius_mm": 0.12,
+   "n_violations": 4,
+   "inside_any": true,
+   "parts_touched": [
+    "deck_front_upright",
+    "rpi4"
+   ],
+   "end_a_nearest_mm": 1.2,
+   "end_a_part": "deck_front_upright",
+   "end_b_nearest_mm": 0.6,
+   "end_b_part": "rpi4",
+   "end_a_mm": [
+    214.5,
+    -2.0,
+    109.0
+   ],
+   "end_b_mm": [
+    98.9,
+    -12.0,
+    73.0
+   ]
+  },
+  {
+   "name": "cable_esc_signal_to_hat_ch0",
+   "length_mm": 100.3,
+   "radius_mm": 0.65,
+   "n_violations": 13,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_adapter_bar",
+    "deck_plate",
+    "hat_servo_pins",
+    "hat_vin_terminal",
+    "rpi4",
+    "servo_hat"
+   ],
+   "end_a_nearest_mm": 0.8,
+   "end_a_part": "esc_receiver_box_label",
+   "end_b_nearest_mm": 0.6,
+   "end_b_part": "hat_servo_pins",
+   "end_a_mm": [
+    99.0,
+    18.0,
+    46.0
+   ],
+   "end_b_mm": [
+    71.5,
+    18.0,
+    103.0
+   ]
+  },
+  {
+   "name": "cable_esc_signal_to_hat_ch0_1",
+   "length_mm": 100.3,
+   "radius_mm": 0.65,
+   "n_violations": 14,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_adapter_bar",
+    "deck_plate",
+    "hat_servo_pins",
+    "hat_vin_terminal",
+    "rpi4",
+    "servo_hat"
+   ],
+   "end_a_nearest_mm": 1.3,
+   "end_a_part": "esc_receiver_box_label",
+   "end_b_nearest_mm": 1.2,
+   "end_b_part": "hat_servo_pins",
+   "end_a_mm": [
+    99.0,
+    19.4,
+    46.6
+   ],
+   "end_b_mm": [
+    71.5,
+    19.4,
+    103.6
+   ]
+  },
+  {
+   "name": "cable_esc_to_motor",
+   "length_mm": 38.7,
+   "radius_mm": 1.3,
+   "n_violations": 18,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_adapter_bar",
+    "deck_plate",
+    "motor_380_brushed_endbell"
+   ],
+   "end_a_nearest_mm": 3.3,
+   "end_a_part": "esc_receiver_box",
+   "end_b_nearest_mm": 1.0,
+   "end_b_part": "motor_380_brushed",
+   "end_a_mm": [
+    85.0,
+    10.0,
+    48.0
+   ],
+   "end_b_mm": [
+    74.0,
+    -21.0,
+    44.0
+   ]
+  },
+  {
+   "name": "cable_esc_to_motor_1",
+   "length_mm": 38.7,
+   "radius_mm": 1.3,
+   "n_violations": 20,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_adapter_bar",
+    "deck_plate",
+    "motor_380_brushed_endbell"
+   ],
+   "end_a_nearest_mm": 1.2,
+   "end_a_part": "deck_adapter_bar",
+   "end_b_nearest_mm": 1.0,
+   "end_b_part": "motor_380_brushed",
+   "end_a_mm": [
+    85.0,
+    10.0,
+    50.8
+   ],
+   "end_b_mm": [
+    74.0,
+    -21.0,
+    46.8
+   ]
+  },
+  {
+   "name": "cable_led_to_hat_ch2_4",
+   "length_mm": 113.1,
+   "radius_mm": 0.6,
+   "n_violations": 2,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_back_bracket"
+   ],
+   "end_a_nearest_mm": 2.0,
+   "end_a_part": "tail_led_holder",
+   "end_b_nearest_mm": 0.6,
+   "end_b_part": "hat_servo_pins",
+   "end_a_mm": [
+    -15.6,
+    -2.0,
+    72.0
+   ],
+   "end_b_mm": [
+    71.5,
+    6.0,
+    103.0
+   ]
+  },
+  {
+   "name": "cable_led_to_hat_ch2_4_1",
+   "length_mm": 113.1,
+   "radius_mm": 0.6,
+   "n_violations": 2,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_back_bracket"
+   ],
+   "end_a_nearest_mm": 1.1,
+   "end_a_part": "tail_led_marker",
+   "end_b_nearest_mm": 0.6,
+   "end_b_part": "hat_servo_pins",
+   "end_a_mm": [
+    -15.6,
+    -0.6,
+    72.0
+   ],
+   "end_b_mm": [
+    71.5,
+    7.4,
+    103.0
+   ]
+  },
+  {
+   "name": "cable_led_to_hat_ch2_4_2",
+   "length_mm": 113.1,
+   "radius_mm": 0.6,
+   "n_violations": 2,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_back_bracket"
+   ],
+   "end_a_nearest_mm": 0.3,
+   "end_a_part": "tail_led_marker",
+   "end_b_nearest_mm": 0.6,
+   "end_b_part": "hat_servo_pins",
+   "end_a_mm": [
+    -15.6,
+    0.8,
+    72.0
+   ],
+   "end_b_mm": [
+    71.5,
+    8.8,
+    103.0
+   ]
+  },
+  {
+   "name": "cable_led_to_hat_ch2_4_3",
+   "length_mm": 113.1,
+   "radius_mm": 0.6,
+   "n_violations": 2,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_back_bracket"
+   ],
+   "end_a_nearest_mm": 0.3,
+   "end_a_part": "tail_led_holder",
+   "end_b_nearest_mm": 0.6,
+   "end_b_part": "hat_servo_pins",
+   "end_a_mm": [
+    -15.6,
+    2.2,
+    72.0
+   ],
+   "end_b_mm": [
+    71.5,
+    10.2,
+    103.0
+   ]
+  },
+  {
+   "name": "cable_servo_to_hat_ch1",
+   "length_mm": 182.1,
+   "radius_mm": 0.65,
+   "n_violations": 6,
+   "inside_any": false,
+   "parts_touched": [
+    "chassis_tub",
+    "deck_adapter_bar",
+    "deck_plate"
+   ],
+   "end_a_nearest_mm": 2.8,
+   "end_a_part": "steering_servo",
+   "end_b_nearest_mm": 0.6,
+   "end_b_part": "hat_servo_pins",
+   "end_a_mm": [
+    112.0,
+    -34.0,
+    44.0
+   ],
+   "end_b_mm": [
+    71.5,
+    14.0,
+    103.0
+   ]
+  },
+  {
+   "name": "cable_servo_to_hat_ch1_1",
+   "length_mm": 182.1,
+   "radius_mm": 0.65,
+   "n_violations": 5,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_adapter_bar",
+    "deck_plate"
+   ],
+   "end_a_nearest_mm": 3.4,
+   "end_a_part": "steering_servo",
+   "end_b_nearest_mm": 1.2,
+   "end_b_part": "hat_servo_pins",
+   "end_a_mm": [
+    112.0,
+    -32.6,
+    44.6
+   ],
+   "end_b_mm": [
+    71.5,
+    15.4,
+    103.6
+   ]
+  },
+  {
+   "name": "cable_servo_to_hat_ch1_2",
+   "length_mm": 182.1,
+   "radius_mm": 0.65,
+   "n_violations": 6,
+   "inside_any": false,
+   "parts_touched": [
+    "deck_adapter_bar",
+    "deck_plate"
+   ],
+   "end_a_nearest_mm": 3.9,
+   "end_a_part": "steering_servo",
+   "end_b_nearest_mm": 0.6,
+   "end_b_part": "hat_servo_pins",
+   "end_a_mm": [
+    112.0,
+    -31.2,
+    44.0
+   ],
+   "end_b_mm": [
+    71.5,
+    16.8,
+    103.0
+   ]
+  }
+ ]
+}

@@ -79,10 +79,10 @@ TRAIN_POOL: tuple[str, ...] = round_train_tracks(ORIGINAL_TRACKS)
 
 #: BG-20k photo bank for the background condition (62 jpgs downloaded before
 #: the fetch stalled). ``image_aug._load_bg_bank`` globs NON-recursively, so
-#: this must be the leaf directory that holds the images: on the original
-#: machine the 62 jpgs live in ``/mnt/hd/data/bg20k/testval`` (2026-11-22
-#: check; ``train/`` exists but is empty) — export DR_BACKGROUND_BANK to
-#: retarget there, or once the real train split lands. The unset default is
+#: this must be the leaf directory that holds the images: the 62 jpgs sit in
+#: the bank's ``testval`` leaf (checked 2026-11-22; ``train/`` exists but is
+#: empty) — export DR_BACKGROUND_BANK to point at your copy, or at the real
+#: train split once it lands. The unset default is
 #: the repo-relative ``data/bg20k``; specs validate since the background_dir
 #: catalog row landed (2026-11-22), and while the resolved directory is
 #: missing only the background cells plan as blocked (reason names the env

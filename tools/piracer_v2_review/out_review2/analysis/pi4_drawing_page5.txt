@@ -1,0 +1,43 @@
+Transitioning A Product From Raspberry Pi 3 To Raspberry Pi 4
+
+
+
+
+               Differences between models
+
+               Comparison of Raspberry Pi 3B+ and Raspberry Pi 4B
+               The following table gives some idea of the basic electrical differences between the two models. On the whole, the
+               Raspberry Pi 4B is simply a much more powerful Raspberry Pi 3B+.
+
+               Feature                                       Pi 3B+                                            Pi 4B
+
+               Processor                                   BCM2837                                          BCM2711
+
+               Memory                                         1GB                                            2/4/8GB
+
+               Ethernet                                    0.35Gbps                                          1.0Gbps
+
+               Wireless                               b/g/n/ac dual band                                b/g/n/ac dual band
+
+               Bluetooth                                      4.2                                               5.0
+
+               USB                                        4 × USB 2.0                                2 × USB 2.0, 2 × USB 3.0
+
+               HDMI                                 1 × full size to 1080p60                       2 × micro HDMI, up to 4kp60
+
+               Power connector                             micro USB                                          USB-C
+
+
+               While they are at first glance very similar, there are some major physical differences between the two boards:
+
+                 • Two micro HDMI ports on the Raspberry Pi 4B versus the single full-size port on the Raspberry Pi 3B+
+                 • USB-C power connector on Raspberry Pi 4B versus micro USB power on the Raspberry Pi 3B+
+                 • The USB and Ethernet ports have swapped location
+               These physical differences mean that cases designed for the Raspberry Pi 3B+ are no longer suitable for the Raspberry Pi
+               4B, and that enclosures may need to have internal connectors repositioned.
+
+
+
+
+Comparison of Raspberry Pi 3B+ and Raspberry Pi 4B                                                                                   4
+

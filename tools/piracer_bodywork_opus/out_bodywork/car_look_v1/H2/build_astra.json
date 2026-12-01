@@ -1,0 +1,173 @@
+{
+ "print_orient": {
+  "REAR": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  "FRONT": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  "BUMPER_F": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  "BUMPER_R": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ]
+ },
+ "explode": {
+  "REAR": [
+   -35,
+   0,
+   75
+  ],
+  "FRONT": [
+   45,
+   0,
+   75
+  ],
+  "BUMPER_F": [
+   90,
+   0,
+   0
+  ],
+  "BUMPER_R": [
+   -65,
+   0,
+   0
+  ]
+ },
+ "split": "x 110",
+ "roof_z": 149.9920497894287,
+ "scoop_z": 160.80211613178253,
+ "hood_z": 103.6236442352526,
+ "front_x": 255.83881628513336,
+ "rear_face_x": -40.0,
+ "camera_as": "in the cowl-induction scoop's mouth (the scoop is also an intake); hood band ahead",
+ "clean": {
+  "REAR": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 1.514
+  },
+  "FRONT": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": -0.099
+  },
+  "BUMPER_F": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 0.0
+  },
+  "BUMPER_R": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 0.0
+  }
+ },
+ "vents": {
+  "grille": [
+   1231.8383943518202,
+   "intake",
+   "upright grille, 9 bars"
+  ],
+  "hood_louvres": [
+   546.0,
+   "exhaust",
+   "hood-side louvres, both sides"
+  ],
+  "trunk_louvres": [
+   2464.0,
+   "exhaust",
+   "trunk-lid louvres"
+  ],
+  "roof_slots": [
+   1664.0,
+   "exhaust",
+   "roof slots"
+  ],
+  "tail_led_slot": [
+   160.0,
+   "exhaust",
+   "slot at the rear LED (centre tail light)"
+  ]
+ },
+ "notes": {
+  "arches": {
+   "F": {
+    "cx": 156.3,
+    "ax": 45.6,
+    "top": 81.8,
+    "yin": 41.2,
+    "n": 2.2
+   },
+   "R": {
+    "cx": 0.0,
+    "ax": 37.0,
+    "top": 79.9,
+    "yin": 56.4,
+    "n": 2.2
+   }
+  },
+  "mouth_cutter_deg": {
+   "h": 65.3,
+   "v_up": 45.3,
+   "v_down": 30.3,
+   "apex_back": 0.5
+  }
+ },
+ "family": "H",
+ "name": "hot-rod gasser",
+ "csg_failures": []
+}

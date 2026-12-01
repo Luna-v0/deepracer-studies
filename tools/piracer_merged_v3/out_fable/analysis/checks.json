@@ -1,0 +1,2134 @@
+{
+ "dispute_set": "fable",
+ "deck_roll_deg": 0.0,
+ "cables": [
+  {
+   "name": "PWM0_ESC_lead_0",
+   "net": "HAT PWM0 -> ESC signal; red V+ removed (doc)",
+   "kind": "servo_lead",
+   "lead": "PWM0_ESC_lead",
+   "length_mm": 153.6,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "esc_signal",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "contact": "Plug_JR_ch0_ESC_GND",
+     "pin": "HAT_PWM_0_pin_GND",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 0.12,
+   "min_bend_at_mm": [
+    89.2,
+    39.9,
+    42.9
+   ],
+   "bend_radius_ok": false,
+   "clearance_required_mm": 1.15,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      98.9,
+      36.8,
+      47.7
+     ],
+     "part": "Tub_wall_08",
+     "distance_mm": 0.917,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      97.6,
+      37.2,
+      47.0
+     ],
+     "part": "Tub_wall_08",
+     "distance_mm": 0.441,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      96.3,
+      37.7,
+      46.3
+     ],
+     "part": "Tub_wall_08",
+     "distance_mm": 0.033,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      94.8,
+      38.2,
+      45.4
+     ],
+     "part": "Tub_wall_08",
+     "distance_mm": 0.495,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      93.4,
+      38.6,
+      44.6
+     ],
+     "part": "Tub_wall_08",
+     "distance_mm": 0.936,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      92.1,
+      39.0,
+      43.9
+     ],
+     "part": "Tub_wall_08",
+     "distance_mm": 1.157,
+     "inside": true
+    }
+   ],
+   "n_clearance_violations": 31,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "PWM0_ESC_lead_1",
+   "net": "HAT PWM0 -> ESC signal; red V+ removed (doc)",
+   "kind": "servo_lead",
+   "lead": "PWM0_ESC_lead",
+   "length_mm": 155.2,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "esc_signal",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "contact": "Plug_JR_ch0_ESC_PWM",
+     "pin": "HAT_PWM_0_pin_PWM",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 1.66,
+   "min_bend_at_mm": [
+    104.1,
+    39.6,
+    46.6
+   ],
+   "bend_radius_ok": false,
+   "clearance_required_mm": 1.15,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      104.1,
+      39.6,
+      46.6
+     ],
+     "part": "Tub_wall_08",
+     "distance_mm": 0.562,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      103.4,
+      40.0,
+      46.7
+     ],
+     "part": "Tub_wall_08",
+     "distance_mm": 0.17,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      102.5,
+      40.4,
+      46.4
+     ],
+     "part": "Tub_wall_08",
+     "distance_mm": 0.26,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      101.3,
+      40.9,
+      46.0
+     ],
+     "part": "Tub_wall_08",
+     "distance_mm": 0.721,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 4,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "PWM1_steering_lead_0",
+   "net": "HAT PWM1 -> steering servo (doc; lead colours assumed)",
+   "kind": "servo_lead",
+   "lead": "PWM1_steering_lead",
+   "length_mm": 255.1,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "servo_lead",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "contact": "Plug_JR_ch1_servo_GND",
+     "pin": "HAT_PWM_1_pin_GND",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 2.34,
+   "min_bend_at_mm": [
+    38.2,
+    -35.0,
+    56.1
+   ],
+   "bend_radius_ok": true,
+   "clearance_required_mm": 1.15,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      94.1,
+      -26.2,
+      53.5
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 1.51,
+     "inside": true
+    },
+    {
+     "at_mm": [
+      93.3,
+      -27.0,
+      56.5
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.484,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      89.1,
+      -30.2,
+      67.6
+     ],
+     "part": "Raspberry_Pi_4_PCB_85x56_transverse",
+     "distance_mm": 0.363,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      87.7,
+      -31.0,
+      69.8
+     ],
+     "part": "Pi_USB3_stack",
+     "distance_mm": 0.171,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      87.7,
+      -31.0,
+      69.8
+     ],
+     "part": "Raspberry_Pi_4_PCB_85x56_transverse",
+     "distance_mm": 0.171,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      86.0,
+      -31.7,
+      71.5
+     ],
+     "part": "Pi_USB3_stack",
+     "distance_mm": 1.88,
+     "inside": true
+    }
+   ],
+   "n_clearance_violations": 113,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "PWM1_steering_lead_1",
+   "net": "HAT PWM1 -> steering servo (doc; lead colours assumed)",
+   "kind": "servo_lead",
+   "lead": "PWM1_steering_lead",
+   "length_mm": 256.7,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "servo_lead",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "contact": "Plug_JR_ch1_servo_V+",
+     "pin": "HAT_PWM_1_pin_V+",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 2.7,
+   "min_bend_at_mm": [
+    35.4,
+    -34.7,
+    70.4
+   ],
+   "bend_radius_ok": true,
+   "clearance_required_mm": 1.15,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      92.1,
+      -27.5,
+      52.6
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.583,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      91.2,
+      -28.2,
+      55.5
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.456,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      90.3,
+      -29.0,
+      58.5
+     ],
+     "part": "PiMount_plate_exact_STL",
+     "distance_mm": 1.077,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      86.1,
+      -32.0,
+      68.1
+     ],
+     "part": "Raspberry_Pi_4_PCB_85x56_transverse",
+     "distance_mm": 0.112,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      84.8,
+      -32.5,
+      69.4
+     ],
+     "part": "Pi_USB3_stack",
+     "distance_mm": 0.207,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      84.8,
+      -32.5,
+      69.4
+     ],
+     "part": "Raspberry_Pi_4_PCB_85x56_transverse",
+     "distance_mm": 0.207,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 111,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "PWM1_steering_lead_2",
+   "net": "HAT PWM1 -> steering servo (doc; lead colours assumed)",
+   "kind": "servo_lead",
+   "lead": "PWM1_steering_lead",
+   "length_mm": 258.4,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "servo_lead",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "contact": "Plug_JR_ch1_servo_PWM",
+     "pin": "HAT_PWM_1_pin_PWM",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 0.54,
+   "min_bend_at_mm": [
+    83.2,
+    -33.5,
+    67.5
+   ],
+   "bend_radius_ok": false,
+   "clearance_required_mm": 1.15,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      90.1,
+      -28.7,
+      51.7
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.343,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      89.2,
+      -29.5,
+      54.6
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.539,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      88.3,
+      -30.2,
+      57.5
+     ],
+     "part": "PiMount_plate_exact_STL",
+     "distance_mm": 0.136,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      87.4,
+      -31.0,
+      60.3
+     ],
+     "part": "PiMount_plate_exact_STL",
+     "distance_mm": 0.297,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      83.6,
+      -33.3,
+      67.3
+     ],
+     "part": "Raspberry_Pi_4_PCB_85x56_transverse",
+     "distance_mm": 0.694,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      83.2,
+      -33.5,
+      67.5
+     ],
+     "part": "Raspberry_Pi_4_PCB_85x56_transverse",
+     "distance_mm": 0.479,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 124,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "Tail_LED_jumper_R",
+   "net": "HAT ch2/ch3/ch4 PWM + GND -> KY-016 tail LED (position estimated)",
+   "kind": "jumper",
+   "lead": "Tail_LED_jumper_R",
+   "length_mm": 82.8,
+   "ends": [
+    {
+     "contact": "LED_R",
+     "pin": "Tail_LED_pin_R",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "a"
+    },
+    {
+     "contact": "Jumper_housing_ch2_R",
+     "pin": "HAT_PWM_2_pin_PWM",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 2.37,
+   "min_bend_at_mm": [
+    9.4,
+    3.8,
+    106.6
+   ],
+   "bend_radius_ok": true,
+   "clearance_required_mm": 1.05,
+   "clearance_violations": [],
+   "n_clearance_violations": 0,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "Tail_LED_jumper_G",
+   "net": "HAT ch2/ch3/ch4 PWM + GND -> KY-016 tail LED (position estimated)",
+   "kind": "jumper",
+   "lead": "Tail_LED_jumper_G",
+   "length_mm": 82.7,
+   "ends": [
+    {
+     "contact": "LED_G",
+     "pin": "Tail_LED_pin_G",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "a"
+    },
+    {
+     "contact": "Jumper_housing_ch3_G",
+     "pin": "HAT_PWM_3_pin_PWM",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 2.4,
+   "min_bend_at_mm": [
+    9.4,
+    1.3,
+    106.6
+   ],
+   "bend_radius_ok": true,
+   "clearance_required_mm": 1.05,
+   "clearance_violations": [],
+   "n_clearance_violations": 0,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "Tail_LED_jumper_B",
+   "net": "HAT ch2/ch3/ch4 PWM + GND -> KY-016 tail LED (position estimated)",
+   "kind": "jumper",
+   "lead": "Tail_LED_jumper_B",
+   "length_mm": 82.9,
+   "ends": [
+    {
+     "contact": "LED_B",
+     "pin": "Tail_LED_pin_B",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "a"
+    },
+    {
+     "contact": "Jumper_housing_ch4_B",
+     "pin": "HAT_PWM_4_pin_PWM",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 2.42,
+   "min_bend_at_mm": [
+    9.4,
+    -1.3,
+    106.6
+   ],
+   "bend_radius_ok": true,
+   "clearance_required_mm": 1.05,
+   "clearance_violations": [],
+   "n_clearance_violations": 0,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "Tail_LED_jumper_GND",
+   "net": "HAT ch2/ch3/ch4 PWM + GND -> KY-016 tail LED (position estimated)",
+   "kind": "jumper",
+   "lead": "Tail_LED_jumper_GND",
+   "length_mm": 86.0,
+   "ends": [
+    {
+     "contact": "LED_GND",
+     "pin": "Tail_LED_pin_GND",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "a"
+    },
+    {
+     "contact": "Jumper_housing_ch5_GND",
+     "pin": "HAT_PWM_5_pin_GND",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 2.42,
+   "min_bend_at_mm": [
+    9.4,
+    -3.8,
+    106.6
+   ],
+   "bend_radius_ok": true,
+   "clearance_required_mm": 1.05,
+   "clearance_violations": [],
+   "n_clearance_violations": 0,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "Balance_red",
+   "net": "3-pin balance lead (JST-XH) -> VIN pigtail; white middle wire not connected",
+   "kind": "balance",
+   "lead": "Balance",
+   "length_mm": 50.9,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "battery_balance",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "contact": "JST_bat_red",
+     "pin": "Balance_JST_XH_3pin_pair",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 0.83,
+   "min_bend_at_mm": [
+    25.0,
+    33.8,
+    42.0
+   ],
+   "bend_radius_ok": false,
+   "clearance_required_mm": 1.05,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      27.2,
+      32.4,
+      40.5
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.044,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      26.5,
+      32.8,
+      40.7
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.807,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      27.0,
+      34.1,
+      43.9
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.486,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      28.4,
+      34.0,
+      44.7
+     ],
+     "part": "Tub_wall_09",
+     "distance_mm": 0.834,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      28.4,
+      34.0,
+      44.7
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.88,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      30.0,
+      33.9,
+      45.5
+     ],
+     "part": "Tub_wall_09",
+     "distance_mm": 0.998,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 13,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "Balance_white_UNCONNECTED",
+   "net": "3-pin balance lead (JST-XH) -> VIN pigtail; white middle wire not connected",
+   "kind": "balance",
+   "lead": "Balance",
+   "length_mm": 50.7,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "battery_balance",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "contact": "JST_bat_white",
+     "pin": "Balance_JST_XH_3pin_pair",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 0.83,
+   "min_bend_at_mm": [
+    25.0,
+    36.0,
+    42.0
+   ],
+   "bend_radius_ok": false,
+   "clearance_required_mm": 1.05,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      27.2,
+      34.6,
+      40.5
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.396,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      27.0,
+      36.3,
+      43.9
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.839,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      28.4,
+      36.2,
+      44.7
+     ],
+     "part": "Tub_wall_09",
+     "distance_mm": 0.213,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      28.4,
+      36.2,
+      44.7
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.528,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      30.0,
+      36.1,
+      45.5
+     ],
+     "part": "Tub_wall_09",
+     "distance_mm": 1.148,
+     "inside": true
+    },
+    {
+     "at_mm": [
+      30.0,
+      36.1,
+      45.5
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.362,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 13,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "Balance_black",
+   "net": "3-pin balance lead (JST-XH) -> VIN pigtail; white middle wire not connected",
+   "kind": "balance",
+   "lead": "Balance",
+   "length_mm": 50.6,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "battery_balance",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "contact": "JST_bat_black",
+     "pin": "Balance_JST_XH_3pin_pair",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 0.83,
+   "min_bend_at_mm": [
+    25.0,
+    38.2,
+    42.0
+   ],
+   "bend_radius_ok": false,
+   "clearance_required_mm": 1.05,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      27.2,
+      36.8,
+      40.5
+     ],
+     "part": "Tub_wall_09",
+     "distance_mm": 0.975,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      27.2,
+      36.8,
+      40.5
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.803,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      30.0,
+      38.3,
+      45.5
+     ],
+     "part": "Tub_wall_09",
+     "distance_mm": 0.794,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      31.7,
+      38.1,
+      46.3
+     ],
+     "part": "Tub_wall_09",
+     "distance_mm": 0.258,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      33.5,
+      37.9,
+      47.2
+     ],
+     "part": "Tub_wall_09",
+     "distance_mm": 0.309,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      35.2,
+      37.7,
+      48.1
+     ],
+     "part": "Tub_wall_09",
+     "distance_mm": 0.875,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 8,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "VIN_pigtail_red",
+   "net": "JST pigtail -> HAT VIN + (terminal position and polarity order assumed)",
+   "kind": "balance",
+   "lead": "VIN_pigtail",
+   "length_mm": 108.8,
+   "ends": [
+    {
+     "contact": "JST_hat_red",
+     "pin": "Balance_JST_XH_3pin_pair",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "a"
+    },
+    {
+     "contact": "VIN_plus",
+     "pin": "HAT_VIN_screw_plus",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 2.3,
+   "min_bend_at_mm": [
+    70.6,
+    33.3,
+    66.5
+   ],
+   "bend_radius_ok": true,
+   "clearance_required_mm": 1.05,
+   "clearance_violations": [],
+   "n_clearance_violations": 0,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "VIN_pigtail_black",
+   "net": "JST pigtail -> HAT VIN - (terminal position and polarity order assumed)",
+   "kind": "balance",
+   "lead": "VIN_pigtail",
+   "length_mm": 92.2,
+   "ends": [
+    {
+     "contact": "JST_hat_black",
+     "pin": "Balance_JST_XH_3pin_pair",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "a"
+    },
+    {
+     "contact": "VIN_minus",
+     "pin": "HAT_VIN_screw_minus",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 1.7,
+   "min_bend_at_mm": [
+    68.5,
+    35.2,
+    64.5
+   ],
+   "bend_radius_ok": true,
+   "clearance_required_mm": 1.05,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      65.3,
+      39.5,
+      64.5
+     ],
+     "part": "Pi_M2p5_standoff_-43_-4",
+     "distance_mm": 0.994,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      65.0,
+      39.5,
+      64.5
+     ],
+     "part": "Pi_M2p5_standoff_-43_-4",
+     "distance_mm": 0.928,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      64.7,
+      39.4,
+      64.5
+     ],
+     "part": "Pi_M2p5_standoff_-43_-4",
+     "distance_mm": 0.976,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 3,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "Battery_main_pos",
+   "net": "battery 2-pin main lead -> connector on the pack (photo)",
+   "kind": "battery_main",
+   "lead": "Battery_main_pos",
+   "length_mm": 32.8,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "battery_main_pos",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "end": "b",
+     "anchor": "con2_bat_pos",
+     "distance_mm": 0.0,
+     "ok": true
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 4.11,
+   "min_bend_at_mm": [
+    34.8,
+    20.0,
+    57.7
+   ],
+   "bend_radius_ok": true,
+   "clearance_required_mm": 1.5,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      27.1,
+      19.0,
+      45.0
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.507,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      26.8,
+      19.0,
+      45.1
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.792,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      26.5,
+      19.0,
+      45.3
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 1.067,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      26.3,
+      19.0,
+      45.5
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 1.169,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      26.0,
+      19.0,
+      45.7
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.917,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      25.8,
+      19.0,
+      46.0
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.68,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 72,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "Battery_main_neg",
+   "net": "battery 2-pin main lead -> connector on the pack (photo)",
+   "kind": "battery_main",
+   "lead": "Battery_main_neg",
+   "length_mm": 32.8,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "battery_main_neg",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "end": "b",
+     "anchor": "con2_bat_neg",
+     "distance_mm": 0.0,
+     "ok": true
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 4.11,
+   "min_bend_at_mm": [
+    34.8,
+    24.0,
+    57.7
+   ],
+   "bend_radius_ok": true,
+   "clearance_required_mm": 1.5,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      27.1,
+      25.0,
+      45.0
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 1.032,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      26.8,
+      25.0,
+      45.1
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.748,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      26.5,
+      25.0,
+      45.3
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.473,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      26.3,
+      25.0,
+      45.5
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.208,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      26.0,
+      25.0,
+      45.7
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.043,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      25.8,
+      25.0,
+      46.0
+     ],
+     "part": "Tub_wall_10",
+     "distance_mm": 0.28,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 53,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "ESC_power_lead_pos",
+   "net": "connector -> ESC power input",
+   "kind": "battery_main",
+   "lead": "ESC_power_lead_pos",
+   "length_mm": 54.9,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "con2_esc_pos",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "end": "b",
+     "anchor": "esc_power_pos",
+     "distance_mm": 0.0,
+     "ok": true
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 3.23,
+   "min_bend_at_mm": [
+    99.5,
+    18.0,
+    51.5
+   ],
+   "bend_radius_ok": true,
+   "clearance_required_mm": 1.5,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      58.0,
+      20.0,
+      56.5
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.5,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      58.0,
+      20.0,
+      56.5
+     ],
+     "part": "PiMount_plate_exact_STL",
+     "distance_mm": 0.5,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      58.6,
+      20.0,
+      56.7
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.685,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      58.6,
+      20.0,
+      56.7
+     ],
+     "part": "PiMount_plate_exact_STL",
+     "distance_mm": 0.685,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      59.2,
+      20.0,
+      56.9
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.879,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      59.2,
+      20.0,
+      56.9
+     ],
+     "part": "PiMount_plate_exact_STL",
+     "distance_mm": 0.88,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 66,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "ESC_power_lead_neg",
+   "net": "connector -> ESC power input",
+   "kind": "battery_main",
+   "lead": "ESC_power_lead_neg",
+   "length_mm": 54.9,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "con2_esc_neg",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "end": "b",
+     "anchor": "esc_power_neg",
+     "distance_mm": 0.0,
+     "ok": true
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 3.23,
+   "min_bend_at_mm": [
+    99.5,
+    22.0,
+    51.5
+   ],
+   "bend_radius_ok": true,
+   "clearance_required_mm": 1.5,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      58.0,
+      24.0,
+      56.5
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.5,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      58.0,
+      24.0,
+      56.5
+     ],
+     "part": "PiMount_plate_exact_STL",
+     "distance_mm": 0.5,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      58.6,
+      24.0,
+      56.7
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.685,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      58.6,
+      24.0,
+      56.7
+     ],
+     "part": "PiMount_plate_exact_STL",
+     "distance_mm": 0.685,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      59.2,
+      24.0,
+      56.9
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.879,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      59.2,
+      24.0,
+      56.9
+     ],
+     "part": "PiMount_plate_exact_STL",
+     "distance_mm": 0.879,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 66,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "Motor_lead_pos",
+   "net": "motor brush tab -> bullet (photos #14 #15)",
+   "kind": "motor",
+   "lead": "Motor_lead_pos",
+   "length_mm": 60.3,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "motor_pos",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "contact": "bullet_pos_motor_side",
+     "pin": "Motor_bullet_pos",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 0.63,
+   "min_bend_at_mm": [
+    90.6,
+    -1.0,
+    57.6
+   ],
+   "bend_radius_ok": false,
+   "clearance_required_mm": 1.6,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      89.8,
+      -0.9,
+      48.7
+     ],
+     "part": "Chassis_central_upper_rail",
+     "distance_mm": 0.196,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      89.8,
+      -0.9,
+      50.7
+     ],
+     "part": "Chassis_central_upper_rail",
+     "distance_mm": 1.588,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      89.8,
+      -0.9,
+      50.7
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 1.28,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      89.8,
+      -0.9,
+      52.6
+     ],
+     "part": "Chassis_central_upper_rail",
+     "distance_mm": 0.854,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      89.8,
+      -0.9,
+      52.6
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.646,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 5,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "ESC_motor_lead_pos",
+   "net": "bullet -> ESC brushed output (rear face, photo #14)",
+   "kind": "motor",
+   "lead": "ESC_motor_lead_pos",
+   "length_mm": 31.1,
+   "ends": [
+    {
+     "contact": "bullet_pos_esc_side",
+     "pin": "Motor_bullet_pos",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "a"
+    },
+    {
+     "end": "b",
+     "anchor": "esc_motor_pos",
+     "distance_mm": 0.0,
+     "ok": true
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 0.33,
+   "min_bend_at_mm": [
+    114.2,
+    4.3,
+    36.8
+   ],
+   "bend_radius_ok": false,
+   "clearance_required_mm": 1.6,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      111.5,
+      -0.5,
+      54.1
+     ],
+     "part": "Chassis_central_upper_rail",
+     "distance_mm": 0.625,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      111.5,
+      -0.5,
+      54.1
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 1.875,
+     "inside": true
+    },
+    {
+     "at_mm": [
+      111.7,
+      -0.4,
+      52.4
+     ],
+     "part": "Chassis_central_upper_rail",
+     "distance_mm": 1.121,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      111.7,
+      -0.4,
+      52.4
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.379,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      111.9,
+      -0.4,
+      50.5
+     ],
+     "part": "Chassis_central_upper_rail",
+     "distance_mm": 1.95,
+     "inside": true
+    },
+    {
+     "at_mm": [
+      111.9,
+      -0.4,
+      50.5
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 1.55,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 7,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "Motor_lead_neg",
+   "net": "motor brush tab -> bullet (photos #14 #15)",
+   "kind": "motor",
+   "lead": "Motor_lead_neg",
+   "length_mm": 49.4,
+   "ends": [
+    {
+     "end": "a",
+     "anchor": "motor_neg",
+     "distance_mm": 0.0,
+     "ok": true
+    },
+    {
+     "contact": "bullet_neg_motor_side",
+     "pin": "Motor_bullet_neg",
+     "lateral_mm": 0.0,
+     "axial_mm": 2.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 1.01,
+   "min_bend_at_mm": [
+    87.5,
+    -13.5,
+    57.5
+   ],
+   "bend_radius_ok": false,
+   "clearance_required_mm": 1.6,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      85.9,
+      -25.8,
+      30.6
+     ],
+     "part": "Chassis_tub_floor",
+     "distance_mm": 0.352,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      86.1,
+      -25.4,
+      30.9
+     ],
+     "part": "Chassis_tub_floor",
+     "distance_mm": 0.132,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      86.3,
+      -25.0,
+      31.2
+     ],
+     "part": "Chassis_tub_floor",
+     "distance_mm": 0.165,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      86.5,
+      -24.6,
+      31.5
+     ],
+     "part": "Chassis_tub_floor",
+     "distance_mm": 0.524,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      86.7,
+      -24.2,
+      31.9
+     ],
+     "part": "Chassis_tub_floor",
+     "distance_mm": 0.931,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      86.9,
+      -23.7,
+      32.4
+     ],
+     "part": "Chassis_tub_floor",
+     "distance_mm": 1.368,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 59,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "ESC_motor_lead_neg",
+   "net": "bullet -> ESC brushed output (rear face, photo #14)",
+   "kind": "motor",
+   "lead": "ESC_motor_lead_neg",
+   "length_mm": 39.0,
+   "ends": [
+    {
+     "contact": "bullet_neg_esc_side",
+     "pin": "Motor_bullet_neg",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "a"
+    },
+    {
+     "end": "b",
+     "anchor": "esc_motor_neg",
+     "distance_mm": 0.0,
+     "ok": true
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 1.0,
+   "min_bend_at_mm": [
+    121.8,
+    3.0,
+    36.8
+   ],
+   "bend_radius_ok": false,
+   "clearance_required_mm": 1.6,
+   "clearance_violations": [
+    {
+     "at_mm": [
+      114.0,
+      -6.0,
+      57.2
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 1.2,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      114.0,
+      -6.0,
+      57.2
+     ],
+     "part": "PiMount_plate_exact_STL",
+     "distance_mm": 1.2,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      114.7,
+      -5.8,
+      56.4
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.398,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      114.7,
+      -5.8,
+      56.4
+     ],
+     "part": "PiMount_plate_exact_STL",
+     "distance_mm": 0.399,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      115.4,
+      -5.7,
+      55.2
+     ],
+     "part": "PiMount_adapter_exact_STL",
+     "distance_mm": 0.797,
+     "inside": false
+    },
+    {
+     "at_mm": [
+      115.4,
+      -5.7,
+      55.2
+     ],
+     "part": "PiMount_plate_exact_STL",
+     "distance_mm": 0.797,
+     "inside": false
+    }
+   ],
+   "n_clearance_violations": 8,
+   "cable_vs_cable": []
+  },
+  {
+   "name": "CSI_white_16mm_ribbon",
+   "net": "Raspberry Pi CSI -> camera module (20-25 cm ribbon, doc; route assumed)",
+   "kind": "ribbon",
+   "lead": "CSI_white_16mm_ribbon",
+   "length_mm": 251.8,
+   "ends": [
+    {
+     "contact": "CSI_pi",
+     "pin": "Pi_CSI_connector",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "a"
+    },
+    {
+     "contact": "CSI_camera",
+     "pin": "Camera_FFC_connector",
+     "lateral_mm": 0.0,
+     "axial_mm": 0.0,
+     "ok": true,
+     "end": "b"
+    }
+   ],
+   "connected": true,
+   "min_bend_radius_mm": 2.05,
+   "min_bend_at_mm": [
+    76.2,
+    0.6,
+    78.8
+   ],
+   "bend_radius_ok": true,
+   "clearance_required_mm": 0.575,
+   "clearance_violations": [],
+   "n_clearance_violations": 0,
+   "cable_vs_cable": [],
+   "length_in_spec": false,
+   "face_wide_samples": 2853,
+   "ribbon": {
+    "folds": [
+     {
+      "at_mm": [
+       76.15,
+       56.5,
+       64.0
+      ],
+      "angle_deg": 90.0,
+      "crease_half_length_mm": 11.31
+     },
+     {
+      "at_mm": [
+       114.9,
+       56.5,
+       64.0
+      ],
+      "angle_deg": 37.5,
+      "crease_half_length_mm": 8.45
+     },
+     {
+      "at_mm": [
+       188.5,
+       0.0,
+       94.2
+      ],
+      "angle_deg": 37.7,
+      "crease_half_length_mm": 8.49
+     }
+    ],
+    "legs": [
+     {
+      "leg": 0,
+      "length_mm": 75.0,
+      "twist_deg": 0.0,
+      "twist_deg_per_10mm": 0.0,
+      "min_flatwise_bend_radius_mm": 2.05,
+      "edgewise_turn_deg_total": 0.0,
+      "worst_edgewise_turn_at_mm": [
+       76.2,
+       0.3,
+       75.6
+      ],
+      "ok": true
+     },
+     {
+      "leg": 1,
+      "length_mm": 38.8,
+      "twist_deg": 0.0,
+      "twist_deg_per_10mm": 0.0,
+      "min_flatwise_bend_radius_mm": 1000000000.0,
+      "edgewise_turn_deg_total": 0.0,
+      "worst_edgewise_turn_at_mm": null,
+      "ok": true
+     },
+     {
+      "leg": 2,
+      "length_mm": 104.5,
+      "twist_deg": 0.0,
+      "twist_deg_per_10mm": 0.0,
+      "min_flatwise_bend_radius_mm": 8.74,
+      "edgewise_turn_deg_total": 0.0,
+      "worst_edgewise_turn_at_mm": [
+       119.4,
+       53.1,
+       63.6
+      ],
+      "ok": true
+     },
+     {
+      "leg": 3,
+      "length_mm": 33.5,
+      "twist_deg": 0.0,
+      "twist_deg_per_10mm": 0.0,
+      "min_flatwise_bend_radius_mm": 4.58,
+      "edgewise_turn_deg_total": 0.0,
+      "worst_edgewise_turn_at_mm": null,
+      "ok": true
+     }
+    ],
+    "all_legs_ok": true,
+    "rule": "flatwise bend radius >= 2 mm (FFC, ~15 x thickness); edgewise turn <= 5 deg per leg (a direction change in the ribbon plane needs a fold); twist <= 60 deg per 10 mm"
+   }
+  }
+ ],
+ "summary": {
+  "cables": 23,
+  "connected": 23,
+  "contacts": 26,
+  "contacts_on_axis": 26,
+  "clear_of_parts": 6,
+  "cables_with_violations": [
+   [
+    "PWM0_ESC_lead_0",
+    31,
+    "Tub_wall_08",
+    0.917
+   ],
+   [
+    "PWM0_ESC_lead_1",
+    4,
+    "Tub_wall_08",
+    0.562
+   ],
+   [
+    "PWM1_steering_lead_0",
+    113,
+    "PiMount_adapter_exact_STL",
+    1.51
+   ],
+   [
+    "PWM1_steering_lead_1",
+    111,
+    "PiMount_adapter_exact_STL",
+    0.583
+   ],
+   [
+    "PWM1_steering_lead_2",
+    124,
+    "PiMount_adapter_exact_STL",
+    0.343
+   ],
+   [
+    "Balance_red",
+    13,
+    "Tub_wall_10",
+    0.044
+   ],
+   [
+    "Balance_white_UNCONNECTED",
+    13,
+    "Tub_wall_10",
+    0.396
+   ],
+   [
+    "Balance_black",
+    8,
+    "Tub_wall_09",
+    0.975
+   ],
+   [
+    "VIN_pigtail_black",
+    3,
+    "Pi_M2p5_standoff_-43_-4",
+    0.994
+   ],
+   [
+    "Battery_main_pos",
+    72,
+    "Tub_wall_10",
+    0.507
+   ],
+   [
+    "Battery_main_neg",
+    53,
+    "Tub_wall_10",
+    1.032
+   ],
+   [
+    "ESC_power_lead_pos",
+    66,
+    "PiMount_adapter_exact_STL",
+    0.5
+   ],
+   [
+    "ESC_power_lead_neg",
+    66,
+    "PiMount_adapter_exact_STL",
+    0.5
+   ],
+   [
+    "Motor_lead_pos",
+    5,
+    "Chassis_central_upper_rail",
+    0.196
+   ],
+   [
+    "ESC_motor_lead_pos",
+    7,
+    "Chassis_central_upper_rail",
+    0.625
+   ],
+   [
+    "Motor_lead_neg",
+    59,
+    "Chassis_tub_floor",
+    0.352
+   ],
+   [
+    "ESC_motor_lead_neg",
+    8,
+    "PiMount_adapter_exact_STL",
+    1.2
+   ]
+  ],
+  "cable_vs_cable_violations": [],
+  "same_lead_pairs": 8,
+  "same_lead_penetrations": [],
+  "min_same_lead_surface_gap_mm": 0.2884,
+  "tail_led_marker_mm": [
+   -15.1,
+   0.0,
+   86.5
+  ],
+  "bend_radius_fail": [
+   "PWM0_ESC_lead_0",
+   "PWM0_ESC_lead_1",
+   "PWM1_steering_lead_2",
+   "Balance_red",
+   "Balance_white_UNCONNECTED",
+   "Balance_black",
+   "Motor_lead_pos",
+   "ESC_motor_lead_pos",
+   "Motor_lead_neg",
+   "ESC_motor_lead_neg"
+  ],
+  "ribbon": {
+   "length_mm": 251.8,
+   "in_spec": false,
+   "folds": 3,
+   "legs_ok": true,
+   "min_flatwise_radius_mm": 2.05,
+   "max_edgewise_turn_deg": 0.0,
+   "max_twist_deg_per_10mm": 0.0
+  }
+ },
+ "same_lead_pairs": [
+  {
+   "lead": "PWM0_ESC_lead",
+   "a": "PWM0_ESC_lead_0",
+   "b": "PWM0_ESC_lead_1",
+   "centreline_distance_mm": 5.0465,
+   "surface_gap_mm": 3.7465,
+   "penetration_mm": 0.0,
+   "at_mm": [
+    89.21,
+    42.37,
+    42.21
+   ],
+   "ok": true
+  },
+  {
+   "lead": "PWM1_steering_lead",
+   "a": "PWM1_steering_lead_0",
+   "b": "PWM1_steering_lead_1",
+   "centreline_distance_mm": 2.4649,
+   "surface_gap_mm": 1.1649,
+   "penetration_mm": 0.0,
+   "at_mm": [
+    83.35,
+    -32.85,
+    71.21
+   ],
+   "ok": true
+  },
+  {
+   "lead": "PWM1_steering_lead",
+   "a": "PWM1_steering_lead_0",
+   "b": "PWM1_steering_lead_2",
+   "centreline_distance_mm": 4.9298,
+   "surface_gap_mm": 3.6298,
+   "penetration_mm": 0.0,
+   "at_mm": [
+    82.91,
+    -33.16,
+    69.95
+   ],
+   "ok": true
+  },
+  {
+   "lead": "PWM1_steering_lead",
+   "a": "PWM1_steering_lead_1",
+   "b": "PWM1_steering_lead_2",
+   "centreline_distance_mm": 2.4578,
+   "surface_gap_mm": 1.1578,
+   "penetration_mm": 0.0,
+   "at_mm": [
+    83.05,
+    -33.32,
+    68.73
+   ],
+   "ok": true
+  },
+  {
+   "lead": "Balance",
+   "a": "Balance_red",
+   "b": "Balance_white_UNCONNECTED",
+   "centreline_distance_mm": 1.9357,
+   "surface_gap_mm": 0.8357,
+   "penetration_mm": 0.0,
+   "at_mm": [
+    25.33,
+    34.59,
+    41.52
+   ],
+   "ok": true
+  },
+  {
+   "lead": "Balance",
+   "a": "Balance_red",
+   "b": "Balance_black",
+   "centreline_distance_mm": 3.8621,
+   "surface_gap_mm": 2.7621,
+   "penetration_mm": 0.0,
+   "at_mm": [
+    25.7,
+    35.59,
+    41.59
+   ],
+   "ok": true
+  },
+  {
+   "lead": "Balance",
+   "a": "Balance_white_UNCONNECTED",
+   "b": "Balance_black",
+   "centreline_distance_mm": 1.9357,
+   "surface_gap_mm": 0.8357,
+   "penetration_mm": 0.0,
+   "at_mm": [
+    25.33,
+    36.79,
+    41.52
+   ],
+   "ok": true
+  },
+  {
+   "lead": "VIN_pigtail",
+   "a": "VIN_pigtail_red",
+   "b": "VIN_pigtail_black",
+   "centreline_distance_mm": 1.3884,
+   "surface_gap_mm": 0.2884,
+   "penetration_mm": 0.0,
+   "at_mm": [
+    65.42,
+    52.24,
+    94.6
+   ],
+   "ok": true
+  }
+ ]
+}

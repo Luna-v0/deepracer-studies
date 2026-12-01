@@ -1,0 +1,66 @@
+00:00.217  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/model/out_fable/piracer_merged.blend"
+[carlook] variant fable: lens [218.5   0.  119. ] upright top 141.5 cable top 126.0 plate 60.0
+[carlook] C1 shell (True, 0, 245798.1195032901)
+[carlook] glass door_win: 228 faces, bbox [198.0, -82.0, 117.0] .. [229.5, 82.0, 135.8]
+[carlook] glass rear_win1: 26 faces, bbox [-46.3, 6.0, 124.0] .. [-45.7, 68.0, 135.8]
+[carlook] glass rear_win-1: 26 faces, bbox [-46.3, -68.0, 124.0] .. [-45.7, -6.0, 135.8]
+[carlook] glass tail1: 39 faces, bbox [-46.3, 64.0, 92.0] .. [-42.9, 78.0, 128.0]
+[carlook] glass tail-1: 40 faces, bbox [-46.3, -78.0, 92.0] .. [-42.8, -64.0, 128.0]
+[carlook] C1 fable camera {'min_margin_deg_all': 5.81, 'pass': True} arches {'strict_tyre_min_mm': 5.37, 'wheel': 'FR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 30.42, 'pass': True} sweep 0 / 14 sphere front: eff 5.55 vs 5.0 (Camera_lens_glass)
+[carlook] C1 fable done in 118 s
+[carlook] C2 shell (True, 0, 210642.2734550092)
+[carlook] glass windshield: 284 faces, bbox [213.9, -50.0, 133.1] .. [233.1, 50.0, 143.1]
+[carlook] glass side_glass: 496 faces, bbox [59.5, -59.6, 126.0] .. [208.8, 59.6, 127.6]
+[carlook] glass head1: 282 faces, bbox [190.0, 74.5, 76.0] .. [207.7, 84.0, 86.0]
+[carlook] glass head-1: 282 faces, bbox [190.0, -84.0, 76.0] .. [207.7, -74.5, 86.0]
+[carlook] glass tail1: 66 faces, bbox [-44.3, 34.0, 109.6] .. [-41.4, 58.0, 123.6]
+[carlook] glass tail-1: 66 faces, bbox [-44.3, -58.0, 109.6] .. [-41.4, -34.0, 123.6]
+[carlook] C2 fable camera {'min_margin_deg_all': 0.19, 'pass': False} arches {'strict_tyre_min_mm': 5.44, 'wheel': 'FR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 27.97, 'pass': True} sweep 0 / 14 sphere front: eff 5.53 vs 5.0 (Camera_lens_glass)
+[carlook] C2 fable done in 140 s
+[carlook] C3 shell (True, 0, 219980.2022137937)
+[carlook] glass windshield: 174 faces, bbox [227.6, -56.0, 133.1] .. [231.9, 56.0, 139.6]
+[carlook] glass win_f: 222 faces, bbox [153.2, -72.5, 121.0] .. [205.3, 72.5, 127.6]
+[carlook] glass win_r: 432 faces, bbox [75.2, -71.3, 121.0] .. [144.8, 71.3, 127.6]
+[carlook] glass hatch_glass: 167 faces, bbox [-29.3, -48.0, 123.0] .. [20.0, 48.0, 140.0]
+[carlook] glass head1: 51 faces, bbox [234.4, 42.7, 80.5] .. [239.3, 61.3, 99.5]
+[carlook] glass head-1: 51 faces, bbox [234.4, -61.3, 80.5] .. [239.3, -42.7, 99.5]
+[carlook] glass tail1: 62 faces, bbox [-42.3, 56.0, 96.0] .. [-37.4, 72.0, 114.0]
+[carlook] glass tail-1: 62 faces, bbox [-42.3, -72.0, 96.0] .. [-37.4, -56.0, 114.0]
+[carlook] C3 fable camera {'min_margin_deg_all': 1.32, 'pass': False} arches {'strict_tyre_min_mm': 5.7, 'wheel': 'RR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 27.93, 'pass': True} sweep 0 / 14 sphere front: eff 5.49 vs 5.0 (Camera_lens_glass)
+[carlook] C3 fable done in 120 s
+[carlook] H1 shell (True, 0, 231318.82163924887)
+[carlook] glass windshield: 150 faces, bbox [229.2, -66.0, 98.0] .. [238.9, 66.0, 142.1]
+[carlook] glass win_f: 446 faces, bbox [150.6, -78.4, 117.0] .. [223.9, 78.4, 131.6]
+[carlook] glass win_r: 934 faces, bbox [44.6, -77.9, 117.0] .. [143.4, 77.9, 131.6]
+[carlook] glass back_glass: 100 faces, bbox [26.0, -50.0, 131.8] .. [36.0, 50.0, 136.1]
+[carlook] glass head1: 74 faces, bbox [244.1, 48.0, 77.0] .. [247.7, 72.0, 87.0]
+[carlook] glass head-1: 74 faces, bbox [244.1, -72.0, 77.0] .. [247.7, -48.0, 87.0]
+[carlook] glass tail1: 27 faces, bbox [-44.3, 66.0, 102.1] .. [-43.5, 80.0, 128.1]
+[carlook] glass tail-1: 27 faces, bbox [-44.3, -80.0, 102.1] .. [-43.5, -66.0, 128.1]
+[carlook] H1 fable camera {'min_margin_deg_all': -8.97, 'hood_band_deg': 8.97, 'hood_band_centre_deg': 8.97, 'hood_band_edge_deg': 8.97, 'margin_outside_band_deg': 5.8, 'pass': True} arches {'strict_tyre_min_mm': 5.74, 'wheel': 'RR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 30.98, 'pass': True} sweep 0 / 14 edge roof_along_x: eff 11.51 vs 10.0 (Camera_Module_2_nominal_PCB)
+[carlook] H1 fable done in 124 s
+[carlook] H2 shell (True, 0, 185328.73883155116)
+[carlook] glass windshield: 566 faces, bbox [178.0, -62.0, 116.0] .. [192.0, 62.0, 127.6]
+[carlook] glass side_win: 704 faces, bbox [57.4, -64.8, 116.0] .. [175.3, 64.8, 126.6]
+[carlook] boolean DIFFERENCE rear_win x sh_tmp: manifold solver gave bad=0 faces=0; retry EXACT
+[carlook] glass rear_win: EMPTY
+[carlook] glass tail1: 26 faces, bbox [-40.3, 30.0, 80.5] .. [-39.7, 46.0, 92.5]
+[carlook] glass tail-1: 26 faces, bbox [-40.3, -46.0, 80.5] .. [-39.7, -30.0, 92.5]
+[carlook] H2 fable camera {'min_margin_deg_all': -8.96, 'hood_band_deg': 9.31, 'hood_band_centre_deg': 8.96, 'hood_band_edge_deg': 9.31, 'margin_outside_band_deg': 0.17, 'pass': False} arches {'strict_tyre_min_mm': 5.39, 'wheel': 'FR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 26.95, 'pass': True} sweep 0 / 14 edge roof_across: eff 12.2 vs 10.0 (Camera_Module_2_nominal_PCB)
+[carlook] H2 fable done in 143 s
+[carlook] H3 shell (True, 0, 230907.21756425884)
+[carlook] glass windshield: 118 faces, bbox [229.5, -62.0, 133.9] .. [234.3, 62.0, 141.6]
+[carlook] glass win_f: 3552 faces, bbox [152.2, -78.2, 120.0] .. [206.3, 78.2, 148.5]
+[carlook] glass win_r: 4842 faces, bbox [70.2, -77.4, 120.0] .. [145.8, 77.4, 141.3]
+[carlook] glass win_q: 3642 faces, bbox [8.3, -76.8, 120.0] .. [63.8, 76.8, 137.1]
+[carlook] glass tail_glass: 115 faces, bbox [-30.0, -56.0, 134.0] .. [-14.0, 56.0, 141.0]
+[carlook] glass head1: 62 faces, bbox [248.5, 40.0, 66.7] .. [265.5, 62.0, 87.0]
+[carlook] glass head-1: 62 faces, bbox [248.5, -62.0, 66.7] .. [265.5, -40.0, 87.0]
+[carlook] glass tail1: 350 faces, bbox [-44.3, 66.0, 96.0] .. [-19.0, 80.0, 130.0]
+[carlook] glass tail-1: 350 faces, bbox [-44.3, -80.0, 96.0] .. [-19.0, -66.0, 130.0]
+[carlook] H3 fable camera {'min_margin_deg_all': -10.9, 'hood_band_deg': 10.9, 'hood_band_centre_deg': 10.9, 'hood_band_edge_deg': 9.15, 'margin_outside_band_deg': -60.0, 'pass': False} arches {'strict_tyre_min_mm': 5.74, 'wheel': 'RR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 30.55, 'pass': True} sweep 0 / 14 edge roof_along_x: eff 11.37 vs 10.0 (Camera_Module_2_nominal_PCB)
+[carlook] H3 fable done in 141 s
+[carlook] all done in 787 s
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+
+Blender quit

@@ -1,0 +1,5 @@
+# Blender sandbox HOME/XDG, logs and preview crops
+runtime/
+# Regenerated Fable scene (scripts/build_fable.py); the .blend/.glb bake the unlicensed community rpi4 mesh: keep local-only
+fable_build/
+__pycache__/

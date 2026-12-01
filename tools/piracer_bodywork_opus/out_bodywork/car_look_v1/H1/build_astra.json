@@ -1,0 +1,174 @@
+{
+ "print_orient": {
+  "REAR": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  "FRONT": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  "BUMPER_F": [
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ]
+  ],
+  "BUMPER_R": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ]
+ },
+ "explode": {
+  "REAR": [
+   -35,
+   0,
+   75
+  ],
+  "FRONT": [
+   45,
+   0,
+   75
+  ],
+  "BUMPER_F": [
+   90,
+   0,
+   0
+  ],
+  "BUMPER_R": [
+   -65,
+   0,
+   0
+  ]
+ },
+ "split": "x 112",
+ "roof_z": 160.80211613178253,
+ "bed_z": 132.1,
+ "hood_z": 92.0,
+ "hood_edge_x": 266.1,
+ "front_x": 271.0852547897226,
+ "rear_face_x": -44.0,
+ "camera_as": "behind the lower middle of the upright windshield (black bezel); the hood edge is the band",
+ "clean": {
+  "REAR": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 0.026
+  },
+  "FRONT": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": -0.208
+  },
+  "BUMPER_F": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 0.0
+  },
+  "BUMPER_R": {
+   "non_manifold_edges_after_weld": 0,
+   "volume_change_mm3": 0.0
+  }
+ },
+ "vents": {
+  "grille": [
+   1232.0,
+   "intake",
+   "grille, 4 slots 88 x 3.5"
+  ],
+  "cowl_slots": [
+   304.0,
+   "intake",
+   "cowl slots at the windshield base"
+  ],
+  "tonneau_slots": [
+   3584.0,
+   "exhaust",
+   "slots in the bed tonneau"
+  ],
+  "roof_slots": [
+   1792.0,
+   "exhaust",
+   "roof slots over the Pi stack"
+  ],
+  "tail_led_slot": [
+   160.0,
+   "exhaust",
+   "slot at the rear LED (centre tail light)"
+  ]
+ },
+ "notes": {
+  "arches": {
+   "F": {
+    "cx": 156.3,
+    "ax": 41.6,
+    "top": 80.9,
+    "yin": 41.2,
+    "n": 3.0
+   },
+   "R": {
+    "cx": 0.0,
+    "ax": 35.0,
+    "top": 80.9,
+    "yin": 56.4,
+    "n": 3.0
+   }
+  },
+  "mouth_cutter_deg": {
+   "h": 65.3,
+   "v_up": 45.3,
+   "v_down": 30.3,
+   "apex_back": 0.5
+  }
+ },
+ "family": "H",
+ "name": "crew-cab pickup",
+ "csg_failures": []
+}

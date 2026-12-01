@@ -13,8 +13,8 @@
 "20261017_135105": {skip: "camera-move footage, not a track video"}
 "20261017_140226": {skip: "0.63 s accidental trigger"}
 # 20261017_140442 (R34): the "Physical test" copy is truncated (moov atom missing); the complete 81 s
-# file arrived in "/mnt/nas/LocalSend Inbox" on 2026-10-20 and is processed from there (no skip).
-# --- 2026-10-17 afternoon, "/mnt/nas/LocalSend Inbox" (added 2026-10-20) ---
+# file arrived in "/path/to/LocalSend Inbox" on 2026-10-20 and is processed from there (no skip).
+# --- 2026-10-17 afternoon, "/path/to/LocalSend Inbox" (added 2026-10-20) ---
 "20261017_123717": {skip: "1.5 s selfie clip, not a track video"}
 "20261017_144239": {skip: "2.8 s selfie clip, not a track video"}
 "20261017_151411": {skip: "camera-move footage (tripod, laptop), not a track video"}

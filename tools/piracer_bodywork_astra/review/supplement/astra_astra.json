@@ -1,0 +1,1369 @@
+{
+  "design": "astra",
+  "variant": "astra",
+  "dressed_filter_audit": [
+    {
+      "name": "PWM0_ESC_lead_0",
+      "samples": 3610,
+      "retained": 2490,
+      "fraction_deleted": 0.3102493074792244
+    },
+    {
+      "name": "PWM0_ESC_lead_1",
+      "samples": 3635,
+      "retained": 2051,
+      "fraction_deleted": 0.4357634112792297
+    },
+    {
+      "name": "PWM1_steering_lead_0",
+      "samples": 4770,
+      "retained": 1508,
+      "fraction_deleted": 0.6838574423480084
+    },
+    {
+      "name": "PWM1_steering_lead_1",
+      "samples": 4798,
+      "retained": 1516,
+      "fraction_deleted": 0.6840350145894123
+    },
+    {
+      "name": "PWM1_steering_lead_2",
+      "samples": 4765,
+      "retained": 1457,
+      "fraction_deleted": 0.6942287513116474
+    },
+    {
+      "name": "Tail_LED_jumper_R",
+      "samples": 1215,
+      "retained": 327,
+      "fraction_deleted": 0.7308641975308642
+    },
+    {
+      "name": "Tail_LED_jumper_G",
+      "samples": 1253,
+      "retained": 326,
+      "fraction_deleted": 0.7398244213886672
+    },
+    {
+      "name": "Tail_LED_jumper_B",
+      "samples": 1302,
+      "retained": 325,
+      "fraction_deleted": 0.750384024577573
+    },
+    {
+      "name": "Tail_LED_jumper_GND",
+      "samples": 1473,
+      "retained": 464,
+      "fraction_deleted": 0.6849966055668704
+    },
+    {
+      "name": "Balance_red",
+      "samples": 1440,
+      "retained": 50,
+      "fraction_deleted": 0.9652777777777778
+    },
+    {
+      "name": "Balance_white_UNCONNECTED",
+      "samples": 1440,
+      "retained": 50,
+      "fraction_deleted": 0.9652777777777778
+    },
+    {
+      "name": "Balance_black",
+      "samples": 1440,
+      "retained": 50,
+      "fraction_deleted": 0.9652777777777778
+    },
+    {
+      "name": "VIN_pigtail_red",
+      "samples": 2410,
+      "retained": 951,
+      "fraction_deleted": 0.6053941908713694
+    },
+    {
+      "name": "VIN_pigtail_black",
+      "samples": 2410,
+      "retained": 1449,
+      "fraction_deleted": 0.39875518672199173
+    },
+    {
+      "name": "Battery_main_pos",
+      "samples": 850,
+      "retained": 0,
+      "fraction_deleted": 1.0
+    },
+    {
+      "name": "Battery_main_neg",
+      "samples": 850,
+      "retained": 0,
+      "fraction_deleted": 1.0
+    },
+    {
+      "name": "ESC_power_lead_pos",
+      "samples": 1040,
+      "retained": 974,
+      "fraction_deleted": 0.06346153846153846
+    },
+    {
+      "name": "ESC_power_lead_neg",
+      "samples": 1040,
+      "retained": 974,
+      "fraction_deleted": 0.06346153846153846
+    },
+    {
+      "name": "Motor_lead_pos",
+      "samples": 1210,
+      "retained": 1210,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "ESC_motor_lead_pos",
+      "samples": 610,
+      "retained": 610,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "Motor_lead_neg",
+      "samples": 1690,
+      "retained": 1690,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "ESC_motor_lead_neg",
+      "samples": 610,
+      "retained": 610,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "CSI_white_16mm_ribbon",
+      "samples": 172665,
+      "retained": 116509,
+      "fraction_deleted": 0.32523093852257257
+    },
+    {
+      "name": "CSI_blue_stiffener_0",
+      "samples": 1106,
+      "retained": 1106,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "CSI_blue_stiffener_1",
+      "samples": 1106,
+      "retained": 1106,
+      "fraction_deleted": 0.0
+    }
+  ],
+  "exact_fov": {
+    "method": "Analytic triangle clipping against rectangular perspective frustum; bisection of common added half-angle to first contact. Tolerance 1e-9 mm.",
+    "uniform_extra_halfangle_deg": 9.309154450893402,
+    "nominal_120x80_hit_triangles": 0,
+    "margin_130x90_hit_triangles": 0
+  },
+  "sets": {
+    "as_modelled": {
+      "tested": 7431,
+      "failed": 760,
+      "fragile_failed": 716,
+      "camera_failed": 390,
+      "rows": [
+        {
+          "direction": "front",
+          "impactor": "sphere_40",
+          "tested": 264,
+          "failed": 215,
+          "fragile_failed": 215,
+          "camera_failed": 109,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 214,
+            "Pi": 199,
+            "Pi_connectors": 190,
+            "battery": 2,
+            "camera": 109,
+            "cooler": 177,
+            "ribbon": 209,
+            "servo": 0,
+            "wiring": 210
+          },
+          "min_gap_mm": -20.0,
+          "worst_object": "PWM0_ESC_lead_0"
+        },
+        {
+          "direction": "front",
+          "impactor": "edge_15_axis_u",
+          "tested": 264,
+          "failed": 218,
+          "fragile_failed": 211,
+          "camera_failed": 100,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 205,
+            "Pi": 185,
+            "Pi_connectors": 153,
+            "battery": 7,
+            "camera": 100,
+            "cooler": 97,
+            "ribbon": 209,
+            "servo": 3,
+            "wiring": 202
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "GPIO_pin_5_-1"
+        },
+        {
+          "direction": "front",
+          "impactor": "edge_15_axis_v",
+          "tested": 264,
+          "failed": 180,
+          "fragile_failed": 180,
+          "camera_failed": 127,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 173,
+            "Pi": 178,
+            "Pi_connectors": 178,
+            "battery": 32,
+            "camera": 127,
+            "cooler": 144,
+            "ribbon": 170,
+            "servo": 1,
+            "wiring": 175
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "CSI_white_16mm_ribbon"
+        },
+        {
+          "direction": "rear",
+          "impactor": "sphere_40",
+          "tested": 264,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 39.665907978204054,
+          "worst_object": "Tail_LED_body_ESTIMATE"
+        },
+        {
+          "direction": "rear",
+          "impactor": "edge_15_axis_u",
+          "tested": 264,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 38.83759578168392,
+          "worst_object": "Tail_LED_body_ESTIMATE"
+        },
+        {
+          "direction": "rear",
+          "impactor": "edge_15_axis_v",
+          "tested": 264,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 36.01513036971244,
+          "worst_object": "Tail_LED_body_ESTIMATE"
+        },
+        {
+          "direction": "left",
+          "impactor": "sphere_40",
+          "tested": 189,
+          "failed": 9,
+          "fragile_failed": 3,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 4,
+            "HAT": 0,
+            "Pi": 1,
+            "Pi_connectors": 0,
+            "battery": 2,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 3,
+            "servo": 7,
+            "wiring": 5
+          },
+          "min_gap_mm": -20.0,
+          "worst_object": "Steering_drag_link"
+        },
+        {
+          "direction": "left",
+          "impactor": "edge_15_axis_u",
+          "tested": 189,
+          "failed": 2,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 1,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 2,
+            "wiring": 1
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "ESC_case"
+        },
+        {
+          "direction": "left",
+          "impactor": "edge_15_axis_v",
+          "tested": 189,
+          "failed": 8,
+          "fragile_failed": 7,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 4,
+            "HAT": 0,
+            "Pi": 2,
+            "Pi_connectors": 0,
+            "battery": 1,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 7,
+            "servo": 5,
+            "wiring": 4
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "Balance_red"
+        },
+        {
+          "direction": "right",
+          "impactor": "sphere_40",
+          "tested": 189,
+          "failed": 9,
+          "fragile_failed": 3,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 3,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 2,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 3,
+            "servo": 6,
+            "wiring": 5
+          },
+          "min_gap_mm": -20.0,
+          "worst_object": "Steering_drag_link"
+        },
+        {
+          "direction": "right",
+          "impactor": "edge_15_axis_u",
+          "tested": 189,
+          "failed": 2,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 1,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 2,
+            "wiring": 1
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "Steering_servo_white_horn"
+        },
+        {
+          "direction": "right",
+          "impactor": "edge_15_axis_v",
+          "tested": 189,
+          "failed": 5,
+          "fragile_failed": 4,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 2,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 1,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 4,
+            "servo": 3,
+            "wiring": 1
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "Steering_drag_link"
+        },
+        {
+          "direction": "roof",
+          "impactor": "sphere_40",
+          "tested": 305,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 18.37961385641286,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        },
+        {
+          "direction": "roof",
+          "impactor": "edge_15_axis_u",
+          "tested": 305,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 17.435346961021423,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        },
+        {
+          "direction": "roof",
+          "impactor": "edge_15_axis_v",
+          "tested": 305,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 17.00727581262913,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        },
+        {
+          "direction": "front_left_45",
+          "impactor": "sphere_40",
+          "tested": 292,
+          "failed": 17,
+          "fragile_failed": 13,
+          "camera_failed": 9,
+          "category_fail_counts": {
+            "ESC": 6,
+            "HAT": 0,
+            "Pi": 2,
+            "Pi_connectors": 0,
+            "battery": 6,
+            "camera": 9,
+            "cooler": 0,
+            "ribbon": 13,
+            "servo": 2,
+            "wiring": 6
+          },
+          "min_gap_mm": -20.0,
+          "worst_object": "Battery_retainer_rail_16"
+        },
+        {
+          "direction": "front_left_45",
+          "impactor": "edge_15_axis_u",
+          "tested": 292,
+          "failed": 8,
+          "fragile_failed": 8,
+          "camera_failed": 8,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 8,
+            "cooler": 0,
+            "ribbon": 7,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "CSI_white_16mm_ribbon"
+        },
+        {
+          "direction": "front_left_45",
+          "impactor": "edge_15_axis_v",
+          "tested": 292,
+          "failed": 14,
+          "fragile_failed": 11,
+          "camera_failed": 4,
+          "category_fail_counts": {
+            "ESC": 9,
+            "HAT": 0,
+            "Pi": 5,
+            "Pi_connectors": 0,
+            "battery": 10,
+            "camera": 4,
+            "cooler": 0,
+            "ribbon": 10,
+            "servo": 5,
+            "wiring": 10
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "LiPo_blue_wrapped_pack"
+        },
+        {
+          "direction": "front_right_45",
+          "impactor": "sphere_40",
+          "tested": 306,
+          "failed": 32,
+          "fragile_failed": 23,
+          "camera_failed": 13,
+          "category_fail_counts": {
+            "ESC": 6,
+            "HAT": 1,
+            "Pi": 1,
+            "Pi_connectors": 0,
+            "battery": 9,
+            "camera": 13,
+            "cooler": 0,
+            "ribbon": 23,
+            "servo": 9,
+            "wiring": 9
+          },
+          "min_gap_mm": -20.0,
+          "worst_object": "CSI_white_16mm_ribbon"
+        },
+        {
+          "direction": "front_right_45",
+          "impactor": "edge_15_axis_u",
+          "tested": 306,
+          "failed": 21,
+          "fragile_failed": 20,
+          "camera_failed": 14,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 14,
+            "cooler": 0,
+            "ribbon": 19,
+            "servo": 1,
+            "wiring": 0
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "CSI_white_16mm_ribbon"
+        },
+        {
+          "direction": "front_right_45",
+          "impactor": "edge_15_axis_v",
+          "tested": 306,
+          "failed": 20,
+          "fragile_failed": 18,
+          "camera_failed": 6,
+          "category_fail_counts": {
+            "ESC": 8,
+            "HAT": 3,
+            "Pi": 10,
+            "Pi_connectors": 0,
+            "battery": 8,
+            "camera": 6,
+            "cooler": 0,
+            "ribbon": 17,
+            "servo": 9,
+            "wiring": 9
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "CSI_white_16mm_ribbon"
+        },
+        {
+          "direction": "roof_left_45",
+          "impactor": "sphere_40",
+          "tested": 334,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 15.895434401574896,
+          "worst_object": "CSI_white_16mm_ribbon"
+        },
+        {
+          "direction": "roof_left_45",
+          "impactor": "edge_15_axis_u",
+          "tested": 334,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 15.055365888052705,
+          "worst_object": "CSI_white_16mm_ribbon"
+        },
+        {
+          "direction": "roof_left_45",
+          "impactor": "edge_15_axis_v",
+          "tested": 334,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 13.446686218837758,
+          "worst_object": "CSI_white_16mm_ribbon"
+        },
+        {
+          "direction": "roof_right_45",
+          "impactor": "sphere_40",
+          "tested": 334,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 19.83995874931825,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        },
+        {
+          "direction": "roof_right_45",
+          "impactor": "edge_15_axis_u",
+          "tested": 334,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 18.328800121058947,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        },
+        {
+          "direction": "roof_right_45",
+          "impactor": "edge_15_axis_v",
+          "tested": 334,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 19.276603283318686,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        }
+      ]
+    },
+    "dressed_filtered": {
+      "tested": 7431,
+      "failed": 755,
+      "fragile_failed": 714,
+      "camera_failed": 390,
+      "rows": [
+        {
+          "direction": "front",
+          "impactor": "sphere_40",
+          "tested": 264,
+          "failed": 215,
+          "fragile_failed": 215,
+          "camera_failed": 109,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 214,
+            "Pi": 199,
+            "Pi_connectors": 190,
+            "battery": 2,
+            "camera": 109,
+            "cooler": 177,
+            "ribbon": 209,
+            "servo": 0,
+            "wiring": 210
+          },
+          "min_gap_mm": -20.0,
+          "worst_object": "HAT_VIN_screw_terminal"
+        },
+        {
+          "direction": "front",
+          "impactor": "edge_15_axis_u",
+          "tested": 264,
+          "failed": 218,
+          "fragile_failed": 211,
+          "camera_failed": 100,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 205,
+            "Pi": 185,
+            "Pi_connectors": 153,
+            "battery": 7,
+            "camera": 100,
+            "cooler": 97,
+            "ribbon": 209,
+            "servo": 3,
+            "wiring": 202
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "GPIO_pin_5_-1"
+        },
+        {
+          "direction": "front",
+          "impactor": "edge_15_axis_v",
+          "tested": 264,
+          "failed": 178,
+          "fragile_failed": 178,
+          "camera_failed": 127,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 173,
+            "Pi": 178,
+            "Pi_connectors": 178,
+            "battery": 28,
+            "camera": 127,
+            "cooler": 144,
+            "ribbon": 168,
+            "servo": 1,
+            "wiring": 173
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "Raspberry_Pi_4_PCB_85x56_transverse"
+        },
+        {
+          "direction": "rear",
+          "impactor": "sphere_40",
+          "tested": 264,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 39.665907978204054,
+          "worst_object": "Tail_LED_body_ESTIMATE"
+        },
+        {
+          "direction": "rear",
+          "impactor": "edge_15_axis_u",
+          "tested": 264,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 38.83759578168392,
+          "worst_object": "Tail_LED_body_ESTIMATE"
+        },
+        {
+          "direction": "rear",
+          "impactor": "edge_15_axis_v",
+          "tested": 264,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 36.01513036971244,
+          "worst_object": "Tail_LED_body_ESTIMATE"
+        },
+        {
+          "direction": "left",
+          "impactor": "sphere_40",
+          "tested": 189,
+          "failed": 7,
+          "fragile_failed": 3,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 4,
+            "HAT": 0,
+            "Pi": 1,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 3,
+            "servo": 7,
+            "wiring": 3
+          },
+          "min_gap_mm": -20.0,
+          "worst_object": "Steering_drag_link"
+        },
+        {
+          "direction": "left",
+          "impactor": "edge_15_axis_u",
+          "tested": 189,
+          "failed": 2,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 1,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 2,
+            "wiring": 1
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "ESC_case"
+        },
+        {
+          "direction": "left",
+          "impactor": "edge_15_axis_v",
+          "tested": 189,
+          "failed": 8,
+          "fragile_failed": 7,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 4,
+            "HAT": 0,
+            "Pi": 2,
+            "Pi_connectors": 0,
+            "battery": 1,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 7,
+            "servo": 5,
+            "wiring": 3
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "ESC_case"
+        },
+        {
+          "direction": "right",
+          "impactor": "sphere_40",
+          "tested": 189,
+          "failed": 9,
+          "fragile_failed": 3,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 3,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 2,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 3,
+            "servo": 6,
+            "wiring": 3
+          },
+          "min_gap_mm": -20.0,
+          "worst_object": "Steering_drag_link"
+        },
+        {
+          "direction": "right",
+          "impactor": "edge_15_axis_u",
+          "tested": 189,
+          "failed": 2,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 1,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 2,
+            "wiring": 1
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "Steering_servo_white_horn"
+        },
+        {
+          "direction": "right",
+          "impactor": "edge_15_axis_v",
+          "tested": 189,
+          "failed": 4,
+          "fragile_failed": 4,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 2,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 4,
+            "servo": 3,
+            "wiring": 0
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "Steering_drag_link"
+        },
+        {
+          "direction": "roof",
+          "impactor": "sphere_40",
+          "tested": 305,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 18.37961385641286,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        },
+        {
+          "direction": "roof",
+          "impactor": "edge_15_axis_u",
+          "tested": 305,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 17.435346961021423,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        },
+        {
+          "direction": "roof",
+          "impactor": "edge_15_axis_v",
+          "tested": 305,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 17.00727581262913,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        },
+        {
+          "direction": "front_left_45",
+          "impactor": "sphere_40",
+          "tested": 292,
+          "failed": 17,
+          "fragile_failed": 13,
+          "camera_failed": 9,
+          "category_fail_counts": {
+            "ESC": 6,
+            "HAT": 0,
+            "Pi": 2,
+            "Pi_connectors": 0,
+            "battery": 6,
+            "camera": 9,
+            "cooler": 0,
+            "ribbon": 13,
+            "servo": 2,
+            "wiring": 6
+          },
+          "min_gap_mm": -20.0,
+          "worst_object": "Battery_retainer_rail_16"
+        },
+        {
+          "direction": "front_left_45",
+          "impactor": "edge_15_axis_u",
+          "tested": 292,
+          "failed": 8,
+          "fragile_failed": 8,
+          "camera_failed": 8,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 8,
+            "cooler": 0,
+            "ribbon": 7,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "CSI_white_16mm_ribbon"
+        },
+        {
+          "direction": "front_left_45",
+          "impactor": "edge_15_axis_v",
+          "tested": 292,
+          "failed": 14,
+          "fragile_failed": 11,
+          "camera_failed": 4,
+          "category_fail_counts": {
+            "ESC": 9,
+            "HAT": 0,
+            "Pi": 5,
+            "Pi_connectors": 0,
+            "battery": 10,
+            "camera": 4,
+            "cooler": 0,
+            "ribbon": 10,
+            "servo": 5,
+            "wiring": 10
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "LiPo_blue_wrapped_pack"
+        },
+        {
+          "direction": "front_right_45",
+          "impactor": "sphere_40",
+          "tested": 306,
+          "failed": 32,
+          "fragile_failed": 23,
+          "camera_failed": 13,
+          "category_fail_counts": {
+            "ESC": 6,
+            "HAT": 1,
+            "Pi": 1,
+            "Pi_connectors": 0,
+            "battery": 9,
+            "camera": 13,
+            "cooler": 0,
+            "ribbon": 23,
+            "servo": 9,
+            "wiring": 9
+          },
+          "min_gap_mm": -20.0,
+          "worst_object": "CSI_white_16mm_ribbon"
+        },
+        {
+          "direction": "front_right_45",
+          "impactor": "edge_15_axis_u",
+          "tested": 306,
+          "failed": 21,
+          "fragile_failed": 20,
+          "camera_failed": 14,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 14,
+            "cooler": 0,
+            "ribbon": 19,
+            "servo": 1,
+            "wiring": 0
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "CSI_white_16mm_ribbon"
+        },
+        {
+          "direction": "front_right_45",
+          "impactor": "edge_15_axis_v",
+          "tested": 306,
+          "failed": 20,
+          "fragile_failed": 18,
+          "camera_failed": 6,
+          "category_fail_counts": {
+            "ESC": 8,
+            "HAT": 3,
+            "Pi": 10,
+            "Pi_connectors": 0,
+            "battery": 8,
+            "camera": 6,
+            "cooler": 0,
+            "ribbon": 17,
+            "servo": 9,
+            "wiring": 8
+          },
+          "min_gap_mm": -9.0,
+          "worst_object": "CSI_white_16mm_ribbon"
+        },
+        {
+          "direction": "roof_left_45",
+          "impactor": "sphere_40",
+          "tested": 334,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 19.402864184415805,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        },
+        {
+          "direction": "roof_left_45",
+          "impactor": "edge_15_axis_u",
+          "tested": 334,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 18.318321518725497,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        },
+        {
+          "direction": "roof_left_45",
+          "impactor": "edge_15_axis_v",
+          "tested": 334,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 25.55918662406375,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        },
+        {
+          "direction": "roof_right_45",
+          "impactor": "sphere_40",
+          "tested": 334,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 19.83995874931825,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        },
+        {
+          "direction": "roof_right_45",
+          "impactor": "edge_15_axis_u",
+          "tested": 334,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 18.328800121058947,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        },
+        {
+          "direction": "roof_right_45",
+          "impactor": "edge_15_axis_v",
+          "tested": 334,
+          "failed": 0,
+          "fragile_failed": 0,
+          "camera_failed": 0,
+          "category_fail_counts": {
+            "ESC": 0,
+            "HAT": 0,
+            "Pi": 0,
+            "Pi_connectors": 0,
+            "battery": 0,
+            "camera": 0,
+            "cooler": 0,
+            "ribbon": 0,
+            "servo": 0,
+            "wiring": 0
+          },
+          "min_gap_mm": 19.276603283318686,
+          "worst_object": "Camera_Module_2_nominal_PCB"
+        }
+      ]
+    }
+  },
+  "original_raw_failures_reproduced": true
+}

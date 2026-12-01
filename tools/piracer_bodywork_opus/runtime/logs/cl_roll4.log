@@ -1,0 +1,18 @@
+00:00.303  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_opus/model/out_roll4/piracer_merged.blend"
+[carlook] variant roll4: lens [228.8  -4.6 133. ] upright top 158.4 cable top 145.3 plate 82.3
+[carlook] C1 roll4 camera {'min_margin_deg_all': 5.7, 'pass': True} arches {'strict_tyre_min_mm': -0.43, 'wheel': 'FR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 25.21, 'pass': False} sweep 0 / 14 sphere front: eff 5.71 vs 5.0 (Camera_lens_glass)
+[carlook] C1 roll4 done in 224 s
+[carlook] C2 roll4 camera {'min_margin_deg_all': 5.41, 'pass': True} arches {'strict_tyre_min_mm': 0.3, 'wheel': 'FR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 24.23, 'pass': False} sweep 0 / 14 sphere front: eff 5.69 vs 5.0 (Camera_lens_glass)
+[carlook] C2 roll4 done in 205 s
+[carlook] C3 roll4 camera {'min_margin_deg_all': 5.82, 'pass': True} arches {'strict_tyre_min_mm': 0.24, 'wheel': 'RR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 24.6, 'pass': False} sweep 0 / 14 sphere front: eff 5.71 vs 5.0 (Camera_lens_glass)
+[carlook] C3 roll4 done in 192 s
+[carlook] H1 roll4 camera {'min_margin_deg_all': -9.13, 'hood_band_deg': 9.17, 'hood_band_centre_deg': 9.08, 'hood_band_edge_deg': 9.17, 'margin_outside_band_deg': 5.77, 'pass': True} arches {'strict_tyre_min_mm': 1.57, 'wheel': 'FR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 27.46, 'pass': False} sweep 0 / 14 edge roof_across: eff 12.45 vs 10.0 (Camera_Module_2_nominal_PCB)
+[carlook] H1 roll4 done in 131 s
+[carlook] H2 roll4 camera {'min_margin_deg_all': -8.96, 'hood_band_deg': 8.96, 'hood_band_centre_deg': 8.95, 'hood_band_edge_deg': 8.96, 'margin_outside_band_deg': 5.97, 'pass': True} arches {'strict_tyre_min_mm': 0.83, 'wheel': 'FR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 23.71, 'pass': False} sweep 0 / 14 sphere left: eff 6.29 vs 5.0 (CSI_white_16mm_ribbon)
+[carlook] H2 roll4 done in 146 s
+[carlook] H3 roll4 camera {'min_margin_deg_all': -9.34, 'hood_band_deg': 9.34, 'hood_band_centre_deg': 9.08, 'hood_band_edge_deg': 9.16, 'margin_outside_band_deg': 5.77, 'pass': True} arches {'strict_tyre_min_mm': 1.74, 'wheel': 'FR', 'screen': '35 deg lock, +15/-10 mm, tyres +3.2 mm per side, need >= 5.0', 'suspension_swept_min_mm': 27.47, 'pass': False} sweep 0 / 14 edge roof_across: eff 12.49 vs 10.0 (Camera_Module_2_nominal_PCB)
+[carlook] H3 roll4 done in 137 s
+[carlook] all done in 1035 s
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+
+Blender quit

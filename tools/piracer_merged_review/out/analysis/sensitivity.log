@@ -1,0 +1,7 @@
+OMIT 3 {'wheelbase': 156.02, 'front_track': 149.61, 'rear_track': 149.83, 'wheel_radius': 28.9, 'wheel_width': 21.01, 'deck_bottom_z': 70.71, 'tub_bottom_z': 22.34, 'focal_px': 1335.22}
+OMIT 5 {'wheelbase': 157.33, 'front_track': 152.45, 'rear_track': 150.79, 'wheel_radius': 29.24, 'wheel_width': 21.17, 'deck_bottom_z': 71.39, 'tub_bottom_z': 22.33, 'focal_px': 1295.57}
+OMIT 6 {'wheelbase': 155.28, 'front_track': 149.5, 'rear_track': 149.78, 'wheel_radius': 28.92, 'wheel_width': 20.26, 'deck_bottom_z': 67.67, 'tub_bottom_z': 22.25, 'focal_px': 1310.7}
+OMIT 8 {'wheelbase': 155.85, 'front_track': 149.87, 'rear_track': 150.04, 'wheel_radius': 28.9, 'wheel_width': 20.27, 'deck_bottom_z': 69.35, 'tub_bottom_z': 22.17, 'focal_px': 1309.48}
+OMIT 9 {'wheelbase': 157.2, 'front_track': 150.69, 'rear_track': 150.31, 'wheel_radius': 29.03, 'wheel_width': 20.63, 'deck_bottom_z': 69.93, 'tub_bottom_z': 22.44, 'focal_px': 1282.02}
+OMIT 11 {'wheelbase': 156.23, 'front_track': 150.08, 'rear_track': 150.09, 'wheel_radius': 28.66, 'wheel_width': 20.57, 'deck_bottom_z': 68.89, 'tub_bottom_z': 21.39, 'focal_px': 1298.81}
+OMIT 12 {'wheelbase': 156.74, 'front_track': 151.48, 'rear_track': 149.99, 'wheel_radius': 29.04, 'wheel_width': 20.02, 'deck_bottom_z': 69.52, 'tub_bottom_z': 23.72, 'focal_px': 1270.71}

@@ -1,0 +1,116 @@
+MASS_PART BUMPER_LOWER.stl 7.35 solid 8.88 fraction 0.8271 (0.0 s)
+MASS_PART BUMPER_UPPER.stl 10.62 solid 16.61 fraction 0.6393 (0.1 s)
+MASS_PART CAGE.stl 56.27 solid 60.84 fraction 0.9248 (0.4 s)
+MASS_PART KEEPER_L.stl 5.26 solid 6.29 fraction 0.837 (0.2 s)
+MASS_PART KEEPER_R.stl 1.74 solid 2.13 fraction 0.8166 (0.1 s)
+MASS_PART NOSE.stl 38.61 solid 41.41 fraction 0.9323 (0.3 s)
+MASS_PART bumper_lower.stl 4.67 solid 4.81 fraction 0.9715 (0.3 s)
+MASS_PART clamp_lower_0_L.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_lower_1_R.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_lower_2_R.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_lower_3_R.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_upper_0_L.stl 2.36 solid 2.46 fraction 0.9604 (0.1 s)
+MASS_PART clamp_upper_1_R.stl 2.36 solid 2.46 fraction 0.9596 (0.1 s)
+MASS_PART clamp_upper_2_R.stl 2.38 solid 2.48 fraction 0.9597 (0.1 s)
+MASS_PART clamp_upper_3_R.stl 2.41 solid 2.51 fraction 0.9602 (0.1 s)
+MASS_PART eyebrow.stl 5.05 solid 6.23 fraction 0.8101 (0.3 s)
+MASS_PART front_cleat_-1_160.stl 1.0 solid 1.06 fraction 0.9351 (0.0 s)
+MASS_PART front_cleat_-1_40.stl 1.0 solid 1.06 fraction 0.9349 (0.0 s)
+MASS_PART front_cleat_1_160.stl 1.0 solid 1.06 fraction 0.9351 (0.0 s)
+MASS_PART front_cleat_1_40.stl 1.0 solid 1.06 fraction 0.9349 (0.0 s)
+MASS_PART rear_cleat_-1_144.stl 1.0 solid 1.06 fraction 0.9351 (0.0 s)
+MASS_PART rear_cleat_-1_48.stl 1.0 solid 1.06 fraction 0.935 (0.0 s)
+MASS_PART rear_cleat_1_144.stl 1.0 solid 1.06 fraction 0.9351 (0.0 s)
+MASS_PART rear_cleat_1_48.stl 1.0 solid 1.06 fraction 0.935 (0.0 s)
+MASS_PART roof_cleat_-1_-20.stl 1.0 solid 1.06 fraction 0.9351 (0.0 s)
+MASS_PART roof_cleat_-1_140.stl 1.0 solid 1.06 fraction 0.9349 (0.0 s)
+MASS_PART roof_cleat_-1_232.stl 1.0 solid 1.06 fraction 0.9351 (0.0 s)
+MASS_PART roof_cleat_-1_70.stl 1.0 solid 1.06 fraction 0.9349 (0.0 s)
+MASS_PART roof_cleat_1_-20.stl 1.0 solid 1.06 fraction 0.935 (0.0 s)
+MASS_PART roof_cleat_1_140.stl 1.0 solid 1.06 fraction 0.9349 (0.0 s)
+MASS_PART roof_cleat_1_232.stl 1.0 solid 1.06 fraction 0.9351 (0.0 s)
+MASS_PART roof_cleat_1_70.stl 1.0 solid 1.06 fraction 0.9349 (0.0 s)
+MASS_PART roof_front.stl 17.73 solid 18.1 fraction 0.9797 (1.4 s)
+MASS_PART roof_rear.stl 19.24 solid 19.59 fraction 0.9824 (1.6 s)
+MASS_PART roof_splice_-1.stl 1.63 solid 1.93 fraction 0.8454 (0.1 s)
+MASS_PART roof_splice_1.stl 1.63 solid 1.93 fraction 0.8454 (0.1 s)
+MASS_PART side_L_front.stl 13.55 solid 13.85 fraction 0.9783 (1.1 s)
+MASS_PART side_L_rear.stl 16.48 solid 16.81 fraction 0.9804 (1.3 s)
+MASS_PART side_R_front.stl 13.94 solid 14.28 fraction 0.9763 (1.1 s)
+MASS_PART side_R_rear.stl 16.83 solid 17.2 fraction 0.9785 (1.3 s)
+MASS_PART side_splice_-1_114.stl 1.63 solid 1.93 fraction 0.8453 (0.1 s)
+MASS_PART side_splice_-1_146.stl 1.63 solid 1.93 fraction 0.8453 (0.1 s)
+MASS_PART side_splice_1_114.stl 1.63 solid 1.93 fraction 0.8453 (0.1 s)
+MASS_PART side_splice_1_146.stl 1.63 solid 1.93 fraction 0.8453 (0.1 s)
+MASS_PART tail_grille.stl 16.16 solid 16.34 fraction 0.9889 (1.3 s)
+MASS_PART clamp_lower_0_L.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_lower_1_R.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_lower_2_R.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_lower_3_R.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_upper_0_L.stl 2.36 solid 2.46 fraction 0.9604 (0.1 s)
+MASS_PART clamp_upper_1_R.stl 2.36 solid 2.46 fraction 0.9596 (0.1 s)
+MASS_PART clamp_upper_2_R.stl 2.38 solid 2.48 fraction 0.9597 (0.1 s)
+MASS_PART clamp_upper_3_R.stl 2.41 solid 2.51 fraction 0.9602 (0.1 s)
+MASS_PART clamp_lower_0_L.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_lower_1_R.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_lower_2_R.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_lower_3_R.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_upper_0_L.stl 3.16 solid 3.25 fraction 0.9701 (0.1 s)
+MASS_PART clamp_upper_1_R.stl 3.15 solid 3.25 fraction 0.9695 (0.1 s)
+MASS_PART clamp_upper_2_R.stl 3.15 solid 3.25 fraction 0.9695 (0.1 s)
+MASS_PART clamp_upper_3_R.stl 3.15 solid 3.25 fraction 0.9695 (0.1 s)
+MASS_PART clamp_lower_0_L.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_lower_1_R.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_lower_2_R.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_lower_3_R.stl 0.78 solid 0.78 fraction 1.0 (0.0 s)
+MASS_PART clamp_upper_0_L.stl 2.2 solid 2.27 fraction 0.9677 (0.1 s)
+MASS_PART clamp_upper_1_R.stl 2.56 solid 2.63 fraction 0.975 (0.1 s)
+MASS_PART clamp_upper_2_R.stl 2.58 solid 2.65 fraction 0.9753 (0.1 s)
+MASS_PART clamp_upper_3_R.stl 2.61 solid 2.68 fraction 0.9756 (0.1 s)
+TOTALS {
+ "fable": {
+  "printed_PETG_20pct_g": 119.84003512369884,
+  "printed_PETG_solid_g": 136.16300691943724,
+  "total_PETG_20pct_plus_hw_g": 131.28003512369884,
+  "total_solid_plus_hw_g": 147.60300691943723,
+  "fable_own_basis_g": 121.59905182636734,
+  "bars_TPU_45pct_printed_g": 112.80364926924128,
+  "bars_TPU_45pct_plus_hw_g": 124.24364926924127,
+  "note": "fable_own_basis = README's 119.9: PETG solid hull + bars at 0.45 x solid TPU, no hardware"
+ },
+ "astra_astra": {
+  "printed_PETG_20pct_g": 162.03013626956707,
+  "printed_PETG_solid_g": 168.87679048639237,
+  "total_PETG_20pct_plus_hw_g": 173.47013626956706,
+  "total_solid_plus_hw_g": 180.31679048639236,
+  "parts": 39
+ },
+ "astra_fable": {
+  "printed_PETG_20pct_g": 165.13587383749268,
+  "printed_PETG_solid_g": 171.98053692040455,
+  "total_PETG_20pct_plus_hw_g": 176.57587383749268,
+  "total_solid_plus_hw_g": 183.42053692040454,
+  "parts": 39
+ },
+ "astra_roll4": {
+  "printed_PETG_20pct_g": 162.47660450567807,
+  "printed_PETG_solid_g": 169.1966506897027,
+  "total_PETG_20pct_plus_hw_g": 173.91660450567807,
+  "total_solid_plus_hw_g": 180.6366506897027,
+  "parts": 39
+ },
+ "astra_own_report": {
+  "astra": {
+   "total_PETG_20pct_g": 173.47013626956706,
+   "total_PETG_100pct_g": 180.31680096864727
+  },
+  "fable": {
+   "total_PETG_20pct_g": 176.57587383749268,
+   "total_PETG_100pct_g": 183.42054693942222
+  },
+  "roll4": {
+   "total_PETG_20pct_g": 173.91660450567807,
+   "total_PETG_100pct_g": 180.63666102602002
+  }
+ }
+}

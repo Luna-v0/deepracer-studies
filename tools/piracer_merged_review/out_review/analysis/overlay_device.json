@@ -1,0 +1,13 @@
+{
+  "attempts": [
+    {
+      "backend": "OPTIX",
+      "devices": []
+    },
+    {
+      "backend": "CUDA",
+      "devices": []
+    }
+  ],
+  "selected": "CPU"
+}

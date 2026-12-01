@@ -1,0 +1,55 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+BEGIN astra astra
+CLEAR {'Pi': {'min_clearance_lower_bound_mm': 9.290114143627584, 'sample_gap_mm': 10.444814682006836, 'object': 'Raspberry_Pi_4_PCB_85x56_transverse', 'pass': True}, 'Pi_connectors': {'min_clearance_lower_bound_mm': 8.898837784069478, 'sample_gap_mm': 10.05353832244873, 'object': 'Pi_USB2_stack', 'pass': True}, 'cooler': {'min_clearance_lower_bound_mm': 41.68697045161098, 'sample_gap_mm': 42.841670989990234, 'object': 'Pi_cooler_base', 'pass': True}, 'HAT': {'min_clearance_lower_bound_mm': 18.991017082470357, 'sample_gap_mm': 20.14571762084961, 'object': 'HAT_M2p5_standoff_-43_-4', 'pass': True}, 'camera': {'min_clearance_lower_bound_mm': 18.181900718944966, 'sample_gap_mm': 19.33660125732422, 'object': 'Camera_Module_2_nominal_PCB', 'pass': True}, 'battery': {'min_clearance_lower_bound_mm': 26.845188835400045, 'sample_gap_mm': 27.999889373779297, 'object': 'Battery_centre_strap', 'pass': True}, 'ESC': {'min_clearance_lower_bound_mm': 43.14529488398403, 'sample_gap_mm': 44.29999542236328, 'object': 'ESC_power_switch', 'pass': True}, 'servo': {'min_clearance_lower_bound_mm': 27.783205726879537, 'sample_gap_mm': 28.93790626525879, 'object': 'Steering_servo_output', 'pass': True}, 'wiring': {'min_clearance_lower_bound_mm': 8.632565239208638, 'sample_gap_mm': 9.78726577758789, 'object': 'Balance_black', 'pass': True}, 'ribbon': {'min_clearance_lower_bound_mm': 15.108551719921529, 'sample_gap_mm': 16.26325225830078, 'object': 'CSI_white_16mm_ribbon', 'pass': True}}
+FOV {'tag': 'CAD', 'pass': True, 'min_angular_margin_deg': 8.301935604978018, 'min_halfspace_separation_bound_mm': 9.625930219293508, 'intruding_sample_count': 0, 'surface_sample_error_mm': 1.1547005383792517, 'method': 'Rectangular perspective frustum half-angles 65/45 deg including requested margin. Each triangle coverage ball must lie outside a normalized frustum halfspace, including back plane. Separate projected-plane angular errors reported; bodywork only, no lens window.'}
+MOTION 2.1337366104125977
+SWEEP front sphere_40 {'as_modelled': 215, 'dressed_filtered': 215}
+SWEEP front edge_15_axis_u {'as_modelled': 218, 'dressed_filtered': 218}
+SWEEP front edge_15_axis_v {'as_modelled': 180, 'dressed_filtered': 178}
+SWEEP rear sphere_40 {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP rear edge_15_axis_u {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP rear edge_15_axis_v {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP left sphere_40 {'as_modelled': 9, 'dressed_filtered': 9}
+SWEEP left edge_15_axis_u {'as_modelled': 2, 'dressed_filtered': 2}
+SWEEP left edge_15_axis_v {'as_modelled': 8, 'dressed_filtered': 8}
+SWEEP right sphere_40 {'as_modelled': 9, 'dressed_filtered': 9}
+SWEEP right edge_15_axis_u {'as_modelled': 2, 'dressed_filtered': 2}
+SWEEP right edge_15_axis_v {'as_modelled': 5, 'dressed_filtered': 5}
+SWEEP roof sphere_40 {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP roof edge_15_axis_u {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP roof edge_15_axis_v {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP front_left_45 sphere_40 {'as_modelled': 17, 'dressed_filtered': 17}
+SWEEP front_left_45 edge_15_axis_u {'as_modelled': 8, 'dressed_filtered': 8}
+SWEEP front_left_45 edge_15_axis_v {'as_modelled': 14, 'dressed_filtered': 14}
+SWEEP front_right_45 sphere_40 {'as_modelled': 32, 'dressed_filtered': 32}
+SWEEP front_right_45 edge_15_axis_u {'as_modelled': 21, 'dressed_filtered': 21}
+SWEEP front_right_45 edge_15_axis_v {'as_modelled': 20, 'dressed_filtered': 20}
+SWEEP roof_left_45 sphere_40 {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP roof_left_45 edge_15_axis_u {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP roof_left_45 edge_15_axis_v {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP roof_right_45 sphere_40 {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP roof_right_45 edge_15_axis_u {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP roof_right_45 edge_15_axis_v {'as_modelled': 0, 'dressed_filtered': 0}
+DONE astra astra 58
+BEGIN astra fable
+CLEAR {'Pi': {'min_clearance_lower_bound_mm': 9.332051971691548, 'sample_gap_mm': 10.4867525100708, 'object': 'Raspberry_Pi_4_PCB_85x56_transverse', 'pass': True}, 'Pi_connectors': {'min_clearance_lower_bound_mm': 8.955803612011373, 'sample_gap_mm': 10.110504150390625, 'object': 'Pi_USB3_stack', 'pass': True}, 'cooler': {'min_clearance_lower_bound_mm': 37.72736046625942, 'sample_gap_mm': 38.88206100463867, 'object': 'Pi_cooler_base', 'pass': True}, 'HAT': {'min_clearance_lower_bound_mm': 13.925107696789205, 'sample_gap_mm': 15.079808235168457, 'object': 'HAT_M2p5_standoff_-43_-4', 'pass': True}, 'camera': {'min_clearance_lower_bound_mm': 32.529198387402, 'sample_gap_mm': 33.68389892578125, 'object': 'Camera_Module_2_nominal_PCB', 'pass': True}, 'battery': {'min_clearance_lower_bound_mm': 11.535042503612935, 'sample_gap_mm': 12.689743041992188, 'object': 'LiPo_blue_wrapped_pack', 'pass': True}, 'ESC': {'min_clearance_lower_bound_mm': 43.14529488398403, 'sample_gap_mm': 44.29999542236328, 'object': 'ESC_power_switch', 'pass': True}, 'servo': {'min_clearance_lower_bound_mm': 11.383360603588521, 'sample_gap_mm': 12.538061141967773, 'object': 'Steering_servo_white_horn', 'pass': True}, 'wiring': {'min_clearance_lower_bound_mm': 4.963974216717184, 'sample_gap_mm': 6.1186747550964355, 'object': 'PWM0_ESC_lead_1', 'pass': True}, 'ribbon': {'min_clearance_lower_bound_mm': 15.145073631542623, 'sample_gap_mm': 16.299774169921875, 'object': 'CSI_white_16mm_ribbon', 'pass': True}}
+FOV {'tag': 'CAD', 'pass': True, 'min_angular_margin_deg': 0.8622253778123458, 'min_halfspace_separation_bound_mm': 1.0639551911544192, 'intruding_sample_count': 0, 'surface_sample_error_mm': 1.1547005383792517, 'method': 'Rectangular perspective frustum half-angles 65/45 deg including requested margin. Each triangle coverage ball must lie outside a normalized frustum halfspace, including back plane. Separate projected-plane angular errors reported; bodywork only, no lens window.'}
+MOTION 2.0933408588642006
+SWEEP front sphere_40 {'as_modelled': 148, 'dressed_filtered': 148}
+SWEEP front edge_15_axis_u {'as_modelled': 154, 'dressed_filtered': 154}
+SWEEP front edge_15_axis_v {'as_modelled': 77, 'dressed_filtered': 75}
+SWEEP rear sphere_40 {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP rear edge_15_axis_u {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP rear edge_15_axis_v {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP left sphere_40 {'as_modelled': 9, 'dressed_filtered': 5}
+SWEEP left edge_15_axis_u {'as_modelled': 2, 'dressed_filtered': 2}
+SWEEP left edge_15_axis_v {'as_modelled': 1, 'dressed_filtered': 1}
+SWEEP right sphere_40 {'as_modelled': 4, 'dressed_filtered': 4}
+SWEEP right edge_15_axis_u {'as_modelled': 1, 'dressed_filtered': 1}
+SWEEP right edge_15_axis_v {'as_modelled': 1, 'dressed_filtered': 1}
+SWEEP roof sphere_40 {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP roof edge_15_axis_u {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP roof edge_15_axis_v {'as_modelled': 0, 'dressed_filtered': 0}
+SWEEP front_left_45 sphere_40 {'as_modelled': 24, 'dressed_filtered': 17}
+SWEEP front_left_45 edge_15_axis_u {'as_modelled': 20, 'dressed_filtered': 12}

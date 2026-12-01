@@ -1,0 +1,10 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+Traceback (most recent call last):
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/review/run_mass.py", line 18, in <module>
+    t=time.time();tri=readstl(p);top=topology(tri);vol=abs(top['signed_volume_mm3']);samples=[M.fraction(tri,h) for h in [.2,.4]];ratios=[1-.8*s['infill_core_fraction'] for s in samples];row={'path':str(p.relative_to(ROOT)),'sha256':digest,'topology':top,'process_samples':samples,'fraction':ratios[0],'PETG_g':vol/1000*1.27*ratios[0],'solid_PETG_g':vol/1000*1.27,'grid_disagreement_g':vol/1000*1.27*abs(ratios[0]-ratios[1]),'printing':print_audit(tri)};save(dest,row);print('MASS',key,row['PETG_g'],'seconds',round(time.time()-t),flush=True)
+                                                                                              ~~~~~~~~~~^^^^^^^
+  File "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/out_bodywork/estimate_print_mass.py", line 32, in fraction
+    occ=np.zeros(tuple(len(a) for a in axes),dtype=bool);eps=S['ray_epsilon_mm']
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 150. PiB for an array with shape (676147, 648500, 385393) and data type bool
+pa_write() failed while trying to wake up the mainloop: Operation not permitted

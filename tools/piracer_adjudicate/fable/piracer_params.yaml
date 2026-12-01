@@ -1,0 +1,36 @@
+# PiRacer (WLToys R7 buggy + PiMount deck) dimensions. mm and degrees unless stated. Frame: base_link = rear-axle centre on the
+# ground, x forward, y left, z up (deepracer-genesis URDF convention). sd = 1-sigma estimate. Photos are ~/Pictures/PiCar/2026-10-18.
+# source: fit_top = measure/fit_top.py on #9 (nadir, scale from the caliper pin pitch 125.8 mm + tape mm ticks);
+#         fit_car = measure/fit_car.py (5 deck photos: deck CAD pose + tyre silhouettes + tape); cad = the user's PiMount STLs;
+#         photo = read by eye from a gridded crop; estimate = no direct measurement.
+car:
+  wheelbase: {value: 156.0, sd: 2.0, source: fit_top, method: "156.7+-1.7 (#9); fit_car 150-156 across weightings"}
+  track_front: {value: 144.0, sd: 4.0, source: fit_top, method: "outer tyre-to-tyre 171 (#9) minus tyre width; fit_car 130-142"}
+  track_rear: {value: 139.0, sd: 4.0, source: fit_top, method: "outer tyre-to-tyre 166 (#9) minus tyre width"}
+  wheel_radius: {value: 30.0, sd: 1.0, source: fit_top, method: "29.8+-0.4 (#9); #13 head-on tyre height agrees"}
+  tyre_width: {value: 27.0, sd: 3.0, source: photo, method: "#13 rear tyres head-on: tread face 24 mm + shoulders; #9 silhouette 30-37 incl. foreshortening"}
+  ground_clearance: {value: 28.0, sd: 6.0, source: photo, method: "#11 side view, tub bottom about at axle height; camera pitch unknown"}
+  tub_width: {value: 80.0, sd: 6.0, source: photo, method: "#9 chassis tub 2100 px at ~25 px/mm"}
+  tub_height: {value: 22.0, sd: 5.0, source: photo, method: "#11 side rail top ~50 mm above ground"}
+  chassis_x_rear: {value: -20.0, sd: 5.0, source: photo, method: "#9 rear shock tower; rear bumper posts at -49"}
+  chassis_x_front: {value: 190.0, sd: 6.0, source: photo, method: "#9 front skid plate"}
+  tower_top_z: {value: 52.0, sd: 8.0, source: photo, method: "#13 shock caps below the tyre tops; #2 caps just under the plate"}
+  hinge_inset: {value: 12.0, sd: 3.0, source: estimate, method: "steering knuckle pivot inboard of the wheel centre"}
+  steer_hinge_x: {value: 156.0, sd: 2.0, source: fit_top, method: "= wheelbase"}
+deck:
+  deck_dx: {value: 6.0, sd: 1.5, source: fit_car, method: "rear body pin 4.4-6.5 ahead of the rear axle; fit_top pin_x 9.1+-0.4"}
+  deck_dy: {value: -2.0, sd: 1.0, source: fit_car, method: "deck 2 mm to the right of the wheel centreline (fit_top pin_y -2.2)"}
+  deck_dz: {value: 52.0, sd: 4.0, source: fit_car, method: "adapter-bar origin 46-58 above ground (weighting-dependent); fit_top pin top 49.5+-3"}
+  deck_pitch: {value: 0.0, sd: 0.02, source: fit_car, method: "rad, nose-down +; fit -0.02..+0.01"}
+camera:
+  lens_y_bar: {value: 212.46, sd: 0.3, source: cad, method: "PiMount v1.3 Front STL lens hole centre (bar frame y)"}
+  lens_z_bar: {value: 67.0, sd: 0.3, source: cad, method: "PiMount v1.3 Front STL lens hole centre (bar frame z)"}
+  camera_pitch_deg: {value: 15.9, sd: 2.0, source: cad, method: "upright face tilt from vertical; assumes the camera board sits flat on it and the upright is not bent"}
+  # derived (see out/derived.yaml): lens at x=218.5, z=119 mm from base_link, 15.9 deg nose-down
+electronics:
+  motor_x: {value: 50.0, sd: 6.0, source: photo, method: "#9 motor can x 26..73, car RIGHT (y -21), axis along x, heatsink at the rear end"}
+  battery_x: {value: 46.0, sd: 6.0, source: photo, method: "#9 battery x 22..69, car LEFT (y +24)"}
+  esc_x: {value: 99.0, sd: 6.0, source: photo, method: "#9 ESC x 85..113, y +18"}
+  servo_x: {value: 100.0, sd: 8.0, source: photo, method: "#9 steering servo, car RIGHT (horn at y -56), x ~97"}
+markers:
+  tail_led_x: {value: -16.0, sd: 10.0, source: estimate, method: "no photo of the LED mounted; placed on the back bracket's rear face"}

@@ -1,0 +1,3693 @@
+{
+  "design": "astra",
+  "variant": "roll4",
+  "algorithm": {
+    "tag": "estimate",
+    "surface_max_edge_mm": 2.0,
+    "trajectory_grid_mm": 18.0,
+    "capsule_line_sample_mm": 3.0,
+    "wall_angle_step_deg": 0.5,
+    "advance_tolerance_mm": 0.02,
+    "probe_clearance_mm": 2.0,
+    "steering_sample_deg": 5.0,
+    "suspension_sample_mm": 2.0,
+    "fov_triangle_max_edge_mm": 2.0,
+    "added_shell_only": true
+  },
+  "deflection_mm": 3,
+  "dressed_note": "Fable-style point deletion sensitivity only. Same retained keep-outs for both designs. No reroute, continuity, bend radius, endpoint retention or feasibility established.",
+  "dressed_filter_audit": [
+    {
+      "name": "Motor_bullet_pos",
+      "samples": 2330,
+      "retained": 2330,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "Motor_bullet_heatshrink_pos",
+      "samples": 8762,
+      "retained": 8762,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "Motor_bullet_neg",
+      "samples": 2330,
+      "retained": 2330,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "Motor_bullet_heatshrink_neg",
+      "samples": 8762,
+      "retained": 8762,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "Motor_bullet_cable_tie",
+      "samples": 1070,
+      "retained": 1070,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "Plug_JR_ch0_ESC",
+      "samples": 1098,
+      "retained": 1098,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "Plug_JR_ch1_servo",
+      "samples": 1098,
+      "retained": 1098,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "Balance_JST_XH_3pin_pair",
+      "samples": 1314,
+      "retained": 1314,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "PWM0_ESC_lead_0",
+      "samples": 3800,
+      "retained": 2679,
+      "fraction_deleted": 0.29500000000000004
+    },
+    {
+      "name": "PWM0_ESC_lead_1",
+      "samples": 3830,
+      "retained": 2245,
+      "fraction_deleted": 0.41383812010443866
+    },
+    {
+      "name": "PWM1_steering_lead_0",
+      "samples": 4770,
+      "retained": 1507,
+      "fraction_deleted": 0.6840670859538784
+    },
+    {
+      "name": "PWM1_steering_lead_1",
+      "samples": 4783,
+      "retained": 1501,
+      "fraction_deleted": 0.6861802216182312
+    },
+    {
+      "name": "PWM1_steering_lead_2",
+      "samples": 4747,
+      "retained": 1438,
+      "fraction_deleted": 0.6970718348430588
+    },
+    {
+      "name": "Tail_LED_jumper_R",
+      "samples": 1218,
+      "retained": 327,
+      "fraction_deleted": 0.7315270935960592
+    },
+    {
+      "name": "Tail_LED_jumper_G",
+      "samples": 1256,
+      "retained": 326,
+      "fraction_deleted": 0.7404458598726115
+    },
+    {
+      "name": "Tail_LED_jumper_B",
+      "samples": 1299,
+      "retained": 327,
+      "fraction_deleted": 0.7482678983833718
+    },
+    {
+      "name": "Tail_LED_jumper_GND",
+      "samples": 1470,
+      "retained": 458,
+      "fraction_deleted": 0.6884353741496598
+    },
+    {
+      "name": "Balance_red",
+      "samples": 1570,
+      "retained": 50,
+      "fraction_deleted": 0.9681528662420382
+    },
+    {
+      "name": "Balance_white_UNCONNECTED",
+      "samples": 1570,
+      "retained": 50,
+      "fraction_deleted": 0.9681528662420382
+    },
+    {
+      "name": "Balance_black",
+      "samples": 1570,
+      "retained": 50,
+      "fraction_deleted": 0.9681528662420382
+    },
+    {
+      "name": "VIN_pigtail_red",
+      "samples": 2410,
+      "retained": 952,
+      "fraction_deleted": 0.6049792531120333
+    },
+    {
+      "name": "VIN_pigtail_black",
+      "samples": 2410,
+      "retained": 1450,
+      "fraction_deleted": 0.39834024896265563
+    },
+    {
+      "name": "ESC_power_lead_pos",
+      "samples": 1040,
+      "retained": 974,
+      "fraction_deleted": 0.06346153846153846
+    },
+    {
+      "name": "ESC_power_lead_neg",
+      "samples": 1040,
+      "retained": 974,
+      "fraction_deleted": 0.06346153846153846
+    },
+    {
+      "name": "Motor_lead_pos",
+      "samples": 1210,
+      "retained": 1210,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "ESC_motor_lead_pos",
+      "samples": 610,
+      "retained": 610,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "Motor_lead_neg",
+      "samples": 1690,
+      "retained": 1690,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "ESC_motor_lead_neg",
+      "samples": 610,
+      "retained": 610,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "CSI_white_16mm_ribbon",
+      "samples": 172765,
+      "retained": 116509,
+      "fraction_deleted": 0.32562150898619513
+    },
+    {
+      "name": "CSI_blue_stiffener_0",
+      "samples": 1106,
+      "retained": 1106,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "CSI_blue_stiffener_1",
+      "samples": 1106,
+      "retained": 1106,
+      "fraction_deleted": 0.0
+    },
+    {
+      "name": "Tail_LED_KY016_module_ESTIMATE",
+      "samples": 3982,
+      "retained": 0,
+      "fraction_deleted": 1.0
+    },
+    {
+      "name": "Tail_LED_flange_ESTIMATE",
+      "samples": 210,
+      "retained": 0,
+      "fraction_deleted": 1.0
+    },
+    {
+      "name": "Tail_LED_pin_R",
+      "samples": 120,
+      "retained": 0,
+      "fraction_deleted": 1.0
+    },
+    {
+      "name": "Tail_LED_jumper_housing_R",
+      "samples": 962,
+      "retained": 0,
+      "fraction_deleted": 1.0
+    },
+    {
+      "name": "Tail_LED_pin_G",
+      "samples": 120,
+      "retained": 0,
+      "fraction_deleted": 1.0
+    },
+    {
+      "name": "Tail_LED_jumper_housing_G",
+      "samples": 962,
+      "retained": 0,
+      "fraction_deleted": 1.0
+    },
+    {
+      "name": "Tail_LED_pin_B",
+      "samples": 120,
+      "retained": 0,
+      "fraction_deleted": 1.0
+    },
+    {
+      "name": "Tail_LED_jumper_housing_B",
+      "samples": 962,
+      "retained": 0,
+      "fraction_deleted": 1.0
+    },
+    {
+      "name": "Tail_LED_pin_GND",
+      "samples": 120,
+      "retained": 0,
+      "fraction_deleted": 1.0
+    },
+    {
+      "name": "Tail_LED_jumper_housing_GND",
+      "samples": 962,
+      "retained": 0,
+      "fraction_deleted": 1.0
+    }
+  ],
+  "bounds_mm": [
+    [
+      -52.400000393390656,
+      -83.20000022649765,
+      29.999999329447746
+    ],
+    [
+      244.3999946117401,
+      83.20000022649765,
+      169.20000314712524
+    ]
+  ],
+  "clearances": {
+    "method": "evaluated source meshes to bodywork BVH, source surfaces subdivided with explicit coverage error; triangle overlap/inside tests; zero lower bound is not automatically actual collision",
+    "objects": [
+      {
+        "object": "Raspberry_Pi_4_PCB_85x56_transverse",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 9.875045776367188,
+        "guaranteed_lower_bound_mm": 8.720345237987935,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_M2p5_standoff_-43_-4",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 19.233991622924805,
+        "guaranteed_lower_bound_mm": 18.079291084545552,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_M2p5_screw_head_-43_-4",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 20.563493728637695,
+        "guaranteed_lower_bound_mm": 19.408793190258443,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_M2p5_standoff_15_-4",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 29.56008529663086,
+        "guaranteed_lower_bound_mm": 28.405384758251607,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_M2p5_screw_head_15_-4",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 30.4312744140625,
+        "guaranteed_lower_bound_mm": 29.276573875683248,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_M2p5_standoff_-43_45",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 36.33562469482422,
+        "guaranteed_lower_bound_mm": 35.180924156444966,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_M2p5_screw_head_-43_45",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 36.54698181152344,
+        "guaranteed_lower_bound_mm": 35.392281273144185,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_corner_spacer_unscrewed",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 29.550981521606445,
+        "guaranteed_lower_bound_mm": 28.396280983227193,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_USB_C",
+        "category": "Pi_connectors",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 19.60601234436035,
+        "guaranteed_lower_bound_mm": 18.4513118059811,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_micro_HDMI_0",
+        "category": "Pi_connectors",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 31.144603729248047,
+        "guaranteed_lower_bound_mm": 29.989903190868795,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_micro_HDMI_1",
+        "category": "Pi_connectors",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 42.64814758300781,
+        "guaranteed_lower_bound_mm": 41.49344704462856,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_audio_jack",
+        "category": "Pi_connectors",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 36.49993133544922,
+        "guaranteed_lower_bound_mm": 35.345230797069966,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_CSI_connector",
+        "category": "Pi_connectors",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 47.101924896240234,
+        "guaranteed_lower_bound_mm": 45.94722435786098,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_Ethernet_RJ45",
+        "category": "Pi_connectors",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 9.584335327148438,
+        "guaranteed_lower_bound_mm": 8.429634788769185,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_port_dark_insert_0",
+        "category": "Pi_connectors",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 10.360588073730469,
+        "guaranteed_lower_bound_mm": 9.205887535351216,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_USB3_stack",
+        "category": "Pi_connectors",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 10.89205551147461,
+        "guaranteed_lower_bound_mm": 9.737354973095357,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_port_dark_insert_1",
+        "category": "Pi_connectors",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 12.162344932556152,
+        "guaranteed_lower_bound_mm": 11.0076443941769,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_USB3_blue_tongue_14",
+        "category": "Pi_connectors",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 14.168920516967773,
+        "guaranteed_lower_bound_mm": 13.014219978588521,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_USB3_blue_tongue_20",
+        "category": "Pi_connectors",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 19.260971069335938,
+        "guaranteed_lower_bound_mm": 18.106270530956685,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_USB2_stack",
+        "category": "Pi_connectors",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 9.573479652404785,
+        "guaranteed_lower_bound_mm": 8.418779114025533,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_port_dark_insert_2",
+        "category": "Pi_connectors",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 10.34978199005127,
+        "guaranteed_lower_bound_mm": 9.195081451672017,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_BCM2711_package",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 46.6358757019043,
+        "guaranteed_lower_bound_mm": 45.481175163525045,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_RAM",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 51.33241653442383,
+        "guaranteed_lower_bound_mm": 50.177715996044576,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_cooler_base",
+        "category": "cooler",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 43.4759635925293,
+        "guaranteed_lower_bound_mm": 42.321263054150045,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_cooler_fin_0",
+        "category": "cooler",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 44.55979919433594,
+        "guaranteed_lower_bound_mm": 43.405098655956685,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_cooler_fin_1",
+        "category": "cooler",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 46.226661682128906,
+        "guaranteed_lower_bound_mm": 45.071961143749654,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_cooler_fin_2",
+        "category": "cooler",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 47.965755462646484,
+        "guaranteed_lower_bound_mm": 46.81105492426723,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_cooler_fin_3",
+        "category": "cooler",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.769630432128906,
+        "guaranteed_lower_bound_mm": 48.614929893749654,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_cooler_fin_4",
+        "category": "cooler",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 51.63157653808594,
+        "guaranteed_lower_bound_mm": 50.476875999706685,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_cooler_fin_5",
+        "category": "cooler",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 53.54552459716797,
+        "guaranteed_lower_bound_mm": 52.390824058788716,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_cooler_fin_6",
+        "category": "cooler",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 52.1424446105957,
+        "guaranteed_lower_bound_mm": 50.98774407221645,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_cooler_fin_7",
+        "category": "cooler",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.700958251953125,
+        "guaranteed_lower_bound_mm": 48.54625771357387,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Pi_GPIO_40pin",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 35.98141098022461,
+        "guaranteed_lower_bound_mm": 34.82671044184536,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_0_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 40.19675827026367,
+        "guaranteed_lower_bound_mm": 39.04205773188442,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_0_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 40.20235824584961,
+        "guaranteed_lower_bound_mm": 39.04765770747036,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_1_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 42.73240280151367,
+        "guaranteed_lower_bound_mm": 41.57770226313442,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_1_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 42.737850189208984,
+        "guaranteed_lower_bound_mm": 41.58314965082973,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_2_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 45.26853561401367,
+        "guaranteed_lower_bound_mm": 44.11383507563442,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_2_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 45.27383804321289,
+        "guaranteed_lower_bound_mm": 44.11913750483364,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_3_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 47.80506896972656,
+        "guaranteed_lower_bound_mm": 46.65036843134731,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_3_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 47.81025695800781,
+        "guaranteed_lower_bound_mm": 46.65555641962856,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_4_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 50.34196472167969,
+        "guaranteed_lower_bound_mm": 49.187264183300435,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_4_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 50.347042083740234,
+        "guaranteed_lower_bound_mm": 49.19234154536098,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_5_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 52.87914276123047,
+        "guaranteed_lower_bound_mm": 51.724442222851216,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_5_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 52.884124755859375,
+        "guaranteed_lower_bound_mm": 51.72942421748012,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_6_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 55.41659164428711,
+        "guaranteed_lower_bound_mm": 54.26189110590786,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_6_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 55.42148208618164,
+        "guaranteed_lower_bound_mm": 54.26678154780239,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_7_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 57.95426940917969,
+        "guaranteed_lower_bound_mm": 56.799568870800435,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_7_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 57.95906448364258,
+        "guaranteed_lower_bound_mm": 56.804363945263326,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_8_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 60.49211883544922,
+        "guaranteed_lower_bound_mm": 59.337418297069966,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_8_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 60.496849060058594,
+        "guaranteed_lower_bound_mm": 59.34214852167934,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_9_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 62.87697982788086,
+        "guaranteed_lower_bound_mm": 61.72227928950161,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_9_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 62.88241958618164,
+        "guaranteed_lower_bound_mm": 61.72771904780239,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_10_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 60.380615234375,
+        "guaranteed_lower_bound_mm": 59.22591469599575,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_10_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 60.38632583618164,
+        "guaranteed_lower_bound_mm": 59.23162529780239,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_11_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 57.888038635253906,
+        "guaranteed_lower_bound_mm": 56.733338096874654,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_11_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 57.89406204223633,
+        "guaranteed_lower_bound_mm": 56.739361503857076,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_12_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 55.3997688293457,
+        "guaranteed_lower_bound_mm": 54.24506829096645,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_12_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 55.4061279296875,
+        "guaranteed_lower_bound_mm": 54.25142739130825,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_13_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 52.916419982910156,
+        "guaranteed_lower_bound_mm": 51.761719444530904,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_13_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 52.92313766479492,
+        "guaranteed_lower_bound_mm": 51.76843712641567,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_14_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 50.4387092590332,
+        "guaranteed_lower_bound_mm": 49.28400872065395,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_14_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 50.44582748413086,
+        "guaranteed_lower_bound_mm": 49.29112694575161,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_15_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 47.9675178527832,
+        "guaranteed_lower_bound_mm": 46.81281731440395,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_15_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 47.97507095336914,
+        "guaranteed_lower_bound_mm": 46.82037041498989,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_16_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 45.503902435302734,
+        "guaranteed_lower_bound_mm": 44.34920189692348,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_16_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 45.511940002441406,
+        "guaranteed_lower_bound_mm": 44.357239464062154,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_17_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 43.04916763305664,
+        "guaranteed_lower_bound_mm": 41.89446709467739,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_17_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 43.057735443115234,
+        "guaranteed_lower_bound_mm": 41.90303490473598,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_18_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 40.604923248291016,
+        "guaranteed_lower_bound_mm": 39.45022270991176,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_18_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 40.61409378051758,
+        "guaranteed_lower_bound_mm": 39.459393242138326,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_19_-1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 38.173187255859375,
+        "guaranteed_lower_bound_mm": 37.01848671748012,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "GPIO_pin_19_+1",
+        "category": "Pi",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 38.18302917480469,
+        "guaranteed_lower_bound_mm": 37.028328636425435,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 31.40636444091797,
+        "guaranteed_lower_bound_mm": 30.251663902538716,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_GPIO_stackable_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 37.343746185302734,
+        "guaranteed_lower_bound_mm": 36.18904564692348,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_M2p5_standoff_-43_-4",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 20.357440948486328,
+        "guaranteed_lower_bound_mm": 19.202740410107076,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_M2p5_screw_head_-43_-4",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 34.04613494873047,
+        "guaranteed_lower_bound_mm": 32.891434410351216,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_M2p5_standoff_15_-4",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 30.27199363708496,
+        "guaranteed_lower_bound_mm": 29.11729309870571,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_M2p5_screw_head_15_-4",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 41.203582763671875,
+        "guaranteed_lower_bound_mm": 40.04888222529262,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_M2p5_standoff_-43_45",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 33.2332878112793,
+        "guaranteed_lower_bound_mm": 32.078587272900045,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_M2p5_screw_head_-43_45",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 33.69820785522461,
+        "guaranteed_lower_bound_mm": 32.54350731684536,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_M2p5_standoff_15_45",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 30.224355697631836,
+        "guaranteed_lower_bound_mm": 29.069655159252584,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_M2p5_screw_head_15_45",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 41.065940856933594,
+        "guaranteed_lower_bound_mm": 39.91124031855434,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PCA9685",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 54.85285568237305,
+        "guaranteed_lower_bound_mm": 53.698155143993795,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_buck_inductor",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.435691833496094,
+        "guaranteed_lower_bound_mm": 47.28099129511684,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_capacitor_0",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 44.05997848510742,
+        "guaranteed_lower_bound_mm": 42.90527794672817,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_capacitor_1",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 51.51325607299805,
+        "guaranteed_lower_bound_mm": 50.358555534618795,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_0_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 35.98326873779297,
+        "guaranteed_lower_bound_mm": 34.828568199413716,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_0_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 38.182674407958984,
+        "guaranteed_lower_bound_mm": 37.02797386957973,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_0_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 39.434661865234375,
+        "guaranteed_lower_bound_mm": 38.27996132685512,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_0_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 40.80649948120117,
+        "guaranteed_lower_bound_mm": 39.65179894282192,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_1_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 37.08367156982422,
+        "guaranteed_lower_bound_mm": 35.928971031444966,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_1_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 39.29681396484375,
+        "guaranteed_lower_bound_mm": 38.1421134264645,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_1_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 40.51438522338867,
+        "guaranteed_lower_bound_mm": 39.35968468500942,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_1_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 41.850852966308594,
+        "guaranteed_lower_bound_mm": 40.69615242792934,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_2_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 38.321075439453125,
+        "guaranteed_lower_bound_mm": 37.16637490107387,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_2_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 40.530235290527344,
+        "guaranteed_lower_bound_mm": 39.37553475214809,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_2_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 41.721004486083984,
+        "guaranteed_lower_bound_mm": 40.56630394770473,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_2_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 43.020015716552734,
+        "guaranteed_lower_bound_mm": 41.86531517817348,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_3_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 39.682674407958984,
+        "guaranteed_lower_bound_mm": 38.52797386957973,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_3_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 41.87813949584961,
+        "guaranteed_lower_bound_mm": 40.72343895747036,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_3_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 43.03553771972656,
+        "guaranteed_lower_bound_mm": 41.88083718134731,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_3_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 44.30408477783203,
+        "guaranteed_lower_bound_mm": 43.14938423945278,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_4_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 41.15613555908203,
+        "guaranteed_lower_bound_mm": 40.00143502070278,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_4_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 43.3331298828125,
+        "guaranteed_lower_bound_mm": 42.17842934443325,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_4_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 44.452659606933594,
+        "guaranteed_lower_bound_mm": 43.29795906855434,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_4_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 45.68611526489258,
+        "guaranteed_lower_bound_mm": 44.531414726513326,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_5_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 42.72979736328125,
+        "guaranteed_lower_bound_mm": 41.575096824902,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_5_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 44.88475799560547,
+        "guaranteed_lower_bound_mm": 43.730057457226216,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_5_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 45.96650695800781,
+        "guaranteed_lower_bound_mm": 44.81180641962856,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_5_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 47.16038513183594,
+        "guaranteed_lower_bound_mm": 46.005684593456685,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_6_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 44.39287185668945,
+        "guaranteed_lower_bound_mm": 43.2381713183102,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_6_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 46.52314376831055,
+        "guaranteed_lower_bound_mm": 45.368443229931295,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_6_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 47.56764221191406,
+        "guaranteed_lower_bound_mm": 46.41294167353481,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_6_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.70536422729492,
+        "guaranteed_lower_bound_mm": 47.55066368891567,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_7_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 46.13591384887695,
+        "guaranteed_lower_bound_mm": 44.9812133104977,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_7_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.23968505859375,
+        "guaranteed_lower_bound_mm": 47.0849845202145,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_7_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.61113357543945,
+        "guaranteed_lower_bound_mm": 47.4564330370602,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_7_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.88135528564453,
+        "guaranteed_lower_bound_mm": 47.72665474726528,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_8_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 47.950191497802734,
+        "guaranteed_lower_bound_mm": 46.79549095942348,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_8_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.57619094848633,
+        "guaranteed_lower_bound_mm": 47.421490410107076,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_8_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.7663688659668,
+        "guaranteed_lower_bound_mm": 47.611668327587545,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_8_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.80918502807617,
+        "guaranteed_lower_bound_mm": 47.65448448969692,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_9_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.82793426513672,
+        "guaranteed_lower_bound_mm": 48.673233726757466,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_9_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.744659423828125,
+        "guaranteed_lower_bound_mm": 47.58995888544887,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_9_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.7875862121582,
+        "guaranteed_lower_bound_mm": 47.63288567377895,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_9_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.83051300048828,
+        "guaranteed_lower_bound_mm": 47.67581246210903,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_10_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 51.76222610473633,
+        "guaranteed_lower_bound_mm": 50.607525566357076,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_10_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.88334655761719,
+        "guaranteed_lower_bound_mm": 47.728646019237935,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_10_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.926307678222656,
+        "guaranteed_lower_bound_mm": 47.771607139843404,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_10_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.969276428222656,
+        "guaranteed_lower_bound_mm": 47.814575889843404,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_11_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 53.7469596862793,
+        "guaranteed_lower_bound_mm": 52.592259147900045,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_11_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.07354736328125,
+        "guaranteed_lower_bound_mm": 47.918846824902,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_11_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.116512298583984,
+        "guaranteed_lower_bound_mm": 47.96181176020473,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_11_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.159461975097656,
+        "guaranteed_lower_bound_mm": 48.004761436718404,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_12_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 54.138389587402344,
+        "guaranteed_lower_bound_mm": 52.98368904902309,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_12_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.28362274169922,
+        "guaranteed_lower_bound_mm": 48.128922203319966,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_12_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.416744232177734,
+        "guaranteed_lower_bound_mm": 48.26204369379848,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_12_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.459590911865234,
+        "guaranteed_lower_bound_mm": 48.30489037348598,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_13_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 53.815860748291016,
+        "guaranteed_lower_bound_mm": 52.66116020991176,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_13_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.46048355102539,
+        "guaranteed_lower_bound_mm": 48.30578301264614,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_13_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.66804504394531,
+        "guaranteed_lower_bound_mm": 48.51334450556606,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_13_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.88740158081055,
+        "guaranteed_lower_bound_mm": 48.732701042431295,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_14_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 51.67789840698242,
+        "guaranteed_lower_bound_mm": 50.52319786860317,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_14_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.63734817504883,
+        "guaranteed_lower_bound_mm": 48.482647636669576,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_14_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.844234466552734,
+        "guaranteed_lower_bound_mm": 48.68953392817348,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_14_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 50.11344909667969,
+        "guaranteed_lower_bound_mm": 48.958748558300435,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_15_header",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.5778923034668,
+        "guaranteed_lower_bound_mm": 48.423191765087545,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_15_pin_PWM",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 49.814212799072266,
+        "guaranteed_lower_bound_mm": 48.65951226069301,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_15_pin_V+",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 50.02040481567383,
+        "guaranteed_lower_bound_mm": 48.865704277294576,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_PWM_15_pin_GND",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 50.28949737548828,
+        "guaranteed_lower_bound_mm": 49.13479683710903,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_VIN_screw_terminal",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 33.20109176635742,
+        "guaranteed_lower_bound_mm": 32.04639122797817,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_VIN_screw_minus",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 37.175106048583984,
+        "guaranteed_lower_bound_mm": 36.02040551020473,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_VIN_wire_entry_minus",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 33.701053619384766,
+        "guaranteed_lower_bound_mm": 32.54635308100551,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_VIN_screw_plus",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 36.7326545715332,
+        "guaranteed_lower_bound_mm": 35.57795403315395,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "HAT_VIN_wire_entry_plus",
+        "category": "HAT",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 33.314353942871094,
+        "guaranteed_lower_bound_mm": 32.15965340449184,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Camera_Module_2_nominal_PCB",
+        "category": "camera",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 18.94199562072754,
+        "guaranteed_lower_bound_mm": 17.787295082348287,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Camera_lens_barrel",
+        "category": "camera",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 20.595788955688477,
+        "guaranteed_lower_bound_mm": 19.441088417309224,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Camera_lens_glass",
+        "category": "camera",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 21.401403427124023,
+        "guaranteed_lower_bound_mm": 20.24670288874477,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Camera_mount_M2_-10.5_-8.5",
+        "category": "camera",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 34.49104309082031,
+        "guaranteed_lower_bound_mm": 33.33634255244106,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Camera_mount_M2_-10.5_4.5",
+        "category": "camera",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 23.1712646484375,
+        "guaranteed_lower_bound_mm": 22.016564110058248,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Camera_mount_M2_10.5_-8.5",
+        "category": "camera",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 33.360923767089844,
+        "guaranteed_lower_bound_mm": 32.20622322871059,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Camera_mount_M2_10.5_4.5",
+        "category": "camera",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 22.278900146484375,
+        "guaranteed_lower_bound_mm": 21.124199608105123,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Camera_FFC_connector",
+        "category": "camera",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 35.47218322753906,
+        "guaranteed_lower_bound_mm": 34.31748268915981,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "LiPo_blue_wrapped_pack",
+        "category": "battery",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 32.86719512939453,
+        "guaranteed_lower_bound_mm": 31.71249459101528,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Battery_retainer_rail_16",
+        "category": "battery",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 40.07796096801758,
+        "guaranteed_lower_bound_mm": 38.923260429638326,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Battery_retainer_rail_28",
+        "category": "battery",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 31.862199783325195,
+        "guaranteed_lower_bound_mm": 30.707499244945943,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Battery_centre_strap",
+        "category": "battery",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 30.70854377746582,
+        "guaranteed_lower_bound_mm": 29.553843239086568,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Battery_main_2pin_connector_pair",
+        "category": "battery",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 31.608963012695312,
+        "guaranteed_lower_bound_mm": 30.45426247431606,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "ESC_case",
+        "category": "ESC",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 47.29999542236328,
+        "guaranteed_lower_bound_mm": 46.14529488398403,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "ESC_power_switch",
+        "category": "ESC",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 44.29999542236328,
+        "guaranteed_lower_bound_mm": 43.14529488398403,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Steering_servo",
+        "category": "servo",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 26.77277946472168,
+        "guaranteed_lower_bound_mm": 25.618078926342427,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Steering_servo_output",
+        "category": "servo",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 26.002735137939453,
+        "guaranteed_lower_bound_mm": 24.8480345995602,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Steering_servo_white_horn",
+        "category": "servo",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 26.468488693237305,
+        "guaranteed_lower_bound_mm": 25.313788154858052,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Steering_drag_link",
+        "category": "servo",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 29.163536071777344,
+        "guaranteed_lower_bound_mm": 28.00883553339809,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Motor_bullet_pos",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 52.36473083496094,
+        "guaranteed_lower_bound_mm": 51.210030296581685,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Motor_bullet_heatshrink_pos",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 51.375343322753906,
+        "guaranteed_lower_bound_mm": 50.220642784374654,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Motor_bullet_neg",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 47.27604675292969,
+        "guaranteed_lower_bound_mm": 46.121346214550435,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Motor_bullet_heatshrink_neg",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 46.26410675048828,
+        "guaranteed_lower_bound_mm": 45.10940621210903,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Motor_bullet_cable_tie",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 45.66631317138672,
+        "guaranteed_lower_bound_mm": 44.511612633007466,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Plug_JR_ch0_ESC",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 38.211612701416016,
+        "guaranteed_lower_bound_mm": 37.05691216303676,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Plug_JR_ch1_servo",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 39.25505828857422,
+        "guaranteed_lower_bound_mm": 38.100357750194966,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Jumper_housing_ch2_R",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 38.43448257446289,
+        "guaranteed_lower_bound_mm": 37.27978203608364,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Jumper_housing_ch3_G",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 38.61144256591797,
+        "guaranteed_lower_bound_mm": 37.456742027538716,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Jumper_housing_ch4_B",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 38.788421630859375,
+        "guaranteed_lower_bound_mm": 37.63372109248012,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Jumper_housing_ch5_GND",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 39.44439697265625,
+        "guaranteed_lower_bound_mm": 38.289696434277,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Balance_JST_XH_3pin_pair",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 14.70445442199707,
+        "guaranteed_lower_bound_mm": 13.549753883617818,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "PWM0_ESC_lead_0",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 12.5110502243042,
+        "guaranteed_lower_bound_mm": 11.356349685924947,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "PWM0_ESC_lead_1",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 11.467079162597656,
+        "guaranteed_lower_bound_mm": 10.312378624218404,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "PWM1_steering_lead_0",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 11.448225975036621,
+        "guaranteed_lower_bound_mm": 10.293525436657369,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "PWM1_steering_lead_1",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 11.45077896118164,
+        "guaranteed_lower_bound_mm": 10.296078422802388,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "PWM1_steering_lead_2",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 11.453498840332031,
+        "guaranteed_lower_bound_mm": 10.298798301952779,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_jumper_R",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 27.940052032470703,
+        "guaranteed_lower_bound_mm": 26.78535149409145,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_jumper_G",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 28.108163833618164,
+        "guaranteed_lower_bound_mm": 26.95346329523891,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_jumper_B",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 28.281248092651367,
+        "guaranteed_lower_bound_mm": 27.126547554272115,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_jumper_GND",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 28.394775390625,
+        "guaranteed_lower_bound_mm": 27.240074852245748,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Balance_red",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 14.555060386657715,
+        "guaranteed_lower_bound_mm": 13.400359848278462,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Balance_white_UNCONNECTED",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 12.36052131652832,
+        "guaranteed_lower_bound_mm": 11.205820778149068,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Balance_black",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 10.16592025756836,
+        "guaranteed_lower_bound_mm": 9.011219719189107,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "VIN_pigtail_red",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 13.234345436096191,
+        "guaranteed_lower_bound_mm": 12.079644897716939,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "VIN_pigtail_black",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 11.986988067626953,
+        "guaranteed_lower_bound_mm": 10.8322875292477,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Battery_main_pos",
+        "category": "battery",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 35.034454345703125,
+        "guaranteed_lower_bound_mm": 33.87975380732387,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Battery_main_neg",
+        "category": "battery",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 32.07109451293945,
+        "guaranteed_lower_bound_mm": 30.9163939745602,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "ESC_power_lead_pos",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 36.559722900390625,
+        "guaranteed_lower_bound_mm": 35.40502236201137,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "ESC_power_lead_neg",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 33.720699310302734,
+        "guaranteed_lower_bound_mm": 32.56599877192348,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Motor_lead_pos",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 31.758520126342773,
+        "guaranteed_lower_bound_mm": 30.60381958796352,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "ESC_motor_lead_pos",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 52.885311126708984,
+        "guaranteed_lower_bound_mm": 51.73061058832973,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Motor_lead_neg",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 41.37290954589844,
+        "guaranteed_lower_bound_mm": 40.218209007519185,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "ESC_motor_lead_neg",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 47.77699279785156,
+        "guaranteed_lower_bound_mm": 46.62229225947231,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "CSI_white_16mm_ribbon",
+        "category": "ribbon",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 17.288959503173828,
+        "guaranteed_lower_bound_mm": 16.134258964794576,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "CSI_blue_stiffener_0",
+        "category": "ribbon",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 48.66288375854492,
+        "guaranteed_lower_bound_mm": 47.50818322016567,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "CSI_blue_stiffener_1",
+        "category": "ribbon",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 39.05605697631836,
+        "guaranteed_lower_bound_mm": 37.90135643793911,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_KY016_module_ESTIMATE",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 45.40819549560547,
+        "guaranteed_lower_bound_mm": 44.253494957226216,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_body_ESTIMATE",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 40.98662185668945,
+        "guaranteed_lower_bound_mm": 39.8319213183102,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_flange_ESTIMATE",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 47.9642219543457,
+        "guaranteed_lower_bound_mm": 46.80952141596645,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_pin_R",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 55.56606674194336,
+        "guaranteed_lower_bound_mm": 54.41136620356411,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_jumper_housing_R",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 50.1301155090332,
+        "guaranteed_lower_bound_mm": 48.97541497065395,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_pin_G",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 57.063987731933594,
+        "guaranteed_lower_bound_mm": 55.90928719355434,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_jumper_housing_G",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 50.38727951049805,
+        "guaranteed_lower_bound_mm": 49.232578972118795,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_pin_B",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 56.41288757324219,
+        "guaranteed_lower_bound_mm": 55.258187034862935,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_jumper_housing_B",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 50.56438446044922,
+        "guaranteed_lower_bound_mm": 49.409683922069966,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_pin_GND",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 54.38349533081055,
+        "guaranteed_lower_bound_mm": 53.228794792431295,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      },
+      {
+        "object": "Tail_LED_jumper_housing_GND",
+        "category": "wiring",
+        "tag": "CAD",
+        "sampled_surface_gap_mm": 50.741485595703125,
+        "guaranteed_lower_bound_mm": 49.58678505732387,
+        "sampling_error_mm": 1.1547005383792517,
+        "surface_intersection": false,
+        "inside_shell_solid": false,
+        "pass_noninterference": true
+      }
+    ],
+    "groups": {
+      "Pi": {
+        "min_clearance_lower_bound_mm": 8.720345237987935,
+        "sample_gap_mm": 9.875045776367188,
+        "object": "Raspberry_Pi_4_PCB_85x56_transverse",
+        "pass": true
+      },
+      "Pi_connectors": {
+        "min_clearance_lower_bound_mm": 8.418779114025533,
+        "sample_gap_mm": 9.573479652404785,
+        "object": "Pi_USB2_stack",
+        "pass": true
+      },
+      "cooler": {
+        "min_clearance_lower_bound_mm": 42.321263054150045,
+        "sample_gap_mm": 43.4759635925293,
+        "object": "Pi_cooler_base",
+        "pass": true
+      },
+      "HAT": {
+        "min_clearance_lower_bound_mm": 19.202740410107076,
+        "sample_gap_mm": 20.357440948486328,
+        "object": "HAT_M2p5_standoff_-43_-4",
+        "pass": true
+      },
+      "camera": {
+        "min_clearance_lower_bound_mm": 17.787295082348287,
+        "sample_gap_mm": 18.94199562072754,
+        "object": "Camera_Module_2_nominal_PCB",
+        "pass": true
+      },
+      "battery": {
+        "min_clearance_lower_bound_mm": 29.553843239086568,
+        "sample_gap_mm": 30.70854377746582,
+        "object": "Battery_centre_strap",
+        "pass": true
+      },
+      "ESC": {
+        "min_clearance_lower_bound_mm": 43.14529488398403,
+        "sample_gap_mm": 44.29999542236328,
+        "object": "ESC_power_switch",
+        "pass": true
+      },
+      "servo": {
+        "min_clearance_lower_bound_mm": 24.8480345995602,
+        "sample_gap_mm": 26.002735137939453,
+        "object": "Steering_servo_output",
+        "pass": true
+      },
+      "wiring": {
+        "min_clearance_lower_bound_mm": 9.011219719189107,
+        "sample_gap_mm": 10.16592025756836,
+        "object": "Balance_black",
+        "pass": true
+      },
+      "ribbon": {
+        "min_clearance_lower_bound_mm": 16.134258964794576,
+        "sample_gap_mm": 17.288959503173828,
+        "object": "CSI_white_16mm_ribbon",
+        "pass": true
+      }
+    },
+    "pass": true
+  },
+  "fov": {
+    "tag": "CAD",
+    "pass": true,
+    "min_angular_margin_deg": 8.020409044320619,
+    "min_halfspace_separation_bound_mm": 7.364098873348527,
+    "intruding_sample_count": 0,
+    "surface_sample_error_mm": 1.1547005383792517,
+    "method": "Rectangular perspective frustum half-angles 65/45 deg including requested margin. Each triangle coverage ball must lie outside a normalized frustum halfspace, including back plane. Separate projected-plane angular errors reported; bodywork only, no lens window."
+  },
+  "walls": {
+    "as_modelled": {
+      "pass": true,
+      "rows": [
+        {
+          "tag": "CAD",
+          "direction": "front",
+          "min_by_category_mm": {
+            "Pi": 106.14562338960253,
+            "Pi_connectors": 109.6033771832166,
+            "cooler": 138.43719982675242,
+            "HAT": 106.79153964810018,
+            "camera": 8.752505715405208,
+            "battery": 130.0065163991926,
+            "ESC": 110.91463412901935,
+            "servo": 86.93648451141046,
+            "wiring": 114.69382349697977,
+            "ribbon": 24.566228921925287
+          },
+          "required_mm": 5.0,
+          "pass": true,
+          "worst": {
+            "gap_mm": 8.752505715405208,
+            "object": "Camera_lens_barrel",
+            "normal": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "plane_support_mm": 244.3999946117401,
+            "angle_offset_deg": 0.0,
+            "angular_bound_mm": 1.6973270816452681
+          }
+        },
+        {
+          "tag": "CAD",
+          "direction": "left",
+          "min_by_category_mm": {
+            "Pi": 33.473412926708924,
+            "Pi_connectors": 40.24777510336565,
+            "cooler": 59.675154696618776,
+            "HAT": 34.70793315342592,
+            "camera": 60.602521239605935,
+            "battery": 41.50267266801523,
+            "ESC": 42.00267368129419,
+            "servo": 94.50267576745675,
+            "wiring": 27.360975231444108,
+            "ribbon": 14.969896014248592
+          },
+          "required_mm": 5.0,
+          "pass": true,
+          "worst": {
+            "gap_mm": 14.969896014248592,
+            "object": "CSI_white_16mm_ribbon",
+            "normal": [
+              6.123233995736766e-17,
+              1.0,
+              0.0
+            ],
+            "plane_support_mm": 83.20000022649766,
+            "angle_offset_deg": 0.0,
+            "angular_bound_mm": 1.6973270816452681
+          }
+        },
+        {
+          "tag": "CAD",
+          "direction": "rear",
+          "min_by_category_mm": {
+            "Pi": 104.9666364253171,
+            "Pi_connectors": 107.91975546499812,
+            "cooler": 128.9280908661239,
+            "HAT": 106.15422398087675,
+            "camera": 229.48698866200013,
+            "battery": 71.06077806225942,
+            "ESC": 134.95626863009227,
+            "servo": 139.90601559263592,
+            "wiring": 38.635847579156625,
+            "ribbon": 96.67248961822942
+          },
+          "required_mm": 5.0,
+          "pass": true,
+          "worst": {
+            "gap_mm": 38.635847579156625,
+            "object": "Tail_LED_body_ESTIMATE",
+            "normal": [
+              -1.0,
+              1.2246467991473532e-16,
+              0.0
+            ],
+            "plane_support_mm": 52.40000039339066,
+            "angle_offset_deg": 0.0,
+            "angular_bound_mm": 1.6973270816452681
+          }
+        },
+        {
+          "tag": "CAD",
+          "direction": "right",
+          "min_by_category_mm": {
+            "Pi": 38.711081679379234,
+            "Pi_connectors": 36.056413735663185,
+            "cooler": 77.2952020181619,
+            "HAT": 57.12771737149883,
+            "camera": 53.86526716270954,
+            "battery": 85.50267429224182,
+            "ESC": 85.00267421028543,
+            "servo": 42.2526741879337,
+            "wiring": 41.699449952160606,
+            "ribbon": 64.48242972170623
+          },
+          "required_mm": 5.0,
+          "pass": true,
+          "worst": {
+            "gap_mm": 36.056413735663185,
+            "object": "Pi_USB3_blue_tongue_20",
+            "normal": [
+              -1.8369701987210297e-16,
+              -1.0,
+              0.0
+            ],
+            "plane_support_mm": 83.20000022649766,
+            "angle_offset_deg": 0.0,
+            "angular_bound_mm": 1.6973270816452681
+          }
+        },
+        {
+          "tag": "CAD",
+          "direction": "roof",
+          "min_by_category_mm": {
+            "Pi": 61.271998520409326,
+            "Pi_connectors": 63.264581795250635,
+            "cooler": 66.5506305652015,
+            "HAT": 43.36967640689538,
+            "camera": 16.585912044560175,
+            "battery": 111.55636184981988,
+            "ESC": 121.48191589280337,
+            "servo": 117.24707433155702,
+            "wiring": 19.243489439999323,
+            "ribbon": 38.63499635032342
+          },
+          "required_mm": 10.0,
+          "pass": true,
+          "worst": {
+            "gap_mm": 16.585912044560175,
+            "object": "Camera_Module_2_nominal_PCB",
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "plane_support_mm": 169.20000314712524,
+            "angle_offset_deg": 0.0,
+            "angular_bound_mm": 1.6973270816452681
+          }
+        }
+      ],
+      "method": "support planes over actual shell vertices, continuous angle bound applied between sampled orientations; full support surface, no hull mesh substituted for finite impactors"
+    },
+    "dressed_filtered": {
+      "pass": true,
+      "rows": [
+        {
+          "tag": "CAD",
+          "direction": "front",
+          "min_by_category_mm": {
+            "Pi": 106.14562338960253,
+            "Pi_connectors": 109.6033771832166,
+            "cooler": 138.43719982675242,
+            "HAT": 106.79153964810018,
+            "camera": 8.752505715405208,
+            "battery": 130.0065163991926,
+            "ESC": 110.91463412901935,
+            "servo": 86.93648451141046,
+            "wiring": 116.55260953009484,
+            "ribbon": 24.566228530094847
+          },
+          "required_mm": 5.0,
+          "pass": true,
+          "worst": {
+            "gap_mm": 8.752505715405208,
+            "object": "Camera_lens_barrel",
+            "normal": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "plane_support_mm": 244.3999946117401,
+            "angle_offset_deg": 0.0,
+            "angular_bound_mm": 1.6973270816452681
+          }
+        },
+        {
+          "tag": "CAD",
+          "direction": "left",
+          "min_by_category_mm": {
+            "Pi": 33.473412926708924,
+            "Pi_connectors": 40.24777510336565,
+            "cooler": 59.675154696618776,
+            "HAT": 34.70793315342592,
+            "camera": 60.602521239605935,
+            "battery": 41.50267266801523,
+            "ESC": 42.00267368129419,
+            "servo": 94.50267576745675,
+            "wiring": 32.59971314485239,
+            "ribbon": 33.68369114485238
+          },
+          "required_mm": 5.0,
+          "pass": true,
+          "worst": {
+            "gap_mm": 32.59971314485239,
+            "object": "PWM0_ESC_lead_1",
+            "normal": [
+              6.123233995736766e-17,
+              1.0,
+              0.0
+            ],
+            "plane_support_mm": 83.20000022649766,
+            "angle_offset_deg": 0.0,
+            "angular_bound_mm": 1.6973270816452681
+          }
+        },
+        {
+          "tag": "CAD",
+          "direction": "rear",
+          "min_by_category_mm": {
+            "Pi": 104.9666364253171,
+            "Pi_connectors": 107.91975546499812,
+            "cooler": 128.9280908661239,
+            "HAT": 106.15422398087675,
+            "camera": 229.48698866200013,
+            "battery": 71.06077806225942,
+            "ESC": 134.95626863009227,
+            "servo": 139.90601559263592,
+            "wiring": 38.635847579156625,
+            "ribbon": 109.96193397401534
+          },
+          "required_mm": 5.0,
+          "pass": true,
+          "worst": {
+            "gap_mm": 38.635847579156625,
+            "object": "Tail_LED_body_ESTIMATE",
+            "normal": [
+              -1.0,
+              1.2246467991473532e-16,
+              0.0
+            ],
+            "plane_support_mm": 52.40000039339066,
+            "angle_offset_deg": 0.0,
+            "angular_bound_mm": 1.6973270816452681
+          }
+        },
+        {
+          "tag": "CAD",
+          "direction": "right",
+          "min_by_category_mm": {
+            "Pi": 38.711081679379234,
+            "Pi_connectors": 36.056413735663185,
+            "cooler": 77.2952020181619,
+            "HAT": 57.12771737149883,
+            "camera": 53.86526716270954,
+            "battery": 85.50267429224182,
+            "ESC": 85.00267421028543,
+            "servo": 42.2526741879337,
+            "wiring": 41.699450144852406,
+            "ribbon": 64.48242909792545
+          },
+          "required_mm": 5.0,
+          "pass": true,
+          "worst": {
+            "gap_mm": 36.056413735663185,
+            "object": "Pi_USB3_blue_tongue_20",
+            "normal": [
+              -1.8369701987210297e-16,
+              -1.0,
+              0.0
+            ],
+            "plane_support_mm": 83.20000022649766,
+            "angle_offset_deg": 0.0,
+            "angular_bound_mm": 1.6973270816452681
+          }
+        },
+        {
+          "tag": "CAD",
+          "direction": "roof",
+          "min_by_category_mm": {
+            "Pi": 61.271998520409326,
+            "Pi_connectors": 63.264581795250635,
+            "cooler": 66.5506305652015,
+            "HAT": 43.36967640689538,
+            "camera": 16.585912044560175,
+            "battery": 111.55636184981988,
+            "ESC": 121.48191589280337,
+            "servo": 117.24707433155702,
+            "wiring": 25.839131065479975,
+            "ribbon": 38.63499606547998
+          },
+          "required_mm": 10.0,
+          "pass": true,
+          "worst": {
+            "gap_mm": 16.585912044560175,
+            "object": "Camera_Module_2_nominal_PCB",
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "plane_support_mm": 169.20000314712524,
+            "angle_offset_deg": 0.0,
+            "angular_bound_mm": 1.6973270816452681
+          }
+        }
+      ],
+      "method": "support planes over actual shell vertices, continuous angle bound applied between sampled orientations; full support surface, no hull mesh substituted for finite impactors"
+    }
+  },
+  "motion": {
+    "tag": "CAD",
+    "pass": true,
+    "min_clearance_mm": 2.1337366104125977,
+    "rows": [
+      {
+        "object": "tyre_RL",
+        "tag": "CAD",
+        "sampled_min_mm": 7.133736610412598,
+        "conservative_min_mm": 2.1337366104125977,
+        "pose_yaw_bump": [
+          0.0,
+          2.0
+        ],
+        "pass": true
+      },
+      {
+        "object": "tyre_RR",
+        "tag": "CAD",
+        "sampled_min_mm": 7.133736610412598,
+        "conservative_min_mm": 2.1337366104125977,
+        "pose_yaw_bump": [
+          0.0,
+          2.0
+        ],
+        "pass": true
+      },
+      {
+        "object": "tyre_FL",
+        "tag": "CAD",
+        "sampled_min_mm": 10.128308296203613,
+        "conservative_min_mm": 3.734355911659611,
+        "pose_yaw_bump": [
+          -10.0,
+          12.0
+        ],
+        "pass": true
+      },
+      {
+        "object": "tyre_FR",
+        "tag": "CAD",
+        "sampled_min_mm": 10.128308296203613,
+        "conservative_min_mm": 3.734355911659611,
+        "pose_yaw_bump": [
+          -10.0,
+          12.0
+        ],
+        "pass": true
+      },
+      {
+        "object": "Arm_rear_L_0",
+        "tag": "CAD",
+        "conservative_min_mm": 19.932585804369598,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Arm_rear_L_1",
+        "tag": "CAD",
+        "conservative_min_mm": 19.063328831102996,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Arm_web_rear_L",
+        "tag": "CAD",
+        "conservative_min_mm": 25.711583225634246,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Upper_link_rear_L",
+        "tag": "CAD",
+        "conservative_min_mm": 28.138848392870575,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Dogbone_rear_L",
+        "tag": "CAD",
+        "conservative_min_mm": 30.10693845024362,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Hub_carrier_rear_L",
+        "tag": "CAD",
+        "conservative_min_mm": 28.215018360521942,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_L_blue_body",
+        "tag": "CAD",
+        "conservative_min_mm": 28.85792836418405,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_L_piston",
+        "tag": "CAD",
+        "conservative_min_mm": 32.94354352226511,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_L_collar_0",
+        "tag": "CAD",
+        "conservative_min_mm": 27.509997455980926,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_L_collar_1",
+        "tag": "CAD",
+        "conservative_min_mm": 29.882548420336395,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_L_collar_2",
+        "tag": "CAD",
+        "conservative_min_mm": 31.386578647997528,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_L_steel_spring",
+        "tag": "CAD",
+        "conservative_min_mm": 27.630562870409637,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_L_top_eye",
+        "tag": "CAD",
+        "conservative_min_mm": 30.477948276903778,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_L_bottom_eye",
+        "tag": "CAD",
+        "conservative_min_mm": 34.82054623832956,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_lower_clevis_rear_L",
+        "tag": "CAD",
+        "conservative_min_mm": 33.82055005302683,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Tower_rear_L_post",
+        "tag": "CAD",
+        "conservative_min_mm": 29.277949421312957,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Arm_rear_R_0",
+        "tag": "CAD",
+        "conservative_min_mm": 19.932585804369598,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Arm_rear_R_1",
+        "tag": "CAD",
+        "conservative_min_mm": 19.063326923754364,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Arm_web_rear_R",
+        "tag": "CAD",
+        "conservative_min_mm": 25.711583225634246,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Upper_link_rear_R",
+        "tag": "CAD",
+        "conservative_min_mm": 28.13885220756784,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Dogbone_rear_R",
+        "tag": "CAD",
+        "conservative_min_mm": 30.10693845024362,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Hub_carrier_rear_R",
+        "tag": "CAD",
+        "conservative_min_mm": 28.215018360521942,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_R_blue_body",
+        "tag": "CAD",
+        "conservative_min_mm": 28.85792836418405,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_R_piston",
+        "tag": "CAD",
+        "conservative_min_mm": 32.94354352226511,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_R_collar_0",
+        "tag": "CAD",
+        "conservative_min_mm": 27.509997455980926,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_R_collar_1",
+        "tag": "CAD",
+        "conservative_min_mm": 29.882548420336395,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_R_collar_2",
+        "tag": "CAD",
+        "conservative_min_mm": 31.386578647997528,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_R_steel_spring",
+        "tag": "CAD",
+        "conservative_min_mm": 27.635981647875457,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_R_top_eye",
+        "tag": "CAD",
+        "conservative_min_mm": 30.477948276903778,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_rear_R_bottom_eye",
+        "tag": "CAD",
+        "conservative_min_mm": 34.82054623832956,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_lower_clevis_rear_R",
+        "tag": "CAD",
+        "conservative_min_mm": 33.82055005302683,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Tower_rear_R_post",
+        "tag": "CAD",
+        "conservative_min_mm": 29.277949421312957,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_tower_rear_crossbar",
+        "tag": "CAD",
+        "conservative_min_mm": 28.977946369555145,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Rear_shell_support_-1",
+        "tag": "CAD",
+        "conservative_min_mm": 21.933016865160614,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Rear_shell_support_cap_-1",
+        "tag": "CAD",
+        "conservative_min_mm": 19.777947513964325,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Rear_shell_support_1",
+        "tag": "CAD",
+        "conservative_min_mm": 21.91949185600534,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Rear_shell_support_cap_1",
+        "tag": "CAD",
+        "conservative_min_mm": 19.777947513964325,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Arm_front_L_0",
+        "tag": "CAD",
+        "conservative_min_mm": 30.195386021044403,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Arm_front_L_1",
+        "tag": "CAD",
+        "conservative_min_mm": 27.790682880785614,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Arm_web_front_L",
+        "tag": "CAD",
+        "conservative_min_mm": 34.1625719951655,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Upper_link_front_L",
+        "tag": "CAD",
+        "conservative_min_mm": 31.96255597343698,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Dogbone_front_L",
+        "tag": "CAD",
+        "conservative_min_mm": 36.113476841356906,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Hub_carrier_front_L",
+        "tag": "CAD",
+        "conservative_min_mm": 31.123299686815887,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_L_blue_body",
+        "tag": "CAD",
+        "conservative_min_mm": 42.651257603075656,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_L_piston",
+        "tag": "CAD",
+        "conservative_min_mm": 39.301610081103,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_L_collar_0",
+        "tag": "CAD",
+        "conservative_min_mm": 53.433442203905734,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_L_collar_1",
+        "tag": "CAD",
+        "conservative_min_mm": 44.642251102831516,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_L_collar_2",
+        "tag": "CAD",
+        "conservative_min_mm": 43.14011868706003,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_L_steel_spring",
+        "tag": "CAD",
+        "conservative_min_mm": 36.6183939861323,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_L_top_eye",
+        "tag": "CAD",
+        "conservative_min_mm": 56.13534268608347,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_L_bottom_eye",
+        "tag": "CAD",
+        "conservative_min_mm": 44.85697659721628,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_lower_clevis_front_L",
+        "tag": "CAD",
+        "conservative_min_mm": 46.56798276176706,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Tower_front_L_post",
+        "tag": "CAD",
+        "conservative_min_mm": 56.455781071093234,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Arm_front_R_0",
+        "tag": "CAD",
+        "conservative_min_mm": 30.195386021044403,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Arm_front_R_1",
+        "tag": "CAD",
+        "conservative_min_mm": 27.790682880785614,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Arm_web_front_R",
+        "tag": "CAD",
+        "conservative_min_mm": 34.1625719951655,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Upper_link_front_R",
+        "tag": "CAD",
+        "conservative_min_mm": 31.623120396044403,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Dogbone_front_R",
+        "tag": "CAD",
+        "conservative_min_mm": 36.113476841356906,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Hub_carrier_front_R",
+        "tag": "CAD",
+        "conservative_min_mm": 31.123299686815887,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_R_blue_body",
+        "tag": "CAD",
+        "conservative_min_mm": 39.160798160936984,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_R_piston",
+        "tag": "CAD",
+        "conservative_min_mm": 39.17857846489206,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_R_collar_0",
+        "tag": "CAD",
+        "conservative_min_mm": 43.98689755668894,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_R_collar_1",
+        "tag": "CAD",
+        "conservative_min_mm": 37.97804745903269,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_R_collar_2",
+        "tag": "CAD",
+        "conservative_min_mm": 37.951150028612766,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_R_steel_spring",
+        "tag": "CAD",
+        "conservative_min_mm": 35.3059931682612,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_R_top_eye",
+        "tag": "CAD",
+        "conservative_min_mm": 48.23452100029245,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_front_R_bottom_eye",
+        "tag": "CAD",
+        "conservative_min_mm": 41.597973911669406,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_lower_clevis_front_R",
+        "tag": "CAD",
+        "conservative_min_mm": 42.11470517387644,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Tower_front_R_post",
+        "tag": "CAD",
+        "conservative_min_mm": 47.24752530327097,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Shock_tower_front_crossbar",
+        "tag": "CAD",
+        "conservative_min_mm": 46.83672436943308,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Steering_servo",
+        "tag": "CAD",
+        "conservative_min_mm": 14.822873203661592,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Steering_servo_output",
+        "tag": "CAD",
+        "conservative_min_mm": 12.590770809557588,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Steering_servo_white_horn",
+        "tag": "CAD",
+        "conservative_min_mm": 12.531113712694795,
+        "surface_overlap": false,
+        "pass": true
+      },
+      {
+        "object": "Steering_drag_link",
+        "tag": "CAD",
+        "conservative_min_mm": 14.605879871752412,
+        "surface_overlap": false,
+        "pass": true
+      }
+    ],
+    "limitation": "35 deg lock, +12/-8 mm travel, 3 mm lateral allowance are guesses; intervals bounded for tyres; AABB envelope for arms/shocks is conservative, no linkage kinematics measured"
+  }
+}

@@ -1,0 +1,9 @@
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-10-13 09:33:20)
+[ALSOFT] (EE) Failed to connect PipeWire event context (errno: 1)
+00:00.205  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/model/out/piracer_merged.blend"
+00:00.312  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/model/out_fable/piracer_merged.blend"
+00:00.421  blend            | Read blend: "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_astra/model/out_roll4/piracer_merged.blend"
+astra 408
+fable 408
+roll4 408
+pa_write() failed while trying to wake up the mainloop: Operation not permitted

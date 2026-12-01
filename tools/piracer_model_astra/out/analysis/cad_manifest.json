@@ -1,0 +1,62 @@
+[
+  {
+    "file": "inputs/pimount_cad/PiMount-Adapter-R7buggy-v2.stl",
+    "triangles": 3058,
+    "bounds_min_mm": [
+      -30.0,
+      -33.5,
+      -6.0
+    ],
+    "bounds_max_mm": [
+      30.0,
+      163.3000030517578,
+      4.0
+    ],
+    "sha256": "4bbbfdda426eec052674aa20ef008ff6dd2a93eb8d08497a5d542b05c50abc15"
+  },
+  {
+    "file": "inputs/pimount_cad/PiMount v1.3-Plate-NoLegs.stl",
+    "triangles": 6680,
+    "bounds_min_mm": [
+      -53.75,
+      -55.0,
+      12.0
+    ],
+    "bounds_max_mm": [
+      53.75,
+      55.0,
+      16.0
+    ],
+    "sha256": "d899dfe0bfa1e243fbd8c4e65f8740dbe2b4aec658dd9a12888eed951adca872"
+  },
+  {
+    "file": "inputs/pimount_cad/PiMount v1.3-Front.stl",
+    "triangles": 9644,
+    "bounds_min_mm": [
+      -27.0,
+      39.0,
+      4.0
+    ],
+    "bounds_max_mm": [
+      27.0,
+      155.0985107421875,
+      85.5097885131836
+    ],
+    "sha256": "fa81f76c97a38805e83fecac8d68c0bfec7d7c585b33abb253faa42c33fe417d"
+  },
+  {
+    "file": "inputs/pimount_cad/PiMount v1.3-Back.stl",
+    "triangles": 1476,
+    "bounds_min_mm": [
+      -27.0,
+      -81.49995422363281,
+      4.0
+    ],
+    "bounds_max_mm": [
+      27.0,
+      -39.0,
+      26.0
+    ],
+    "sha256": "95673481a36069486bcb35bb0b4dca3edce6cebf9b94793586ad8b24a1fc02a3"
+  }
+]

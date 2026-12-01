@@ -1,0 +1,6 @@
+Reading additional input from stdin...
+2026-10-22T21:24:58.226310Z ERROR codex_core::session: failed to record rollout items: thread 01a1655f-c7c5-7d31-8355-c4b5d37d5d4e not found
+2026-10-22T21:24:58.226398Z ERROR codex_core::session: failed to record rollout items: thread 01a1655f-c7c5-7d31-8355-c4b5d37d5d4e not found
+2026-10-22T21:24:58.226478Z ERROR codex_core::session: failed to record rollout items: thread 01a1655f-c7c5-7d31-8355-c4b5d37d5d4e not found
+2026-10-22T21:24:58.226501Z ERROR codex_core::session: failed to record rollout items: thread 01a1655f-c7c5-7d31-8355-c4b5d37d5d4e not found
+2026-10-22T21:24:58.226519Z ERROR codex_core::session: failed to record rollout items: thread 01a1655f-c7c5-7d31-8355-c4b5d37d5d4e not found

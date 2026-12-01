@@ -4,7 +4,7 @@
 # after a reboot/restart, never from zero). DR_DETERMINISTIC=1 so the record proves
 # the determinism flags were on. Do not edit in place while the unit is running.
 set -euo pipefail
-cd /home/lunav0/.SecretProjects/deepracer-studies
+cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 export DR_DETERMINISTIC=1
 export GPU_OWNER=agent:harvey-distill-debug
 # --need = VRAM MiB; --seconds = lease duration (3 h >> the ~1 h job, no renewer needed).

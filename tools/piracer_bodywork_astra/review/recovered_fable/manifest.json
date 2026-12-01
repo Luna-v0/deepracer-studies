@@ -1,0 +1,308 @@
+{
+  "astra/NOSE": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 2289,
+    "recovered_topology": {
+      "closed_edges": false,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 23,
+      "inconsistent_winding_edges": 13,
+      "signed_volume_mm3": 32690.22651496369,
+      "size_mm": [
+        90.66148376464844,
+        94.20978546142578,
+        80.4166259765625
+      ]
+    }
+  },
+  "astra/CAGE": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 3186,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 47907.56403336672,
+      "size_mm": [
+        135.0,
+        129.6999969482422,
+        74.80583953857422
+      ]
+    }
+  },
+  "astra/BUMPER_LOWER": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 976,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 6993.138308109005,
+      "size_mm": [
+        12.5,
+        11.0,
+        58.0
+      ]
+    }
+  },
+  "astra/BUMPER_UPPER": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 980,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 13081.231393441762,
+      "size_mm": [
+        12.5,
+        19.397369384765625,
+        58.0
+      ]
+    }
+  },
+  "astra/KEEPER_L": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 448,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 4949.067612192714,
+      "size_mm": [
+        86.0,
+        18.0,
+        7.40000057220459
+      ]
+    }
+  },
+  "astra/KEEPER_R": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 404,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 1676.5372428642406,
+      "size_mm": [
+        40.0,
+        18.0,
+        2.4000000953674316
+      ]
+    }
+  },
+  "fable/NOSE": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 2297,
+    "recovered_topology": {
+      "closed_edges": false,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 23,
+      "inconsistent_winding_edges": 13,
+      "signed_volume_mm3": 31338.115819575807,
+      "size_mm": [
+        90.66148376464844,
+        94.20978546142578,
+        76.71237182617188
+      ]
+    }
+  },
+  "fable/CAGE": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 3158,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 46495.20483025922,
+      "size_mm": [
+        135.0,
+        129.6999969482422,
+        74.80045318603516
+      ]
+    }
+  },
+  "fable/BUMPER_LOWER": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 980,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 6874.39997856447,
+      "size_mm": [
+        12.5,
+        10.836222648620605,
+        58.0
+      ]
+    }
+  },
+  "fable/BUMPER_UPPER": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 976,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 12793.138605987937,
+      "size_mm": [
+        12.5,
+        19.0,
+        58.0
+      ]
+    }
+  },
+  "fable/KEEPER_L": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 448,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 4949.067615716564,
+      "size_mm": [
+        86.0,
+        18.0,
+        7.40000057220459
+      ]
+    }
+  },
+  "fable/KEEPER_R": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 404,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 1676.5372428642465,
+      "size_mm": [
+        40.0,
+        18.0,
+        2.4000000953674316
+      ]
+    }
+  },
+  "roll4/NOSE": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 2312,
+    "recovered_topology": {
+      "closed_edges": false,
+      "boundary_edges": 9,
+      "nonmanifold_edges": 39,
+      "inconsistent_winding_edges": 22,
+      "signed_volume_mm3": 32530.740476325325,
+      "size_mm": [
+        90.66148376464844,
+        94.20978546142578,
+        80.41375732421875
+      ]
+    }
+  },
+  "roll4/CAGE": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 3190,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 47395.28951624045,
+      "size_mm": [
+        135.0,
+        129.6999969482422,
+        74.802490234375
+      ]
+    }
+  },
+  "roll4/BUMPER_LOWER": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 976,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 6993.139116318049,
+      "size_mm": [
+        12.5,
+        11.0,
+        58.000003814697266
+      ]
+    }
+  },
+  "roll4/BUMPER_UPPER": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 980,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 13082.427056863025,
+      "size_mm": [
+        12.5,
+        19.399017333984375,
+        58.000003814697266
+      ]
+    }
+  },
+  "roll4/KEEPER_L": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 448,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 4949.0676126333055,
+      "size_mm": [
+        86.0,
+        18.0,
+        7.40000057220459
+      ]
+    }
+  },
+  "roll4/KEEPER_R": {
+    "delivered_bytes": 84,
+    "delivered_triangles": 0,
+    "recovered_triangles": 404,
+    "recovered_topology": {
+      "closed_edges": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_mm3": 1676.5372428642438,
+      "size_mm": [
+        40.0,
+        18.0,
+        2.4000000953674316
+      ]
+    }
+  }
+}

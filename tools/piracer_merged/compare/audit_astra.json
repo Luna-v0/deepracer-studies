@@ -1,0 +1,425 @@
+{
+ "model": "astra",
+ "cables": [
+  {
+   "name": "Balance_black_to_VIN_minus",
+   "length_mm": 158.9,
+   "radius_mm": 0.65,
+   "n_violations": 1,
+   "inside_any": false,
+   "parts_touched": [
+    "HAT_VIN_screw_terminal"
+   ],
+   "end_a_nearest_mm": 2.5,
+   "end_a_part": "LiPo_blue_wrapped_pack",
+   "end_b_nearest_mm": 3.0,
+   "end_b_part": "HAT_VIN_screw_terminal",
+   "end_a_mm": [
+    64.0,
+    34.0,
+    37.3
+   ],
+   "end_b_mm": [
+    55.4,
+    -11.0,
+    112.6
+   ]
+  },
+  {
+   "name": "Balance_middle_cell_wire_UNCONNECTED",
+   "length_mm": 13.3,
+   "radius_mm": 0.5,
+   "n_violations": 4,
+   "inside_any": false,
+   "parts_touched": [
+    "COLLISION_tub",
+    "Tub_wall_08"
+   ],
+   "end_a_nearest_mm": 1.5,
+   "end_a_part": "LiPo_blue_wrapped_pack",
+   "end_b_nearest_mm": 4.7,
+   "end_b_part": "COLLISION_tub",
+   "end_a_mm": [
+    64.0,
+    35.0,
+    35.3
+   ],
+   "end_b_mm": [
+    57.0,
+    44.0,
+    35.0
+   ]
+  },
+  {
+   "name": "Balance_red_to_VIN_plus",
+   "length_mm": 153.0,
+   "radius_mm": 0.65,
+   "n_violations": 2,
+   "inside_any": false,
+   "parts_touched": [
+    "LiPo_blue_wrapped_pack"
+   ],
+   "end_a_nearest_mm": 4.5,
+   "end_a_part": "LiPo_blue_wrapped_pack",
+   "end_b_nearest_mm": 3.0,
+   "end_b_part": "HAT_VIN_screw_terminal",
+   "end_a_mm": [
+    64.0,
+    32.0,
+    37.3
+   ],
+   "end_b_mm": [
+    55.4,
+    -7.0,
+    112.6
+   ]
+  },
+  {
+   "name": "Battery_main_2pin_negative",
+   "length_mm": 35.2,
+   "radius_mm": 1.0,
+   "n_violations": 38,
+   "inside_any": true,
+   "parts_touched": [
+    "ESC_case",
+    "ESC_label"
+   ],
+   "end_a_nearest_mm": 3.0,
+   "end_a_part": "ESC_case",
+   "end_b_nearest_mm": 3.3,
+   "end_b_part": "COLLISION_tub",
+   "end_a_mm": [
+    95.0,
+    23.0,
+    37.3
+   ],
+   "end_b_mm": [
+    120.0,
+    20.0,
+    29.0
+   ]
+  },
+  {
+   "name": "Battery_main_2pin_positive",
+   "length_mm": 35.2,
+   "radius_mm": 1.0,
+   "n_violations": 38,
+   "inside_any": true,
+   "parts_touched": [
+    "ESC_case",
+    "ESC_label"
+   ],
+   "end_a_nearest_mm": 3.0,
+   "end_a_part": "ESC_case",
+   "end_b_nearest_mm": 3.3,
+   "end_b_part": "COLLISION_tub",
+   "end_a_mm": [
+    95.0,
+    20.0,
+    37.3
+   ],
+   "end_b_mm": [
+    120.0,
+    17.0,
+    29.0
+   ]
+  },
+  {
+   "name": "CSI_white_15mm_ribbon",
+   "length_mm": 422.8,
+   "radius_mm": 0.1,
+   "n_violations": 7,
+   "inside_any": false,
+   "parts_touched": [
+    "COLLISION_front_4",
+    "Pi_CSI_connector",
+    "Waveshare_Servo_Driver_HAT_PCB_65x56p5"
+   ],
+   "end_a_nearest_mm": 0.4,
+   "end_a_part": "Pi_CSI_connector",
+   "end_b_nearest_mm": 0.6,
+   "end_b_part": "COLLISION_front_4",
+   "end_a_mm": [
+    97.4,
+    -15.5,
+    89.6
+   ],
+   "end_b_mm": [
+    220.8,
+    -15.5,
+    133.3
+   ]
+  },
+  {
+   "name": "ESC_to_motor_black",
+   "length_mm": 67.6,
+   "radius_mm": 1.2,
+   "n_violations": 12,
+   "inside_any": true,
+   "parts_touched": [
+    "ESC_case",
+    "ESC_label"
+   ],
+   "end_a_nearest_mm": 0.0,
+   "end_a_part": "Motor_540_size_can",
+   "end_b_nearest_mm": 2.3,
+   "end_b_part": "COLLISION_tub",
+   "end_a_mm": [
+    80.0,
+    -15.0,
+    31.0
+   ],
+   "end_b_mm": [
+    113.0,
+    20.0,
+    30.0
+   ]
+  },
+  {
+   "name": "ESC_to_motor_orange",
+   "length_mm": 68.7,
+   "radius_mm": 1.2,
+   "n_violations": 10,
+   "inside_any": true,
+   "parts_touched": [
+    "ESC_case",
+    "ESC_label"
+   ],
+   "end_a_nearest_mm": 0.0,
+   "end_a_part": "Motor_540_size_can",
+   "end_b_nearest_mm": 2.3,
+   "end_b_part": "COLLISION_tub",
+   "end_a_mm": [
+    80.0,
+    -22.0,
+    31.0
+   ],
+   "end_b_mm": [
+    113.0,
+    16.0,
+    30.0
+   ]
+  },
+  {
+   "name": "PWM0_ESC_ground_NO_red_power",
+   "length_mm": 175.7,
+   "radius_mm": 0.5,
+   "n_violations": 13,
+   "inside_any": true,
+   "parts_touched": [
+    "COLLISION_plate",
+    "COLLISION_tub",
+    "Chassis_central_upper_rail",
+    "ESC_case",
+    "PiMount_plate_exact_STL",
+    "Steering_servo",
+    "Steering_servo_white_horn"
+   ],
+   "end_a_nearest_mm": 0.2,
+   "end_a_part": "HAT_PWM_0_pin_-19.5",
+   "end_b_nearest_mm": 1.3,
+   "end_b_part": "COLLISION_tub",
+   "end_a_mm": [
+    61.4,
+    -20.0,
+    116.6
+   ],
+   "end_b_mm": [
+    114.0,
+    18.0,
+    31.0
+   ]
+  },
+  {
+   "name": "PWM0_ESC_signal",
+   "length_mm": 175.7,
+   "radius_mm": 0.5,
+   "n_violations": 9,
+   "inside_any": true,
+   "parts_touched": [
+    "COLLISION_tub",
+    "Chassis_central_upper_rail",
+    "ESC_case",
+    "Steering_servo",
+    "Steering_servo_white_horn"
+   ],
+   "end_a_nearest_mm": 0.0,
+   "end_a_part": "HAT_PWM_0_pin_-22",
+   "end_b_nearest_mm": 1.3,
+   "end_b_part": "COLLISION_tub",
+   "end_a_mm": [
+    61.4,
+    -22.0,
+    116.6
+   ],
+   "end_b_mm": [
+    114.0,
+    16.0,
+    31.0
+   ]
+  },
+  {
+   "name": "PWM1_steering_0",
+   "length_mm": 114.7,
+   "radius_mm": 0.48,
+   "n_violations": 0,
+   "inside_any": false,
+   "parts_touched": [],
+   "end_a_nearest_mm": 0.2,
+   "end_a_part": "HAT_PWM_1_pin_-24.5",
+   "end_b_nearest_mm": 2.7,
+   "end_b_part": "COLLISION_tub",
+   "end_a_mm": [
+    63.9,
+    -24.0,
+    116.6
+   ],
+   "end_b_mm": [
+    116.0,
+    -37.0,
+    35.0
+   ]
+  },
+  {
+   "name": "PWM1_steering_1",
+   "length_mm": 115.1,
+   "radius_mm": 0.48,
+   "n_violations": 4,
+   "inside_any": false,
+   "parts_touched": [
+    "COLLISION_plate",
+    "PiMount_plate_exact_STL"
+   ],
+   "end_a_nearest_mm": 0.2,
+   "end_a_part": "HAT_PWM_1_pin_-22",
+   "end_b_nearest_mm": 2.7,
+   "end_b_part": "COLLISION_tub",
+   "end_a_mm": [
+    63.9,
+    -21.5,
+    116.6
+   ],
+   "end_b_mm": [
+    116.0,
+    -35.0,
+    35.0
+   ]
+  },
+  {
+   "name": "PWM1_steering_2",
+   "length_mm": 115.4,
+   "radius_mm": 0.48,
+   "n_violations": 9,
+   "inside_any": false,
+   "parts_touched": [
+    "COLLISION_plate",
+    "HAT_PWM_3_header",
+    "HAT_PWM_3_pin_-24.5",
+    "HAT_PWM_4_header",
+    "PiMount_plate_exact_STL"
+   ],
+   "end_a_nearest_mm": 0.2,
+   "end_a_part": "HAT_PWM_1_pin_-19.5",
+   "end_b_nearest_mm": 2.7,
+   "end_b_part": "COLLISION_tub",
+   "end_a_mm": [
+    63.9,
+    -19.0,
+    116.6
+   ],
+   "end_b_mm": [
+    116.0,
+    -33.0,
+    35.0
+   ]
+  },
+  {
+   "name": "Tail_LED_PWM_ch2_R",
+   "length_mm": 125.9,
+   "radius_mm": 0.42,
+   "n_violations": 0,
+   "inside_any": false,
+   "parts_touched": [],
+   "end_a_nearest_mm": 0.2,
+   "end_a_part": "HAT_PWM_2_pin_-22",
+   "end_b_nearest_mm": 0.0,
+   "end_b_part": "Tail_LED_estimated_module",
+   "end_a_mm": [
+    66.4,
+    -22.0,
+    115.6
+   ],
+   "end_b_mm": [
+    -10.0,
+    -4.0,
+    101.8
+   ]
+  },
+  {
+   "name": "Tail_LED_PWM_ch3_G",
+   "length_mm": 128.2,
+   "radius_mm": 0.42,
+   "n_violations": 0,
+   "inside_any": false,
+   "parts_touched": [],
+   "end_a_nearest_mm": 0.2,
+   "end_a_part": "HAT_PWM_3_pin_-22",
+   "end_b_nearest_mm": 0.0,
+   "end_b_part": "Tail_LED_estimated_module",
+   "end_a_mm": [
+    68.9,
+    -22.0,
+    115.6
+   ],
+   "end_b_mm": [
+    -10.0,
+    -2.0,
+    101.8
+   ]
+  },
+  {
+   "name": "Tail_LED_PWM_ch4_B",
+   "length_mm": 130.6,
+   "radius_mm": 0.42,
+   "n_violations": 0,
+   "inside_any": false,
+   "parts_touched": [],
+   "end_a_nearest_mm": 0.2,
+   "end_a_part": "HAT_PWM_4_pin_-22",
+   "end_b_nearest_mm": 0.0,
+   "end_b_part": "Tail_LED_estimated_module",
+   "end_a_mm": [
+    71.5,
+    -22.0,
+    115.6
+   ],
+   "end_b_mm": [
+    -10.0,
+    0.0,
+    101.8
+   ]
+  },
+  {
+   "name": "Tail_LED_PWM_common_ground",
+   "length_mm": 133.2,
+   "radius_mm": 0.42,
+   "n_violations": 0,
+   "inside_any": false,
+   "parts_touched": [],
+   "end_a_nearest_mm": 0.2,
+   "end_a_part": "HAT_PWM_5_pin_-22",
+   "end_b_nearest_mm": 0.0,
+   "end_b_part": "Tail_LED_estimated_module",
+   "end_a_mm": [
+    74.0,
+    -22.0,
+    115.6
+   ],
+   "end_b_mm": [
+    -10.0,
+    2.0,
+    101.8
+   ]
+  }
+ ]
+}

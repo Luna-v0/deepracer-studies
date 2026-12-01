@@ -1,0 +1,951 @@
+{
+ "concept": "A",
+ "name": "Compact two-box (Mini / Panda 4x4 class), camera behind the windshield top",
+ "family": "H",
+ "variant": "fable",
+ "derived": {
+  "plate_bb_B": [
+   [
+    -55.0,
+    -53.75,
+    -4.0
+   ],
+   [
+    55.0,
+    53.75,
+    -0.0
+   ]
+  ],
+  "plate_half_w": 53.75000089406967,
+  "plate_x": [
+   -55.00000032931567,
+   54.99999628067016
+  ],
+  "stack_bb": [
+   [
+    -17.62,
+    -40.55,
+    0.0
+   ],
+   [
+    48.75,
+    46.3,
+    48.6
+   ]
+  ],
+  "stack_rigid_top": 48.60000550746919,
+  "stack_y": [
+   -40.550000965595245,
+   46.300001442432404
+  ],
+  "stack_x": [
+   -17.620000684261328,
+   48.750009691715235
+  ],
+  "side_ports_bb": [
+   [
+    -6.0,
+    -40.2,
+    9.6
+   ],
+   [
+    46.25,
+    -19.2,
+    25.1
+   ]
+  ],
+  "rear_ports_bb": [
+   [
+    -9.0,
+    -11.2,
+    9.6
+   ],
+   [
+    5.25,
+    39.6,
+    15.6
+   ]
+  ],
+  "rear_port_face_x": -8.99999185800553,
+  "usb_c_y": [
+   30.60000203549862,
+   39.60000351071358
+  ],
+  "hdmi_y": [
+   3.0500004068017006,
+   24.050001055002213
+  ],
+  "audio_y": [
+   -11.19999960064888,
+   -4.19999985024333
+  ],
+  "pi_pcb_bb": [
+   [
+    -7.5,
+    -38.7,
+    8.0
+   ],
+   [
+    48.5,
+    46.3,
+    9.6
+   ]
+  ],
+  "cable_top_in_cage": 66.00044906139374,
+  "cable_y_max_in_cage": 54.07359078526497,
+  "camera_axis_B": [
+   0.96174,
+   0.0,
+   -0.27396
+  ],
+  "camera_pitch_deg": 15.89997743936524,
+  "camera_yaw_deg": 0.0,
+  "lens_apex_B": [
+   37.0,
+   0.0,
+   62.726
+  ],
+  "lens_front_x": 38.150386620044685,
+  "camera_bb": [
+   [
+    20.7,
+    -12.5,
+    53.82
+   ],
+   [
+    38.15,
+    12.5,
+    77.12
+   ]
+  ],
+  "upright_bb": [
+   [
+    131.32,
+    -27.0,
+    27.41
+   ],
+   [
+    155.1,
+    27.0,
+    81.51
+   ]
+  ],
+  "upright_top": 81.50978624820709,
+  "upright_half_w": 27.00000070035458,
+  "upright_x": [
+   131.3159103775394,
+   155.0985167980194
+  ],
+  "front_bracket_bb": [
+   [
+    39.0,
+    -27.0,
+    -0.0
+   ],
+   [
+    155.1,
+    27.0,
+    81.51
+   ]
+  ],
+  "rear_bracket_bb": [
+   [
+    -81.5,
+    -27.0,
+    -0.0
+   ],
+   [
+    -39.0,
+    27.0,
+    22.0
+   ]
+  ],
+  "adapter_bb": [
+   [
+    -96.4,
+    -30.0,
+    -14.0
+   ],
+   [
+    100.4,
+    30.0,
+    -4.0
+   ]
+  ],
+  "front_tyre_envelope_bb": [
+   [
+    -96.05,
+    -98.77,
+    -68.2
+   ],
+   [
+    122.07,
+    98.77,
+    11.11
+   ]
+  ],
+  "tyre_envelope_top_inboard_of_|y|<66": 11.108999997377396,
+  "tyre_envelope_x_inboard": [
+   54.63578274852912,
+   120.11601368778068
+  ],
+  "shock_tower_top": -4.4031789898872375,
+  "plate_top_vehicle_z": 60.0,
+  "ground_z_B_at_origin": -60.0,
+  "strict_motion": {
+   "strict_lock_deg": 35.0,
+   "strict_bump": 15.0,
+   "strict_droop": 10.0,
+   "tyre_widen_mm": 3.2,
+   "shock_tower_top_mid": -4.416888058185577,
+   "MID_BOTTOM_Z": 11.583111941814423,
+   "env_bb": [
+    [
+     -96.05,
+     -98.77,
+     -68.2
+    ],
+    [
+     122.07,
+     98.77,
+     11.11
+    ]
+   ]
+  },
+  "lens_apex_B_original": [
+   150.562,
+   0.0,
+   58.726
+  ],
+  "camera_shift_B": [
+   -113.562,
+   0.0,
+   4.0
+  ],
+  "camera_moved_objects": [
+   "Camera_FFC_connector",
+   "Camera_lens_barrel",
+   "Camera_lens_glass",
+   "Camera_Module_2_nominal_PCB",
+   "Camera_mount_M2_-10.5_-8.5",
+   "Camera_mount_M2_-10.5_4.5",
+   "Camera_mount_M2_10.5_-8.5",
+   "Camera_mount_M2_10.5_4.5"
+  ]
+ },
+ "notes": {
+  "ZR": 74.0,
+  "ZS": 88.32000000000001,
+  "ZN": 18.31,
+  "ZC": 32.31,
+  "ZBELT": 36.31,
+  "XH": 42.00001313388348,
+  "XC": 68.05626313388348,
+  "XT": -109.05,
+  "XN": 130.07,
+  "XE": 133.07,
+  "W0": 74.0,
+  "zb": -26.0,
+  "roof_ground_mm": 134.0,
+  "scoop_ground_mm": 148.32,
+  "hood_nose_ground_mm": 78.31,
+  "cowl_ground_mm": 92.31,
+  "hood_length_mm": 62.01373686611652,
+  "length_mm": 242.12,
+  "windshield_rake_deg": 57.9946167919165,
+  "hood_sight_deg_below_horizontal": 25.511978731538264,
+  "aperture_bottom_z_B": 53.42388034330884
+ },
+ "csg_failures": [],
+ "checks": {
+  "clearance_by_class": {
+   "fragile": {
+    "min_mm": 3.1,
+    "closest": [
+     [
+      "Camera_Module_2_nominal_PCB",
+      3.1
+     ],
+     [
+      "Raspberry_Pi_4_PCB_85x56_transverse",
+      3.3
+     ],
+     [
+      "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+      3.33
+     ],
+     [
+      "Camera_mount_M2_-10.5_4.5",
+      3.78
+     ],
+     [
+      "Camera_mount_M2_10.5_4.5",
+      3.78
+     ],
+     [
+      "Camera_lens_barrel",
+      3.79
+     ]
+    ]
+   },
+   "cable": {
+    "min_mm": 0.0,
+    "closest": [
+     [
+      "PWM0_ESC_lead_1",
+      0.0
+     ],
+     [
+      "PWM0_ESC_lead_0",
+      3.11
+     ],
+     [
+      "PWM1_steering_lead_0",
+      5.61
+     ],
+     [
+      "PWM1_steering_lead_2",
+      5.65
+     ],
+     [
+      "PWM1_steering_lead_1",
+      5.75
+     ],
+     [
+      "Balance_black",
+      8.19
+     ]
+    ]
+   },
+   "tub": {
+    "min_mm": 9.0,
+    "closest": [
+     [
+      "Battery_centre_strap",
+      9.0
+     ],
+     [
+      "Steering_servo_white_horn",
+      10.77
+     ],
+     [
+      "LiPo_blue_wrapped_pack",
+      10.92
+     ],
+     [
+      "Steering_servo_output",
+      11.69
+     ],
+     [
+      "ESC_case",
+      14.65
+     ],
+     [
+      "ESC_power_switch",
+      14.82
+     ]
+    ]
+   },
+   "tyre": {
+    "min_mm": 3.6,
+    "closest": [
+     [
+      "Tyre_RL_pin_spikes",
+      3.6
+     ],
+     [
+      "Tyre_RR_pin_spikes",
+      3.6
+     ],
+     [
+      "Tyre_RR_rubber",
+      5.4
+     ],
+     [
+      "Tyre_RL_rubber",
+      5.41
+     ],
+     [
+      "Tyre_FL_pin_spikes",
+      10.86
+     ],
+     [
+      "Tyre_FR_pin_spikes",
+      10.86
+     ]
+    ]
+   },
+   "hard": {
+    "min_mm": 0.0,
+    "closest": [
+     [
+      "PiMount_plate_exact_STL",
+      0.0
+     ],
+     [
+      "Motor_blue_heatsink_fin_0",
+      3.11
+     ],
+     [
+      "Motor_blue_heatsink_fin_1",
+      3.46
+     ],
+     [
+      "Motor_blue_heatsink_fin_2",
+      5.79
+     ],
+     [
+      "Motor_540_size_can",
+      6.28
+     ],
+     [
+      "Tub_wall_02",
+      6.61
+     ]
+    ]
+   }
+  },
+  "interference": [
+   [
+    "PiMount_plate_exact_STL",
+    0.0
+   ]
+  ],
+  "fragile_rigid_min_mm": 3.1,
+  "ribbon_min_mm": null,
+  "steering_suspension": {
+   "tyre_envelope_min_mm": 5.0,
+   "at_B": [
+    91.11,
+    -86.17,
+    11.11
+   ],
+   "required_mm": 5.0,
+   "pass_": true,
+   "shocks_towers_min_mm": 20.46,
+   "lock_deg": 35.0,
+   "bump_mm": 15.0,
+   "droop_mm": 10.0
+  },
+  "camera": {
+   "pin120x80": {
+    "fov": [
+     120.0,
+     80.0
+    ],
+    "points_inside_view": 45223,
+    "bottom_band_deg": 30.51,
+    "bottom_band_fraction_of_rows": 0.4,
+    "bottom_band_h_range_deg": [
+     -60.0,
+     60.0
+    ],
+    "upper_half_points": 0,
+    "bottom_band_deg_centre": 30.51,
+    "top_margin_deg": 5.0,
+    "bottom_margin_deg": 0.01,
+    "side_margin_deg": 0.0,
+    "clear_with_margin": false
+   },
+   "cm2_62x49": {
+    "fov": [
+     62.2,
+     48.8
+    ],
+    "points_inside_view": 17557,
+    "bottom_band_deg": 14.91,
+    "bottom_band_fraction_of_rows": 0.316,
+    "bottom_band_h_range_deg": [
+     -31.1,
+     31.1
+    ],
+    "upper_half_points": 0,
+    "bottom_band_deg_centre": 14.91,
+    "top_margin_deg": 20.6,
+    "bottom_margin_deg": 0.0,
+    "side_margin_deg": 0.0,
+    "clear_with_margin": false
+   },
+   "pitch_deg": 15.89997743936524,
+   "lens_apex_B": [
+    37.0,
+    0.0,
+    62.726
+   ],
+   "lens_ground_mm": 122.726,
+   "pitch_sensitivity_120x80": {
+    "pitch_-5": {
+     "axis": [
+      0.982,
+      0.0,
+      -0.1891
+     ],
+     "bottom_band_deg": 25.51,
+     "rows": 0.346,
+     "points_inside": 44401,
+     "clear_with_margin": false
+    },
+    "pitch_+5": {
+     "axis": [
+      0.9342,
+      0.0,
+      -0.3567
+     ],
+     "bottom_band_deg": 35.51,
+     "rows": 0.453,
+     "points_inside": 46143,
+     "clear_with_margin": false
+    }
+   }
+  },
+  "impactor_sweeps": [
+   {
+    "kind": "wall",
+    "dir": "yaw0_front_left",
+    "raw_mm": 91.32,
+    "contact": "BODY:BUMPER_F",
+    "deflection": 1.0,
+    "eff_mm": 90.32,
+    "req": 5.0,
+    "fragile": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+    "cable_raw_mm": 85.81,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw0_rear_left",
+    "raw_mm": 104.43,
+    "contact": "BODY:REAR",
+    "deflection": 1.0,
+    "eff_mm": 103.43,
+    "req": 5.0,
+    "fragile": "Balance_JST_XH_3pin_pair",
+    "cable_raw_mm": 58.86,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw30_front_left",
+    "raw_mm": 93.61,
+    "contact": "BODY:NOSE",
+    "deflection": 1.0,
+    "eff_mm": 92.61,
+    "req": 5.0,
+    "fragile": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+    "cable_raw_mm": 107.4,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw30_front_right",
+    "raw_mm": 97.63,
+    "contact": "BODY:NOSE",
+    "deflection": 1.0,
+    "eff_mm": 96.63,
+    "req": 5.0,
+    "fragile": "Raspberry_Pi_4_PCB_85x56_transverse",
+    "cable_raw_mm": 111.45,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw30_rear_left",
+    "raw_mm": 103.18,
+    "contact": "BODY:REAR",
+    "deflection": 1.0,
+    "eff_mm": 102.18,
+    "req": 5.0,
+    "fragile": "Balance_JST_XH_3pin_pair",
+    "cable_raw_mm": 78.55,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw30_rear_right",
+    "raw_mm": 110.61,
+    "contact": "BODY:REAR",
+    "deflection": 1.0,
+    "eff_mm": 109.61,
+    "req": 5.0,
+    "fragile": "Raspberry_Pi_4_PCB_85x56_transverse",
+    "cable_raw_mm": 79.5,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw90_front_left",
+    "raw_mm": 40.7,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 39.7,
+    "req": 5.0,
+    "fragile": "Raspberry_Pi_4_PCB_85x56_transverse",
+    "cable_raw_mm": 32.93,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "yaw90_front_right",
+    "raw_mm": 46.45,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 45.45,
+    "req": 5.0,
+    "fragile": "Pi_USB3_blue_tongue_14",
+    "cable_raw_mm": 49.73,
+    "pass_": true
+   },
+   {
+    "kind": "wall",
+    "dir": "roof_tilt0_phi0",
+    "raw_mm": 11.2,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 10.2,
+    "req": 10.0,
+    "fragile": "Camera_Module_2_nominal_PCB",
+    "cable_raw_mm": 22.32,
+    "pass_": true
+   },
+   {
+    "kind": "sphere40",
+    "dir": "front",
+    "raw_mm": 11.97,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 10.97,
+    "req": 5.0,
+    "fragile": "Camera_lens_barrel",
+    "centre_vehicle": [
+     138.9,
+     3.0,
+     128.3
+    ],
+    "pass_": true,
+    "cable_raw_mm": 52.83
+   },
+   {
+    "kind": "sphere40",
+    "dir": "rear",
+    "raw_mm": 12.55,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 11.55,
+    "req": 5.0,
+    "fragile": "Camera_Module_2_nominal_PCB",
+    "centre_vehicle": [
+     72.8,
+     -7.0,
+     156.3
+    ],
+    "pass_": true,
+    "cable_raw_mm": 20.85
+   },
+   {
+    "kind": "sphere40",
+    "dir": "left",
+    "raw_mm": 22.47,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 21.47,
+    "req": 5.0,
+    "fragile": "HAT_M2p5_screw_head_-43_45",
+    "centre_vehicle": [
+     138.8,
+     50.4,
+     128.3
+    ],
+    "pass_": true,
+    "cable_raw_mm": 47.78
+   },
+   {
+    "kind": "sphere40",
+    "dir": "roof",
+    "raw_mm": 11.11,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 10.11,
+    "req": 10.0,
+    "fragile": "Camera_Module_2_nominal_PCB",
+    "centre_vehicle": [
+     101.0,
+     -11.0,
+     168.2
+    ],
+    "pass_": true,
+    "cable_raw_mm": 42.18
+   },
+   {
+    "kind": "sphere40",
+    "dir": "front_down20",
+    "raw_mm": 11.83,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 10.83,
+    "req": 5.0,
+    "fragile": "Camera_lens_barrel",
+    "centre_vehicle": [
+     138.8,
+     3.0,
+     128.0
+    ],
+    "pass_": true,
+    "cable_raw_mm": 52.69
+   },
+   {
+    "kind": "edge15",
+    "dir": "front_horizontal",
+    "raw_mm": 9.88,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 8.88,
+    "req": 5.0,
+    "fragile": "Camera_lens_barrel",
+    "axis_point_vehicle": [
+     124.4,
+     0.0,
+     126.5
+    ],
+    "pass_": true
+   },
+   {
+    "kind": "edge15",
+    "dir": "front_vertical",
+    "raw_mm": 88.13,
+    "contact": "BODY:NOSE",
+    "deflection": 1.0,
+    "eff_mm": 87.13,
+    "req": 5.0,
+    "fragile": "Waveshare_Servo_Driver_HAT_PCB_65x56p5",
+    "axis_point_vehicle": [
+     209.4,
+     72.5,
+     0.0
+    ],
+    "pass_": true
+   },
+   {
+    "kind": "edge15",
+    "dir": "left_horizontal",
+    "raw_mm": 24.83,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 23.83,
+    "req": 5.0,
+    "fragile": "HAT_VIN_screw_terminal",
+    "axis_point_vehicle": [
+     0.0,
+     73.3,
+     115.8
+    ],
+    "pass_": true
+   },
+   {
+    "kind": "edge15",
+    "dir": "roof_along_x",
+    "raw_mm": 11.21,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 10.21,
+    "req": 10.0,
+    "fragile": "Camera_Module_2_nominal_PCB",
+    "axis_point_vehicle": [
+     0.0,
+     -12.5,
+     155.8
+    ],
+    "pass_": true
+   }
+  ],
+  "impactor_summary": {
+   "cases": 18,
+   "failed": 0,
+   "min_eff_mm": 8.88,
+   "worst": {
+    "kind": "sphere40",
+    "dir": "roof",
+    "raw_mm": 11.11,
+    "contact": "BODY:CABIN",
+    "deflection": 1.0,
+    "eff_mm": 10.11,
+    "req": 10.0,
+    "fragile": "Camera_Module_2_nominal_PCB",
+    "centre_vehicle": [
+     101.0,
+     -11.0,
+     168.2
+    ],
+    "pass_": true,
+    "cable_raw_mm": 42.18
+   },
+   "failed_dirs": []
+  },
+  "impactor_note": "Fragile set = Pi, HAT, cooler, connectors, camera (rigid parts). The CSI ribbon and the soft leads are reported as cable_raw_mm per case, not as pass/fail (round 3 handled them with 'dressed' sets). Bumpers get 1 mm deflection like the hull.",
+  "parts": {
+   "REAR": {
+    "size_mm": [
+     117.1,
+     174.0,
+     100.0
+    ],
+    "fits_180": true,
+    "volume_cm3": 120.94,
+    "mass_g_solid": 153.6,
+    "orientation": "roof_down",
+    "manifold": true,
+    "nonmanifold_edges": 0,
+    "stl_triangles": 11338
+   },
+   "CABIN": {
+    "size_mm": [
+     73.1,
+     174.0,
+     114.3
+    ],
+    "fits_180": true,
+    "volume_cm3": 107.45,
+    "mass_g_solid": 136.5,
+    "orientation": "roof_down",
+    "manifold": true,
+    "nonmanifold_edges": 0,
+    "stl_triangles": 8474
+   },
+   "NOSE": {
+    "size_mm": [
+     174.0,
+     58.5,
+     66.2
+    ],
+    "fits_180": true,
+    "volume_cm3": 46.93,
+    "mass_g_solid": 59.6,
+    "orientation": "front_down",
+    "manifold": true,
+    "nonmanifold_edges": 0,
+    "stl_triangles": 6278
+   },
+   "BUMPER_F": {
+    "size_mm": [
+     152.5,
+     20.0,
+     13.0
+    ],
+    "fits_180": true,
+    "volume_cm3": 17.66,
+    "mass_g_solid": 22.4,
+    "orientation": "rear_down",
+    "manifold": true,
+    "nonmanifold_edges": 0,
+    "stl_triangles": 92
+   },
+   "BUMPER_R": {
+    "size_mm": [
+     156.9,
+     17.0,
+     13.0
+    ],
+    "fits_180": true,
+    "volume_cm3": 16.24,
+    "mass_g_solid": 20.6,
+    "orientation": "front_down",
+    "manifold": true,
+    "nonmanifold_edges": 0,
+    "stl_triangles": 92
+   },
+   "KEEPER_L": {
+    "size_mm": [
+     86.0,
+     16.0,
+     3.1
+    ],
+    "fits_180": true,
+    "volume_cm3": 4.27,
+    "mass_g_solid": 5.4,
+    "orientation": "flat",
+    "manifold": true,
+    "nonmanifold_edges": 0,
+    "stl_triangles": 12
+   },
+   "KEEPER_R": {
+    "size_mm": [
+     86.0,
+     16.0,
+     3.1
+    ],
+    "fits_180": true,
+    "volume_cm3": 4.27,
+    "mass_g_solid": 5.4,
+    "orientation": "flat",
+    "manifold": true,
+    "nonmanifold_edges": 0,
+    "stl_triangles": 12
+   },
+   "CAM_BRACKET": {
+    "size_mm": [
+     19.3,
+     67.6,
+     75.1
+    ],
+    "fits_180": true,
+    "volume_cm3": 8.2,
+    "mass_g_solid": 10.4,
+    "orientation": "flat",
+    "manifold": true,
+    "nonmanifold_edges": 0,
+    "stl_triangles": 62
+   }
+  },
+  "mass": {
+   "body_solid_g": 403.5,
+   "hardware_g": 11.44,
+   "body_plus_hardware_solid_g": 414.9,
+   "cam_bracket_solid_g": 10.4,
+   "soft_limit_g": 180.0,
+   "note": "solid PETG 1.27 g/cm3; for walls <= 3.2 mm the common basis (4 perimeters) is solid too; mass_common.py gives the voxel figure"
+  },
+  "vents": {
+   "items": [
+    {
+     "name": "rear window louvres",
+     "role": "exhaust",
+     "area_cm2": 7.2
+    },
+    {
+     "name": "tail LED slot",
+     "role": "exhaust",
+     "area_cm2": 2.88
+    },
+    {
+     "name": "grille slots",
+     "role": "intake",
+     "area_cm2": 3.85
+    },
+    {
+     "name": "hood vents",
+     "role": "intake",
+     "area_cm2": 2.4
+    },
+    {
+     "name": "roof vent slots",
+     "role": "exhaust",
+     "area_cm2": 19.2
+    },
+    {
+     "name": "cowl vent",
+     "role": "intake",
+     "area_cm2": 3.68
+    }
+   ],
+   "intake_cm2": 9.9,
+   "exhaust_cm2": 29.3,
+   "note": "cut openings only (nominal slot areas); the camera aperture and the open floor are not counted"
+  },
+  "ground_clearance_body_mm": 32.0,
+  "elapsed_s": 7.8
+ },
+ "renders": {
+  "front34": "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/real_car_v2/A/variant_fable/renders/fable_A_front34.png",
+  "side": "/home/lunav0/.SecretProjects/deepracer-studies/tools/piracer_bodywork_fable/out_bodywork/real_car_v2/A/variant_fable/renders/fable_A_side.png"
+ },
+ "elapsed_s": 69.8
+}

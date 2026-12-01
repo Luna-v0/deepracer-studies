@@ -1,0 +1,155 @@
+{
+  "status": "PASS",
+  "source_files_hashed": 181,
+  "source_changed": [],
+  "source_missing": [],
+  "empty_Fable_part_STLs": [
+    "review_fable/stl/BUMPER_LOWER.stl",
+    "review_fable/stl/BUMPER_UPPER.stl",
+    "review_fable/stl/CAGE.stl",
+    "review_fable/stl/KEEPER_L.stl",
+    "review_fable/stl/KEEPER_R.stl",
+    "review_fable/stl/NOSE.stl",
+    "review_fable/variant_fable/stl/BUMPER_LOWER.stl",
+    "review_fable/variant_fable/stl/BUMPER_UPPER.stl",
+    "review_fable/variant_fable/stl/CAGE.stl",
+    "review_fable/variant_fable/stl/KEEPER_L.stl",
+    "review_fable/variant_fable/stl/KEEPER_R.stl",
+    "review_fable/variant_fable/stl/NOSE.stl",
+    "review_fable/variant_roll4/stl/BUMPER_LOWER.stl",
+    "review_fable/variant_roll4/stl/BUMPER_UPPER.stl",
+    "review_fable/variant_roll4/stl/CAGE.stl",
+    "review_fable/variant_roll4/stl/KEEPER_L.stl",
+    "review_fable/variant_roll4/stl/KEEPER_R.stl",
+    "review_fable/variant_roll4/stl/NOSE.stl"
+  ],
+  "Fable_assembly_STLs": [
+    {
+      "path": "review_fable/bodywork_on_car_mm.stl",
+      "triangles": 0,
+      "bytes": 84
+    },
+    {
+      "path": "review_fable/variant_fable/bodywork_on_car_mm.stl",
+      "triangles": 0,
+      "bytes": 84
+    },
+    {
+      "path": "review_fable/variant_roll4/bodywork_on_car_mm.stl",
+      "triangles": 0,
+      "bytes": 84
+    }
+  ],
+  "paired_trajectory_targets_identical": true,
+  "trajectory_counts": [
+    {
+      "case": "astra_astra",
+      "paths_per_mode": 7431,
+      "totals": {
+        "as_modelled": {
+          "n": 7431,
+          "fail": 760
+        },
+        "dressed_filtered": {
+          "n": 7431,
+          "fail": 755
+        }
+      },
+      "target_sha256": "7093f9d3021b4be9827f78c4b02bc8bf3331c2144c039532bd4081a133803ae1"
+    },
+    {
+      "case": "fable_astra",
+      "paths_per_mode": 7431,
+      "totals": {
+        "as_modelled": {
+          "n": 7431,
+          "fail": 4310
+        },
+        "dressed_filtered": {
+          "n": 7431,
+          "fail": 2661
+        }
+      },
+      "target_sha256": "7093f9d3021b4be9827f78c4b02bc8bf3331c2144c039532bd4081a133803ae1"
+    },
+    {
+      "case": "astra_fable",
+      "paths_per_mode": 6390,
+      "totals": {
+        "as_modelled": {
+          "n": 6390,
+          "fail": 517
+        },
+        "dressed_filtered": {
+          "n": 6390,
+          "fail": 493
+        }
+      },
+      "target_sha256": "6478e818406e1254c354374524338443bae71a3504fa07f1acedb550625dc56f"
+    },
+    {
+      "case": "fable_fable",
+      "paths_per_mode": 6390,
+      "totals": {
+        "as_modelled": {
+          "n": 6390,
+          "fail": 3615
+        },
+        "dressed_filtered": {
+          "n": 6390,
+          "fail": 2031
+        }
+      },
+      "target_sha256": "6478e818406e1254c354374524338443bae71a3504fa07f1acedb550625dc56f"
+    },
+    {
+      "case": "astra_roll4",
+      "paths_per_mode": 8202,
+      "totals": {
+        "as_modelled": {
+          "n": 8202,
+          "fail": 774
+        },
+        "dressed_filtered": {
+          "n": 8202,
+          "fail": 769
+        }
+      },
+      "target_sha256": "4b6e1ccfb9ffa11e4bb1f8d4c3d4e12b5f67aa57c7e1448566a22b4264e5017f"
+    },
+    {
+      "case": "fable_roll4",
+      "paths_per_mode": 8202,
+      "totals": {
+        "as_modelled": {
+          "n": 8202,
+          "fail": 4747
+        },
+        "dressed_filtered": {
+          "n": 8202,
+          "fail": 3073
+        }
+      },
+      "target_sha256": "4b6e1ccfb9ffa11e4bb1f8d4c3d4e12b5f67aa57c7e1448566a22b4264e5017f"
+    }
+  ],
+  "python_syntax_pass": [
+    "common.py",
+    "run_checks.py",
+    "run_mass.py",
+    "recover_fable.py",
+    "inspect_frames.py",
+    "audit_recovery.py",
+    "repair_probe.py",
+    "soft_names.py",
+    "supplement.py",
+    "finalize_mass.py",
+    "camera_audit.py",
+    "make_report.py",
+    "validate_review.py"
+  ],
+  "report_links_missing": [],
+  "mass_and_original_Astra_reproduction": "PASS",
+  "scope": "Integrity applies to captured source package files; no source model was modified. No network, sudo, commits or pushes were used. All authored files are under review/.",
+  "limits": "Validation checks report consistency, hashes and geometry protocol bookkeeping. It does not certify physical crash protection, cable rerouting, nose topology repair or merged geometry."
+}
