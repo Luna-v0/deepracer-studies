@@ -40,15 +40,23 @@ include = ["experiments*"]
 line-length = 88
 
 [tool.uv.sources]
-# Dev loop: track the genesis working tree (editable) so studies never lags genesis.
-# Freeze ritual before a dissertation run: flip back to the git source, commit+push
-# genesis, then `uv lock --upgrade-package deepracer-genesis && uv sync`. Rationale:
-# maintenance/dissertation/deepracer-genesis/reports/2026-11-23-packaging-tree-audit.md
+# Dev loop: track the genesis working tree (editable) so the studies never lag it.
+# Freeze ritual before a dissertation run: pin the commit actually used (`rev`,
+# below), then `uv lock --upgrade-package deepracer-genesis && uv sync` and record
+# the sha with the run. A branch source re-resolves on every lock, which would
+# silently change the simulator underneath a finished study.
 deepracer-genesis = { path = "../deepracer-genesis", editable = true }
-# Strangers without the sibling checkout: clone deepracer-genesis next to this
-# repo, or comment the line above and pin the git URL instead —
-# deepracer-genesis = { git = "https://github.com/Luna-v0/deepracer-genesis", branch = "dev" }
-# (dev carries the analysis package; see README) — then re-lock and sync.
+# No sibling checkout? Pin a commit rather than following `dev`: dev is the branch
+# these studies are developed against, and `main` lags it (its analysis extra stops
+# at pandas+matplotlib; dev adds the gradio/plotly/kaleido set the dashboard bridge
+# imports). Comment the path line above, uncomment this one, re-lock and sync.
+# deepracer-genesis = { git = "https://github.com/Luna-v0/deepracer-genesis", rev = "<sha>" }
+
+[tool.uv]
+# genesis' `kaleido>=0.2.1,<1.0` (analysis extra) resolves to 0.2.1.post1, which
+# ships an armv7l wheel only — `uv sync` then aborts on any x86_64 host. 0.2.1
+# is the same API with an x86_64 wheel; the constraint only narrows the pin.
+constraint-dependencies = ["kaleido==0.2.1"]
 
 [dependency-groups]
 dev = [
