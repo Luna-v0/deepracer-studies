@@ -122,7 +122,9 @@ def build_folds(pool, n_splits: int = 5, seed: int = 0) -> tuple[tuple[str, ...]
     if not pool:
         raise ValueError("pool is empty")
     if len(set(pool)) != len(pool):
-        raise ValueError("pool contains duplicate track names")
+        seen: set[str] = set()
+        dupes = sorted({t for t in pool if t in seen or seen.add(t)})
+        raise ValueError(f"pool contains duplicate track names: {dupes}")
     if n_splits < 2:
         raise ValueError(f"n_splits must be >= 2, got {n_splits}")
     if n_splits > len(pool):
@@ -132,6 +134,16 @@ def build_folds(pool, n_splits: int = 5, seed: int = 0) -> tuple[tuple[str, ...]
     folds = tuple(tuple(sorted(pool[i] for i in val))
                   for _, val in kfold.split(np.arange(len(pool)).reshape(-1, 1)))
     assert_no_reserved_tracks(pool, folds)
+    flat = [t for f in folds for t in f]
+    if sorted(flat) != sorted(pool):
+        missing = sorted(set(pool) - set(flat))
+        extra = sorted(set(flat) - set(pool))
+        raise ValueError(
+            f"folds do not partition the pool (missing={missing}, extra={extra})"
+        )
+    sizes = [len(f) for f in folds]
+    if max(sizes) - min(sizes) > 1:
+        raise ValueError(f"folds differ by more than one track: sizes {sizes}")
     return folds
 
 

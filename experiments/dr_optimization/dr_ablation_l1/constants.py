@@ -1,15 +1,17 @@
 """Shared constants for the five dr_ablation_l1 architecture notebooks.
 
 Data only — no experiment logic — plus one tiny path guard (require_path)
-for loud failures on a missing filesystem constant. The notebooks inline
-their own condition machinery, K-fold engine, spec builder and result
-handling; this is the only file they share.
+for loud failures on a missing filesystem constant. The notebooks import the
+K-fold/HPO engine from deepracer_genesis.experiment and keep their own spec
+builder and result handling; this is the only file they share.
 """
 
 import glob
 import math
 import os
 from pathlib import Path
+
+import numpy as np
 
 #: Repo root, resolved from this file (constants.py lives three levels down).
 _REPO_ROOT: str = str(Path(__file__).resolve().parents[3])
@@ -36,64 +38,88 @@ def require_path(value: str | os.PathLike[str], what: str) -> Path:
     return path
 
 # --- Budget, seeds, thresholds ---------------------------------------------
-#: Five independent training seeds; the unit of replication for every PPO arm.
-SEEDS: tuple[int, ...] = (0, 1, 2, 3, 4)
+#: Fixed RNG seed for the independent training-seed draw. The same five values
+#: come out on every machine; no seed is typed by hand.
+SEED_RNG_SEED: int = 1802
+#: Number of independent training seeds the draw returns.
+SEED_COUNT: int = 5
+#: Upper bound for the seed draw: 2**31 - 1 is the largest signed 32-bit
+#: integer, so every drawn seed fits torch/rsl's seed argument unchanged.
+SEED_UPPER_BOUND: int = 2**31 - 1
+#: Independent training seeds, derived once from SEED_RNG_SEED.
+SEEDS: tuple[int, ...] = tuple(
+    np.random.default_rng(SEED_RNG_SEED)
+    .integers(0, SEED_UPPER_BOUND, size=SEED_COUNT)
+    .tolist())
 #: PPO env-step ceiling for the level-1 ablation; early stop is the real stop.
 ABLATION_STEPS: int = 9_000_000
-#: In-loop eval cadence: ABLATION_STEPS // divisor (six evals at 9M).
+#: In-loop eval cadence: ABLATION_STEPS // divisor.
 EVAL_EVERY_DIVISOR: int = 6
-#: Graceful plateau stop on the study's OWN quantity: clean laps. The periodic
-#: in-loop eval reports clean_completion_rate (evaluator.aggregate_episodes),
-#: the same metric the 'clean_completion' objective reads from the fold eval,
-#: so early stop and selection cannot disagree. min_steps is 0 by design: a
-#: stop needs patience + 1 evals, so the floor is structural — (patience + 1)
-#: x eval_every = 4 x 1.5M = 6M steps — and any smaller value would be dead.
+#: Graceful plateau stop on the study's OWN quantity: clean laps. Three
+#: consecutive periodic evals without beating the best prior value, and never
+#: before 3M env steps (the owner's standard rule across experiments).
 EARLY_STOP: dict = {"metric": "clean_completion_rate", "patience": 3,
-                    "min_steps": 0, "min_delta": 0.0}
-#: E19 clean-lap threshold: mean over five seeds >= 0.70 on at least two tracks.
+                    "min_steps": 3_000_000, "min_delta": 0.0}
+#: E19 clean-lap threshold: mean over SEEDS >= 0.70 on at least two tracks.
 E19_THRESHOLD: float = 0.70
 
 # --- K-fold track CV --------------------------------------------------------
-#: Folds over the CV pool; every track is validated exactly once.
 KFOLD_N_SPLITS: int = 5
-#: sklearn KFold random_state; shuffle=True fixes the fold assignment.
+#: Fixed KFold shuffle seed so every front evaluates on the identical track split.
 KFOLD_SEED: int = 0
 
-# --- Optuna HPO (TUNE=True path only) ---------------------------------------
-#: Trials per Optuna study (TPE + Hyperband over the K folds).
+# --- Optuna HPO -------------------------------------------------------------
 OPTUNA_N_TRIALS: int = 20
 #: One seed per fold during the search; the winner is refit with all SEEDS.
 OPTUNA_TRIAL_SEEDS: tuple[int, ...] = (0,)
 
 # --- Track roles ------------------------------------------------------------
-#: The four fixed sim-eval tracks. Never in the CV pool, never in a fold.
+#: Fixed sim-eval holdout tracks: reserved so refit reads them once after selection.
 HOLDOUT_TRACKS: tuple[str, ...] = (
     "Bowtie_track", "New_York_Track", "thunder_hill_open", "arctic_open")
-#: The three printed car tracks (also excluded from the CV pool). The proposal
-#: names two (reinvent_base, Oval); the code reserves di_track as the oval twin.
+#: Physical printed car tracks (excluded from CV). The proposal names
+#: reinvent_base and Oval; di_track is reserved as the oval twin.
 PRINTED_TRACKS: tuple[str, ...] = (
     "reinvent_base", "Oval_track", "di_track")
 
 # --- Architecture-specific DR sets -----------------------------------------
-#: All six groups, in proposal order. Used only as the source vocabulary.
+#: Source vocabulary of DR groups in proposal order.
 GROUPS: tuple[str, ...] = (
     "camera_geometry", "image", "background", "actuators", "physics",
     "track_width")
-#: Camera-observation architectures (e2e, distill, frozen CNN): the five groups
-#: that can reach the image path or the actuation. track_width is feature-only
-#: in the current generator (the rendered map is fixed), so it is not listed.
+#: Camera fronts (e2e, distill, frozen CNN): track_width is excluded because
+#: the rendered map is fixed in the current generator.
 GROUPS_CAMERA: tuple[str, ...] = (
     "camera_geometry", "image", "background", "actuators", "physics")
-#: Policy-only (decoupled feature) architecture: no observation-side groups.
-#: Actuation, dynamics and the track-width physics; a Gaussian on the feature
-#: vector is the only observation-side candidate for a later layer.
+#: Policy-only (decoupled feature) architecture: actuation, dynamics and
+#: track-width physics. An optional Gaussian input-noise knob on the feature
+#: vector is wired alongside these groups, off by default for existing runs.
 GROUPS_FEATURE: tuple[str, ...] = ("actuators", "physics", "track_width")
+#: Default Gaussian std for the optional feature input-noise DR knob when enabled.
+FEATURE_INPUT_NOISE_STD: float = 0.02
+#: Default MLP architecture for vector-policy fronts (feature, frozen_cnn).
+#: Width and activation can be overridden via hyper-parameter search.
+MLP_WIDTH: int = 256
+MLP_DEPTH: int = 2
+MLP_ACTIVATION: str = "relu"
+MLP_DEFAULT: dict = {
+    "hidden": (MLP_WIDTH,) * MLP_DEPTH,
+    "activation": MLP_ACTIVATION,
+}
+#: Neutral physics defaults used when pinning non-physics rand keys (e.g.
+#: track_width) so DomainRandomizationPhysics does not silently enable physics DR.
+NEUTRAL_PHYSICS_ARGS: dict = {
+    "friction": (1.0, 1.0),
+    "mass": 0.0,
+    "com": 0.0,
+    "gains": (1.0, 1.0),
+    "armature": (0.0, 0.0),
+}
 #: Supervised perception: observation-side only; no actuation or dynamics.
 GROUPS_PERCEPTION: tuple[str, ...] = (
     "camera_geometry", "image", "background")
 
 # --- Run roots and tracking -------------------------------------------------
-#: Per-architecture run roots (the run dir itself is spec.run_dir(root)).
 ROOTS: dict = {
     "e2e": "runs/dr_ablation_l1/e2e",
     "feature": "runs/dr_ablation_l1/feature",
@@ -101,7 +127,6 @@ ROOTS: dict = {
     "frozen_cnn": "runs/dr_ablation_l1/frozen_cnn",
     "perception": "runs/dr_ablation_l1/perception",
 }
-#: MLflow experiment prefix; each notebook uses "<prefix>/<architecture>".
 MLFLOW_EXPERIMENT: str = "dr_ablation_l1"
 #: Default MLflow store is SQLITE (not a file store), placed under the shared
 #: run root at the repo top so real runs never drop an mlflow.db into the
@@ -111,8 +136,6 @@ os.makedirs(_MLFLOW_STORE_DIR, exist_ok=True)
 MLFLOW_TRACKING_URI: str = os.environ.get(
     "MLFLOW_TRACKING_URI",
     f"sqlite:///{os.path.join(_MLFLOW_STORE_DIR, 'mlflow.db')}")
-#: TensorBoard event roots; rsl_rl writes under the run dir it is given.
-TENSORBOARD_ROOT: str = "runs/dr_ablation_l1"
 
 # --- Frozen-CNN front (BLOCKED on the backend) --------------------------------
 #: Encoder source for frozen_cnn: the e2e front's baseline ("none") winner.
@@ -124,29 +147,23 @@ FROZEN_CKPT_GLOB: str = (
     f"{ROOTS['e2e']}/{MLFLOW_EXPERIMENT}/e2e/none-*/model.pt")
 _FROZEN_MATCHES: list = sorted(glob.glob(FROZEN_CKPT_GLOB))
 FROZEN_CKPT: str = _FROZEN_MATCHES[-1] if _FROZEN_MATCHES else FROZEN_CKPT_GLOB
-#: Encoded observation width of the frozen e2e CNN trunk.
 FROZEN_DIM: int = 128
 
 # --- Supervised perception budget ------------------------------------------
-#: Perception is not PPO: 9M frames do not apply. Eight epochs over the corpus.
+#: Perception is supervised, not PPO: 9M env-step ceiling does not apply.
 PERCEPTION_EPOCHS: int = 8
 PERCEPTION_BATCH: int = 64
 
 # --- Environment / reward / PPO --------------------------------------------
-#: Parallel environments per cell (genesis vectorized env).
 NUM_ENVS: int = 128
-#: Camera render resolution of the policy, (width, height).
 RESOLUTION: tuple[int, int] = (160, 120)
-#: DR-notebook camera geometry: the car's measured vertical FOV and tilt.
+#: Car's measured vertical FOV and tilt.
 CAMERA_FOV_DEG: float = 52.0
 CAMERA_TILT_DEG: float = 12.3
-#: Frames stacked into one observation.
 CAMERA_FRAME_STACK: int = 4
 #: Decision period of the car (ADR 0005), also the camera frame interval.
 CONTROL_DT_S: float = 0.07
-#: Target speed of the built-in shaping, m/s.
 TARGET_SPEED: float = 1.6
-#: Reward term scales of the deepracer reward.
 REWARD_SCALES: dict = {
     "progress": 10.0, "speed": 0.6, "centered": 1.0, "heading": 0.5,
     "steering": 0.3, "action_rate": 0.05, "off_track": 2.0, "steering_sq": 1.0}
@@ -161,6 +178,42 @@ _GAMMA_50HZ: float = 0.995
 _GAE_LAMBDA_50HZ: float = 0.95
 HORIZON_S: float = -_DT_50HZ_S / math.log(_GAMMA_50HZ)        # ~3.99 s
 LAM_HORIZON_S: float = -_DT_50HZ_S / math.log(_GAE_LAMBDA_50HZ)  # ~0.39 s
+
+# --- Per-knob feature front (one HPO study per knob) ------------------------
+#: Run-root / study-name leaf for this front.
+FEATURE_ARCH: str = "feature"
+#: Both the search cells and the winner refit train to this ceiling; the
+#: EARLY_STOP rule is the real stop.
+FEATURE_STEPS: int = 35_000_000
+#: In-loop eval cadence kept at 1.5M (the cadence the old 9M budget used), so
+#: the plateau rule means the same thing at 35M; 3M floor -> first stop at 6M.
+FEATURE_EVAL_EVERY: int = 1_500_000
+#: Trial-0 / refit baseline: the PPO best plus the MLP defaults, all admitted
+#: by the spaces below so Optuna can enqueue this exact config first.
+FEATURE_BASE_HP: dict = {
+    **PPO_BEST,
+    "mlp_width": MLP_WIDTH,
+    "mlp_depth": MLP_DEPTH,
+    "mlp_activation": MLP_ACTIVATION,
+}
+#: Architecture axes the builder strips from the PPO kwargs and feeds to the
+#: MLP instead; every one is searched, nothing about the MLP is fixed.
+FEATURE_ARCH_KEYS: tuple[str, ...] = (
+    "mlp_width", "mlp_depth", "mlp_activation")
+#: One HPO space for every knob: PPO hyper-parameters plus MLP width, depth
+#: and activation. The same study settings apply to every condition.
+FEATURE_HP_SPACE: dict = {
+    "lr": {"type": "float", "low": 5e-5, "high": 1e-3, "log": True},
+    "entropy_coef": {"type": "float", "low": 1e-3, "high": 1e-2, "log": True},
+    "epochs": {"type": "int", "low": 3, "high": 8},
+    "minibatches": {"type": "int", "low": 2, "high": 8},
+    "mlp_width": (64, 128, 256, 512),
+    "mlp_depth": {"type": "int", "low": 1, "high": 3},
+    "mlp_activation": ("relu", "elu", "tanh"),
+}
+#: Completed runs the measured wall-clock projection is formed from; the
+#: report uses their observed steps/s and early-stop step, never a worst case.
+PACE_SAMPLE: int = 5
 
 # --- Distilled-camera (DAgger) front ---------------------------------------
 #: Pre-registered teacher (safe_recipe stage 1, seed 4). Env override first
@@ -225,4 +278,41 @@ DR_VALUES: dict = {
     "track_width": {
         "camera": {}, "rand": {"track_width": (0.85, 1.15)},
         "extra": {}, "needs_camera": False},
+}
+
+# --- Per-knob values for the feature front's one-knob conditions -----------
+#: Widened value per catalogue knob, keyed by ``Knob.name``. These are the
+#: calibrated group values the earlier group-wide ablation used, split per
+#: knob; every value is in the shape its spec field expects (a ``(lo, hi)``
+#: range for dynamics, a scalar magnitude for the noise/trim knobs). A knob
+#: added to the catalogue without an entry falls back to its catalogue Space
+#: in the notebook, so it still becomes a condition automatically.
+DR_KNOB_VALUES: dict = {
+    "friction": (0.6, 1.4),
+    "mass_shift": 0.2,
+    "com_shift": 0.01,
+    "steer_kp_scale": (0.8, 1.2),
+    "wheel_kv_scale": (0.8, 1.2),
+    "armature": (0.0, 0.01),
+    "track_width_scale": (0.85, 1.15),
+    "steer_noise": 0.05,
+    "speed_noise": 0.05,
+    "delay_steps": 3,
+    "latency_ms": (30.0, 90.0),
+    "latency_jitter_ms": 10.0,
+    "decision_drop": 0.05,
+    "steer_asym_ratio": (1.0 / 1.7, 1.7),
+    "steer_asym_trim": 0.12,
+    "steer_asym_symmetric_frac": 0.2,
+    "throttle_scale": 0.45,
+    "throttle_deadband": 0.35,
+    "obs_noise": FEATURE_INPUT_NOISE_STD,
+}
+#: Catalogue knobs whose note declares a prerequisite, so they cannot act in a
+#: one-knob arm (the library refuses to build them alone). Excluded from the
+#: generated conditions with the reason carried into the status print.
+DR_DEPENDENT_KNOBS: dict = {
+    "throttle_deadband": "needs throttle_scale set",
+    "steer_asym_symmetric_frac":
+        "needs steer_asym_ratio or steer_asym_trim set",
 }
