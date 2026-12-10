@@ -42,6 +42,9 @@ SEEDS: tuple[int, ...] = tuple(
 STEPS: int = 15_000_000
 #: In-loop eval cadence: every 1.5M steps, ten evals across the 15M ceiling.
 EVAL_EVERY: int = 1_500_000
+#: Render eval figures (TensorBoard trajectories + the run's charts/ folder).
+#: Output only: never training. A launch may flip it off to skip matplotlib.
+CHARTS: bool = True
 #: Graceful plateau stop on the study's own quantity, clean laps. Owner's
 #: standard rule: three consecutive evals without beating the best prior value,
 #: never before 3M env steps.
