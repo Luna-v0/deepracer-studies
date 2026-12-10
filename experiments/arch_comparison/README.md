@@ -51,12 +51,12 @@ Recorded in each spec: `env.random_direction`, `env.random_start`, an empty
 exactly `["direction"]` for all four pipelines; the notebook table displays
 this from the built spec.
 
-Evaluation follows the library's holdout protocol: `strip_dr` sets
-`random_direction=False` (nominal +1) and clears action/observation DR, but it
-does **not** clear `random_start`, so holdout episodes still spawn at a random
-waypoint. This is identical for every pipeline and does not affect the
-comparison; it is called out as a library behaviour, not a choice of this
-study.
+Evaluation is condition-aware: every `Evaluation(...)` stage passes
+`keep_dr=(C.DR_KNOB,)`, so the holdout keeps the `direction` knob active (the
+same 50/50 CW/CCW flip the arm trains under) while `strip_dr` clears every other
+DR slice. `random_start` is spawn policy, not DR, so holdout episodes still
+spawn at a random waypoint. This is identical for every pipeline, and each run
+records the resolved holdout in `eval_record.json` (`eval_conditions.holdout`).
 
 ## What is held constant
 
