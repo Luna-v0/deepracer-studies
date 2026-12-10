@@ -1,9 +1,9 @@
-"""Shared constants for the five dr_ablation_l1 architecture notebooks.
+"""Shared constants for the dr_ablation_l1 architecture notebooks and arms.
 
 Data only — no experiment logic — plus one tiny path guard (require_path)
 for loud failures on a missing filesystem constant. The notebooks import the
-K-fold/HPO engine from deepracer_genesis.experiment and keep their own spec
-builder and result handling; this is the only file they share.
+K-fold/HPO engine and the knob catalogue from deepracer_genesis and keep
+their own spec builder; this is the only file they share.
 """
 
 import glob
@@ -12,6 +12,8 @@ import os
 from pathlib import Path
 
 import numpy as np
+
+from deepracer_genesis.experiment import OBJECTIVE_VERSION as _LIB_OBJECTIVE
 
 #: Repo root, resolved from this file (constants.py lives three levels down).
 _REPO_ROOT: str = str(Path(__file__).resolve().parents[3])
@@ -69,9 +71,13 @@ KFOLD_N_SPLITS: int = 5
 KFOLD_SEED: int = 0
 
 # --- Optuna HPO -------------------------------------------------------------
-OPTUNA_N_TRIALS: int = 20
-#: One seed per fold during the search; the winner is refit with all SEEDS.
-OPTUNA_TRIAL_SEEDS: tuple[int, ...] = (0,)
+#: Trials per condition's study; the env var makes the campaign budget
+#: adjustable without editing this file (DR_HPO_TRIALS=4 for a smoke run).
+OPTUNA_N_TRIALS: int = int(os.environ.get("DR_HPO_TRIALS", "20"))
+#: Seeds per fold during the search. There is no refit stage, so the study's
+#: best trial IS the model and the search itself must carry seed variance:
+#: every trial is scored on all SEEDS in every fold.
+OPTUNA_TRIAL_SEEDS: tuple[int, ...] = SEEDS
 
 # --- Track roles ------------------------------------------------------------
 #: Fixed sim-eval holdout tracks: reserved so refit reads them once after selection.
@@ -168,7 +174,7 @@ REWARD_SCALES: dict = {
     "progress": 10.0, "speed": 0.6, "centered": 1.0, "heading": 0.5,
     "steering": 0.3, "action_rate": 0.05, "off_track": 2.0, "steering_sq": 1.0}
 #: Frozen PPO baseline (final_d1, the round-1 HPO winner): the enqueued trial
-#: 0 of an Optuna study and the config the refit reuses.
+#: 0 of an Optuna study and the frozen config every arm starts from.
 PPO_BEST: dict = {"lr": 1.5529021289627495e-4,
                   "entropy_coef": 3.68356162276608e-3, "epochs": 5,
                   "minibatches": 4}
@@ -182,14 +188,17 @@ LAM_HORIZON_S: float = -_DT_50HZ_S / math.log(_GAE_LAMBDA_50HZ)  # ~0.39 s
 # --- Per-knob feature front (one HPO study per knob) ------------------------
 #: Run-root / study-name leaf for this front.
 FEATURE_ARCH: str = "feature"
-#: Both the search cells and the winner refit train to this ceiling; the
-#: EARLY_STOP rule is the real stop.
-FEATURE_STEPS: int = 35_000_000
-#: In-loop eval cadence kept at 1.5M (the cadence the old 9M budget used), so
-#: the plateau rule means the same thing at 35M; 3M floor -> first stop at 6M.
+#: Every search cell trains to this ceiling; EARLY_STOP is the real stop.
+FEATURE_STEPS: int = 15_000_000
+#: In-loop eval cadence: ten evals across the 15M ceiling, so the plateau rule
+#: (three quiet evals after the 3M floor) can still fire before the end.
 FEATURE_EVAL_EVERY: int = 1_500_000
-#: Trial-0 / refit baseline: the PPO best plus the MLP defaults, all admitted
-#: by the spaces below so Optuna can enqueue this exact config first.
+#: The study objective (mean clean-lap completion rate, versioned). The
+#: definition and the scoring live in the library; pinned here so every spec
+#: records the objective it was built for, and never searched as an axis.
+OBJECTIVE_VERSION: str = _LIB_OBJECTIVE
+#: Trial-0 baseline: the PPO best plus the MLP defaults, all admitted by the
+#: spaces below so Optuna can enqueue this exact config first.
 FEATURE_BASE_HP: dict = {
     **PPO_BEST,
     "mlp_width": MLP_WIDTH,
@@ -200,8 +209,11 @@ FEATURE_BASE_HP: dict = {
 #: MLP instead; every one is searched, nothing about the MLP is fixed.
 FEATURE_ARCH_KEYS: tuple[str, ...] = (
     "mlp_width", "mlp_depth", "mlp_activation")
-#: One HPO space for every knob: PPO hyper-parameters plus MLP width, depth
-#: and activation. The same study settings apply to every condition.
+#: One HPO space for every knob: PPO hyper-parameters, MLP width/depth and
+#: activation, and the reward-shaping weights. The ``reward_scale.<term>``
+#: axes are searched like any other and are split out of the trainer kwargs by
+#: the library's split_hp; the objective can never appear here (HPOSearch
+#: refuses an objective/metric key outright).
 FEATURE_HP_SPACE: dict = {
     "lr": {"type": "float", "low": 5e-5, "high": 1e-3, "log": True},
     "entropy_coef": {"type": "float", "low": 1e-3, "high": 1e-2, "log": True},
@@ -210,10 +222,13 @@ FEATURE_HP_SPACE: dict = {
     "mlp_width": (64, 128, 256, 512),
     "mlp_depth": {"type": "int", "low": 1, "high": 3},
     "mlp_activation": ("relu", "elu", "tanh"),
+    # reward shaping weights (the built-in terms, scaled by REWARD_SCALES)
+    "reward_scale.progress": {"type": "float", "low": 5.0, "high": 20.0},
+    "reward_scale.speed": {"type": "float", "low": 0.1, "high": 2.0, "log": True},
+    "reward_scale.action_rate": {"type": "float", "low": 0.01, "high": 0.2,
+                                 "log": True},
+    "reward_scale.off_track": {"type": "float", "low": 1.0, "high": 5.0},
 }
-#: Completed runs the measured wall-clock projection is formed from; the
-#: report uses their observed steps/s and early-stop step, never a worst case.
-PACE_SAMPLE: int = 5
 
 # --- Distilled-camera (DAgger) front ---------------------------------------
 #: Pre-registered teacher (safe_recipe stage 1, seed 4). Env override first
@@ -281,38 +296,62 @@ DR_VALUES: dict = {
 }
 
 # --- Per-knob values for the feature front's one-knob conditions -----------
-#: Widened value per catalogue knob, keyed by ``Knob.name``. These are the
-#: calibrated group values the earlier group-wide ablation used, split per
-#: knob; every value is in the shape its spec field expects (a ``(lo, hi)``
-#: range for dynamics, a scalar magnitude for the noise/trim knobs). A knob
-#: added to the catalogue without an entry falls back to its catalogue Space
-#: in the notebook, so it still becomes a condition automatically.
-DR_KNOB_VALUES: dict = {
-    "friction": (0.6, 1.4),
-    "mass_shift": 0.2,
-    "com_shift": 0.01,
-    "steer_kp_scale": (0.8, 1.2),
-    "wheel_kv_scale": (0.8, 1.2),
-    "armature": (0.0, 0.01),
-    "track_width_scale": (0.85, 1.15),
-    "steer_noise": 0.05,
-    "speed_noise": 0.05,
-    "delay_steps": 3,
-    "latency_ms": (30.0, 90.0),
-    "latency_jitter_ms": 10.0,
-    "decision_drop": 0.05,
-    "steer_asym_ratio": (1.0 / 1.7, 1.7),
-    "steer_asym_trim": 0.12,
-    "steer_asym_symmetric_frac": 0.2,
-    "throttle_scale": 0.45,
-    "throttle_deadband": 0.35,
-    "obs_noise": FEATURE_INPUT_NOISE_STD,
+# The widened value, the spec target and the prerequisites of every knob now
+# live on the catalogue entries themselves (Knob.wide / .target / .requires);
+# each notebook's grid loop turns the eligible ones into arms with arm_for().
+# Nothing about a knob's arm is duplicated here.
+
+# --- Offline-distillation three-arm front ------------------------------------
+#: Absolute so the notebook resolves its own artifacts from any working
+#: directory (it may be exported and run as a script). Run dirs land under
+#: ROOT/<group>/<variant>-<seed>-<id>, i.e. runs/dr_ablation_l1/distill_offline.
+DISTILL_OFFLINE_ROOT: str = os.path.join(_REPO_ROOT, "runs")
+DISTILL_OFFLINE_GROUP: str = f"{MLFLOW_EXPERIMENT}/distill_offline"
+#: This front's own folder: group the specs record, plus its checkpoints.
+DISTILL_OFFLINE_DIR: str = os.path.join(DISTILL_OFFLINE_ROOT, DISTILL_OFFLINE_GROUP)
+#: Base for the collected (frame, teacher action) dataset; the notebook appends
+#: the collection shape and seed so a config change cannot overwrite a run.
+DISTILL_OFFLINE_DATA: str = os.path.join(DISTILL_OFFLINE_DIR, "data")
+#: Teacher precedence: the env override, then a checkpoint under the DR
+#: ablation feature runs, then the pre-registered safe_recipe teacher a fresh
+#: clone can fetch (the feature front has not produced runs yet). Two patterns
+#: because the CV notebooks resolve their relative ROOT under either the repo
+#: root or their own folder, depending on where they were launched.
+DISTILL_OFFLINE_TEACHER_ENV: str = "DR_TEACHER_CKPT"
+DISTILL_OFFLINE_TEACHER_GLOB: tuple[str, ...] = (
+    os.path.join(_REPO_ROOT, ROOTS["feature"], "**", "model*.pt"),
+    os.path.join(str(Path(__file__).resolve().parent),
+                 ROOTS["feature"], "**", "model*.pt"),
+)
+DISTILL_OFFLINE_TEACHER_FALLBACK: str = TEACHER_CKPT
+#: Sim track the teacher is rolled out on and every arm is evaluated on.
+DISTILL_OFFLINE_TRACKS: tuple[str, ...] = ("reinvent_base",)
+#: Teacher rollout: control steps per env x parallel envs = recorded frames.
+DISTILL_COLLECT_ENVS: int = 24
+DISTILL_COLLECT_STEPS: int = 256
+DISTILL_COLLECT_SEED: int = 0
+#: Held-out slice of the collected frames: whole episodes of every Nth env.
+DISTILL_HOLDOUT_ENV_EVERY: int = 5
+#: Offline behaviour cloning: supervised passes and frames per gradient step.
+DISTILL_OFFLINE_EPOCHS: int = 2
+DISTILL_OFFLINE_BATCH: int = 64
+#: Rollout steps per env per DAgger iteration (rsl-rl's on-policy horizon).
+DISTILL_HORIZON: int = 24
+#: Fixed distillation recipe: the DAgger knobs the library runner consumes.
+DISTILL_HP: dict = {
+    "lr": DISTILL_LR,
+    "init_std": INIT_STD,
+    "epochs": 1,
+    "gradient_length": GRADIENT_LENGTH,
 }
-#: Catalogue knobs whose note declares a prerequisite, so they cannot act in a
-#: one-knob arm (the library refuses to build them alone). Excluded from the
-#: generated conditions with the reason carried into the status print.
-DR_DEPENDENT_KNOBS: dict = {
-    "throttle_deadband": "needs throttle_scale set",
-    "steer_asym_symmetric_frac":
-        "needs steer_asym_ratio or steer_asym_trim set",
-}
+#: DAgger camera-step budget, IDENTICAL for the offline+DAgger and DAgger-only
+#: arms; 320 iters x 128 envs x 24 steps = 983,040. A longer DAgger-only run
+#: would win for the wrong reason, so this constant is the controlled variable.
+DISTILL_DAGGER_STEPS: int = 983_040
+#: Fallback guard: a student action is executed while every channel is within
+#: this distance of the teacher's (normalized action units); beyond it the
+#: teacher drives. The trust rate is measured under exactly this rule.
+DISTILL_FALLBACK_DEV: float = 0.25
+#: Closed-loop evaluation: parallel envs and the seed every pass rebuilds with.
+DISTILL_EVAL_ENVS: int = 32
+DISTILL_EVAL_SEED: int = 1234

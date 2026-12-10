@@ -488,8 +488,8 @@ def test_frozen_cnn_refuses_to_launch(monkeypatch, tmp_path):
 # Constants / store / corpus contracts
 # ---------------------------------------------------------------------------
 
-def test_folder_has_exactly_six_files():
-    """Five notebooks + constants.py; no __init__.py or seventh deliverable.
+def test_folder_has_exactly_seven_files():
+    """Five CV notebooks, the offline-distillation notebook and constants.py.
 
     A real run cannot break this: the MLflow sqlite store lives under the repo
     run root (constants._MLFLOW_STORE_DIR) and every other artifact (study.db,
@@ -498,8 +498,8 @@ def test_folder_has_exactly_six_files():
     names = sorted(p.name for p in NB_DIR.iterdir()
                    if p.is_file() and not p.name.startswith("."))
     assert names == sorted([
-        "constants.py", "e2e.ipynb", "feature.ipynb", "distill.ipynb",
-        "frozen_cnn.ipynb", "perception.ipynb",
+        "constants.py", "distill_offline.ipynb", "e2e.ipynb", "feature.ipynb",
+        "distill.ipynb", "frozen_cnn.ipynb", "perception.ipynb",
     ]), names
 
 
