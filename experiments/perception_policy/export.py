@@ -76,9 +76,15 @@ def main(argv: list[str]) -> int:
     encoder = record["spec"]["env"]["feature_params"]["checkpoint"]
     images = export_perception_cnn(encoder, str(out_dir), schema="1")
     schema = verify_artefact_schema(images, str(out_dir / "perception_schema.json"))
+    # The run's resolved action cap: the 22 onboard features divide the speed
+    # command by it, so the card must state it rather than leave the car node to
+    # assume one (None in the record means the physics default, 4.0 m/s).
+    cap = ((record.get("onboard_feature_caps") or {})
+           .get("speed_cmd_max_speed_mps"))
     actor = export_feature_actor(
         str(model), str(out_dir), obs_dim=OBS_DIM, hidden_dims=HIDDEN_DIMS,
-        activation=ACTIVATION, run_dir=str(run_dir))
+        activation=ACTIVATION, max_speed=cap, speed_cmd_max_speed=cap,
+        run_dir=str(run_dir))
     report = {
         "run_dir": str(run_dir),
         "encoder_checkpoint": str(encoder),
