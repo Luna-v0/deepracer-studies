@@ -21,10 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import constants as C  # noqa: E402
 
 #: Axis short names, in report order.
-AXES: tuple[str, ...] = (
-    "reward_scale.progress", "reward_scale.speed", "reward_scale.centered",
-    "reward_scale.heading", "reward_scale.action_rate", "reward_scale.off_track",
-    "target_speed", "speed_cap")
+AXES: tuple[str, ...] = tuple(C.SPACE)
 #: Tracks every table reports first: the failing set, then the easy set.
 HEADLINE_TRACKS: tuple[str, ...] = C.FAILING_TRACKS + C.EASY_TRACKS
 
@@ -165,12 +162,12 @@ def trial_row(trial: dict) -> dict:
         trial: A ledger row.
 
     Returns:
-        A flat dict: axes, the speed/progress ratio and the objective.
+        A flat dict: axes, the band width and the objective.
     """
     hp = trial["hp"]
     row = {"worker": trial.get("worker"), "trial": trial["trial"],
            "value": float(trial["value"]),
-           "ratio": float(hp["reward_scale.speed"]) / float(hp["reward_scale.progress"])}
+           "band_width": float(hp["v_hi"]) - float(hp["v_lo"])}
     for axis in AXES:
         row[axis] = float(hp[axis])
     row["per_seed"] = "/".join(f"{float(v):.3f}"
@@ -229,18 +226,16 @@ def markdown(rows: list[dict], baseline: dict, winner: dict) -> str:
     add("")
     add("## Trials (sorted by objective)")
     add("")
-    head = ("| # | w_prog | w_speed | s/p | w_cent | w_head | w_arate | w_off "
-            "| target | cap | objective | seeds | steps |")
+    head = ("| # | w_prog | w_band | w_grip | w_off | w_lap | w_centre "
+            "| v_lo | v_hi | v_cap | objective | seeds | steps |")
     add(head)
     add("|---|---|---|---|---|---|---|---|---|---|---|---|---|")
     for row in rows:
-        add(f"| {row['worker']}.{row['trial']} | {row['reward_scale.progress']:.2f} "
-            f"| {row['reward_scale.speed']:.2f} | {row['ratio']:.2f} "
-            f"| {row['reward_scale.centered']:.2f} "
-            f"| {row['reward_scale.heading']:.2f} "
-            f"| {row['reward_scale.action_rate']:.3f} "
-            f"| {row['reward_scale.off_track']:.2f} "
-            f"| {row['target_speed']:.2f} | {row['speed_cap']:.2f} "
+        add(f"| {row['worker']}.{row['trial']} | {row['w_prog']:.2f} "
+            f"| {row['w_band']:.2f} | {row['w_grip']:.2f} "
+            f"| {row['w_off']:.2f} | {row['w_lap']:.2f} "
+            f"| {row['w_centre']:.2f} | {row['v_lo']:.2f} "
+            f"| {row['v_hi']:.2f} | {row['v_cap']:.2f} "
             f"| **{row['value']:.4f}** | {row['per_seed']} | {row['steps']:,} |")
     add("")
     add("## Winner: per-track clean completion vs the campaign baseline")
@@ -295,7 +290,7 @@ def markdown(rows: list[dict], baseline: dict, winner: dict) -> str:
 
 
 def regime_table(rows: list[dict]) -> str:
-    """Compare trials whose speed weight exceeds the progress weight to the rest.
+    """Compare trials with a narrow band to trials with a wide one.
 
     Args:
         rows: Trial-table rows, sorted by objective descending.
@@ -303,13 +298,13 @@ def regime_table(rows: list[dict]) -> str:
     Returns:
         A markdown block with the two regime means.
     """
-    fast = [r for r in rows if r["ratio"] > 1.0]
-    slow = [r for r in rows if r["ratio"] <= 1.0]
-    lines = ["## Reward-ratio regime", "",
-             "The per-step reward rises with speed unless the speed-error weight "
-             "exceeds the progress weight, so `speed/progress > 1` is the "
-             "structural precondition for a target-speed equilibrium.", ""]
-    for label, group in (("ratio > 1", fast), ("ratio <= 1", slow)):
+    narrow = [r for r in rows if r["band_width"] < 0.75]
+    wide = [r for r in rows if r["band_width"] >= 0.75]
+    lines = ["## Band-width regime", "",
+             "The plateau `[v_lo, v_hi]` is the envelope the reward pays full "
+             "band credit in; a narrow plateau demands one speed, a wide one "
+             "tolerates a range. Split at 0.75 m/s.", ""]
+    for label, group in (("width < 0.75", narrow), ("width >= 0.75", wide)):
         if not group:
             lines.append(f"- {label}: no trials.")
             continue
@@ -332,7 +327,7 @@ def write_csvs(rows: list[dict], baseline: dict, winner: dict) -> None:
     here = Path(__file__).resolve().parent
     with open(here / "trials.csv", "w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=["worker", "trial", "value",
-                                               "ratio", *AXES, "per_seed",
+                                               "band_width", *AXES, "per_seed",
                                                "steps", "wall_s"])
         writer.writeheader()
         for row in rows:

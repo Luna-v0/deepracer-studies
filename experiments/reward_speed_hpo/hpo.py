@@ -1,9 +1,10 @@
-"""Single-fold Optuna search over the reward weights and the speed envelope.
+"""Single-fold Optuna search over the speed-band reward's constants.
 
 The builder is the campaign's feature pipeline with the campaign-best PPO and
-MLP frozen; only the reward weights, the target speed and the spec-level top
-speed move. One fold, two seeds per trial, objective `clean_completion_rate.v1`
-on the fold's validation tracks. Every worker runs its own study and root.
+MLP frozen; only the `speed_band` weights and band edges move, and every one of
+them is a `reward_params` entry. One fold, two seeds per trial, objective
+`clean_completion_rate.v1` on the fold's validation tracks. Every worker runs
+its own study and root.
 """
 
 from __future__ import annotations
@@ -17,7 +18,7 @@ from typing import Any, Mapping
 import numpy as np
 
 import constants as C
-from deepracer_genesis.envs.rewards import speed_target
+from deepracer_genesis.envs.rewards import SPEED_BAND_DEFAULTS, speed_band
 from deepracer_genesis.experiment import (
     PPO,
     Evaluation,
@@ -33,26 +34,46 @@ from deepracer_genesis.experiment.cv import (
 )
 from deepracer_genesis.experiment.rsl_backend import run_rsl
 
-#: Keys the builder consumes as the speed envelope, not as trainer kwargs.
-_ENVELOPE_KEYS: tuple[str, ...] = ("target_speed", "speed_cap")
 
+def band_params(hp: Mapping[str, Any]) -> dict[str, float]:
+    """Return the preset's parameters from a trial mapping, made feasible.
 
-def _split_trial(hp: Mapping[str, Any]):
-    """Split a trial mapping into PPO kwargs, scales and the speed envelope.
+    The search ranges let `v_hi` and `v_cap` meet at 2.8 m/s, which the preset
+    rejects (`v_hi < v_cap` is required). A sample on that boundary is projected
+    onto the nearest feasible envelope and the effective values are recorded in
+    the trial's attributes, so nothing is silently clamped inside the reward.
 
     Args:
         hp: Frozen base merged with one trial's sampled values.
 
     Returns:
-        ``(ppo_kwargs, reward_scales, target_speed, speed_cap)``; the cap is
-        None when the sampled top speed is the physics default, so control A
-        reproduces the campaign's spec hash exactly.
+        Every name in :data:`~deepracer_genesis.envs.rewards.SPEED_BAND_DEFAULTS`
+        mapped to its float value, ordered ``0 < v_lo < v_hi < v_cap``.
+
+    Raises:
+        KeyError: If the mapping omits a preset constant.
     """
-    ppo, _mlp, scales = split_hp(
-        {k: v for k, v in hp.items() if k not in _ENVELOPE_KEYS}, arch_keys=())
-    cap = float(hp["speed_cap"])
-    return (ppo, scales, float(hp["target_speed"]),
-            None if cap >= C.MAX_SPEED else cap)
+    p = {name: float(hp[name]) for name in SPEED_BAND_DEFAULTS}
+    if p["v_lo"] >= p["v_hi"]:
+        p["v_lo"] = p["v_hi"] - C.V_CAP_MIN_TAPER
+    if p["v_cap"] <= p["v_hi"]:
+        p["v_cap"] = p["v_hi"] + C.V_CAP_MIN_TAPER
+    return p
+
+
+def ppo_kwargs(hp: Mapping[str, Any]) -> dict[str, Any]:
+    """Return the trainer kwargs from a trial mapping.
+
+    Args:
+        hp: Frozen base merged with one trial's sampled values.
+
+    Returns:
+        The PPO/stage kwargs, with every reward constant removed.
+    """
+    ppo, _mlp, _scales = split_hp(
+        {k: v for k, v in hp.items() if k not in SPEED_BAND_DEFAULTS},
+        arch_keys=())
+    return ppo
 
 
 def build_spec(hp: Mapping[str, Any], seed: int):
@@ -64,9 +85,10 @@ def build_spec(hp: Mapping[str, Any], seed: int):
 
     Returns:
         The validated experiment spec, with the fixed condition (direction
-        flip plus random start) and the trial's reward / envelope constants.
+        flip plus random start) and the trial's reward constants.
     """
-    ppo, reward_scales, target, cap = _split_trial(hp)
+    ppo = ppo_kwargs(hp)
+    params = band_params(hp)
     pipe = (
         FeatureEnvironment(
             num_envs=C.NUM_ENVS,
@@ -74,14 +96,14 @@ def build_spec(hp: Mapping[str, Any], seed: int):
             lookahead_k=C.LOOKAHEAD_K,
             random_start=C.RANDOM_START,
             random_direction=C.DIRECTION_FLIP_P,
-            max_speed=cap,
             control_dt_s=C.CONTROL_DT_S,
         )
         >> VectorPolicy(keys=("state",), mlp=dict(C.FIXED_MLP))
         >> RewardShaping(
-            fn=speed_target,
-            scales={**C.REWARD_SCALES, **reward_scales},
-            params={"target_speed": target},
+            fn=speed_band,
+            scales={},
+            params=params,
+            crash_penalty=C.CRASH_PENALTY,
         )
         >> PPO(**ppo)
         >> Evaluation(real_tracks=C.FOLD_TRACKS, charts=C.CHARTS,
@@ -161,15 +183,15 @@ def run_cell(hp: Mapping[str, Any], seed: int, root: str) -> CellResult:
     )
 
 
-def _append_ledger(root: str, row: Mapping) -> None:
-    """Append one trial row to the worker's JSONL ledger.
+def _append_jsonl(path: Path, row: Mapping) -> None:
+    """Append one JSON-serialisable row to ``path`` (creating the directory).
 
     Args:
-        root: Worker runs root.
-        row: JSON-serialisable trial outcome.
+        path: File to append to.
+        row: Row to serialise.
     """
-    Path(root).mkdir(parents=True, exist_ok=True)
-    with open(Path(root) / "trials.jsonl", "a") as f:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "a") as f:
         f.write(json.dumps(row) + "\n")
 
 
@@ -205,7 +227,8 @@ class SingleFoldHPO:
         """Resolve the per-worker root, sampler seed and seeded control."""
         self.root = C.WORKER_ROOTS[self.worker]
         self.tpe_seed = C.TPE_SEED + C.WORKER_SEED_STRIDE * self.worker
-        self.seeded = dict(C.SEEDED_BY_WORKER[self.worker])
+        self.seeded = dict(C.SEEDED_BY_WORKER[self.worker % len(
+            C.SEEDED_BY_WORKER)])
 
     def _storage(self):
         """Return the worker's SQLite storage with a generous lock timeout.
@@ -257,6 +280,8 @@ class SingleFoldHPO:
         sampled = {name: suggest_value(trial, name, space)
                    for name, space in self.hyperspace.items()}
         hp = {**self.base_hp, **sampled}
+        params = band_params(hp)
+        trial.set_user_attr("reward_params", params)
         started = time.perf_counter()
         cells: list[CellResult] = []
         for seed in self.seeds:
@@ -266,6 +291,13 @@ class SingleFoldHPO:
                     f"trial {trial.number} seed {seed}: no usable validation "
                     "objective")
             cells.append(cell)
+            _append_jsonl(Path(self.root) / "results.jsonl", {
+                "worker": self.worker, "trial": trial.number, "seed": seed,
+                "objective": cell.objective, "steps": cell.steps,
+                "wall_s": cell.wall_s, "reused": cell.reused,
+                "reward_params": params, "params": sampled, "hp": hp,
+                "run_dir": cell.run_dir,
+            })
             print(f"  trial {trial.number} seed {seed}: "
                   f"obj={cell.objective:.4f} steps={cell.steps:,} "
                   f"{'reused' if cell.reused else f'{cell.wall_s:,.0f}s'} "
@@ -279,10 +311,11 @@ class SingleFoldHPO:
         trial.set_user_attr("per_track", per_track)
         trial.set_user_attr("run_dirs", [c.run_dir for c in cells])
         trial.set_user_attr("steps", [c.steps for c in cells])
-        _append_ledger(self.root, {
+        _append_jsonl(Path(self.root) / "trials.jsonl", {
             "worker": self.worker, "trial": trial.number, "value": value,
-            "params": sampled, "hp": hp, "per_seed": per_seed,
-            "per_track": per_track, "run_dirs": [c.run_dir for c in cells],
+            "params": sampled, "hp": hp, "reward_params": params,
+            "per_seed": per_seed, "per_track": per_track,
+            "run_dirs": [c.run_dir for c in cells],
             "steps": [c.steps for c in cells],
             "wall_s": time.perf_counter() - started, "state": "COMPLETE",
         })
@@ -310,9 +343,8 @@ def describe_space() -> str:
     """
     parts = []
     for name, space in C.SPACE.items():
-        short = name.replace("reward_scale.", "")
         log = " (log)" if space.get("log") else ""
-        parts.append(f"{short}=[{space['low']}, {space['high']}]{log}")
+        parts.append(f"{name}=[{space['low']}, {space['high']}]{log}")
     return " | ".join(parts)
 
 
@@ -331,14 +363,15 @@ def status() -> str:
         f"random start={C.RANDOM_START}, everything else nominal",
         f"fixed: MLP {C.FIXED_MLP['hidden']} {C.FIXED_MLP['activation']}, "
         f"PPO={C.PPO_BEST}",
+        f"reward: {C.REWARD_FN} (verbatim; crash_penalty={C.CRASH_PENALTY}) "
+        f"params={C.REWARD_PARAMS}",
         f"budget: {C.NUM_ENVS} envs, {C.STEPS:,} steps, eval every "
         f"{C.EVAL_EVERY:,}, early stop {C.EARLY_STOP}, charts={C.CHARTS}",
         f"axes: {describe_space()}",
         f"trials={C.OPTUNA_N_TRIALS} over {C.WORKERS} workers "
         f"({C.TRIALS_PER_WORKER}/worker) x seeds={list(C.SEEDS)} "
         f"= {C.OPTUNA_N_TRIALS * len(C.SEEDS)} cells",
-        f"controls: A=campaign best (no cap) | B=cap {C.DIAGNOSTIC_CAP:.2f} "
-        f"only | C=speed-dominant + cap | D=speed-dominant, no cap",
+        f"seeded points: {C.SEEDED_BY_WORKER}",
     ])
 
 
@@ -354,9 +387,11 @@ def check() -> int:
             spec = build_spec(hp, seed)
             env = spec.env
             print(f"w{worker} seed {seed} id={spec.id()} "
-                  f"cap={env.max_speed} target={env.reward_params['target_speed']} "
-                  f"w_progress={env.reward_scales['progress']:.3f} "
-                  f"w_speed={env.reward_scales['speed']:.3f} "
+                  f"v=({env.reward_params['v_lo']}, "
+                  f"{env.reward_params['v_hi']}, {env.reward_params['v_cap']}) "
+                  f"w_prog={env.reward_params['w_prog']:.3f} "
+                  f"w_band={env.reward_params['w_band']:.3f} "
+                  f"w_grip={env.reward_params['w_grip']:.3f} "
                   f"dir={Path(spec.run_dir(C.ROOT)).name}")
     return 0
 
@@ -365,8 +400,8 @@ def smoke() -> int:
     """Train one tiny cell end to end, proving the builder and the record path.
 
     Overrides the run constants at runtime only (8 envs, 20k steps, two training
-    tracks, one validation track) and writes under the scratch root, so a smoke
-    never touches the study's run tree.
+    tracks, three validation tracks) and writes under the scratch root, so a
+    smoke never touches the study's run tree.
 
     Returns:
         0 when the cell trains and every validation track yields a score.
@@ -381,7 +416,7 @@ def smoke() -> int:
     root = str(Path(C.ROOT).parent / "reward_speed_hpo_smoke")
     for patch in C.SEEDED_BY_WORKER[:2]:
         cell = run_cell({**C.BASE_HP, **patch}, C.SEEDS[0], root)
-        print(f"smoke cap={patch.get('speed_cap', C.MAX_SPEED)} "
+        print(f"smoke band={band_params({**C.BASE_HP, **patch})} "
               f"obj={cell.objective:.3f} steps={cell.steps:,} "
               f"wall={cell.wall_s:,.0f}s dir={cell.run_dir}")
         print("  clean:", {k: round(v, 3) for k, v in cell.clean.items()})
@@ -392,7 +427,8 @@ def main(argv: list[str] | None = None) -> int:
     """Launch one worker of the search.
 
     Args:
-        argv: CLI args: ``worker <index> [trials]``, ``check`` or ``status``.
+        argv: CLI args: ``worker <index> [trials]``, ``check``, ``smoke`` or
+            ``status``.
 
     Returns:
         Process exit code.
@@ -409,7 +445,8 @@ def main(argv: list[str] | None = None) -> int:
     if mode == "smoke":
         return smoke()
     if mode != "worker":
-        print(f"unknown mode {mode!r}: use worker <index> [trials] | check | status")
+        print(f"unknown mode {mode!r}: use worker <index> [trials] | check | "
+              "smoke | status")
         return 2
     index = int(argv[1]) if len(argv) > 1 else 0
     trials = int(argv[2]) if len(argv) > 2 else C.TRIALS_PER_WORKER
