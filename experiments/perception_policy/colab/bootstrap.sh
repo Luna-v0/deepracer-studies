@@ -54,7 +54,7 @@ sync_repo /content/deepracer-studies "$STUDIES_BRANCH" "$STUDIES_URL"
 stage=vulkan
 if command -v nvidia-smi > /dev/null 2>&1; then
     if ! ls /usr/share/vulkan/icd.d/*.json > /dev/null 2>&1; then
-        driver=$(nvidia-smi --query-gpu=driver_version --format=csv,noheader | head -1)
+        driver=$(nvidia-smi --query-gpu=driver_version --format=csv,noheader | awk 'NR==1')
         major=${driver%%.*}
         echo "installing libnvidia-gl-$major (driver $driver)"
         apt-get update -qq
@@ -81,7 +81,7 @@ PY
 cat /content/pip-constraints.txt
 python -m pip install -q --no-input --no-cache-dir \
     --constraint /content/pip-constraints.txt -e ".[$EXTRA]"
-python -m pip show deepracer-genesis | head -6
+python -m pip show deepracer-genesis
 python -m pip freeze --all | grep -E "^torch=="
 
 # --- 4. prove the imports the runner actually performs -----------------------
