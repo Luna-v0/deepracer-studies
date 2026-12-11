@@ -9,6 +9,11 @@ TRIALS=${2:-5}
 DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 REPO=$(CDPATH= cd -- "$DIR/../.." && pwd)
 PY=${RSH_PYTHON:-$REPO/.venv/bin/python}
+if [ ! -x "$PY" ]; then
+    # No studies venv on this host (a rented box installs into its own
+    # interpreter): fall back to the python on PATH.
+    PY=$(command -v python3 || command -v python)
+fi
 LOGDIR=${RSH_ROOT:-$REPO/runs/reward_speed_hpo}
 mkdir -p "$LOGDIR"
 
