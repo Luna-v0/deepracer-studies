@@ -33,6 +33,7 @@ def _child() -> int:
     """
     import torch
 
+    sys.path.insert(0, str(WORK))     # runner.py imports ``constants`` beside it
     import constants as C
     import runner as R
 
@@ -60,7 +61,7 @@ def main() -> int:
     """
     if CHILD in sys.argv:
         return _child()
-    entry = WORK / "smoke.py"
+    entry = WORK / "colab" / "smoke.py"
     if not entry.exists():
         print(f"missing {entry}: run colab/start.py first")
         return 1
