@@ -144,9 +144,12 @@ def best_trial_record(trial: dict) -> dict[str, dict[str, float]]:
     for run_dir in trial["run_dirs"]:
         holdout = _clean_from_record(os.path.join(run_dir, "eval_record.json"))
         for track in C.FOLD_TRACKS:
-            per_track[track].append(holdout[track])
+            if track in holdout:
+                per_track[track].append(holdout[track])
     out: dict[str, dict[str, float]] = {}
     for track, metrics in per_track.items():
+        if not metrics:
+            continue
         out[track] = {key: float(statistics.fmean(m[key] for m in metrics))
                       for key in ("clean_completion_rate", "mean_speed_mps",
                                   "term_timeout", "term_off_track",
