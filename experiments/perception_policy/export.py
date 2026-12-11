@@ -55,7 +55,8 @@ def main(argv: list[str]) -> int:
     """Export one cell and print the schema check plus both graphs' shapes.
 
     Args:
-        argv: ``[run_dir, out_dir?]``.
+        argv: ``[run_dir, out_dir?, checkpoint?]``; the checkpoint defaults to
+            the cell's ``model.pt`` and is taken relative to ``run_dir``.
 
     Returns:
         0 when both halves exported, the schema verified and the shapes are the
@@ -68,9 +69,9 @@ def main(argv: list[str]) -> int:
     run_dir = Path(argv[0])
     out_dir = Path(argv[1]) if len(argv) > 1 else run_dir / "onnx"
     out_dir.mkdir(parents=True, exist_ok=True)
-    model = run_dir / "model.pt"
+    model = run_dir / (argv[2] if len(argv) > 2 else "model.pt")
     if not model.exists():
-        print(f"no model.pt in {run_dir}")
+        print(f"missing {model}")
         return 2
     record = json.loads((run_dir / "eval_record.json").read_text())
     encoder = record["spec"]["env"]["feature_params"]["checkpoint"]
@@ -87,6 +88,7 @@ def main(argv: list[str]) -> int:
         run_dir=str(run_dir))
     report = {
         "run_dir": str(run_dir),
+        "actor_checkpoint": str(model),
         "encoder_checkpoint": str(encoder),
         "perception_onnx": images,
         "actor_onnx": actor,
